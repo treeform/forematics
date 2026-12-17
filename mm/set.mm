@@ -716061,6 +716061,9000 @@ $)
   $}
 
   ${
+    $( Satisfaction of a semiformula with ` N ` bound variables in the
+       standard model depends only on the first ` N ` values of the assignment,
+       ~ satnireseq for the standard model.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepsat0re $p |- ( ( A e. ( SForm ` N ) /\ ( B e. ( NN0 ^m NN0 ) /\
+        C e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) /\ ( B |` ( 0 ..^ N ) ) =
+        ( C |` ( 0 ..^ N ) ) ) -> ( B ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) F
+        <-> C ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) F ) ) $=
+      ( csform cfv wcel cn0 cmap co w3a cc0 cfzo cres wceq ccnfld cress cvv cbs
+      wa csatn wbr wb ovex a1i id simp1d simp2d stdnmap eleqtrdi simp3d 3jca
+      jca satnireseq syl3anc ) AEFGHZBIIJKZHZCURHZDURHZLZBMENKZOCVCOPZLZQIRKZSH
+      ZUQBVFTGIJKZHZCVHHZDVHHZLZVDUABDAVFUBGGZUCCDVMUCUDVGVEQIRUEUFVEUQVBVDVEUG
+      ZUHVEVLVDVEVIVJVKVEBURVHVEUSUTVAVEUQVBVDVNUIZUHUJUKVECURVHVEUSUTVAVOUIUJU
+      KVEDURVHVEUSUTVAVOULUJUKUMVEUQVBVDVNULUNABCDESVFUOUP $.
+  $}
+
+  ${
+    $d k N $.
+    $( The map sending ` k ` to itself below ` N ` and to ` 0 ` otherwise
+       maps into ` ( 0 ..^ ( N + 1 ) ) ` .  Renaming with it keeps a
+       semiformula with ` N ` bound variables and adds one unused bound
+       variable.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnrepren $p |- ( N e. NN0 -> ( k e. NN0 |-> if ( k < N , k , 0 ) ) :
+        NN0 --> ( 0 ..^ ( N + 1 ) ) ) $=
+      ( cn0 wcel cv clt wbr cc0 cif c1 caddc co cfzo cmpt wa cz w3a simpr
+      adantr id peano2nn0 syl nn0zd nn0red ltp1d lttrd 3jca elfzo0z sylibr wn
+      cn nn0p1nn lbfzo0 ifclda eqid fmptd ) BCDZACAEZBFGZURHIZHBJKLZMLZACUTNZUQ
+      URCDZOZUSURHVBVEUSOZVDVAPDZURVAFGZQURVBDVFVDVGVHVEVDUSUQVDRSZVFVAVFUQVACD
+      VEUQUSUQUQVDUQTSZSZBUAUBZUCVFURBVAVFURVIUDVFBVKUDZVFVAVLUDVEUSRVFBVMUEUFU
+      GURVAUHUIVEUSUJZOZVAUKDZHVBDVOUQVPVEUQVNVJSBULUBVAUMUIUNVCUOUP $.
+  $}
+
+  ${
+    $d i k $.
+    $d i C $.
+    $d i N $.
+    $d k C $.
+    $d k N $.
+    $( Composing an assignment with the renaming of ~ pamnrepren gives an
+       assignment that agrees with it on the first ` N ` places.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepres $p |- ( ( N e. NN0 /\ C e. ( NN0 ^m NN0 ) ) -> ( ( C o. ( k
+        e. NN0 |-> if ( k < N , k , 0 ) ) ) e. ( NN0 ^m NN0 ) /\ ( ( C o. ( k
+        e. NN0 |-> if ( k < N , k , 0 ) ) ) |` ( 0 ..^ N ) ) = ( C |` ( 0 ..^ N
+        ) ) ) ) $=
+      ( cn0 wcel cmap co wa cv clt wbr cc0 cif cmpt ccom cfzo cres wceq wf id
+      simprd elmapi syl c1 caddc wss simpld pamnrepren fzo0ssnn0 a1i fss
+      syl2anc fco cvv wb nn0ex elmapg mpbird vi cfv wral adantr simpr elfzonn0
+      fvco3 eqidd breq1d ifbieq12d elfzolt2 iftrue eqtrd fvmptd fveq2d
+      ralrimiva wfn ffn jca fvreseq ) CDEZADDFGZEZHZABDBIZCJKZWCLMZNZOZVTEZWGLC
+      PGZQAWIQRZWBWHDDWGSZWBDDASZDDWFSZWKWBWAWLWBVSWAWBTZUAADDUBUCZWBDLCUDUEGZP
+      GZWFSZWQDUFZWMWBVSWRWBVSWAWNUGBCUHUCWSWBWPUIUJDWQDWFUKULZDDDAWFUMULZWBDUN
+      EZXBWHWKUOXBWBUPUJZXCDDWGUNUNUQULURWBWJUSIZWGUTZXDAUTZRZUSWIVAZWBXGUSWIWB
+      XDWIEZHZXEXDWFUTZAUTZXFXJWMXDDEZXEXLRWBWMXIWTVBXJXIXMWBXIVCZXDCVDUCZDDXDA
+      WFVEULXJXKXDAXJBXDWEXDDWFDXJWFVFXJWCXDRZHZWEXDCJKZXDLMZXDXQWDXRWCLXDLXQWC
+      XDCJXJXPVCZVGXTXQLVFVHXJXSXDRZXPXJXRYAXJXIXRXNXDLCVIUCXRXDLVJUCVBVKXOXOVL
+      VMVKVNWBWGDVOZADVOZHWIDUFZWJXHUOWBYBYCWBWKYBXADDWGVPUCWBWLYCWODDAVPUCVQYD
+      WBCUIUJUSDWIWGAVRULURVQ $.
+  $}
+
+  ${
+    $d k A $.
+    $d k C $.
+    $d k F $.
+    $d k N $.
+    $( The renamed semiformula ` ( ( FRewn `` A ) `` ( BVar o. R ) ) ` ,
+       with ` R ` the map of ~ pamnrepren , is satisfied by the same
+       assignments as ` A ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepd0sat $p |- ( ( ( N e. NN0 /\ A e. ( SForm ` N ) ) /\ ( C e. (
+        NN0 ^m NN0 ) /\ F e. ( NN0 ^m NN0 ) ) ) -> ( C ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` ( ( FRewn ` A ) ` ( BVar o. ( k e. NN0 |-> if ( k < N , k , 0
+        ) ) ) ) ) F <-> C ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) F ) ) $=
+      ( cn0 wcel csform cfv wa cmap co cbvar cv clt wbr cc0 cif cmpt ccom
+      cfrewn ccnfld cress csatn c1 caddc cfzo wf wb id simpld pamnrepren syl
+      simprd sigma1rsatren syl3anc w3a cres wceq pamnrepres syl2anc 3jca
+      pamnrepsat0re bitrd ) EFGZAEHIGZJZBFFKLZGZDVHGZJZJZBDMCFCNZEOPVMQRSZTAUAI
+      IUBFUCLUDIZIPZBVNTZDAVOIZPZBDVRPZVLFQEUEUFLZUGLVNUHZVFVKVPVSUIVLVEWBVLVEV
+      FVLVGVKVLUJZUKZUKZCEULUMVLVEVFWDUNZVLVGVKWCUNZABVNDWAEUOUPVLVFVQVHGZVIVJU
+      QVQQEUGLZURBWIURUSZVSVTUIWFVLWHVIVJVLWHWJVLVEVIWHWJJWEVLVIVJWGUKZBCEUTVAZ
+      UKWKVLVIVJWGUNVBVLWHWJWLUNAVQBDEVCUPVD $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j N $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k N $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l N $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x N $.
+    $d y z $.
+    $d y A $.
+    $d y N $.
+    $d z A $.
+    $d z N $.
+    $( Normal form for Sigma-1 formulas, base case: a bounded formula is the
+       projection of itself, renamed to have one more (unused) bound variable.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepd0 $p |- ( N Delta0n A -> E. g ( ( ( N + 1 ) Delta0n g /\ ( (
+        FSh ` A ) = A -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e.
+        ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |`
+        ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e.
+        ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` A ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` (
+        0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) ) $=
+      ( cdelta0n wbr c1 caddc co cbvar vk cn0 cv clt cc0 cif cmpt ccom cfrewn
+      cfv cfsh wceq wi wa cfzo cres cle ccnfld cress csatn w3a cmap wral wrex
+      wb wex csterm wf wcel csform id delta0nsf syl simpld pamnrepren
+      sigma1rbvf sigma1rd0sb syl2anc ctsh simprd adantr wss fzo0ssnn0 a1i fss
+      sigma1rtshbv simpr jca sigma1rfsh syl3anc ex simp3d simp2d simp1d
+      pamnrepd0sat mpbid 3jca pamnrepsat0re mpbird ralrimivvva eqidd reseq1d
+      eqeq1d breq1d anbi12d rspcev vx cbvrexvw sylib rexlimddv impbid
+      ralrimivva cvv fvex breq2d fveq2d eqeq12d imbi2d biidd breq123d 3anbi123d
+      imbi12d ralbidv anbi2d rexbidv bibi2d spcegv mpd ) DAHIZDJKLZMNONPZDQIYDR
+      STZUAZAUBUCZUCZHIZAUDUCAUEZYHUDUCZYHUEZUFZUGZFPZRDUHLZUIZGPZYPUIUEZDYOUCD
+      YRUCUJIZYOBPZYHUKOULLUMUCZUCZIZUNZYRUUAUUCIZUFZGOOUOLZUPZFUUHUPZBUUHUPZEP
+      ZUUAAUUBUCZIZYQUULYPUIZUEZUUDUGZFUUHUQZURZEUUHUPZBUUHUPZUNZYCCPZHIZYJUVCU
+      DUCZUVCUEZUFZUGZYSYTYOUUAUVCUUBUCZIZUNZYRUUAUVIIZUFZGUUHUPZFUUHUPZBUUHUPZ
+      UUNUUPUVJUGZFUUHUQZURZEUUHUPZBUUHUPZUNZCUSZYBYNUUKUVAYBYIYMYBOYCUTUCYFVAZ
+      YBYIYBORYCUHLZYEVAZUWDYBDOVBZUWFYBUWGADVCUCVBZYBYBUWGUWHUGZYBVDZADVEVFZVG
+      NDVHVFZYEYCVIVFZUWJAYFYCDVJVKYBYJYLYBYJUGZUWHUWDVLYFUAYFUEZYJUGYLYBUWHYJY
+      BUWGUWHUWKVMZVNYBUWDYJUWMVNUWNUWOYJYBUWOYJYBOOYEVAZUWOYBUWFUWEOVOZUWQUWLU
+      WRYBYCVPVQOUWEOYEVRVKYEVSVFVNYBYJVTWAAYFYCDWBWCWDWAYBUUGBFGUUHUUHUUHYBUUA
+      UUHVBZYOUUHVBZYRUUHVBZUNZUGZUUEUUFUXCUUEUGZUUFYRUUAUUMIZUXDYOUUAUUMIZUXEU
+      XDUUDUXFUXDYSYTUUDUXCUUEVTZWEUXDUWIUWTUWSUGUUDUXFURUXCUWIUUEYBUWIUXBUWKVN
+      VNZUXDUWTUWSUXCUWTUUEUXCUWSUWTUXAYBUXBVTZWFVNZUXCUWSUUEUXCUWSUWTUXAUXIWGV
+      NZWAAYONUUADWHVKWIUXDUWHUWTUXAUWSUNYSUXFUXEURUXCUWHUUEYBUWHUXBUWPVNVNUXDU
+      WTUXAUWSUXJUXCUXAUUEUXCUWSUWTUXAUXIWEVNZUXKWJUXDYSYTUUDUXGWGAYOYRUUADWKWC
+      WIUXDUWIUXAUWSUGUUFUXEURUXHUXDUXAUWSUXLUXKWAAYRNUUADWHVKWLWDWMYBUUSBEUUHU
+      UHYBUWSUULUUHVBZUGZUGZUUNUURUXOUUNUURUXOUUNUGZUXMUUOUUOUEZUULUUAUUCIZUGZU
+      URUXOUXMUUNUXOUWSUXMYBUXNVTZVMZVNZUXPUXQUXRUXPUUOWNUXPUXRUUNUXOUUNVTUXPUW
+      IUXMUWSUGUXRUUNURUXOUWIUUNYBUWIUXNUWKVNZVNUXPUXMUWSUYBUXOUWSUUNUXOUWSUXMU
+      XTVGZVNWAAUULNUUADWHVKWLWAUUQUXSFUULUUHYOUULUEZUUPUXQUUDUXRUYEYQUUOUUOUYE
+      YOUULYPUYEVDZWOWPUYEYOUULUUAUUCUYFWQWRWSVKWDUXOUURUUNUXOUURUGZWTPZYPUIZUU
+      OUEZUYHUUAUUCIZUGZUUNWTUUHUYGUURUYLWTUUHUQUXOUURVTUUQUYLFWTUUHYOUYHUEZUUP
+      UYJUUDUYKUYMYQUYIUUOUYMYOUYHYPUYMVDZWOWPUYMYOUYHUUAUUCUYNWQWRXAXBUYGUYHUU
+      HVBZUYLUGZUGZUYHUUAUUMIZUUNUYQUYKUYRUYQUYJUYKUYQUYOUYLUYGUYPVTZVMZVMUYQUW
+      IUYOUWSUGUYKUYRURUYGUWIUYPUXOUWIUURUYCVNVNUYQUYOUWSUYQUYOUYLUYSVGZUYGUWSU
+      YPUXOUWSUURUYDVNVNZWAAUYHNUUADWHVKWIUYQUWHUYOUXMUWSUNUYJUYRUUNURUYGUWHUYP
+      UXOUWHUURYBUWHUXNUWPVNVNVNUYQUYOUXMUWSVUAUYGUXMUYPUXOUXMUURUYAVNVNVUBWJUY
+      QUYJUYKUYTVGAUYHUULUUADWKWCWIXCWDXDXEWJYBYHXFVBZUVBUWCUFVUCYBYFYGXGVQUWBU
+      VBCYHXFUVCYHUEZUVHYNUVPUUKUWAUVAVUDUVDYIUVGYMVUDUVCYHYCHVUDVDZXHVUDUVFYLY
+      JVUDUVEYKUVCYHVUDUVCYHUDVUEXIVUEXJXKWRVUDUVOUUJBUUHVUDUVNUUIFUUHVUDUVMUUG
+      GUUHVUDUVKUUEUVLUUFVUDYSYSYTYTUVJUUDVUDYSXLVUDYTXLVUDYOYOUUAUUAUVIUUCVUDY
+      OWNVUDUVCYHUUBVUEXIZVUDUUAWNZXMZXNVUDYRYRUUAUUAUVIUUCVUDYRWNVUFVUGXMXOXPX
+      PXPVUDUVTUUTBUUHVUDUVSUUSEUUHVUDUVRUURUUNVUDUVQUUQFUUHVUDUVJUUDUUPVUHXQXR
+      XSXPXPXNXTVFYA $.
+  $}
+
+  ${
+    $( A formula built with ` /\n ` has no free variables exactly when its
+       parts have none.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepfshan $p |- ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) -> (
+        ( FSh ` ( A /\n B ) ) = ( A /\n B ) <-> ( ( FSh ` A ) = A /\ ( FSh ` B
+        ) = B ) ) ) $=
+      ( csform cfv wcel wa cann co cfsh wceq cn0 sformss id simpld sselid
+      simprd jca sformopshcl syl fshan syl2anc eqeq1d wb fcaneq bitrd ) ACDEZFZ
+      BUGFZGZABHIZJEZUKKAJEZBJEZHIZUKKZUMAKUNBKGZUJULUOUKUJALFZBLFZGZUMLFZUNLFZ
+      GZULUOKUJURUSUJUGLACMZUJUHUIUJNZOZPUJUGLBVDUJUHUIVEQZPRZUJVAVBUJUGLUMVDUJ
+      UHUMUGFVFACSTPUJUGLUNVDUJUIUNUGFVGBCSTPRZABUAUBUCUJVCUTUPUQUDVIVHUMUNABUE
+      UBUF $.
+  $}
+
+  ${
+    $( A formula built with ` \/n ` has no free variables exactly when its
+       parts have none.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepfshor $p |- ( ( A e. ( SForm ` N ) /\ B e. ( SForm ` N ) ) -> (
+        ( FSh ` ( A \/n B ) ) = ( A \/n B ) <-> ( ( FSh ` A ) = A /\ ( FSh ` B
+        ) = B ) ) ) $=
+      ( csform cfv wcel wa corn co cfsh wceq cn0 sformss id simpld sselid
+      simprd jca sformopshcl syl fshor syl2anc eqeq1d wb fcoreq bitrd ) ACDEZFZ
+      BUGFZGZABHIZJEZUKKAJEZBJEZHIZUKKZUMAKUNBKGZUJULUOUKUJALFZBLFZGZUMLFZUNLFZ
+      GZULUOKUJURUSUJUGLACMZUJUHUIUJNZOZPUJUGLBVDUJUHUIVEQZPRZUJVAVBUJUGLUMVDUJ
+      UHUMUGFVFACSTPUJUGLUNVDUJUIUNUGFVGBCSTPRZABUAUBUCUJVCUTUPUQUDVIVHUMUNABUE
+      UBUF $.
+  $}
+
+  ${
+    $( A formula built with ` E.n ` has no free variables exactly when its
+       parts have none.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepfshex $p |- ( A e. ( SForm ` N ) -> ( ( FSh ` ( E.n ` A ) ) = (
+        E.n ` A ) <-> ( FSh ` A ) = A ) ) $=
+      ( csform cfv wcel cexn cfsh wceq cn0 sformss id sselid sformopshcl syl
+      fshex syl2anc eqeq1d wb fcexeq bitrd ) ABCDZEZAFDZGDZUCHAGDZFDZUCHZUEAHZU
+      BUDUFUCUBAIEZUEIEZUDUFHUBUAIABJZUBKZLZUBUAIUEUKUBUBUEUAEULABMNLZAOPQUBUJU
+      IUGUHRUNUMUEASPT $.
+  $}
+
+  ${
+    $( A formula built with ` A.n ` has no free variables exactly when its
+       parts have none.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepfshal $p |- ( A e. ( SForm ` N ) -> ( ( FSh ` ( A.n ` A ) ) = (
+        A.n ` A ) <-> ( FSh ` A ) = A ) ) $=
+      ( csform cfv wcel caln cfsh wceq cn0 sformss id sselid sformopshcl syl
+      fshal syl2anc eqeq1d wb fcaleq bitrd ) ABCDZEZAFDZGDZUCHAGDZFDZUCHZUEAHZU
+      BUDUFUCUBAIEZUEIEZUDUFHUBUAIABJZUBKZLZUBUAIUEUKUBUBUEUAEULABMNLZAOPQUBUJU
+      IUGUHRUNUMUEASPT $.
+  $}
+
+  ${
+    $( In the standard model the term ` ( ( BVar `` N ) +n 1n ) ` has the
+       value of bound variable ` N ` plus one.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnreptv $p |- ( ( N e. NN0 /\ ( D e. ( NN0 ^m NN0 ) /\ F e. ( NN0 ^m
+        NN0 ) ) ) -> ( D ( ( TValn ` ( CCfld |`s NN0 ) ) ` ( ( BVar ` N ) +n 1n
+        ) ) F ) = ( ( D ` N ) + 1 ) ) $=
+      ( cn0 wcel cmap co wa cbvar cfv conen cpln ccnfld cress ctvaln c1 cplusg
+      caddc cvv cbs wceq ovex a1i id simprd simpld stdnmap eleqtrdi jca csterm
+      clt wbr nn0red ltp1d wb peano2nn0 syl stermbvar syl2anc mpbird stermelnn0
+      stermone tvalnpln syl3anc tvalnbvar cur tvalnone stdn1 eqtr4d oveq12d
+      eqtrd stdnadd eqcomd oveqd ) CDEZADDFGZEZBVPEZHZHZABCIJZKLGMDNGZOJZJGZCAJ
+      ZPWBQJZGZWEPRGVTWDABWAWCJGZABKWCJGZWFGZWGVTWBSEZAWBTJDFGZEZBWLEZHZWADEZKD
+      EZHWDWJUAWKVTMDNUBUCZVTWMWNVTAVPWLVTVQVRVTVOVSVTUDZUEZUFUGUHVTBVPWLVTVQVR
+      WTUEUGUHUIZVTWPWQVTWACPRGZUJJZEZWPVTXDCXBUKULZVTCVTCVTVOVSWSUFZUMUNVTXBDE
+      ZVOXDXEUOVTVOXGXFCUPUQZXFCXBURUSUTWAXBVAUQVTKXCEZWQVTXGXIXHXBVBUQKXBVAUQU
+      IWAAKBSWBVCVDVTWHWEWIPWFVTWKWOVOWHWEUAWRXAXFCABSWBVEVDVTWIWBVFJZPVTWKWOWI
+      XJUAWRXAABSWBVGUSPXJUAVTVHUCVIVJVKVTWFRWEPVTRWFRWFUAVTVLUCVMVNVK $.
+  $}
+
+  ${
+    $d d i $.
+    $d d k $.
+    $d d C $.
+    $d d M $.
+    $d d N $.
+    $d i k $.
+    $d i C $.
+    $d i M $.
+    $d i N $.
+    $d k C $.
+    $d k M $.
+    $d k N $.
+    $( An assignment can be changed at place ` N ` to any value while
+       keeping its first ` N ` values.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pamnrepext $p |- ( ( N e. NN0 /\ C e. ( NN0 ^m NN0 ) /\ M e. NN0 ) ->
+        E. d e. ( NN0 ^m NN0 ) ( ( d |` ( 0 ..^ N ) ) = ( C |` ( 0 ..^ N ) ) /\
+        ( d ` N ) = M ) ) $=
+      ( cn0 wcel cmap co w3a vk cv clt wbr cfv cif cmpt cc0 cfzo cres wceq wa
+      wrex wf id simp2d elmapi syl adantr simpr ffvelcdmd simp3d ifcld eqid
+      fmptd cvv wb nn0ex a1i elmapg syl2anc mpbird vi wral eqidd breq1d fveq2d
+      ifbieq12d elfzolt2 iftrue eqtrd elfzonn0 fvmptd ralrimiva wfn wss ffn jca
+      fzo0ssnn0 fvreseq wn cr simp1d nn0red ltnr iffalse reseq1d eqeq1d fveq1d
+      anbi12d rspcev ) CEFZAEEGHZFZBEFZIZJEJKZCLMZWPANZBOZPZWLFZWTQCRHZSZAXBSZT
+      ZCWTNZBTZUAZDKZXBSZXDTZCXINZBTZUAZDWLUBWOXAEEWTUCZWOJEWSEWTWOWPEFZUAZWQWR
+      BEXQEEWPAWOEEAUCZXPWOWMXRWOWKWMWNWOUDZUEAEEUFUGZUHWOXPUIUJWOWNXPWOWKWMWNX
+      SUKZUHULWTUMUNZWOEUOFZYCXAXOUPYCWOUQURZYDEEWTUOUOUSUTVAWOXEXGWOXEVBKZWTNY
+      EANZTZVBXBVCZWOYGVBXBWOYEXBFZUAZJYEWSYFEWTEWOWTWTTYIWOWTVDZUHYJWPYETZUAZW
+      SYECLMZYFBOZYFYMWQYNWRBYFBYMWPYECLYJYLUIZVEYMWPYEAYPVFYMBVDVGYJYOYFTZYLYJ
+      YNYQYJYIYNWOYIUIZYEQCVHUGYNYFBVIUGUHVJYJYIYEEFYRYECVKUGZYJEEYEAWOXRYIXTUH
+      YSUJVLVMWOWTEVNZAEVNZUAXBEVOZXEYHUPWOYTUUAWOXOYTYBEEWTVPUGWOXRUUAXTEEAVPU
+      GVQUUBWOCVRURVBEXBWTAVSUTVAWOJCWSBEWTEYKWOWPCTZUAZWSCCLMZCANZBOZBUUDWQUUE
+      WRBUUFBUUDWPCCLWOUUCUIZVEUUDWPCAUUHVFUUDBVDVGWOUUGBTZUUCWOUUEVTZUUIWOCWAF
+      UUJWOCWOWKWMWNXSWBZWCCWDUGUUEUUFBWEUGUHVJUUKYAVLVQXNXHDWTWLXIWTTZXKXEXMXG
+      UULXJXCXDUULXIWTXBUULUDZWFWGUULXLXFBUULCXIWTUUMWHWGWIWJUT $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a N $.
+    $d a Q $.
+    $d a R $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b N $.
+    $d b Q $.
+    $d b R $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c N $.
+    $d c Q $.
+    $d c R $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d N $.
+    $d d Q $.
+    $d d R $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e N $.
+    $d e Q $.
+    $d e R $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f N $.
+    $d f Q $.
+    $d f R $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g N $.
+    $d g Q $.
+    $d g R $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h N $.
+    $d h Q $.
+    $d h R $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i N $.
+    $d i Q $.
+    $d i R $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j N $.
+    $d j Q $.
+    $d j R $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l N $.
+    $d l Q $.
+    $d l R $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v N $.
+    $d v Q $.
+    $d v R $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w N $.
+    $d w Q $.
+    $d w R $.
+    $d x y $.
+    $d x z $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d y z $.
+    $d y N $.
+    $d y Q $.
+    $d y R $.
+    $d z N $.
+    $d z Q $.
+    $d z R $.
+    $( The kernel ` ( Q /\n R ) ` of two monotone kernels is monotone in the
+       witness at place ` N ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepanmo $p |- ( ( ( Q e. NN0 /\ R e. NN0 ) /\ ( A. u e. ( NN0 ^m
+        NN0 ) A. v e. ( NN0 ^m NN0 ) A. w e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^
+        N ) ) = ( w |` ( 0 ..^ N ) ) /\ ( v ` N ) <_ ( w ` N ) /\ v ( ( Satn `
+        ( CCfld |`s NN0 ) ) ` Q ) u ) -> w ( ( Satn ` ( CCfld |`s NN0 ) ) ` Q )
+        u ) /\ A. u e. ( NN0 ^m NN0 ) A. v e. ( NN0 ^m NN0 ) A. w e. ( NN0 ^m
+        NN0 ) ( ( ( v |` ( 0 ..^ N ) ) = ( w |` ( 0 ..^ N ) ) /\ ( v ` N ) <_ (
+        w ` N ) /\ v ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) -> w ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` R ) u ) ) ) -> A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0
+        ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0
+        ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) )
+        ` ( Q /\n R ) ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( Q /\n R ) )
+        f ) ) $=
+      ( cn0 wcel wa cv cc0 cfzo co cres wceq cfv cle wbr ccnfld cress csatn w3a
+      wi cmap wral cann simpr simp1d simp2d simp3d cvv wb ovex a1i id simpld
+      adantr simprd satnanb syl3anc mpbid 3jca biidd breq2d 3anbi123d imbi12d
+      ralbidv rspcv syl mpd reseq1d eqeq1d fveq1d breq1d imbi1d eqeq2d jca
+      mpbird ex ralrimivvva ) DJKZEJKZLZBMZNGOPZQZAMZWHQZRZGWGSZGWJSZTUAZWGCMZD
+      UBJUCPZUDSZSZUAZUEZWJWPWSUAZUFZAJJUGPZUHZBXDUHZCXDUHZWLWOWGWPEWRSZUAZUEZW
+      JWPXHUAZUFZAXDUHZBXDUHZCXDUHZLZLZHMZWHQZIMZWHQZRZGXRSZGXTSZTUAZXRFMZDEUIP
+      WRSZUAZUEZXTYFYGUAZUFFHIXDXDXDXQYFXDKZXRXDKZXTXDKZUEZLZYIYJYOYILZYJXTYFWS
+      UAZXTYFXHUAZLZYPYQYRYPYBYEXRYFWSUAZUEZYQYPYBYEYTYPYBYEYHYOYIUJZUKZYPYBYEY
+      HUUBULZYPYTXRYFXHUAZYPYHYTUUELZYPYBYEYHUUBUMYPWQUNKZWDWEYHUUFUOUUGYPUBJUC
+      UPUQZYOWDYIXQWDYNXQWDWEXQWFXPXQURZUSZUSUTUTZYOWEYIXQWEYNXQWDWEUUJVAUTUTZD
+      XREYFUNWQVBVCVDZUSVEYPXSWKRZYCWNTUAZYTUEZWJYFWSUAZUFZAXDUHZUUAYQUFZYPWLWO
+      WGYFWSUAZUEZUUQUFZAXDUHZBXDUHZUUSYPXGUVEYOXGYIXQXGYNXQXGXOXQWFXPUUIVAZUSU
+      TUTYPYKXGUVEUFYOYKYIYOYKYLYMXQYNUJZUKUTZXFUVECYFXDWPYFRZXEUVDBXDUVIXCUVCA
+      XDUVIXAUVBXBUUQUVIWLWLWOWOWTUVAUVIWLVFZUVIWOVFZUVIWPYFWGWSUVIURZVGVHUVIWP
+      YFWJWSUVLVGVIVJVJVKVLVMYPYLUVEUUSUFYOYLYIYOYKYLYMUVGULUTZUVDUUSBXRXDWGXRR
+      ZUVCUURAXDUVNUVBUUPUUQUVNWLUUNWOUUOUVAYTUVNWIXSWKUVNWGXRWHUVNURZVNVOZUVNW
+      MYCWNTUVNGWGXRUVOVPVQZUVNWGXRYFWSUVOVQVHVRVJVKVLVMYPYMUUSUUTUFYOYMYIYOYKY
+      LYMUVGUMUTZUURUUTAXTXDWJXTRZUUPUUAUUQYQUVSUUNYBUUOYEYTYTUVSWKYAXSUVSWJXTW
+      HUVSURZVNVSZUVSWNYDYCTUVSGWJXTUVTVPVGZUVSYTVFVHUVSWJXTYFWSUVTVQVIVKVLVMVM
+      YPYBYEUUEUEZYRYPYBYEUUEUUCUUDYPYTUUEUUMVAVEYPUUNUUOUUEUEZWJYFXHUAZUFZAXDU
+      HZUWCYRUFZYPWLWOWGYFXHUAZUEZUWEUFZAXDUHZBXDUHZUWGYPXOUWMYOXOYIXQXOYNXQXGX
+      OUVFVAUTUTYPYKXOUWMUFUVHXNUWMCYFXDUVIXMUWLBXDUVIXLUWKAXDUVIXJUWJXKUWEUVIW
+      LWLWOWOXIUWIUVJUVKUVIWPYFWGXHUVLVGVHUVIWPYFWJXHUVLVGVIVJVJVKVLVMYPYLUWMUW
+      GUFUVMUWLUWGBXRXDUVNUWKUWFAXDUVNUWJUWDUWEUVNWLUUNWOUUOUWIUUEUVPUVQUVNWGXR
+      YFXHUVOVQVHVRVJVKVLVMYPYMUWGUWHUFUVRUWFUWHAXTXDUVSUWDUWCUWEYRUVSUUNYBUUOY
+      EUUEUUEUWAUWBUVSUUEVFVHUVSWJXTYFXHUVTVQVIVKVLVMVMVTYPUUGWDWEYJYSUOUUHUUKU
+      ULDXTEYFUNWQVBVCWAWBWC $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a N $.
+    $d a Q $.
+    $d a R $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b N $.
+    $d b Q $.
+    $d b R $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c N $.
+    $d c Q $.
+    $d c R $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d N $.
+    $d d Q $.
+    $d d R $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e N $.
+    $d e Q $.
+    $d e R $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f N $.
+    $d f Q $.
+    $d f R $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g N $.
+    $d g Q $.
+    $d g R $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h N $.
+    $d h Q $.
+    $d h R $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i N $.
+    $d i Q $.
+    $d i R $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j N $.
+    $d j Q $.
+    $d j R $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l N $.
+    $d l Q $.
+    $d l R $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v N $.
+    $d v Q $.
+    $d v R $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w N $.
+    $d w Q $.
+    $d w R $.
+    $d x y $.
+    $d x z $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d y z $.
+    $d y N $.
+    $d y Q $.
+    $d y R $.
+    $d z N $.
+    $d z Q $.
+    $d z R $.
+    $( The kernel ` ( Q \/n R ) ` of two monotone kernels is monotone in the
+       witness at place ` N ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepormo $p |- ( ( ( Q e. NN0 /\ R e. NN0 ) /\ ( A. u e. ( NN0 ^m
+        NN0 ) A. v e. ( NN0 ^m NN0 ) A. w e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^
+        N ) ) = ( w |` ( 0 ..^ N ) ) /\ ( v ` N ) <_ ( w ` N ) /\ v ( ( Satn `
+        ( CCfld |`s NN0 ) ) ` Q ) u ) -> w ( ( Satn ` ( CCfld |`s NN0 ) ) ` Q )
+        u ) /\ A. u e. ( NN0 ^m NN0 ) A. v e. ( NN0 ^m NN0 ) A. w e. ( NN0 ^m
+        NN0 ) ( ( ( v |` ( 0 ..^ N ) ) = ( w |` ( 0 ..^ N ) ) /\ ( v ` N ) <_ (
+        w ` N ) /\ v ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) -> w ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` R ) u ) ) ) -> A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0
+        ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0
+        ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) )
+        ` ( Q \/n R ) ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( Q \/n R ) )
+        f ) ) $=
+      ( cn0 wcel wa cv cc0 cfzo co cres wceq cfv cle wbr ccnfld cress csatn w3a
+      wi cmap wral corn wo simpr simp3d cvv wb ovex a1i id simpld adantr simprd
+      satnorb syl3anc mpbid simp1d simp2d 3jca biidd breq2d 3anbi123d imbi12d
+      ralbidv rspcv syl mpd reseq1d eqeq1d fveq1d breq1d imbi1d eqeq2d ex
+      orim12d mpbird ralrimivvva ) DJKZEJKZLZBMZNGOPZQZAMZWIQZRZGWHSZGWKSZTUAZW
+      HCMZDUBJUCPZUDSZSZUAZUEZWKWQWTUAZUFZAJJUGPZUHZBXEUHZCXEUHZWMWPWHWQEWSSZUA
+      ZUEZWKWQXIUAZUFZAXEUHZBXEUHZCXEUHZLZLZHMZWIQZIMZWIQZRZGXSSZGYASZTUAZXSFMZ
+      DEUIPWSSZUAZUEZYAYGYHUAZUFFHIXEXEXEXRYGXEKZXSXEKZYAXEKZUEZLZYJYKYPYJLZYKY
+      AYGWTUAZYAYGXIUAZUJZYQXSYGWTUAZXSYGXIUAZUJZYTYQYIUUCYQYCYFYIYPYJUKZULYQWR
+      UMKZWEWFYIUUCUNUUEYQUBJUCUOUPZYPWEYJXRWEYOXRWEWFXRWGXQXRUQZURZURUSUSZYPWF
+      YJXRWFYOXRWEWFUUHUTUSUSZDXSEYGUMWRVAVBVCYQUUAYRUUBYSYQUUAYRYQUUALZYCYFUUA
+      UEZYRUUKYCYFUUAYQYCUUAYQYCYFYIUUDVDZUSYQYFUUAYQYCYFYIUUDVEZUSYQUUAUKVFUUK
+      XTWLRZYDWOTUAZUUAUEZWKYGWTUAZUFZAXEUHZUULYRUFZUUKWMWPWHYGWTUAZUEZUURUFZAX
+      EUHZBXEUHZUUTUUKXHUVFYQXHUUAYPXHYJXRXHYOXRXHXPXRWGXQUUGUTZURUSUSUSUUKYLXH
+      UVFUFYQYLUUAYPYLYJYPYLYMYNXRYOUKZVDUSZUSXGUVFCYGXEWQYGRZXFUVEBXEUVJXDUVDA
+      XEUVJXBUVCXCUURUVJWMWMWPWPXAUVBUVJWMVGZUVJWPVGZUVJWQYGWHWTUVJUQZVHVIUVJWQ
+      YGWKWTUVMVHVJVKVKVLVMVNUUKYMUVFUUTUFYQYMUUAYPYMYJYPYLYMYNUVHVEUSZUSUVEUUT
+      BXSXEWHXSRZUVDUUSAXEUVOUVCUUQUURUVOWMUUOWPUUPUVBUUAUVOWJXTWLUVOWHXSWIUVOU
+      QZVOVPZUVOWNYDWOTUVOGWHXSUVPVQVRZUVOWHXSYGWTUVPVRVIVSVKVLVMVNUUKYNUUTUVAU
+      FYQYNUUAYPYNYJYPYLYMYNUVHULUSZUSUUSUVAAYAXEWKYARZUUQUULUURYRUVTUUOYCUUPYF
+      UUAUUAUVTWLYBXTUVTWKYAWIUVTUQZVOVTZUVTWOYEYDTUVTGWKYAUWAVQVHZUVTUUAVGVIUV
+      TWKYAYGWTUWAVRVJVLVMVNVNWAYQUUBYSYQUUBLZYCYFUUBUEZYSUWDYCYFUUBYQYCUUBUUMU
+      SYQYFUUBUUNUSYQUUBUKVFUWDUUOUUPUUBUEZWKYGXIUAZUFZAXEUHZUWEYSUFZUWDWMWPWHY
+      GXIUAZUEZUWGUFZAXEUHZBXEUHZUWIUWDXPUWOYQXPUUBYPXPYJXRXPYOXRXHXPUVGUTUSUSU
+      SUWDYLXPUWOUFYQYLUUBUVIUSXOUWOCYGXEUVJXNUWNBXEUVJXMUWMAXEUVJXKUWLXLUWGUVJ
+      WMWMWPWPXJUWKUVKUVLUVJWQYGWHXIUVMVHVIUVJWQYGWKXIUVMVHVJVKVKVLVMVNUWDYMUWO
+      UWIUFYQYMUUBUVNUSUWNUWIBXSXEUVOUWMUWHAXEUVOUWLUWFUWGUVOWMUUOWPUUPUWKUUBUV
+      QUVRUVOWHXSYGXIUVPVRVIVSVKVLVMVNUWDYNUWIUWJUFYQYNUUBUVSUSUWHUWJAYAXEUVTUW
+      FUWEUWGYSUVTUUOYCUUPYFUUBUUBUWBUWCUVTUUBVGVIUVTWKYAYGXIUWAVRVJVLVMVNVNWAW
+      BVNYQUUEWEWFYKYTUNUUFUUIUUJDYAEYGUMWRVAVBWCWAWD $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a B $.
+    $d a N $.
+    $d a Q $.
+    $d a R $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b B $.
+    $d b N $.
+    $d b Q $.
+    $d b R $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c B $.
+    $d c N $.
+    $d c Q $.
+    $d c R $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d B $.
+    $d d N $.
+    $d d Q $.
+    $d d R $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e B $.
+    $d e N $.
+    $d e Q $.
+    $d e R $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f B $.
+    $d f N $.
+    $d f Q $.
+    $d f R $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g B $.
+    $d g N $.
+    $d g Q $.
+    $d g R $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h B $.
+    $d h N $.
+    $d h Q $.
+    $d h R $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i B $.
+    $d i N $.
+    $d i Q $.
+    $d i R $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j B $.
+    $d j N $.
+    $d j Q $.
+    $d j R $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k B $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l B $.
+    $d l N $.
+    $d l Q $.
+    $d l R $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s B $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u B $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v B $.
+    $d v N $.
+    $d v Q $.
+    $d v R $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w B $.
+    $d w N $.
+    $d w Q $.
+    $d w R $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d y z $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $d y Q $.
+    $d y R $.
+    $d z A $.
+    $d z B $.
+    $d z N $.
+    $d z Q $.
+    $d z R $.
+    $( Normal form for Sigma-1 formulas, conjunction: the conjunction of two
+       monotone kernels is a kernel of the conjunction.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepansem $p |- ( ( ( N e. NN0 /\ ( A e. NN0 /\ B e. NN0 ) /\ ( Q e.
+        NN0 /\ R e. NN0 ) ) /\ ( A. u e. ( NN0 ^m NN0 ) A. v e. ( NN0 ^m NN0 )
+        A. w e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^ N ) ) = ( w |` ( 0 ..^ N ) )
+        /\ ( v ` N ) <_ ( w ` N ) /\ v ( ( Satn ` ( CCfld |`s NN0 ) ) ` Q ) u )
+        -> w ( ( Satn ` ( CCfld |`s NN0 ) ) ` Q ) u ) /\ A. u e. ( NN0 ^m NN0 )
+        A. v e. ( NN0 ^m NN0 ) A. w e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^ N ) )
+        = ( w |` ( 0 ..^ N ) ) /\ ( v ` N ) <_ ( w ` N ) /\ v ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` R ) u ) -> w ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u
+        ) ) /\ ( A. u e. ( NN0 ^m NN0 ) A. z e. ( NN0 ^m NN0 ) ( z ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` A ) u <-> E. s e. ( NN0 ^m NN0 ) ( ( s |` ( 0 ..^ N
+        ) ) = ( z |` ( 0 ..^ N ) ) /\ s ( ( Satn ` ( CCfld |`s NN0 ) ) ` Q ) u
+        ) ) /\ A. u e. ( NN0 ^m NN0 ) A. z e. ( NN0 ^m NN0 ) ( z ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` B ) u <-> E. s e. ( NN0 ^m NN0 ) ( ( s |` ( 0 ..^ N
+        ) ) = ( z |` ( 0 ..^ N ) ) /\ s ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u
+        ) ) ) ) -> A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn `
+        ( CCfld |`s NN0 ) ) ` ( A /\n B ) ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c
+        |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` ( Q /\n R ) ) f ) ) ) $=
+      ( cn0 wcel wa w3a cv cc0 cfzo co cres wceq cfv cle wbr ccnfld cress csatn
+      wi cmap wral wrex wb cann vx simpr cvv ovex a1i id simp1d simp2d simpld
+      adantr simprd satnanb syl3anc mpbid simp3d breq2d anbi2d rexbidv bibi12d
+      ralbidv rspcv syl mpd breq1d reseq1d eqeq2d anbi1d eqeq1d anbi12d
+      cbvrexvw bibi2i sylib vy vd caddc wf elmapi ffvelcdmd nn0addcl syl2anc
+      pamnrepext eqtr4d cr nn0red nn0addge1 breqtrrd 3jca biidd 3anbi123d
+      imbi12d fveq1d imbi1d nn0addge2 jca mpbird rspcev rexlimddv ex impbid
+      ralrimivva ) JNOZENOZFNOZPZGNOZHNOZPZQZCRZSJTUAZUBZBRZYEUBZUCZJYDUDZJYGUD
+      ZUEUFZYDDRZGUGNUHUAZUIUDZUDZUFZQZYGYMYPUFZUJZBNNUKUAZULZCUUAULZDUUAULZYIY
+      LYDYMHYOUDZUFZQZYGYMUUEUFZUJZBUUAULZCUUAULZDUUAULZPZARZYMEYOUDZUFZKRZYEUB
+      ZUUNYEUBZUCZUUQYMYPUFZPZKUUAUMZUNZAUUAULZDUUAULZUUNYMFYOUDZUFZUUTUUQYMUUE
+      UFZPZKUUAUMZUNZAUUAULZDUUAULZPZQZLRZIRZEFUOUAYOUDUFZMRZYEUBZUVQYEUBZUCZUV
+      TUVRGHUOUAYOUDZUFZPZMUUAUMZUNILUUAUUAUVPUVRUUAOZUVQUUAOZPZPZUVSUWGUWKUVSU
+      WGUWKUVSPZUPRZYEUBZUWBUCZUWMUVRYPUFZPZUWGUPUUAUWLUWCUVTUVRYPUFZPZMUUAUMZU
+      WQUPUUAUMUWLUVQUVRUUOUFZUWTUWLUXAUVQUVRUVGUFZUWLUVSUXAUXBPZUWKUVSUQUWKUVS
+      UXCUNZUVSUWKYNUROZXQXRUXDUXEUWKUGNUHUSUTZUVPXQUWJUVPXQXRUVPXPXSYBUVPYCUUM
+      UVOUVPVAZVBZVCZVDVEUVPXRUWJUVPXQXRUXIVFVEEUVQFUVRURYNVGVHZVEVIZVDUWKUXAUW
+      TUNZUVSUWKUXAUURUWBUCZUUQUVRYPUFZPZKUUAUMZUNZUXLUWKUUNUVRUUOUFZUUTUXNPZKU
+      UAUMZUNZAUUAULZUXQUWKUVFUYBUVPUVFUWJUVPUVFUVNUVPYCUUMUVOUXGVJZVDVEUWKUWHU
+      VFUYBUJUWKUWHUWIUVPUWJUQZVDZUVEUYBDUVRUUAYMUVRUCZUVDUYAAUUAUYFUUPUXRUVCUX
+      TUYFYMUVRUUNUUOUYFVAZVKUYFUVBUXSKUUAUYFUVAUXNUUTUYFYMUVRUUQYPUYGVKVLVMVNV
+      OVPVQVRUWKUWIUYBUXQUJUWKUWHUWIUYDVFZUYAUXQAUVQUUAUUNUVQUCZUXRUXAUXTUXPUYI
+      UUNUVQUVRUUOUYIVAZVSUYIUXSUXOKUUAUYIUUTUXMUXNUYIUUSUWBUURUYIUUNUVQYEUYJVT
+      WAZWBVMVNVPVQVRUXPUWTUXAUXOUWSKMUUAUUQUVTUCZUXMUWCUXNUWRUYLUURUWAUWBUYLUU
+      QUVTYEUYLVAZVTWCZUYLUUQUVTUVRYPUYMVSWDWEWFWGZVEVIUWSUWQMUPUUAUVTUWMUCZUWC
+      UWOUWRUWPUYPUWAUWNUWBUYPUVTUWMYEUYPVAZVTWCZUYPUVTUWMUVRYPUYQVSWDZWEWGUWLU
+      WMUUAOZUWQPZPZWHRZYEUBZUWBUCZVUCUVRUUEUFZPZUWGWHUUAUWLVUGWHUUAUMZVUAUWLUW
+      CUVTUVRUUEUFZPZMUUAUMZVUHUWLUXBVUKUWLUXAUXBUXKVFUWKUXBVUKUNZUVSUWKUXBUXMU
+      UQUVRUUEUFZPZKUUAUMZUNZVULUWKUUNUVRUVGUFZUUTVUMPZKUUAUMZUNZAUUAULZVUPUWKU
+      VNVVAUVPUVNUWJUVPUVFUVNUYCVFVEUWKUWHUVNVVAUJUYEUVMVVADUVRUUAUYFUVLVUTAUUA
+      UYFUVHVUQUVKVUSUYFYMUVRUUNUVGUYGVKUYFUVJVURKUUAUYFUVIVUMUUTUYFYMUVRUUQUUE
+      UYGVKVLVMVNVOVPVQVRUWKUWIVVAVUPUJUYHVUTVUPAUVQUUAUYIVUQUXBVUSVUOUYIUUNUVQ
+      UVRUVGUYJVSUYIVURVUNKUUAUYIUUTUXMVUMUYKWBVMVNVPVQVRVUOVUKUXBVUNVUJKMUUAUY
+      LUXMUWCVUMVUIUYNUYLUUQUVTUVRUUEUYMVSWDWEWFWGZVEVIVUJVUGMWHUUAUVTVUCUCZUWC
+      VUEVUIVUFVVCUWAVUDUWBVVCUVTVUCYEVVCVAZVTWCVVCUVTVUCUVRUUEVVDVSWDWEWGVEVUB
+      VUCUUAOZVUGPZPZWIRZYEUBZUWBUCZJVVHUDZJUWMUDZJVUCUDZWJUAZUCZPZUWGWIUUAVVGX
+      PUWIVVNNOZVVPWIUUAUMVUBXPVVFUWLXPVUAUWKXPUVSUVPXPUWJUVPXPXSYBUXHVBVEVEVEV
+      EZVUBUWIVVFUWLUWIVUAUWKUWIUVSUYHVEVEVEVVGVVLNOZVVMNOZVVQVVGNNJUWMVVGUYTNN
+      UWMWKVUBUYTVVFVUBUYTUWQUWLVUAUQZVDVEZUWMNNWLVQVVRWMZVVGNNJVUCVVGVVENNVUCW
+      KVVGVVEVUGVUBVVFUQZVDZVUCNNWLVQVVRWMZVVLVVMWNWOUVQVVNJWIWPVHVVGVVHUUAOZVV
+      PPZPZVWGVVJVVHUVRUWDUFZPZUWGVWIVWGVVPVVGVWHUQZVDZVWIVVJVWJVWIVVJVVOVWIVWG
+      VVPVWLVFZVDZVWIVWJVVHUVRYPUFZVVHUVRUUEUFZPZVWIVWPVWQVWIUWNVVIUCZVVLVVKUEU
+      FZUWPQZVWPVWIVWSVWTUWPVWIUWNUWBVVIVVGUWOVWHVUBUWOVVFVUBUWOUWPVUBUYTUWQVWA
+      VFZVDVEVEVWOWQVWIVVLVVNVVKUEVWIVVLWROVVTVVLVVNUEUFVWIVVLVVGVVSVWHVWCVEZWS
+      VVGVVTVWHVWFVEZVVLVVMWTWOVWIVVJVVOVWNVFZXAVVGUWPVWHVUBUWPVVFVUBUWOUWPVXBV
+      FVEVEXBVWIUWNYHUCZVVLYKUEUFZUWPQZYGUVRYPUFZUJZBUUAULZVXAVWPUJZVWIYIYLYDUV
+      RYPUFZQZVXIUJZBUUAULZCUUAULZVXKVWIUUDVXQVVGUUDVWHVUBUUDVVFUWLUUDVUAUWKUUD
+      UVSUVPUUDUWJUVPUUDUULUVPYCUUMUVOUXGVCZVDVEVEVEVEVEVWIUWHUUDVXQUJVVGUWHVWH
+      VUBUWHVVFUWLUWHVUAUWKUWHUVSUYEVEVEVEVEZUUCVXQDUVRUUAUYFUUBVXPCUUAUYFYTVXO
+      BUUAUYFYRVXNYSVXIUYFYIYIYLYLYQVXMUYFYIXCZUYFYLXCZUYFYMUVRYDYPUYGVKXDUYFYM
+      UVRYGYPUYGVKXEVOVOVPVQVRVWIUYTVXQVXKUJVVGUYTVWHVWBVEVXPVXKCUWMUUAYDUWMUCZ
+      VXOVXJBUUAVYBVXNVXHVXIVYBYIVXFYLVXGVXMUWPVYBYFUWNYHVYBYDUWMYEVYBVAZVTWCVY
+      BYJVVLYKUEVYBJYDUWMVYCXFVSVYBYDUWMUVRYPVYCVSXDXGVOVPVQVRVWIVWGVXKVXLUJVWM
+      VXJVXLBVVHUUAYGVVHUCZVXHVXAVXIVWPVYDVXFVWSVXGVWTUWPUWPVYDYHVVIUWNVYDYGVVH
+      YEVYDVAZVTZWAVYDYKVVKVVLUEVYDJYGVVHVYEXFZVKVYDUWPXCXDVYDYGVVHUVRYPVYEVSXE
+      VPVQVRVRVWIVUDVVIUCZVVMVVKUEUFZVUFQZVWQVWIVYHVYIVUFVWIVUDUWBVVIVVGVUEVWHV
+      VGVUEVUFVVGVVEVUGVWDVFZVDVEVWOWQVWIVVMVVNVVKUEVWIVVMWROVVSVVMVVNUEUFVWIVV
+      MVXDWSVXCVVMVVLXHWOVXEXAVVGVUFVWHVVGVUEVUFVYKVFVEXBVWIVUDYHUCZVVMYKUEUFZV
+      UFQZYGUVRUUEUFZUJZBUUAULZVYJVWQUJZVWIYIYLYDUVRUUEUFZQZVYOUJZBUUAULZCUUAUL
+      ZVYQVWIUULWUCVVGUULVWHVUBUULVVFUWLUULVUAUWKUULUVSUVPUULUWJUVPUUDUULVXRVFV
+      EVEVEVEVEVWIUWHUULWUCUJVXSUUKWUCDUVRUUAUYFUUJWUBCUUAUYFUUIWUABUUAUYFUUGVY
+      TUUHVYOUYFYIYIYLYLUUFVYSVXTVYAUYFYMUVRYDUUEUYGVKXDUYFYMUVRYGUUEUYGVKXEVOV
+      OVPVQVRVWIVVEWUCVYQUJVVGVVEVWHVWEVEWUBVYQCVUCUUAYDVUCUCZWUAVYPBUUAWUDVYTV
+      YNVYOWUDYIVYLYLVYMVYSVUFWUDYFVUDYHWUDYDVUCYEWUDVAZVTWCWUDYJVVMYKUEWUDJYDV
+      UCWUEXFVSWUDYDVUCUVRUUEWUEVSXDXGVOVPVQVRVWIVWGVYQVYRUJVWMVYPVYRBVVHUUAVYD
+      VYNVYJVYOVWQVYDVYLVYHVYMVYIVUFVUFVYDYHVVIVUDVYFWAVYDYKVVKVVMUEVYGVKVYDVUF
+      XCXDVYDYGVVHUVRUUEVYEVSXEVPVQVRVRXIVWIUXEXTYAVWJVWRUNVVGUXEVWHVUBUXEVVFUW
+      LUXEVUAUWKUXEUVSUXFVEVEVEVEVVGXTVWHVUBXTVVFUWLXTVUAUWKXTUVSUVPXTUWJUVPXTY
+      AUVPXPXSYBUXHVJZVDVEZVEVEVEVEVVGYAVWHVUBYAVVFUWLYAVUAUWKYAUVSUVPYAUWJUVPX
+      TYAWUFVFVEZVEVEVEVEGVVHHUVRURYNVGVHXJXIUWFVWKMVVHUUAUVTVVHUCZUWCVVJUWEVWJ
+      WUIUWAVVIUWBWUIUVTVVHYEWUIVAZVTWCWUIUVTVVHUVRUWDWUJVSWDXKWOXLXLXLXMUWKUWG
+      UVSUWKUWGPZUWOUWMUVRUWDUFZPZUVSUPUUAWUKUWGWUMUPUUAUMUWKUWGUQUWFWUMMUPUUAU
+      YPUWCUWOUWEWULUYRUYPUVTUWMUVRUWDUYQVSWDWEWGWUKUYTWUMPZPZUVSUXCWUOUXAUXBWU
+      OUXAUWTWUOUYTUWQUWTWUOUYTWUMWUKWUNUQZVDZWUOUWOUWPWUOUWOWULWUOUYTWUMWUPVFZ
+      VDZWUOUWPUWMUVRUUEUFZWUOWULUWPWUTPZWUOUWOWULWURVFWUOUXEXTYAWULWVAUNWUKUXE
+      WUNUWKUXEUWGUXFVEVEWUKXTWUNUWKXTUWGWUGVEVEWUKYAWUNUWKYAUWGWUHVEVEGUWMHUVR
+      URYNVGVHVIZVDXIUWSUWQMUWMUUAUYSXKWOWUKUXLWUNUWKUXLUWGUYOVEVEXJWUOUXBVUKWU
+      OUYTUWOWUTPZVUKWUQWUOUWOWUTWUSWUOUWPWUTWVBVFXIVUJWVCMUWMUUAUYPUWCUWOVUIWU
+      TUYRUYPUVTUWMUVRUUEUYQVSWDXKWOWUKVULWUNUWKVULUWGVVBVEVEXJXIWUKUXDWUNUWKUX
+      DUWGUXJVEVEXJXLXMXNXO $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a B $.
+    $d a N $.
+    $d a Q $.
+    $d a R $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b B $.
+    $d b N $.
+    $d b Q $.
+    $d b R $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c B $.
+    $d c N $.
+    $d c Q $.
+    $d c R $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d B $.
+    $d d N $.
+    $d d Q $.
+    $d d R $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e B $.
+    $d e N $.
+    $d e Q $.
+    $d e R $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f B $.
+    $d f N $.
+    $d f Q $.
+    $d f R $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g B $.
+    $d g N $.
+    $d g Q $.
+    $d g R $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h B $.
+    $d h N $.
+    $d h Q $.
+    $d h R $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i B $.
+    $d i N $.
+    $d i Q $.
+    $d i R $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j B $.
+    $d j N $.
+    $d j Q $.
+    $d j R $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k B $.
+    $d k N $.
+    $d k Q $.
+    $d k R $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l B $.
+    $d l N $.
+    $d l Q $.
+    $d l R $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s B $.
+    $d s N $.
+    $d s Q $.
+    $d s R $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u B $.
+    $d u N $.
+    $d u Q $.
+    $d u R $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v B $.
+    $d v N $.
+    $d v Q $.
+    $d v R $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w B $.
+    $d w N $.
+    $d w Q $.
+    $d w R $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d x Q $.
+    $d x R $.
+    $d y z $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $d y Q $.
+    $d y R $.
+    $d z A $.
+    $d z B $.
+    $d z N $.
+    $d z Q $.
+    $d z R $.
+    $( Normal form for Sigma-1 formulas, disjunction: the disjunction of two
+       kernels is a kernel of the disjunction.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnreporsem $p |- ( ( ( ( A e. NN0 /\ B e. NN0 ) /\ ( Q e. NN0 /\ R e.
+        NN0 ) ) /\ ( A. u e. ( NN0 ^m NN0 ) A. z e. ( NN0 ^m NN0 ) ( z ( ( Satn
+        ` ( CCfld |`s NN0 ) ) ` A ) u <-> E. s e. ( NN0 ^m NN0 ) ( ( s |` ( 0
+        ..^ N ) ) = ( z |` ( 0 ..^ N ) ) /\ s ( ( Satn ` ( CCfld |`s NN0 ) ) `
+        Q ) u ) ) /\ A. u e. ( NN0 ^m NN0 ) A. z e. ( NN0 ^m NN0 ) ( z ( ( Satn
+        ` ( CCfld |`s NN0 ) ) ` B ) u <-> E. s e. ( NN0 ^m NN0 ) ( ( s |` ( 0
+        ..^ N ) ) = ( z |` ( 0 ..^ N ) ) /\ s ( ( Satn ` ( CCfld |`s NN0 ) ) `
+        R ) u ) ) ) ) -> A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` ( A \/n B ) ) f <-> E. c e. ( NN0 ^m NN0 )
+        ( ( c |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` ( Q \/n R ) ) f ) ) ) $=
+      ( cn0 wcel wa cv ccnfld cress co csatn cfv wbr cc0 cfzo cres wceq cmap
+      wrex wb wral corn wo cvv ovex a1i id simpld adantr simprd satnorb syl3anc
+      wi simpr breq2d anbi2d rexbidv bibi12d ralbidv rspcv syl mpd breq1d
+      reseq1d eqeq2d anbi1d eqeq1d anbi12d cbvrexvw bibi2i sylib orbi12d bitrd
+      andi rexbii r19.43 bitri bitr4d ralrimivva ) CLMZDLMZNZELMZFLMZNZNZAOZBOZ
+      CPLQRZSTZTZUAZIOZUBHUCRZUDZWOXBUDZUEZXAWPEWRTZUAZNZILLUFRZUGZUHZAXIUIZBXI
+      UIZWOWPDWRTZUAZXEXAWPFWRTZUAZNZIXIUGZUHZAXIUIZBXIUIZNZNZJOZGOZCDUJRWRTUAZ
+      KOZXBUDZYEXBUDZUEZYHYFEFUJRWRTUAZNZKXIUGZUHGJXIXIYDYFXIMZYEXIMZNZNZYGYKYH
+      YFXFUAZNZKXIUGZYKYHYFXPUAZNZKXIUGZUKZYNYRYGYEYFWSUAZYEYFXNUAZUKZUUEYRWQUL
+      MZWHWIYGUUHUHUUIYRPLQUMUNZYDWHYQYDWHWIYDWJWMYDWNYCYDUOZUPZUPZUPUQYDWIYQYD
+      WHWIUUMURUQCYEDYFULWQUSUTYRUUFUUAUUGUUDYRUUFXCYJUEZXAYFXFUAZNZIXIUGZUHZUU
+      FUUAUHYRWOYFWSUAZXEUUONZIXIUGZUHZAXIUIZUURYRXMUVCYDXMYQYDXMYBYDWNYCUUKURZ
+      UPUQYRYOXMUVCVAYRYOYPYDYQVBZUPZXLUVCBYFXIWPYFUEZXKUVBAXIUVGWTUUSXJUVAUVGW
+      PYFWOWSUVGUOZVCUVGXHUUTIXIUVGXGUUOXEUVGWPYFXAXFUVHVCVDVEVFVGVHVIVJYRYPUVC
+      UURVAYRYOYPUVEURZUVBUURAYEXIWOYEUEZUUSUUFUVAUUQUVJWOYEYFWSUVJUOZVKUVJUUTU
+      UPIXIUVJXEUUNUUOUVJXDYJXCUVJWOYEXBUVKVLVMZVNVEVFVHVIVJUUQUUAUUFUUPYTIKXIX
+      AYHUEZUUNYKUUOYSUVMXCYIYJUVMXAYHXBUVMUOZVLVOZUVMXAYHYFXFUVNVKVPVQVRVSYRUU
+      GUUNXAYFXPUAZNZIXIUGZUHZUUGUUDUHYRWOYFXNUAZXEUVPNZIXIUGZUHZAXIUIZUVSYRYBU
+      WDYDYBYQYDXMYBUVDURUQYRYOYBUWDVAUVFYAUWDBYFXIUVGXTUWCAXIUVGXOUVTXSUWBUVGW
+      PYFWOXNUVHVCUVGXRUWAIXIUVGXQUVPXEUVGWPYFXAXPUVHVCVDVEVFVGVHVIVJYRYPUWDUVS
+      VAUVIUWCUVSAYEXIUVJUVTUUGUWBUVRUVJWOYEYFXNUVKVKUVJUWAUVQIXIUVJXEUUNUVPUVL
+      VNVEVFVHVIVJUVRUUDUUGUVQUUCIKXIUVMUUNYKUVPUUBUVOUVMXAYHYFXPUVNVKVPVQVRVSV
+      TWAYRYNYKYSUUBUKZNZKXIUGZUUEYRYMUWFKXIYRYLUWEYKYRUUIWKWLYLUWEUHUUJYDWKYQY
+      DWKWLYDWJWMUULURZUPUQYDWLYQYDWKWLUWHURUQEYHFYFULWQUSUTVDVEUWGUUEUHYRUWGYT
+      UUCUKZKXIUGUUEUWFUWIKXIYKYSUUBWBWCYTUUCKXIWDWEUNWAWFWG $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a B $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b B $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c B $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d B $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e B $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f B $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g B $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h B $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i B $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j B $.
+    $d j N $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k B $.
+    $d k N $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l B $.
+    $d l N $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s B $.
+    $d s N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u B $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v B $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w B $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y z $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $d z A $.
+    $d z B $.
+    $d z N $.
+    $( Normal form for Sigma-1 formulas: closure under ` /\n ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepan $p |- ( ( ( N e. NN0 /\ ( A e. ( SForm ` N ) /\ B e. ( SForm
+        ` N ) ) ) /\ ( E. g ( ( ( N + 1 ) Delta0n g /\ ( ( FSh ` A ) = A -> (
+        FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d
+        e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ (
+        c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b
+        e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) f <-> E. c
+        e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) /\ E. g ( ( ( N + 1 )
+        Delta0n g /\ ( ( FSh ` B ) = B -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` B ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) ) ) -> E. g ( ( ( N + 1 ) Delta0n g /\ ( ( FSh ` ( A
+        /\n B ) ) = ( A /\n B ) -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0
+        ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N )
+        ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f
+        ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( A /\n B ) ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) ) $=
+      ( cn0 wcel csform cfv wa c1 caddc co cv cdelta0n wbr cfsh wceq wi cc0
+      cfzo cres cle ccnfld cress csatn w3a cmap wral wrex wb wex vx cann id
+      simprd simpld breq2d fveq2d eqeq12d imbi2d anbi12d biidd eqidd breq123d
+      3anbi123d imbi12d ralbidv anbi2d rexbidv bibi2d cbvexvw sylib vy adantr
+      simpr simp1d delta0nan syl2anc pamnrepfshan mpbid mpd jca delta0nsf syl
+      mpbird ex vv vw vu sformss sselid simp2d reseq1d eqeq1d fveq1d breq1d
+      imbi1d eqeq2d cbvral3vw pamnrepanmo vz vs 3jca simp3d cbvrexvw bibi2i
+      2ralbii bibi12d anbi1d cbvral2vw bitri pamnrepansem syl3anc cvv ovex a1i
+      spcegv exlimddv ) EIJZAEKLZJZBYDJZMZMZENOPZDQZRSZATLAUAZYJTLZYJUAZUBZMZGQ
+      ZUCEUDPZUEZHQZYRUEZUAZEYQLZEYTLZUFSZYQCQZYJUGIUHPUILZLZSZUJZYTUUFUUHSZUBZ
+      HIIUKPZULZGUUMULZCUUMULZFQZUUFAUUGLZSZYSUUQYRUEZUAZUUIMZGUUMUMZUNZFUUMULZ
+      CUUMULZUJZDUOZYKBTLBUAZYNUBZMZUUPUUQUUFBUUGLZSZUVCUNZFUUMULZCUUMULZUJZDUO
+      ZMZMZYIUPQZRSZYLUWATLZUWAUAZUBZMZUUBUUEYQUUFUWAUUGLZSZUJZYTUUFUWGSZUBZHUU
+      MULZGUUMULZCUUMULZUUSUVAUWHMZGUUMUMZUNZFUUMULZCUUMULZUJZYKABUQPZTLUXAUAZY
+      NUBZMZUUPUUQUUFUXAUUGLSZUVCUNZFUUMULZCUUMULZUJZDUOZUPUVTUVHUWTUPUOUVTUVHU
+      VRUVTYHUVSUVTURZUSZUTUVGUWTDUPYJUWAUAZYPUWFUUPUWNUVFUWSUXMYKUWBYOUWEUXMYJ
+      UWAYIRUXMURZVAUXMYNUWDYLUXMYMUWCYJUWAUXMYJUWATUXNVBUXNVCVDVEUXMUUOUWMCUUM
+      UXMUUNUWLGUUMUXMUULUWKHUUMUXMUUJUWIUUKUWJUXMUUBUUBUUEUUEUUIUWHUXMUUBVFUXM
+      UUEVFUXMYQYQUUFUUFUUHUWGUXMYQVGUXMYJUWAUUGUXNVBZUXMUUFVGZVHZVIUXMYTYTUUFU
+      UFUUHUWGUXMYTVGUXOUXPVHVJVKVKVKUXMUVEUWRCUUMUXMUVDUWQFUUMUXMUVCUWPUUSUXMU
+      VBUWOGUUMUXMUUIUWHUVAUXQVLVMVNVKVKVIVOVPUVTUWTMZYIVQQZRSZUVIUXSTLZUXSUAZU
+      BZMZUUBUUEYQUUFUXSUUGLZSZUJZYTUUFUYESZUBZHUUMULZGUUMULZCUUMULZUVMUVAUYFMZ
+      GUUMUMZUNZFUUMULZCUUMULZUJZUXJVQUVTUYRVQUOZUWTUVTUVRUYSUVTUVHUVRUXLUSUVQU
+      YRDVQYJUXSUAZUVKUYDUUPUYLUVPUYQUYTYKUXTUVJUYCUYTYJUXSYIRUYTURZVAUYTYNUYBU
+      VIUYTYMUYAYJUXSUYTYJUXSTVUAVBVUAVCVDVEUYTUUOUYKCUUMUYTUUNUYJGUUMUYTUULUYI
+      HUUMUYTUUJUYGUUKUYHUYTUUBUUBUUEUUEUUIUYFUYTUUBVFUYTUUEVFUYTYQYQUUFUUFUUHU
+      YEUYTYQVGUYTYJUXSUUGVUAVBZUYTUUFVGZVHZVIUYTYTYTUUFUUFUUHUYEUYTYTVGVUBVUCV
+      HVJVKVKVKUYTUVOUYPCUUMUYTUVNUYOFUUMUYTUVCUYNUVMUYTUVBUYMGUUMUYTUUIUYFUVAV
+      UDVLVMVNVKVKVIVOVPVRUXRUYRMZYIUWAUXSUQPZRSZUXBVUFTLZVUFUAZUBZMZUUBUUEYQUU
+      FVUFUUGLZSZUJZYTUUFVULSZUBZHUUMULZGUUMULZCUUMULZUXEUVAVUMMZGUUMUMZUNZFUUM
+      ULZCUUMULZUJZUXJVUEVUKVUSVVDVUEVUGVUJVUEUWBUXTVUGVUEUWBUWEVUEUWFUWNUWSUXR
+      UWTUYRUVTUWTVSVRZVTZUTZVUEUXTUYCVUEUYDUYLUYQUXRUYRVSZVTZUTZUWAUXSYIWAWBVU
+      EUXBVUIVUEUXBMZVUIUWDUYBMZVVLUWDUYBVVLYLUWDVVLYLUVIVVLUXBYLUVIMZVUEUXBVSV
+      VLYEYFUXBVVNUNVUEYEUXBUXRYEUYRUVTYEUWTUVTYEYFUVTYCYGUVTYHUVSUXKUTZUSZUTVR
+      VRZVRVUEYFUXBUXRYFUYRUVTYFUWTUVTYEYFVVPUSVRVRZVRABEWCWBWDZUTVUEUWEUXBVUEU
+      WBUWEVVGUSVRWEVVLUVIUYBVVLYLUVIVVSUSVUEUYCUXBVUEUXTUYCVVJUSVRWEWFVVLUWAYI
+      KLZJZUXSVVTJZVUIVVMUNVUEVWAUXBVUEYIIJZVWAVUEUWBVWCVWAMVVHUWAYIWGWHUSZVRVU
+      EVWBUXBVUEVWCVWBVUEUXTVWCVWBMVVKUXSYIWGWHUSZVRUWAUXSYIWCWBWIWJWFVUEUWAIJZ
+      UXSIJZMZWKQZYRUEZWLQZYRUEZUAZEVWILZEVWKLZUFSZVWIWMQZUWGSZUJZVWKVWQUWGSZUB
+      ZWLUUMULWKUUMULWMUUMULZVWMVWPVWIVWQUYESZUJZVWKVWQUYESZUBZWLUUMULWKUUMULWM
+      UUMULZMZVUSVUEVWFVWGVUEVVTIUWAYIWNZVWDWOVUEVVTIUXSVXIVWEWOWFZVUEVXBVXGVUE
+      UWNVXBVUEUWFUWNUWSVVFWPUWKVXAUUBUUEYQVWQUWGSZUJZYTVWQUWGSZUBVWJUUAUAZVWNU
+      UDUFSZVWRUJZVXMUBCGHWMWKWLUUMUUMUUMUUFVWQUAZUWIVXLUWJVXMVXQUUBUUBUUEUUEUW
+      HVXKVXQUUBVFZVXQUUEVFZVXQUUFVWQYQUWGVXQURZVAVIVXQUUFVWQYTUWGVXTVAVJYQVWIU
+      AZVXLVXPVXMVYAUUBVXNUUEVXOVXKVWRVYAYSVWJUUAVYAYQVWIYRVYAURZWQWRZVYAUUCVWN
+      UUDUFVYAEYQVWIVYBWSWTZVYAYQVWIVWQUWGVYBWTVIXAYTVWKUAZVXPVWSVXMVWTVYEVXNVW
+      MVXOVWPVWRVWRVYEUUAVWLVWJVYEYTVWKYRVYEURZWQXBZVYEUUDVWOVWNUFVYEEYTVWKVYFW
+      SVAZVYEVWRVFVIVYEYTVWKVWQUWGVYFWTVJXCVPVUEUYLVXGVUEUYDUYLUYQVVIWPUYIVXFUU
+      BUUEYQVWQUYESZUJZYTVWQUYESZUBVXNVXOVXCUJZVYKUBCGHWMWKWLUUMUUMUUMVXQUYGVYJ
+      UYHVYKVXQUUBUUBUUEUUEUYFVYIVXRVXSVXQUUFVWQYQUYEVXTVAVIVXQUUFVWQYTUYEVXTVA
+      VJVYAVYJVYLVYKVYAUUBVXNUUEVXOVYIVXCVYCVYDVYAYQVWIVWQUYEVYBWTVIXAVYEVYLVXD
+      VYKVXEVYEVXNVWMVXOVWPVXCVXCVYGVYHVYEVXCVFVIVYEYTVWKVWQUYEVYFWTVJXCVPWFZWL
+      WKWMUWAUXSCEGHXDWBVUEYCAIJZBIJZMZVWHUJVXHXEQZVWQUURSZXFQZYRUEZVYQYRUEZUAZ
+      VYSVWQUWGSZMZXFUUMUMZUNZXEUUMULWMUUMULZVYQVWQUVLSZWUBVYSVWQUYESZMZXFUUMUM
+      ZUNZXEUUMULWMUUMULZMVVDVUEYCVYPVWHUXRYCUYRUVTYCUWTUVTYCYGVVOUTVRVRVUEVYNV
+      YOVUEYDIAEWNZVVQWOVUEYDIBWUNVVRWOWFVXJXGVYMVUEWUGWUMVUEUWSWUGVUEUWFUWNUWS
+      VVFXHUWSUUSVYTUUTUAZVYSUUFUWGSZMZXFUUMUMZUNZFUUMULCUUMULWUGUWQWUSCFUUMUUM
+      UWPWURUUSUWOWUQGXFUUMYQVYSUAZUVAWUOUWHWUPWUTYSVYTUUTWUTYQVYSYRWUTURZWQWRZ
+      WUTYQVYSUUFUWGWVAWTVEXIXJXKWUSWUFUUQVWQUURSZWUOWUCMZXFUUMUMZUNCFWMXEUUMUU
+      MVXQUUSWVCWURWVEVXQUUFVWQUUQUURVXTVAVXQWUQWVDXFUUMVXQWUPWUCWUOVXQUUFVWQVY
+      SUWGVXTVAVLVMXLUUQVYQUAZWVCVYRWVEWUEWVFUUQVYQVWQUURWVFURZWTWVFWVDWUDXFUUM
+      WVFWUOWUBWUCWVFUUTWUAVYTWVFUUQVYQYRWVGWQXBZXMVMXLXNXOVPVUEUYQWUMVUEUYDUYL
+      UYQVVIXHUYQUVMWUOVYSUUFUYESZMZXFUUMUMZUNZFUUMULCUUMULWUMUYOWVLCFUUMUUMUYN
+      WVKUVMUYMWVJGXFUUMWUTUVAWUOUYFWVIWVBWUTYQVYSUUFUYEWVAWTVEXIXJXKWVLWULUUQV
+      WQUVLSZWUOWUIMZXFUUMUMZUNCFWMXEUUMUUMVXQUVMWVMWVKWVOVXQUUFVWQUUQUVLVXTVAV
+      XQWVJWVNXFUUMVXQWVIWUIWUOVXQUUFVWQVYSUYEVXTVAVLVMXLWVFWVMWUHWVOWUKWVFUUQV
+      YQVWQUVLWVGWTWVFWVNWUJXFUUMWVFWUOWUBWUIWVHXMVMXLXNXOVPWFXEWLWKWMABUWAUXSC
+      EXFFGXPXQXGVUEVUFXRJZVVEUXJUBWVPVUEUWAUXSUQXSXTUXIVVEDVUFXRYJVUFUAZUXDVUK
+      UUPVUSUXHVVDWVQYKVUGUXCVUJWVQYJVUFYIRWVQURZVAWVQYNVUIUXBWVQYMVUHYJVUFWVQY
+      JVUFTWVRVBWVRVCVDVEWVQUUOVURCUUMWVQUUNVUQGUUMWVQUULVUPHUUMWVQUUJVUNUUKVUO
+      WVQUUBUUBUUEUUEUUIVUMWVQUUBVFWVQUUEVFWVQYQYQUUFUUFUUHVULWVQYQVGWVQYJVUFUU
+      GWVRVBZWVQUUFVGZVHZVIWVQYTYTUUFUUFUUHVULWVQYTVGWVSWVTVHVJVKVKVKWVQUXGVVCC
+      UUMWVQUXFVVBFUUMWVQUVCVVAUXEWVQUVBVUTGUUMWVQUUIVUMUVAWWAVLVMVNVKVKVIYAWHW
+      EYBYB $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a B $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b B $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c B $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d B $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e B $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f B $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g B $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h B $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i B $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j B $.
+    $d j N $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k B $.
+    $d k N $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l B $.
+    $d l N $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s B $.
+    $d s N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u B $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v B $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w B $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x B $.
+    $d x N $.
+    $d y z $.
+    $d y A $.
+    $d y B $.
+    $d y N $.
+    $d z A $.
+    $d z B $.
+    $d z N $.
+    $( Normal form for Sigma-1 formulas: closure under ` \/n ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepor $p |- ( ( ( N e. NN0 /\ ( A e. ( SForm ` N ) /\ B e. ( SForm
+        ` N ) ) ) /\ ( E. g ( ( ( N + 1 ) Delta0n g /\ ( ( FSh ` A ) = A -> (
+        FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d
+        e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ (
+        c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b
+        e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` A ) f <-> E. c
+        e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) /\ E. g ( ( ( N + 1 )
+        Delta0n g /\ ( ( FSh ` B ) = B -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` B ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) ) ) -> E. g ( ( ( N + 1 ) Delta0n g /\ ( ( FSh ` ( A
+        \/n B ) ) = ( A \/n B ) -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0
+        ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N )
+        ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f
+        ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` ( A \/n B ) ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) ) $=
+      ( cn0 wcel csform cfv wa c1 caddc co cv cdelta0n wbr cfsh wceq wi cc0
+      cfzo cres cle ccnfld cress csatn w3a cmap wral wrex wb wex vx corn id
+      simprd simpld breq2d fveq2d eqeq12d imbi2d anbi12d biidd eqidd breq123d
+      3anbi123d imbi12d ralbidv anbi2d rexbidv bibi2d cbvexvw sylib vy adantr
+      simpr simp1d delta0nor syl2anc pamnrepfshor mpbid mpd jca delta0nsf syl
+      mpbird ex vv vw vu sformss sselid simp2d reseq1d eqeq1d fveq1d breq1d
+      imbi1d eqeq2d cbvral3vw pamnrepormo vz vs simp3d cbvrexvw bibi2i 2ralbii
+      bibi12d anbi1d cbvral2vw bitri pamnreporsem 3jca cvv ovex a1i spcegv
+      exlimddv ) EIJZAEKLZJZBYCJZMZMZENOPZDQZRSZATLAUAZYITLZYIUAZUBZMZGQZUCEUDP
+      ZUEZHQZYQUEZUAZEYPLZEYSLZUFSZYPCQZYIUGIUHPUILZLZSZUJZYSUUEUUGSZUBZHIIUKPZ
+      ULZGUULULZCUULULZFQZUUEAUUFLZSZYRUUPYQUEZUAZUUHMZGUULUMZUNZFUULULZCUULULZ
+      UJZDUOZYJBTLBUAZYMUBZMZUUOUUPUUEBUUFLZSZUVBUNZFUULULZCUULULZUJZDUOZMZMZYH
+      UPQZRSZYKUVTTLZUVTUAZUBZMZUUAUUDYPUUEUVTUUFLZSZUJZYSUUEUWFSZUBZHUULULZGUU
+      LULZCUULULZUURUUTUWGMZGUULUMZUNZFUULULZCUULULZUJZYJABUQPZTLUWTUAZYMUBZMZU
+      UOUUPUUEUWTUUFLSZUVBUNZFUULULZCUULULZUJZDUOZUPUVSUVGUWSUPUOUVSUVGUVQUVSYG
+      UVRUVSURZUSZUTUVFUWSDUPYIUVTUAZYOUWEUUOUWMUVEUWRUXLYJUWAYNUWDUXLYIUVTYHRU
+      XLURZVAUXLYMUWCYKUXLYLUWBYIUVTUXLYIUVTTUXMVBUXMVCVDVEUXLUUNUWLCUULUXLUUMU
+      WKGUULUXLUUKUWJHUULUXLUUIUWHUUJUWIUXLUUAUUAUUDUUDUUHUWGUXLUUAVFUXLUUDVFUX
+      LYPYPUUEUUEUUGUWFUXLYPVGUXLYIUVTUUFUXMVBZUXLUUEVGZVHZVIUXLYSYSUUEUUEUUGUW
+      FUXLYSVGUXNUXOVHVJVKVKVKUXLUVDUWQCUULUXLUVCUWPFUULUXLUVBUWOUURUXLUVAUWNGU
+      ULUXLUUHUWGUUTUXPVLVMVNVKVKVIVOVPUVSUWSMZYHVQQZRSZUVHUXRTLZUXRUAZUBZMZUUA
+      UUDYPUUEUXRUUFLZSZUJZYSUUEUYDSZUBZHUULULZGUULULZCUULULZUVLUUTUYEMZGUULUMZ
+      UNZFUULULZCUULULZUJZUXIVQUVSUYQVQUOZUWSUVSUVQUYRUVSUVGUVQUXKUSUVPUYQDVQYI
+      UXRUAZUVJUYCUUOUYKUVOUYPUYSYJUXSUVIUYBUYSYIUXRYHRUYSURZVAUYSYMUYAUVHUYSYL
+      UXTYIUXRUYSYIUXRTUYTVBUYTVCVDVEUYSUUNUYJCUULUYSUUMUYIGUULUYSUUKUYHHUULUYS
+      UUIUYFUUJUYGUYSUUAUUAUUDUUDUUHUYEUYSUUAVFUYSUUDVFUYSYPYPUUEUUEUUGUYDUYSYP
+      VGUYSYIUXRUUFUYTVBZUYSUUEVGZVHZVIUYSYSYSUUEUUEUUGUYDUYSYSVGVUAVUBVHVJVKVK
+      VKUYSUVNUYOCUULUYSUVMUYNFUULUYSUVBUYMUVLUYSUVAUYLGUULUYSUUHUYEUUTVUCVLVMV
+      NVKVKVIVOVPVRUXQUYQMZYHUVTUXRUQPZRSZUXAVUETLZVUEUAZUBZMZUUAUUDYPUUEVUEUUF
+      LZSZUJZYSUUEVUKSZUBZHUULULZGUULULZCUULULZUXDUUTVULMZGUULUMZUNZFUULULZCUUL
+      ULZUJZUXIVUDVUJVURVVCVUDVUFVUIVUDUWAUXSVUFVUDUWAUWDVUDUWEUWMUWRUXQUWSUYQU
+      VSUWSVSVRZVTZUTZVUDUXSUYBVUDUYCUYKUYPUXQUYQVSZVTZUTZUVTUXRYHWAWBVUDUXAVUH
+      VUDUXAMZVUHUWCUYAMZVVKUWCUYAVVKYKUWCVVKYKUVHVVKUXAYKUVHMZVUDUXAVSVVKYDYEU
+      XAVVMUNVUDYDUXAUXQYDUYQUVSYDUWSUVSYDYEUVSYBYFUVSYGUVRUXJUTUSZUTVRVRZVRVUD
+      YEUXAUXQYEUYQUVSYEUWSUVSYDYEVVNUSVRVRZVRABEWCWBWDZUTVUDUWDUXAVUDUWAUWDVVF
+      USVRWEVVKUVHUYAVVKYKUVHVVQUSVUDUYBUXAVUDUXSUYBVVIUSVRWEWFVVKUVTYHKLZJZUXR
+      VVRJZVUHVVLUNVUDVVSUXAVUDYHIJZVVSVUDUWAVWAVVSMVVGUVTYHWGWHUSZVRVUDVVTUXAV
+      UDVWAVVTVUDUXSVWAVVTMVVJUXRYHWGWHUSZVRUVTUXRYHWCWBWIWJWFVUDUVTIJZUXRIJZMZ
+      WKQZYQUEZWLQZYQUEZUAZEVWGLZEVWILZUFSZVWGWMQZUWFSZUJZVWIVWOUWFSZUBZWLUULUL
+      WKUULULWMUULULZVWKVWNVWGVWOUYDSZUJZVWIVWOUYDSZUBZWLUULULWKUULULWMUULULZMV
+      URVUDVWDVWEVUDVVRIUVTYHWNZVWBWOVUDVVRIUXRVXFVWCWOWFZVUDVWTVXEVUDUWMVWTVUD
+      UWEUWMUWRVVEWPUWJVWSUUAUUDYPVWOUWFSZUJZYSVWOUWFSZUBVWHYTUAZVWLUUCUFSZVWPU
+      JZVXJUBCGHWMWKWLUULUULUULUUEVWOUAZUWHVXIUWIVXJVXNUUAUUAUUDUUDUWGVXHVXNUUA
+      VFZVXNUUDVFZVXNUUEVWOYPUWFVXNURZVAVIVXNUUEVWOYSUWFVXQVAVJYPVWGUAZVXIVXMVX
+      JVXRUUAVXKUUDVXLVXHVWPVXRYRVWHYTVXRYPVWGYQVXRURZWQWRZVXRUUBVWLUUCUFVXREYP
+      VWGVXSWSWTZVXRYPVWGVWOUWFVXSWTVIXAYSVWIUAZVXMVWQVXJVWRVYBVXKVWKVXLVWNVWPV
+      WPVYBYTVWJVWHVYBYSVWIYQVYBURZWQXBZVYBUUCVWMVWLUFVYBEYSVWIVYCWSVAZVYBVWPVF
+      VIVYBYSVWIVWOUWFVYCWTVJXCVPVUDUYKVXEVUDUYCUYKUYPVVHWPUYHVXDUUAUUDYPVWOUYD
+      SZUJZYSVWOUYDSZUBVXKVXLVXAUJZVYHUBCGHWMWKWLUULUULUULVXNUYFVYGUYGVYHVXNUUA
+      UUAUUDUUDUYEVYFVXOVXPVXNUUEVWOYPUYDVXQVAVIVXNUUEVWOYSUYDVXQVAVJVXRVYGVYIV
+      YHVXRUUAVXKUUDVXLVYFVXAVXTVYAVXRYPVWGVWOUYDVXSWTVIXAVYBVYIVXBVYHVXCVYBVXK
+      VWKVXLVWNVXAVXAVYDVYEVYBVXAVFVIVYBYSVWIVWOUYDVYCWTVJXCVPWFWLWKWMUVTUXRCEG
+      HXDWBVUDAIJZBIJZMZVWFMXEQZVWOUUQSZXFQZYQUEZVYMYQUEZUAZVYOVWOUWFSZMZXFUULU
+      MZUNZXEUULULWMUULULZVYMVWOUVKSZVYRVYOVWOUYDSZMZXFUULUMZUNZXEUULULWMUULULZ
+      MVVCVUDVYLVWFVUDVYJVYKVUDYCIAEWNZVVOWOVUDYCIBWUJVVPWOWFVXGWFVUDWUCWUIVUDU
+      WRWUCVUDUWEUWMUWRVVEXGUWRUURVYPUUSUAZVYOUUEUWFSZMZXFUULUMZUNZFUULULCUULUL
+      WUCUWPWUOCFUULUULUWOWUNUURUWNWUMGXFUULYPVYOUAZUUTWUKUWGWULWUPYRVYPUUSWUPY
+      PVYOYQWUPURZWQWRZWUPYPVYOUUEUWFWUQWTVEXHXIXJWUOWUBUUPVWOUUQSZWUKVYSMZXFUU
+      LUMZUNCFWMXEUULUULVXNUURWUSWUNWVAVXNUUEVWOUUPUUQVXQVAVXNWUMWUTXFUULVXNWUL
+      VYSWUKVXNUUEVWOVYOUWFVXQVAVLVMXKUUPVYMUAZWUSVYNWVAWUAWVBUUPVYMVWOUUQWVBUR
+      ZWTWVBWUTVYTXFUULWVBWUKVYRVYSWVBUUSVYQVYPWVBUUPVYMYQWVCWQXBZXLVMXKXMXNVPV
+      UDUYPWUIVUDUYCUYKUYPVVHXGUYPUVLWUKVYOUUEUYDSZMZXFUULUMZUNZFUULULCUULULWUI
+      UYNWVHCFUULUULUYMWVGUVLUYLWVFGXFUULWUPUUTWUKUYEWVEWURWUPYPVYOUUEUYDWUQWTV
+      EXHXIXJWVHWUHUUPVWOUVKSZWUKWUEMZXFUULUMZUNCFWMXEUULUULVXNUVLWVIWVGWVKVXNU
+      UEVWOUUPUVKVXQVAVXNWVFWVJXFUULVXNWVEWUEWUKVXNUUEVWOVYOUYDVXQVAVLVMXKWVBWV
+      IWUDWVKWUGWVBUUPVYMVWOUVKWVCWTWVBWVJWUFXFUULWVBWUKVYRWUEWVDXLVMXKXMXNVPWF
+      XEWMABUVTUXRCEXFFGXOWBXPVUDVUEXQJZVVDUXIUBWVLVUDUVTUXRUQXRXSUXHVVDDVUEXQY
+      IVUEUAZUXCVUJUUOVURUXGVVCWVMYJVUFUXBVUIWVMYIVUEYHRWVMURZVAWVMYMVUHUXAWVMY
+      LVUGYIVUEWVMYIVUETWVNVBWVNVCVDVEWVMUUNVUQCUULWVMUUMVUPGUULWVMUUKVUOHUULWV
+      MUUIVUMUUJVUNWVMUUAUUAUUDUUDUUHVULWVMUUAVFWVMUUDVFWVMYPYPUUEUUEUUGVUKWVMY
+      PVGWVMYIVUEUUFWVNVBZWVMUUEVGZVHZVIWVMYSYSUUEUUEUUGVUKWVMYSVGWVOWVPVHVJVKV
+      KVKWVMUXFVVBCUULWVMUXEVVAFUULWVMUVBVUTUXDWVMUVAVUSGUULWVMUUHVULUUTWVQVLVM
+      VNVKVKVIXTWHWEYAYA $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a N $.
+    $d a R $.
+    $d a T $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b N $.
+    $d b R $.
+    $d b T $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c N $.
+    $d c R $.
+    $d c T $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d N $.
+    $d d R $.
+    $d d T $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e N $.
+    $d e R $.
+    $d e T $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f N $.
+    $d f R $.
+    $d f T $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g N $.
+    $d g R $.
+    $d g T $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h N $.
+    $d h R $.
+    $d h T $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i N $.
+    $d i R $.
+    $d i T $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j N $.
+    $d j R $.
+    $d j T $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k N $.
+    $d k R $.
+    $d k T $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l N $.
+    $d l R $.
+    $d l T $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s N $.
+    $d s R $.
+    $d s T $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u N $.
+    $d u R $.
+    $d u T $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v N $.
+    $d v R $.
+    $d v T $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w N $.
+    $d w R $.
+    $d w T $.
+    $d x y $.
+    $d x z $.
+    $d x N $.
+    $d x R $.
+    $d x T $.
+    $d y z $.
+    $d y N $.
+    $d y R $.
+    $d y T $.
+    $d z N $.
+    $d z R $.
+    $d z T $.
+    $( A bounded existential quantification of a monotone kernel, whose
+       bound grows with the witness, is monotone.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepbexmo $p |- ( ( ( N e. NN0 /\ T e. ( STerm ` ( N + 1 ) ) /\ R e.
+        ( SForm ` ( ( N + 1 ) + 1 ) ) ) /\ A. u e. ( NN0 ^m NN0 ) A. v e. ( NN0
+        ^m NN0 ) A. w e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^ ( N + 1 ) ) ) = ( w
+        |` ( 0 ..^ ( N + 1 ) ) ) /\ ( v ` ( N + 1 ) ) <_ ( w ` ( N + 1 ) ) /\ v
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) -> w ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` R ) u ) /\ A. u e. ( NN0 ^m NN0 ) A. v e. ( NN0 ^m NN0 ) A. w
+        e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^ N ) ) = ( w |` ( 0 ..^ N ) ) /\ (
+        v ` N ) <_ ( w ` N ) ) -> ( v ( ( TValn ` ( CCfld |`s NN0 ) ) ` T ) u )
+        <_ ( w ( ( TValn ` ( CCfld |`s NN0 ) ) ` T ) u ) ) ) -> A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` T ) )
+        /\n R ) ) ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` ( ( (
+        BVar ` 0 ) <n ( TBSh ` T ) ) /\n R ) ) ) f ) ) $=
+      ( cn0 wcel c1 caddc co csterm cfv csform w3a cv cc0 cfzo cres wceq cle
+      wbr ccnfld cress csatn wi cmap wral wa ctvaln cbvar ctbsh cltn cann cexn
+      vj clt cconsn vi wrex simpr simp3d wb simp2d adantr simp1d jca id
+      rznsexsat syl3anc mpbid breq1d oveq1d anbi12d cbvrexvw sylib simpld
+      nn0red cbs csrg nn0srg a1i stdnmap eleqtrdi tvalncl stdnbas eleqtrrdi
+      simprd oveq2d breq12d imbi2d ralbidv rspcv syl mpd reseq1d eqeq1d fveq1d
+      imbi12d eqeq2d breq2d ltletrd satniconsnres consnp1 eqbrtrd breqtrrd 3jca
+      biidd 3anbi123d consncl syl2anc imbi1d rspcev mpbird rexlimddv ex
+      ralrimivvva ) GJKZEGLMNZOPKZDYBLMNQPKZRZBSZTYBUANZUBZASZYGUBZUCZYBYFPZYBY
+      IPZUDUEZYFCSZDUFJUGNZUHPZPZUEZRZYIYOYRUEZUIZAJJUJNZUKZBUUCUKZCUUCUKZYFTGU
+      ANZUBZYIUUGUBZUCZGYFPZGYIPZUDUEZULZYFYOEYPUMPPZNZYIYOUUONZUDUEZUIZAUUCUKZ
+      BUUCUKZCUUCUKZRZHSZUUGUBZISZUUGUBZUCZGUVDPZGUVFPZUDUEZUVDFSZTUNPEUOPUPNDU
+      QNURPYQPZUEZRZUVFUVLUVMUEZUIFHIUUCUUCUUCUVCUVLUUCKZUVDUUCKZUVFUUCKZRZULZU
+      VOUVPUWAUVOULZUSSZUVDUVLUUONZUTUEZUWCUVDVANZUVLYRUEZULZUVPUSJUWBVBSZUWDUT
+      UEZUWIUVDVANZUVLYRUEZULZVBJVCZUWHUSJVCUWBUVNUWNUWBUVHUVKUVNUWAUVOVDZVEUWB
+      UVRUVQULYCYDUVNUWNVFUWBUVRUVQUWAUVRUVOUWAUVQUVRUVSUVCUVTVDZVGVHZUWAUVQUVO
+      UWAUVQUVRUVSUWPVIVHZVJUWAYCUVOUVCYCUVTUVCYAYCYDUVCYEUUFUVBUVCVKZVIZVGVHVH
+      ZUWAYDUVOUVCYDUVTUVCYAYCYDUWTVEVHVHZEDVBUVDUVLYBVLVMVNUWMUWHVBUSJUWIUWCUC
+      ZUWJUWEUWLUWGUXCUWIUWCUWDUTUXCVKZVOUXCUWKUWFUVLYRUXCUWIUWCUVDVAUXDVPVOVQV
+      RVSUWBUWCJKZUWHULZULZUVPUWIUVFUVLUUONZUTUEZUWIUVFVANZUVLYRUEZULZVBJVCZUXG
+      UXEUWCUXHUTUEZUWCUVFVANZUVLYRUEZULZUXMUXGUXEUWHUWBUXFVDZVTZUXGUXNUXPUXGUW
+      CUWDUXHUXGUWCUXSWAUXGUWDUXGUWDYPWBPZJUXGYPWCKZUVDUXTJUJNZKZUVLUYBKZULYCUW
+      DUXTKUYAUXGWDWEZUXGUYCUYDUXGUVDUUCUYBUWBUVRUXFUWQVHZWFWGUXGUVLUUCUYBUWBUV
+      QUXFUWRVHZWFWGZVJUWBYCUXFUXAVHZEUVDUVLYBYPWHVMWIWJWAUXGUXHUXGUXHUXTJUXGUY
+      AUVFUYBKZUYDULYCUXHUXTKUYEUXGUYJUYDUXGUVFUUCUYBUWBUVSUXFUWAUVSUVOUWAUVQUV
+      RUVSUWPVEVHZVHZWFWGUYHVJUYIEUVFUVLYBYPWHVMWIWJWAUXGUWEUWGUXGUXEUWHUXRWKZV
+      TUWBUWDUXHUDUEZUXFUWBUVHUVKULZUYNUWBUVHUVKUWBUVHUVKUVNUWOVIZUWBUVHUVKUVNU
+      WOVGZVJUWBUVEUUIUCZUVIUULUDUEZULZUWDYIUVLUUONZUDUEZUIZAUUCUKZUYOUYNUIZUWB
+      UUNYFUVLUUONZVUAUDUEZUIZAUUCUKZBUUCUKZVUDUWBUVBVUJUWAUVBUVOUVCUVBUVTUVCYE
+      UUFUVBUWSVEVHVHUWBUVQUVBVUJUIUWRUVAVUJCUVLUUCYOUVLUCZUUTVUIBUUCVUKUUSVUHA
+      UUCVUKUURVUGUUNVUKUUPVUFUUQVUAUDVUKYOUVLYFUUOVUKVKZWLVUKYOUVLYIUUOVULWLWM
+      WNWOWOWPWQWRUWBUVRVUJVUDUIUWQVUIVUDBUVDUUCYFUVDUCZVUHVUCAUUCVUMUUNUYTVUGV
+      UBVUMUUJUYRUUMUYSVUMUUHUVEUUIVUMYFUVDUUGVUMVKZWSWTVUMUUKUVIUULUDVUMGYFUVD
+      VUNXAVOVQVUMVUFUWDVUAUDVUMYFUVDUVLUUOVUNVPVOXBWOWPWQWRUWBUVSVUDVUEUIUYKVU
+      CVUEAUVFUUCYIUVFUCZUYTUYOVUBUYNVUOUYRUVHUYSUVKVUOUUIUVGUVEVUOYIUVFUUGVUOV
+      KZWSXCVUOUULUVJUVIUDVUOGYIUVFVUPXAXDVQVUOVUAUXHUWDUDVUOYIUVFUVLUUOVUPVPXD
+      XBWPWQWRWRVHXEUXGUWFYGUBZUXOYGUBZUCZYBUWFPZYBUXOPZUDUEZUWGRZUXPUXGVUSVVBU
+      WGUXGUVHVUSUWBUVHUXFUYPVHUXGUXEUVRUVSULYAUVHVUSUIUXSUXGUVRUVSUYFUYLVJUWBY
+      AUXFUWAYAUVOUVCYAUVTUVCYAYCYDUWTVIVHVHVHZUVDUVFGUWCJXFVMWRUXGVUTUVJVVAUDU
+      XGVUTUVIUVJUDUXGUXEUVRYAVUTUVIUCUXSUYFVVDUWCUVDGJUUCXGVMUWBUVKUXFUYQVHXHU
+      XGUXEUVSYAVVAUVJUCUXSUYLVVDUWCUVFGJUUCXGVMXIUXGUWEUWGUYMWKXJUXGVUQYJUCZVU
+      TYMUDUEZUWGRZYIUVLYRUEZUIZAUUCUKZVVCUXPUIZUXGYKYNYFUVLYRUEZRZVVHUIZAUUCUK
+      ZBUUCUKZVVJUXGUUFVVPUWBUUFUXFUWAUUFUVOUVCUUFUVTUVCYEUUFUVBUWSVGVHVHVHUXGU
+      VQUUFVVPUIUYGUUEVVPCUVLUUCVUKUUDVVOBUUCVUKUUBVVNAUUCVUKYTVVMUUAVVHVUKYKYK
+      YNYNYSVVLVUKYKXKVUKYNXKVUKYOUVLYFYRVULXDXLVUKYOUVLYIYRVULXDXBWOWOWPWQWRUX
+      GUWFUUCKZVVPVVJUIUXGUXEUVRVVQUXSUYFUWCUVDJXMXNVVOVVJBUWFUUCYFUWFUCZVVNVVI
+      AUUCVVRVVMVVGVVHVVRYKVVEYNVVFVVLUWGVVRYHVUQYJVVRYFUWFYGVVRVKZWSWTVVRYLVUT
+      YMUDVVRYBYFUWFVVSXAVOVVRYFUWFUVLYRVVSVOXLXOWOWPWQWRUXGUXOUUCKZVVJVVKUIUXG
+      UXEUVSVVTUXSUYLUWCUVFJXMXNVVIVVKAUXOUUCYIUXOUCZVVGVVCVVHUXPVWAVVEVUSVVFVV
+      BUWGUWGVWAYJVURVUQVWAYIUXOYGVWAVKZWSXCVWAYMVVAVUTUDVWAYBYIUXOVWBXAXDVWAUW
+      GXKXLVWAYIUXOUVLYRVWBVOXBWPWQWRWRVJUXLUXQVBUWCJUXCUXIUXNUXKUXPUXCUWIUWCUX
+      HUTUXDVOUXCUXJUXOUVLYRUXCUWIUWCUVFVAUXDVPVOVQXPXNUWBUVPUXMVFZUXFUWBUVSUVQ
+      ULYCYDVWCUWBUVSUVQUYKUWRVJUXAUXBEDVBUVFUVLYBVLVMVHXQXRXSXT $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a N $.
+    $d a T $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b N $.
+    $d b T $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c N $.
+    $d c T $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d N $.
+    $d d T $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e N $.
+    $d e T $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f N $.
+    $d f T $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g N $.
+    $d g T $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h N $.
+    $d h T $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i N $.
+    $d i T $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j N $.
+    $d j T $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k N $.
+    $d k T $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l N $.
+    $d l T $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s N $.
+    $d s T $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u N $.
+    $d u T $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v N $.
+    $d v T $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w N $.
+    $d w T $.
+    $d x y $.
+    $d x z $.
+    $d x N $.
+    $d x T $.
+    $d y z $.
+    $d y N $.
+    $d y T $.
+    $d z N $.
+    $d z T $.
+    $( The value of a term with ` N ` bound variables does not depend on the
+       witness at place ` N ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepvmo $p |- ( ( N e. NN0 /\ T e. ( STerm ` N ) ) -> A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) ) -> ( c ( (
+        TValn ` ( CCfld |`s NN0 ) ) ` T ) f ) <_ ( d ( ( TValn ` ( CCfld |`s
+        NN0 ) ) ` T ) f ) ) ) $=
+      ( cn0 wcel csterm cfv wa cv cc0 cfzo co cres wceq cle wbr ccnfld cress
+      ctvaln wi cmap w3a cbs csrg nn0srg a1i simpr simp2d adantr stdnmap
+      eleqtrdi simp1d jca id simprd tvalncl syl3anc stdnbas eleqtrrdi nn0red
+      cvv ovex simp3d 3jca simpld tvalnreseq eqled ex ralrimivvva ) CFGZACHIGZJ
+      ZDKZLCMNZOEKZVPOPZCVOICVQIQRZJZVOBKZASFTNZUAIIZNZVQWAWCNZQRZUBBDEFFUCNZWG
+      WGVNWAWGGZVOWGGZVQWGGZUDZJZVTWFWLVTJZWDWEWMWDWMWDWBUEIZFWMWBUFGZVOWNFUCNZ
+      GZWAWPGZJVMWDWNGWOWMUGUHWMWQWRWMVOWGWPWLWIVTWLWHWIWJVNWKUIZUJUKULUMZWMWAW
+      GWPWLWHVTWLWHWIWJWSUNUKULUMZUOWLVMVTVNVMWKVNVLVMVNUPUQUKUKZAVOWACWBURUSUT
+      VAVBWMWBVCGZWQVQWPGZWRUDVMVRJWDWEPXCWMSFTVDUHWMWQXDWRWTWMVQWGWPWLWJVTWLWH
+      WIWJWSVEUKULUMXAVFWMVMVRXBWMVRVSWLVTUIVGUOAVOVQWACVCWBVHUSVIVJVK $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j N $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k N $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l N $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x N $.
+    $d y z $.
+    $d y N $.
+    $d z N $.
+    $( The value of ` ( ( BVar `` N ) +n 1n ) ` grows with the witness at
+       place ` N ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepvmotv $p |- ( N e. NN0 -> A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0
+        ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0
+        ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) ) -> ( c ( ( TValn ` ( CCfld |`s
+        NN0 ) ) ` ( ( BVar ` N ) +n 1n ) ) f ) <_ ( d ( ( TValn ` ( CCfld |`s
+        NN0 ) ) ` ( ( BVar ` N ) +n 1n ) ) f ) ) ) $=
+      ( cn0 wcel cv cc0 cfzo co cres wceq cfv cle wbr wa cbvar conen cpln
+      ccnfld cress ctvaln wi cmap w3a c1 caddc id adantr simpr simp2d simp1d
+      jca pamnreptv syl2anc simprd wf elmapi syl ffvelcdmd nn0red simp3d cr 1re
+      a1i leadd1d mpbid eqbrtrd breqtrrd ex ralrimivvva ) BEFZCGZHBIJZKDGZVNKLZ
+      BVMMZBVOMZNOZPZVMAGZBQMRSJTEUAJUBMMZJZVOWAWBJZNOZUCACDEEUDJZWFWFVLWAWFFZV
+      MWFFZVOWFFZUEZPZVTWEWKVTPZWCVRUFUGJZWDNWLWCVQUFUGJZWMNWLVLWHWGPWCWNLWKVLV
+      TVLVLWJVLUHUIUIZWLWHWGWKWHVTWKWGWHWIVLWJUJZUKUIZWKWGVTWKWGWHWIWPULUIZUMVM
+      WABUNUOWLVSWNWMNOWLVPVSWKVTUJUPWLVQVRUFWLVQWLEEBVMWLWHEEVMUQWQVMEEURUSWOU
+      TVAWLVRWLEEBVOWLWIEEVOUQWKWIVTWKWGWHWIWPVBUIZVOEEURUSWOUTVAUFVCFWLVDVEVFV
+      GVHWLVLWIWGPWDWMLWOWLWIWGWSWRUMVOWABUNUOVIVJVK $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a N $.
+    $d a R $.
+    $d a T $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b N $.
+    $d b R $.
+    $d b T $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c N $.
+    $d c R $.
+    $d c T $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d N $.
+    $d d R $.
+    $d d T $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e N $.
+    $d e R $.
+    $d e T $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f N $.
+    $d f R $.
+    $d f T $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g N $.
+    $d g R $.
+    $d g T $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h N $.
+    $d h R $.
+    $d h T $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i N $.
+    $d i R $.
+    $d i T $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j N $.
+    $d j R $.
+    $d j T $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k N $.
+    $d k R $.
+    $d k T $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l N $.
+    $d l R $.
+    $d l T $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s N $.
+    $d s R $.
+    $d s T $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u N $.
+    $d u R $.
+    $d u T $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v N $.
+    $d v R $.
+    $d v T $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w N $.
+    $d w R $.
+    $d w T $.
+    $d x y $.
+    $d x z $.
+    $d x N $.
+    $d x R $.
+    $d x T $.
+    $d y z $.
+    $d y N $.
+    $d y R $.
+    $d y T $.
+    $d z N $.
+    $d z R $.
+    $d z T $.
+    $( A bounded universal quantification of a monotone kernel is monotone.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepbalmo $p |- ( ( ( N e. NN0 /\ T e. ( STerm ` N ) /\ R e. ( SForm
+        ` ( ( N + 1 ) + 1 ) ) ) /\ A. u e. ( NN0 ^m NN0 ) A. v e. ( NN0 ^m NN0
+        ) A. w e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^ ( N + 1 ) ) ) = ( w |` ( 0
+        ..^ ( N + 1 ) ) ) /\ ( v ` ( N + 1 ) ) <_ ( w ` ( N + 1 ) ) /\ v ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) -> w ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` R ) u ) ) -> A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e.
+        ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ ( c `
+        N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A.n ` ( ( (
+        BVar ` 0 ) -.<n ( TBSh ` T ) ) \/n R ) ) ) f ) -> d ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` T ) ) \/n R ) ) )
+        f ) ) $=
+      ( cn0 wcel csterm cfv c1 caddc co csform w3a cv cc0 cfzo cres wceq cle
+      wbr ccnfld cress csatn wi cmap wral wa cbvar ctbsh cnltn corn caln vi
+      ctvaln clt cconsn simpr simp1d adantr simp2d simp3d jca id simpld
+      satniconsnres syl3anc mpd consnp1 eqbrtrd breqtrrd cvv cbs ovex a1i
+      stdnmap eleqtrdi 3jca tvalnreseq wb cuz wss cz nn0zd uzid syl peano2uz
+      stermmono syl2anc sseldd rznsalsat mpbid rsp simprd biidd breq2d
+      3anbi123d imbi12d ralbidv rspcv consncl reseq1d eqeq1d fveq1d breq1d
+      imbi1d eqeq2d ex ralrimiva mpbird ralrimivvva ) GJKZEGLMZKZDGNOPZNOPQMKZR
+      ZBSZTXSUAPZUBZASZYCUBZUCZXSYBMZXSYEMZUDUEZYBCSZDUFJUGPZUHMZMZUEZRZYEYKYNU
+      EZUIZAJJUJPZUKZBYSUKZCYSUKZULZHSZTGUAPZUBISZUUEUBUCZGUUDMZGUUFMZUDUEZUUDF
+      SZTUMMEUNMUOPDUPPUQMYMMZUEZRZUUFUUKUULUEZUIFHIYSYSYSUUCUUKYSKZUUDYSKZUUFY
+      SKZRZULZUUNUUOUUTUUNULZUUOURSZUUFUUKEYLUSMMZPZUTUEZUVBUUFVAPZUUKYNUEZUIZU
+      RJUKZUVAUVHURJUVAUVBJKZULZUVEUVGUVKUVEULZUVBUUDVAPZYCUBZUVFYCUBZUCZXSUVMM
+      ZXSUVFMZUDUEZUVMUUKYNUEZRZUVGUVLUVPUVSUVTUVLUUGUVPUVKUUGUVEUVAUUGUVJUVAUU
+      GUUJUUMUUTUUNVBZVCZVDVDUVLUVJUUQUURULXPUUGUVPUIUVKUVJUVEUVAUVJVBVDZUVLUUQ
+      UURUVKUUQUVEUVAUUQUVJUUTUUQUUNUUTUUPUUQUURUUCUUSVBZVEVDZVDVDZUVKUURUVEUVA
+      UURUVJUUTUURUUNUUTUUPUUQUURUWEVFVDZVDVDZVGUVKXPUVEUVAXPUVJUUTXPUUNUUCXPUU
+      SUUCXPXRXTUUCYAUUBUUCVHZVIZVCZVDVDVDVDZUUDUUFGUVBJVJVKVLUVLUVQUUIUVRUDUVL
+      UVQUUHUUIUDUVLUVJUUQXPUVQUUHUCUWDUWGUWMUVBUUDGJYSVMVKUVKUUJUVEUVAUUJUVJUV
+      AUUGUUJUUMUWBVEVDVDVNUVLUVJUURXPUVRUUIUCUWDUWIUWMUVBUUFGJYSVMVKVOUVLUVBUU
+      DUUKUVCPZUTUEZUVTUVLUVBUVDUWNUTUVKUVEVBUVKUWNUVDUCZUVEUVAUWPUVJUVAYLVPKZU
+      UDYLVQMJUJPZKZUUFUWRKZUUKUWRKZRXRUUGULUWPUWQUVAUFJUGVRVSUVAUWSUWTUXAUVAUU
+      DYSUWRUWFVTWAUVAUUFYSUWRUWHVTWAUVAUUKYSUWRUUTUUPUUNUUTUUPUUQUURUWEVCVDZVT
+      WAWBUVAXRUUGUUTXRUUNUUCXRUUSUUCXPXRXTUWKVEZVDVDUWCVGEUUDUUFUUKGVPYLWCVKVD
+      VDVOUVLUVJUWOUVTUIZUWDUVLUXDURJUKZUVJUXDUIUVKUXEUVEUVAUXEUVJUVAUUMUXEUVAU
+      UGUUJUUMUWBVFUVAUUQUUPULEXSLMZKZXTUUMUXEWDUVAUUQUUPUWFUXBVGUUTUXGUUNUUCUX
+      GUUSUUCXQUXFEUUCXPXSGWEMZKZXQUXFWFUWLUUCGUXHKZUXIUUCGWGKUXJUUCGUWLWHGWIWJ
+      GGWKWJXSGWLWMUXCWNVDVDZUUTXTUUNUUCXTUUSUUCXPXRXTUWKVFVDVDZEDURUUDUUKXSWOV
+      KWPVDVDUXDURJWQWJVLVLWBUVLUVNYFUCZUVQYIUDUEZUVTRZYEUUKYNUEZUIZAYSUKZUWAUV
+      GUIZUVLYGYJYBUUKYNUEZRZUXPUIZAYSUKZBYSUKZUXRUVLUUBUYDUVKUUBUVEUVAUUBUVJUU
+      TUUBUUNUUCUUBUUSUUCYAUUBUWJWRVDVDVDVDUVLUUPUUBUYDUIUVKUUPUVEUVAUUPUVJUXBV
+      DVDUUAUYDCUUKYSYKUUKUCZYTUYCBYSUYEYRUYBAYSUYEYPUYAYQUXPUYEYGYGYJYJYOUXTUY
+      EYGWSUYEYJWSUYEYKUUKYBYNUYEVHZWTXAUYEYKUUKYEYNUYFWTXBXCXCXDWJVLUVLUVMYSKZ
+      UYDUXRUIUVLUVJUUQUYGUWDUWGUVBUUDJXEWMUYCUXRBUVMYSYBUVMUCZUYBUXQAYSUYHUYAU
+      XOUXPUYHYGUXMYJUXNUXTUVTUYHYDUVNYFUYHYBUVMYCUYHVHZXFXGUYHYHUVQYIUDUYHXSYB
+      UVMUYIXHXIUYHYBUVMUUKYNUYIXIXAXJXCXDWJVLUVLUVFYSKZUXRUXSUIUVLUVJUURUYJUWD
+      UWIUVBUUFJXEWMUXQUXSAUVFYSYEUVFUCZUXOUWAUXPUVGUYKUXMUVPUXNUVSUVTUVTUYKYFU
+      VOUVNUYKYEUVFYCUYKVHZXFXKUYKYIUVRUVQUDUYKXSYEUVFUYLXHWTUYKUVTWSXAUYKYEUVF
+      UUKYNUYLXIXBXDWJVLVLXLXMUVAUURUUPULUXGXTUUOUVIWDUVAUURUUPUWHUXBVGUXKUXLED
+      URUUFUUKXSWOVKXNXLXO $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a B $.
+    $d a N $.
+    $d a R $.
+    $d a T $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b B $.
+    $d b N $.
+    $d b R $.
+    $d b T $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c B $.
+    $d c N $.
+    $d c R $.
+    $d c T $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d B $.
+    $d d N $.
+    $d d R $.
+    $d d T $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e B $.
+    $d e N $.
+    $d e R $.
+    $d e T $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f B $.
+    $d f N $.
+    $d f R $.
+    $d f T $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g B $.
+    $d g N $.
+    $d g R $.
+    $d g T $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h B $.
+    $d h N $.
+    $d h R $.
+    $d h T $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i B $.
+    $d i N $.
+    $d i R $.
+    $d i T $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j B $.
+    $d j N $.
+    $d j R $.
+    $d j T $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k B $.
+    $d k N $.
+    $d k R $.
+    $d k T $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l B $.
+    $d l N $.
+    $d l R $.
+    $d l T $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s B $.
+    $d s N $.
+    $d s R $.
+    $d s T $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u B $.
+    $d u N $.
+    $d u R $.
+    $d u T $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v B $.
+    $d v N $.
+    $d v R $.
+    $d v T $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w B $.
+    $d w N $.
+    $d w R $.
+    $d w T $.
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x N $.
+    $d x R $.
+    $d x T $.
+    $d y z $.
+    $d y B $.
+    $d y N $.
+    $d y R $.
+    $d y T $.
+    $d z B $.
+    $d z N $.
+    $d z R $.
+    $d z T $.
+    $( Normal form for Sigma-1 formulas, bounded existential quantifier:
+       quantifying a monotone kernel gives a kernel.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepbexsem $p |- ( ( ( N e. NN0 /\ T e. ( STerm ` N ) /\ ( B e. (
+        SForm ` ( N + 1 ) ) /\ R e. ( SForm ` ( ( N + 1 ) + 1 ) ) ) ) /\ A. u
+        e. ( NN0 ^m NN0 ) A. v e. ( NN0 ^m NN0 ) A. w e. ( NN0 ^m NN0 ) ( ( ( v
+        |` ( 0 ..^ ( N + 1 ) ) ) = ( w |` ( 0 ..^ ( N + 1 ) ) ) /\ ( v ` ( N +
+        1 ) ) <_ ( w ` ( N + 1 ) ) /\ v ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u
+        ) -> w ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) /\ A. u e. ( NN0 ^m NN0
+        ) A. z e. ( NN0 ^m NN0 ) ( z ( ( Satn ` ( CCfld |`s NN0 ) ) ` B ) u <->
+        E. s e. ( NN0 ^m NN0 ) ( ( s |` ( 0 ..^ ( N + 1 ) ) ) = ( z |` ( 0 ..^
+        ( N + 1 ) ) ) /\ s ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) ) ) -> A. f
+        e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` T ) ) /\n B ) ) ) f <-> E. c
+        e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` T )
+        ) /\n R ) ) ) f ) ) ) $=
+      ( cn0 wcel csterm cfv c1 caddc co csform wa w3a cv cc0 cfzo cres wceq cle
+      wbr ccnfld cress csatn wi cmap wral wrex wb cbvar ctbsh cltn cann cexn vj
+      ctvaln clt cconsn vi simpr simprd simpld jca id simp1d simp2d adantr
+      simp3d rznsexsat syl3anc mpbid breq1d oveq1d anbi12d cbvrexvw sylib vx
+      breq2d anbi2d rexbidv bibi12d ralbidv rspcv syl mpd consncl syl2anc
+      reseq1d eqeq2d anbi1d eqeq1d bibi2i vd wf elmapi peano2nn0 ffvelcdmd
+      pamnrepext cvv cbs ovex a1i stdnmap eleqtrdi 3jca tvalnreseq breqtrrd
+      satniconsnres eqtr4d nn0red consnp1 eqtrd eqcomd eqled biidd 3anbi123d
+      imbi12d fveq1d imbi1d rspcev cuz wss cz nn0zd uzid peano2uz stermmono
+      sseldd mpbird rexlimddv ex breqtrd impbid ralrimivva ) IMNZGIOPZNZEIQRSZT
+      PNZFUUFQRSTPNZUAZUBZCUCZUDUUFUESZUFZBUCZUULUFZUGZUUFUUKPZUUFUUNPZUHUIZUUK
+      DUCZFUJMUKSZULPZPZUIZUBZUUNUUTUVCUIZUMZBMMUNSZUOZCUVHUOZDUVHUOZAUCZUUTEUV
+      BPZUIZJUCZUULUFZUVLUULUFZUGZUVOUUTUVCUIZUAZJUVHUPZUQZAUVHUOZDUVHUOZUBZKUC
+      ZHUCZUDURPGUSPUTSZEVASVBPUVBPUIZLUCZUDIUESZUFZUWFUWKUFZUGZUWJUWGUWHFVASVB
+      PUVBPZUIZUAZLUVHUPZUQHKUVHUVHUWEUWGUVHNZUWFUVHNZUAZUAZUWIUWRUXBUWIUWRUXBU
+      WIUAZVCUCZUWFUWGGUVAVDPPZSZVEUIZUXDUWFVFSZUWGUVMUIZUAZUWRVCMUXCVGUCZUXFVE
+      UIZUXKUWFVFSZUWGUVMUIZUAZVGMUPZUXJVCMUPUXCUWIUXPUXBUWIVHUXBUWIUXPUQZUWIUX
+      BUWTUWSUAUUEUUGUXQUXBUWTUWSUXBUWSUWTUWEUXAVHZVIZUXBUWSUWTUXRVJZVKUWEUUEUX
+      AUWEUUCUUEUUIUWEUUJUVKUWDUWEVLZVMZVNZVOZUWEUUGUXAUWEUUGUUHUWEUUCUUEUUIUYB
+      VPZVJVOGEVGUWFUWGIVQVRZVOVSUXOUXJVGVCMUXKUXDUGZUXLUXGUXNUXIUYGUXKUXDUXFVE
+      UYGVLZVTUYGUXMUXHUWGUVMUYGUXKUXDUWFVFUYHWAVTWBZWCWDUXCUXDMNZUXJUAZUAZWEUC
+      ZUULUFZUXHUULUFZUGZUYMUWGUVCUIZUAZUWRWEUVHUYLUWJUULUFZUYOUGZUWJUWGUVCUIZU
+      AZLUVHUPZUYRWEUVHUPUYLUXIVUCUYLUXGUXIUYLUYJUXJUXCUYKVHZVIZVIUYLUXIUVPUYOU
+      GZUVOUWGUVCUIZUAZJUVHUPZUQZUXIVUCUQZUYLUVLUWGUVMUIZUVRVUGUAZJUVHUPZUQZAUV
+      HUOZVUJUYLUWDVUPUXCUWDUYKUXBUWDUWIUWEUWDUXAUWEUUJUVKUWDUYAVPVOZVOVOUYLUWS
+      UWDVUPUMZUXCUWSUYKUXBUWSUWIUXTVOVOZUWCVUPDUWGUVHUUTUWGUGZUWBVUOAUVHVUTUVN
+      VULUWAVUNVUTUUTUWGUVLUVMVUTVLZWFVUTUVTVUMJUVHVUTUVSVUGUVRVUTUUTUWGUVOUVCV
+      VAWFWGWHWIWJWKZWLWMUYLUXHUVHNZVUPVUJUMZUYLUYJUWTVVCUYLUYJUXJVUDVJZUXCUWTU
+      YKUXBUWTUWIUXSVOVOZUXDUWFMWNZWOVUOVUJAUXHUVHUVLUXHUGZVULUXIVUNVUIVVHUVLUX
+      HUWGUVMVVHVLZVTVVHVUMVUHJUVHVVHUVRVUFVUGVVHUVQUYOUVPVVHUVLUXHUULVVIWPWQWR
+      WHWIWKZWLWMVUIVUCUXIVUHVUBJLUVHUVOUWJUGZVUFUYTVUGVUAVVKUVPUYSUYOVVKUVOUWJ
+      UULVVKVLZWPWSVVKUVOUWJUWGUVCVVLVTWBWCWTZWDVSVUBUYRLWEUVHUWJUYMUGZUYTUYPVU
+      AUYQVVNUYSUYNUYOVVNUWJUYMUULVVNVLZWPWSVVNUWJUYMUWGUVCVVOVTWBWCWDUYLUYMUVH
+      NZUYRUAZUAZXAUCZUWKUFZUWMUGZIVVSPZUUFUYMPZUGZUAZUWRXAUVHVVRUUCUWTVWCMNZVW
+      EXAUVHUPUYLUUCVVQUXCUUCUYKUXBUUCUWIUWEUUCUXAUWEUUCUUEUUIUYBVMZVOZVOVOVOZU
+      YLUWTVVQVVFVOZVVRMMUUFUYMVVRVVPMMUYMXBVVRVVPUYRUYLVVQVHZVJZUYMMMXCWLUYLUU
+      FMNZVVQUXCVWMUYKUXBVWMUWIUWEVWMUXAUWEUUCVWMVWGIXDWLVOVOVOVOXEZUWFVWCIXAXF
+      VRVVRVVSUVHNZVWEUAZUAZVWOVWAVVSUWGUWOUIZUAZUWRVWQVWOVWEVVRVWPVHZVJZVWQVWA
+      VWRVWQVWAVWDVWQVWOVWEVWTVIZVJZVWQVWRUXKVVSUWGUXESZVEUIZUXKVVSVFSZUWGUVCUI
+      ZUAZVGMUPZVWQUYJUXDVXDVEUIZUXDVVSVFSZUWGUVCUIZUAZVXIVVRUYJVWPUYLUYJVVQVVE
+      VOVOZVWQVXJVXLVWQUXDUXFVXDVEVVRUXGVWPUYLUXGVVQUYLUXGUXIVUEVJVOVOVWQUVAXGN
+      ZVVSUVAXHPMUNSZNZUWFVXPNZUWGVXPNZUBUUEVWAUAVXDUXFUGVXOVWQUJMUKXIZXJVWQVXQ
+      VXRVXSVWQVVSUVHVXPVXAXKXLVWQUWFUVHVXPVVRUWTVWPVWJVOZXKXLVWQUWGUVHVXPVVRUW
+      SVWPUYLUWSVVQVUSVOVOZXKXLXMVWQUUEVWAVVRUUEVWPUYLUUEVVQUXCUUEUYKUXBUUEUWIU
+      YDVOVOVOVOVXCVKGVVSUWFUWGIXGUVAXNVRXOVWQUYNVXKUULUFZUGZVWCUUFVXKPZUHUIZUY
+      QUBZVXLVWQVYDVYFUYQVWQUYNUYOVYCVVRUYPVWPVVRUYPUYQVVRVVPUYRVWKVIZVJVOVWQVW
+      AVYCUYOUGZVXCVWQUYJVWOUWTUAUUCVWAVYIUMVXNVWQVWOUWTVXAVYAVKVVRUUCVWPVWIVOZ
+      VVSUWFIUXDMXPVRWMXQVWQVWCVYEVWQVWCVVRVWFVWPVWNVOXRVWQVYEVWCVWQVYEVWBVWCVW
+      QUYJVWOUUCVYEVWBUGVXNVXAVYJUXDVVSIMUVHXSVRVWQVWAVWDVXBVIXTYAYBVVRUYQVWPVV
+      RUYPUYQVYHVIVOXMVWQUYNUUOUGZVWCUURUHUIZUYQUBZUUNUWGUVCUIZUMZBUVHUOZVYGVXL
+      UMZVWQUUPUUSUUKUWGUVCUIZUBZVYNUMZBUVHUOZCUVHUOZVYPVWQUVKWUBVVRUVKVWPUYLUV
+      KVVQUXCUVKUYKUXBUVKUWIUWEUVKUXAUWEUUJUVKUWDUYAVNVOVOVOVOVOVWQUWSUVKWUBUMV
+      YBUVJWUBDUWGUVHVUTUVIWUACUVHVUTUVGVYTBUVHVUTUVEVYSUVFVYNVUTUUPUUPUUSUUSUV
+      DVYRVUTUUPYCVUTUUSYCVUTUUTUWGUUKUVCVVAWFYDVUTUUTUWGUUNUVCVVAWFYEWJWJWKWLW
+      MVWQVVPWUBVYPUMVVRVVPVWPVWLVOWUAVYPCUYMUVHUUKUYMUGZVYTVYOBUVHWUCVYSVYMVYN
+      WUCUUPVYKUUSVYLVYRUYQWUCUUMUYNUUOWUCUUKUYMUULWUCVLZWPWSWUCUUQVWCUURUHWUCU
+      UFUUKUYMWUDYFVTWUCUUKUYMUWGUVCWUDVTYDYGWJWKWLWMVWQVXKUVHNZVYPVYQUMVWQUYJV
+      WOWUEVXNVXAUXDVVSMWNWOVYOVYQBVXKUVHUUNVXKUGZVYMVYGVYNVXLWUFVYKVYDVYLVYFUY
+      QUYQWUFUUOVYCUYNWUFUUNVXKUULWUFVLZWPWQWUFUURVYEVWCUHWUFUUFUUNVXKWUGYFWFWU
+      FUYQYCYDWUFUUNVXKUWGUVCWUGVTYEWKWLWMWMVKVXHVXMVGUXDMUYGVXEVXJVXGVXLUYGUXK
+      UXDVXDVEUYHVTUYGVXFVXKUWGUVCUYGUXKUXDVVSVFUYHWAVTWBYHWOVWQVWOUWSUAGUUFOPZ
+      NZUUHVWRVXIUQVWQVWOUWSVXAVYBVKVVRWUIVWPUYLWUIVVQUXCWUIUYKUXBWUIUWIUWEWUIU
+      XAUWEUUDWUHGUWEUUCUUFIYIPZNZUUDWUHYJVWGUWEIWUJNZWUKUWEIYKNWULUWEIVWGYLIYM
+      WLIIYNWLUUFIYOWOUYCYPVOZVOVOVOVOVVRUUHVWPUYLUUHVVQUXCUUHUYKUXBUUHUWIUWEUU
+      HUXAUWEUUGUUHUYEVIVOZVOVOVOVOGFVGVVSUWGUUFVQVRYQVKUWQVWSLVVSUVHUWJVVSUGZU
+      WNVWAUWPVWRWUOUWLVVTUWMWUOUWJVVSUWKWUOVLZWPWSWUOUWJVVSUWGUWOWUPVTWBYHWOYR
+      YRYRYSUXBUWRUWIUXBUWRUAZUYMUWKUFZUWMUGZUYMUWGUWOUIZUAZUWIWEUVHWUQUWRWVAWE
+      UVHUPUXBUWRVHUWQWVALWEUVHVVNUWNWUSUWPWUTVVNUWLWURUWMVVNUWJUYMUWKVVOWPWSVV
+      NUWJUYMUWGUWOVVOVTWBWCWDWUQVVPWVAUAZUAZUXDUYMUWGUXESZVEUIZUXDUYMVFSZUWGUV
+      CUIZUAZUWIVCMWVCUXKWVDVEUIZUXKUYMVFSZUWGUVCUIZUAZVGMUPZWVHVCMUPWVCWUTWVMW
+      VCWUSWUTWVCVVPWVAWUQWVBVHZVIZVIWVCVVPUWSUAWUIUUHWUTWVMUQWVCVVPUWSWVCVVPWV
+      AWVNVJZWUQUWSWVBUXBUWSUWRUXTVOVOZVKWUQWUIWVBUXBWUIUWRWUMVOVOWUQUUHWVBUXBU
+      UHUWRWUNVOVOGFVGUYMUWGUUFVQVRVSWVLWVHVGVCMUYGWVIWVEWVKWVGUYGUXKUXDWVDVEUY
+      HVTUYGWVJWVFUWGUVCUYGUXKUXDUYMVFUYHWAVTWBWCWDWVCUYJWVHUAZUAZUWIUXPWVSUYJU
+      XJUXPWVSUYJWVHWVCWVRVHZVJZWVSUXGUXIWVSUXDWVDUXFVEWVSWVEWVGWVSUYJWVHWVTVIZ
+      VJWVSVXOUYMVXPNZVXRVXSUBUUEWUSUAWVDUXFUGVXOWVSVXTXJWVSWWCVXRVXSWVSUYMUVHV
+      XPWVCVVPWVRWVPVOZXKXLWVSUWFUVHVXPWVCUWTWVRWUQUWTWVBUXBUWTUWRUXSVOVOVOZXKX
+      LWVSUWGUVHVXPWVCUWSWVRWVQVOZXKXLXMWVSUUEWUSWVCUUEWVRWUQUUEWVBUXBUUEUWRUYD
+      VOVOVOWVCWUSWVRWVCWUSWUTWVOVJVOZVKGUYMUWFUWGIXGUVAXNVRYTWVSUXIVUCWVSWVFUV
+      HNZWVFUULUFZUYOUGZWVGUAZVUCWVSUYJVVPWWHWWAWWDUXDUYMMWNWOWVSWWJWVGWVSWUSWW
+      JWWGWVSUYJVVPUWTUAUUCWUSWWJUMWWAWVSVVPUWTWWDWWEVKWVCUUCWVRWUQUUCWVBUXBUUC
+      UWRVWHVOVOVOUYMUWFIUXDMXPVRWMWVSWVEWVGWWBVIVKVUBWWKLWVFUVHUWJWVFUGZUYTWWJ
+      VUAWVGWWLUYSWWIUYOWWLUWJWVFUULWWLVLZWPWSWWLUWJWVFUWGUVCWWMVTWBYHWOWVSVUJV
+      UKWVSVUPVUJWVSUWDVUPWVCUWDWVRWUQUWDWVBUXBUWDUWRVUQVOVOVOWVSUWSVURWWFVVBWL
+      WMWVSVVCVVDWVSUYJUWTVVCWWAWWEVVGWOVVJWLWMVVMWDYQVKUXOUXJVGUXDMUYIYHWOWVCU
+      XQWVRWUQUXQWVBUXBUXQUWRUYFVOVOVOYQYRYRYSUUAUUB $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a B $.
+    $d a N $.
+    $d a R $.
+    $d a T $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b B $.
+    $d b N $.
+    $d b R $.
+    $d b T $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c B $.
+    $d c N $.
+    $d c R $.
+    $d c T $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d B $.
+    $d d N $.
+    $d d R $.
+    $d d T $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e B $.
+    $d e N $.
+    $d e R $.
+    $d e T $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f B $.
+    $d f N $.
+    $d f R $.
+    $d f T $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g B $.
+    $d g N $.
+    $d g R $.
+    $d g T $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h B $.
+    $d h N $.
+    $d h R $.
+    $d h T $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i B $.
+    $d i N $.
+    $d i R $.
+    $d i T $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j B $.
+    $d j N $.
+    $d j R $.
+    $d j T $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k B $.
+    $d k N $.
+    $d k R $.
+    $d k T $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l B $.
+    $d l N $.
+    $d l R $.
+    $d l T $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s B $.
+    $d s N $.
+    $d s R $.
+    $d s T $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u B $.
+    $d u N $.
+    $d u R $.
+    $d u T $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v B $.
+    $d v N $.
+    $d v R $.
+    $d v T $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w B $.
+    $d w N $.
+    $d w R $.
+    $d w T $.
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x N $.
+    $d x R $.
+    $d x T $.
+    $d y z $.
+    $d y B $.
+    $d y N $.
+    $d y R $.
+    $d y T $.
+    $d z B $.
+    $d z N $.
+    $d z R $.
+    $d z T $.
+    $( Normal form for Sigma-1 formulas, bounded universal quantifier: by
+       finite collection ( ~ rexfiuz ), quantifying a monotone kernel gives a
+       kernel.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pamnrepbalsem $p |- ( ( ( N e. NN0 /\ T e. ( STerm ` N ) /\ ( B e. (
+        SForm ` ( N + 1 ) ) /\ R e. ( SForm ` ( ( N + 1 ) + 1 ) ) ) ) /\ A. u
+        e. ( NN0 ^m NN0 ) A. v e. ( NN0 ^m NN0 ) A. w e. ( NN0 ^m NN0 ) ( ( ( v
+        |` ( 0 ..^ ( N + 1 ) ) ) = ( w |` ( 0 ..^ ( N + 1 ) ) ) /\ ( v ` ( N +
+        1 ) ) <_ ( w ` ( N + 1 ) ) /\ v ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u
+        ) -> w ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) /\ A. u e. ( NN0 ^m NN0
+        ) A. z e. ( NN0 ^m NN0 ) ( z ( ( Satn ` ( CCfld |`s NN0 ) ) ` B ) u <->
+        E. s e. ( NN0 ^m NN0 ) ( ( s |` ( 0 ..^ ( N + 1 ) ) ) = ( z |` ( 0 ..^
+        ( N + 1 ) ) ) /\ s ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) ) ) -> A. f
+        e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` T ) ) \/n B ) ) ) f <-> E.
+        c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh `
+        T ) ) \/n R ) ) ) f ) ) ) $=
+      ( cn0 wcel csterm cfv c1 caddc co csform wa w3a cv cc0 cfzo cres wceq cle
+      wbr ccnfld cress csatn wi cmap wral wrex wb cbvar ctbsh cnltn corn caln
+      vl cconsn vk ctvaln vj cuz cz vx clt simpr elfzolt2 syl vi simprd simpld
+      jca id simp1d simp2d adantr simp3d rznsalsat syl3anc mpbid elfzonn0
+      breq1d oveq1d imbi12d rspcv mpd breq2d anbi2d rexbidv bibi12d ralbidv
+      consncl syl2anc reseq1d eqeq2d anbi1d eqeq1d anbi12d cbvrexvw bibi2i
+      sylib wf elmapi peano2nn0 ffvelcdmd nn0zd eluzle 3jca fveq1d 3anbi123d
+      rspcev ralrimiva fveq2d biidd raleqbidv rexlimddv cfn fzofi a1i rexfiuz
+      mpbird vd cabs nn0abscl pamnrepext nn0z cr zred leabs eluz2 sylibr cbs
+      csrg nn0srg stdnmap eleqtrdi tvalncl stdnbas eleqtrrdi cvv ovex
+      tvalnreseq breqtrd elfzo0z satniconsnres eqtr4d consnp1 eqtrd breqtrrd
+      imbi1d ex wss uzid peano2uz stermmono sseldd rsp impbid ralrimivva ) IMNZ
+      GIOPZNZEIQRSZTPNZFUVIQRSTPNZUAZUBZCUCZUDUVIUESZUFZBUCZUVOUFZUGZUVIUVNPZUV
+      IUVQPZUHUIZUVNDUCZFUJMUKSZULPZPZUIZUBZUVQUWCUWFUIZUMZBMMUNSZUOZCUWKUOZDUW
+      KUOZAUCZUWCEUWEPZUIZJUCZUVOUFZUWOUVOUFZUGZUWRUWCUWFUIZUAZJUWKUPZUQZAUWKUO
+      ZDUWKUOZUBZKUCZHUCZUDURPGUSPUTSZEVASVBPUWEPUIZLUCZUDIUESZUFZUXIUXNUFZUGZU
+      XMUXJUXKFVASVBPUWEPZUIZUAZLUWKUPZUQHKUWKUWKUXHUXJUWKNZUXIUWKNZUAZUAZUXLUY
+      AUYEUXLUYAUYEUXLUAZUXMUVOUFZVCUCZUXIVDSZUVOUFZUGZUVIUXMPZVEUCZUHUIZUXMUXJ
+      UWFUIZUBZLUWKUPZVCUDUXIUXJGUWDVFPPZSZUESZUOZVEVGUCZVHPZUOZUYAVGVIUYFVUDVG
+      VIUPZUYQVEVUCUOZVGVIUPZVCUYTUOZUYFVUGVCUYTUYFUYHUYTNZUAZVJUCZUVOUFZUYJUGZ
+      VUKUXJUWFUIZUAZVUGVJUWKVUJUYKUYOUAZLUWKUPZVUOVJUWKUPVUJUYIUXJUWPUIZVUQVUJ
+      UYHUYSVKUIZVURVUJVUIVUSUYFVUIVLZUYHUDUYSVMVNVUJVOUCZUYSVKUIZVVAUXIVDSZUXJ
+      UWPUIZUMZVOMUOZVUSVURUMZUYFVVFVUIUYFUXLVVFUYEUXLVLUYEUXLVVFUQZUXLUYEUYCUY
+      BUAUVHUVJVVHUYEUYCUYBUYEUYBUYCUXHUYDVLZVPZUYEUYBUYCVVIVQZVRUXHUVHUYDUXHUV
+      FUVHUVLUXHUVMUWNUXGUXHVSZVTZWAZWBZUXHUVJUYDUXHUVJUVKUXHUVFUVHUVLVVMWCZVQW
+      BGEVOUXIUXJIWDWEZWBWFWBVUJUYHMNZVVFVVGUMVUJVUIVVRVUTUYHUYSWGVNZVVEVVGVOUY
+      HMVVAUYHUGZVVBVUSVVDVURVVTVVAUYHUYSVKVVTVSZWHVVTVVCUYIUXJUWPVVTVVAUYHUXIV
+      DVWAWIWHWJWKVNWLWLVUJVURUWSUYJUGZUWRUXJUWFUIZUAZJUWKUPZUQZVURVUQUQVUJUWOU
+      XJUWPUIZUXAVWCUAZJUWKUPZUQZAUWKUOZVWFVUJUXGVWKUYFUXGVUIUYEUXGUXLUXHUXGUYD
+      UXHUVMUWNUXGVVLWCWBZWBWBVUJUYBUXGVWKUMZUYFUYBVUIUYEUYBUXLVVKWBZWBUXFVWKDU
+      XJUWKUWCUXJUGZUXEVWJAUWKVWOUWQVWGUXDVWIVWOUWCUXJUWOUWPVWOVSZWMVWOUXCVWHJU
+      WKVWOUXBVWCUXAVWOUWCUXJUWRUWFVWPWMWNWOWPWQWKZVNWLVUJUYIUWKNZVWKVWFUMVUJVV
+      RUYCVWRVVSUYFUYCVUIUYEUYCUXLVVJWBZWBUYHUXIMWRWSVWJVWFAUYIUWKUWOUYIUGZVWGV
+      URVWIVWEVWTUWOUYIUXJUWPVWTVSZWHVWTVWHVWDJUWKVWTUXAVWBVWCVWTUWTUYJUWSVWTUW
+      OUYIUVOVXAWTXAXBWOWPWKVNWLVWEVUQVURVWDVUPJLUWKUWRUXMUGZVWBUYKVWCUYOVXBUWS
+      UYGUYJVXBUWRUXMUVOVXBVSZWTZXCVXBUWRUXMUXJUWFVXCWHZXDXEXFXGWFVUPVUOLVJUWKU
+      XMVUKUGZUYKVUMUYOVUNVXFUYGVULUYJVXFUXMVUKUVOVXFVSZWTZXCZVXFUXMVUKUXJUWFVX
+      GWHZXDXEXGVUJVUKUWKNZVUOUAZUAZUVIVUKPZVINUYQVEVXNVHPZUOZVUGVXMVXNVXMMMUVI
+      VUKVXMVXKMMVUKXHVXMVXKVUOVUJVXLVLZVQZVUKMMXIVNVUJUVIMNZVXLUYFVXSVUIUYEVXS
+      UXLUXHVXSUYDUXHUVFVXSUXHUVFUVHUVLVVMVTZIXJVNWBWBWBWBXKXLVXMUYQVEVXOVXMUYM
+      VXONZUAZVXKVUMVXNUYMUHUIZVUNUBZUYQVXMVXKVYAVXRWBVYBVUMVYCVUNVXMVUMVYAVXMV
+      UMVUNVXMVXKVUOVXQVPZVQWBVYBVYAVYCVXMVYAVLVXNUYMXMVNVXMVUNVYAVXMVUMVUNVYEV
+      PWBXNUYPVYDLVUKUWKVXFUYKVUMUYNVYCUYOVUNVXIVXFUYLVXNUYMUHVXFUVIUXMVUKVXGXO
+      ZWHVXJXPXQWSXRVUFVXPVGVXNVIVUBVXNUGZUYQUYQVEVUCVXOVYGVUBVXNVHVYGVSXSVYGUY
+      QXTYAXQWSYBXRUYFUYTYCNZVUEVUHUQVYHUYFUDUYSYDYEUYQUYTVGVEVCYFVNYGUYFVUBVIN
+      ZVUDUAZUAZYHUCZUXNUFZUXPUGZIVYLPZVUBYIPZUGZUAZUYAYHUWKVYKUVFUYCVYPMNZVYRY
+      HUWKUPUYFUVFVYJUYEUVFUXLUXHUVFUYDVXTWBZWBWBZUYFUYCVYJVWSWBZVYKVYIVYSVYKVY
+      IVUDUYFVYJVLZVQZVUBYJVNZUXIVYPIYHYKWEVYKVYLUWKNZVYRUAZUAZWUFVYNVYLUXJUXRU
+      IZUAZUYAWUHWUFVYRVYKWUGVLZVQZWUHVYNWUIWUHVYNVYQWUHWUFVYRWUKVPZVQZWUHWUIVV
+      AVYLUXJUYRSZVKUIZVVAVYLVDSZUXJUWFUIZUMZVOMUOZWUHWUSVOMWUHVVAMNZUAZWUPWURW
+      VBWUPUAZVULVVCUVOUFZUGZVXNVYPUHUIZVUNUBZWURVJUWKWVCUYGWVDUGZUYLVYPUHUIZUY
+      OUBZLUWKUPZWVGVJUWKUPWVCUYKWVIUYOUBZLUWKUPZVCUYTUOZWVKWVBWVNWUPWUHWVNWVAV
+      YKWVNWUGVYKVUDWVNVYKVYIVUDWUCVPVYKVYPVUCNZVUDWVNUMVYKVYIVYPVINZVUBVYPUHUI
+      ZUBWVOVYKVYIWVPWVQWUDVYKVYSWVPWUEVYPYLVNVYKVUBYMNWVQVYKVUBWUDYNVUBYOVNXNV
+      UBVYPYPYQVUAWVNVEVYPVUCUYMVYPUGZUYQWVMVCUYTWVRUYPWVLLUWKWVRUYKUYKUYNWVIUY
+      OUYOWVRUYKXTWVRUYMVYPUYLUHWVRVSWMWVRUYOXTXPWOWQWKVNWLWBWBWBWVCVVAUYTNZWVN
+      WVKUMWVCWVAUYSVINZVVBUBWVSWVCWVAWVTVVBWVBWVAWUPWUHWVAVLWBZWVBWVTWUPWUHWVT
+      WVAVYKWVTWUGUYFWVTVYJUYFUYSUYFUYSUWDYRPZMUYFUWDYSNZUXIWWBMUNSZNZUXJWWDNZU
+      AUVHUYSWWBNWWCUYFYTYEUYFWWEWWFUYFUXIUWKWWDVWSUUAUUBZUYFUXJUWKWWDVWNUUAUUB
+      ZVRUYEUVHUXLVVOWBZGUXIUXJIUWDUUCWEUUDUUEXLWBWBWBWBWVCVVAWUOUYSVKWVBWUPVLW
+      VBWUOUYSUGZWUPWUHWWJWVAWUHUWDUUFNZVYLWWDNZWWEWWFUBUVHVYNUAWWJWWKWUHUJMUKU
+      UGZYEWUHWWLWWEWWFWUHVYLUWKWWDWULUUAUUBVYKWWEWUGUYFWWEVYJWWGWBWBVYKWWFWUGU
+      YFWWFVYJWWHWBWBXNWUHUVHVYNVYKUVHWUGUYFUVHVYJWWIWBWBWUNVRGVYLUXIUXJIUUFUWD
+      UUHWEWBWBUUIXNVVAUYSUUJYQWVMWVKVCVVAUYTUYHVVAUGZWVLWVJLUWKWWNUYKWVHWVIWVI
+      UYOUYOWWNUYJWVDUYGWWNUYIVVCUVOWWNUYHVVAUXIVDWWNVSWIWTXAWWNWVIXTWWNUYOXTXP
+      WOWKVNWLWVJWVGLVJUWKVXFWVHWVEWVIWVFUYOVUNVXFUYGVULWVDVXHXCVXFUYLVXNVYPUHV
+      YFWHVXJXPXEXGWVCVXKWVGUAZUAZVULWUQUVOUFZUGZVXNUVIWUQPZUHUIZVUNUBZWURWWPWW
+      RWWTVUNWWPVULWVDWWQWWPWVEWVFVUNWWPVXKWVGWVCWWOVLZVPZVTWWPVYNWWQWVDUGZWVCV
+      YNWWOWVBVYNWUPWUHVYNWVAWUNWBWBWBWWPWVAWUFUYCUAUVFVYNWXDUMWVCWVAWWOWWAWBZW
+      WPWUFUYCWVCWUFWWOWVBWUFWUPWUHWUFWVAWULWBWBWBZWVCUYCWWOWVBUYCWUPWUHUYCWVAV
+      YKUYCWUGWUBWBWBWBWBVRWVCUVFWWOWVBUVFWUPWUHUVFWVAVYKUVFWUGWUAWBWBWBWBZVYLU
+      XIIVVAMUUKWEWLUULWWPVXNVYPWWSUHWWPWVEWVFVUNWXCWAWWPWWSVYOVYPWWPWVAWUFUVFW
+      WSVYOUGWXEWXFWXGVVAVYLIMUWKUUMWEWVCVYQWWOWVBVYQWUPWUHVYQWVAWUHVYNVYQWUMVP
+      WBWBWBUUNUUOWWPWVEWVFVUNWXCWCXNWWPVULUVRUGZVXNUWAUHUIZVUNUBZUVQUXJUWFUIZU
+      MZBUWKUOZWXAWURUMZWWPUVSUWBUVNUXJUWFUIZUBZWXKUMZBUWKUOZCUWKUOZWXMWWPUWNWX
+      SWVCUWNWWOWVBUWNWUPWUHUWNWVAVYKUWNWUGUYFUWNVYJUYEUWNUXLUXHUWNUYDUXHUVMUWN
+      UXGVVLWAWBWBWBWBWBWBWBWWPUYBUWNWXSUMWVCUYBWWOWVBUYBWUPWUHUYBWVAVYKUYBWUGU
+      YFUYBVYJVWNWBWBZWBWBWBUWMWXSDUXJUWKVWOUWLWXRCUWKVWOUWJWXQBUWKVWOUWHWXPUWI
+      WXKVWOUVSUVSUWBUWBUWGWXOVWOUVSXTVWOUWBXTVWOUWCUXJUVNUWFVWPWMXPVWOUWCUXJUV
+      QUWFVWPWMWJWQWQWKVNWLWWPVXKWXSWXMUMWWPVXKWVGWXBVQWXRWXMCVUKUWKUVNVUKUGZWX
+      QWXLBUWKWYAWXPWXJWXKWYAUVSWXHUWBWXIWXOVUNWYAUVPVULUVRWYAUVNVUKUVOWYAVSZWT
+      XCWYAUVTVXNUWAUHWYAUVIUVNVUKWYBXOWHWYAUVNVUKUXJUWFWYBWHXPUUPWQWKVNWLWWPWU
+      QUWKNZWXMWXNUMWWPWVAWUFWYCWXEWXFVVAVYLMWRWSWXLWXNBWUQUWKUVQWUQUGZWXJWXAWX
+      KWURWYDWXHWWRWXIWWTVUNVUNWYDUVRWWQVULWYDUVQWUQUVOWYDVSZWTXAWYDUWAWWSVXNUH
+      WYDUVIUVQWUQWYEXOWMWYDVUNXTXPWYDUVQWUQUXJUWFWYEWHWJWKVNWLWLYBUUQXRWUHWUFU
+      YBUAGUVIOPZNZUVKWUIWUTUQWUHWUFUYBWULWXTVRVYKWYGWUGUYFWYGVYJUYEWYGUXLUXHWY
+      GUYDUXHUVGWYFGUXHUVFUVIIVHPZNZUVGWYFUURVXTUXHIWYHNZWYIUXHIVINWYJUXHIVXTXL
+      IUUSVNIIUUTVNUVIIUVAWSVVNUVBWBZWBWBWBVYKUVKWUGUYFUVKVYJUYEUVKUXLUXHUVKUYD
+      UXHUVJUVKVVPVPWBZWBWBWBGFVOVYLUXJUVIWDWEYGVRUXTWUJLVYLUWKUXMVYLUGZUXQVYNU
+      XSWUIWYMUXOVYMUXPWYMUXMVYLUXNWYMVSZWTXCWYMUXMVYLUXJUXRWYNWHXDXQWSYBYBUUQU
+      YEUYAUXLUYEUYAUAZVUKUXNUFZUXPUGZVUKUXJUXRUIZUAZUXLVJUWKWYOUYAWYSVJUWKUPUY
+      EUYAVLUXTWYSLVJUWKVXFUXQWYQUXSWYRVXFUXOWYPUXPVXFUXMVUKUXNVXGWTXCVXFUXMVUK
+      UXJUXRVXGWHXDXEXGWYOVXKWYSUAZUAZUXLVVFXUAVVEVOMXUAWVAUAZVVBVVDXUBVVBUAZVV
+      DWVHUYOUAZLUWKUPZXUCVVAVUKVDSZUWKNZXUFUVOUFZWVDUGZXUFUXJUWFUIZUAZXUEXUCWV
+      AVXKXUGXUBWVAVVBXUAWVAVLWBZXUBVXKVVBXUAVXKWVAXUAVXKWYSWYOWYTVLZVQZWBWBZVV
+      AVUKMWRWSXUCXUIXUJXUCWYQXUIXUBWYQVVBXUAWYQWVAXUAWYQWYRXUAVXKWYSXUMVPZVQZW
+      BWBXUCWVAVXKUYCUAUVFWYQXUIUMXULXUCVXKUYCXUOXUBUYCVVBXUAUYCWVAWYOUYCWYTUYE
+      UYCUYAVVJWBWBZWBWBZVRXUBUVFVVBXUAUVFWVAWYOUVFWYTUYEUVFUYAVYTWBWBWBWBVUKUX
+      IIVVAMUUKWEWLXUCVVAVUKUXJUYRSZVKUIZXUJXUCVVAUYSXUTVKXUBVVBVLXUBXUTUYSUGZV
+      VBXUAXVBWVAXUAWWKVUKWWDNZWWEWWFUBUVHWYQUAXVBWWKXUAWWMYEXUAXVCWWEWWFXUAVUK
+      UWKWWDXUNUUAUUBXUAUXIUWKWWDXURUUAUUBXUAUXJUWKWWDWYOUYBWYTUYEUYBUYAVVKWBWB
+      ZUUAUUBXNXUAUVHWYQWYOUVHWYTUYEUVHUYAVVOWBWBXUQVRGVUKUXIUXJIUUFUWDUUHWEWBW
+      BUUOXUCWVAXVAXUJUMZXULXUCXVEVOMUOZWVAXVEUMXUBXVFVVBXUAXVFWVAXUAWYRXVFXUAW
+      YQWYRXUPVPXUAVXKUYBUAWYGUVKWYRXVFUQXUAVXKUYBXUNXVDVRWYOWYGWYTUYEWYGUYAWYK
+      WBWBWYOUVKWYTUYEUVKUYAWYLWBWBGFVOVUKUXJUVIWDWEWFWBWBXVEVOMUVCVNWLWLVRXUDX
+      UKLXUFUWKUXMXUFUGZWVHXUIUYOXUJXVGUYGXUHWVDXVGUXMXUFUVOXVGVSZWTXCXVGUXMXUF
+      UXJUWFXVHWHXDXQWSXUCVVDUWSWVDUGZVWCUAZJUWKUPZUQZVVDXUEUQXUCVWKXVLXUCUXGVW
+      KXUBUXGVVBXUAUXGWVAWYOUXGWYTUYEUXGUYAVWLWBWBWBWBXUCUYBVWMXUBUYBVVBXUAUYBW
+      VAXVDWBWBVWQVNWLXUCVVCUWKNZVWKXVLUMXUCWVAUYCXVMXULXUSVVAUXIMWRWSVWJXVLAVV
+      CUWKUWOVVCUGZVWGVVDVWIXVKXVNUWOVVCUXJUWPXVNVSZWHXVNVWHXVJJUWKXVNUXAXVIVWC
+      XVNUWTWVDUWSXVNUWOVVCUVOXVOWTXAXBWOWPWKVNWLXVKXUEVVDXVJXUDJLUWKVXBXVIWVHV
+      WCUYOVXBUWSUYGWVDVXDXCVXEXDXEXFXGYGUUQXRWYOVVHWYTUYEVVHUYAVVQWBWBYGYBUUQU
+      VDUVE $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a B $.
+    $d a N $.
+    $d a R $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b B $.
+    $d b N $.
+    $d b R $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c B $.
+    $d c N $.
+    $d c R $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d B $.
+    $d d N $.
+    $d d R $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e B $.
+    $d e N $.
+    $d e R $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f B $.
+    $d f N $.
+    $d f R $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g B $.
+    $d g N $.
+    $d g R $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h B $.
+    $d h N $.
+    $d h R $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i B $.
+    $d i N $.
+    $d i R $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j B $.
+    $d j N $.
+    $d j R $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k B $.
+    $d k N $.
+    $d k R $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l B $.
+    $d l N $.
+    $d l R $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s B $.
+    $d s N $.
+    $d s R $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u B $.
+    $d u N $.
+    $d u R $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v B $.
+    $d v N $.
+    $d v R $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w B $.
+    $d w N $.
+    $d w R $.
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x N $.
+    $d x R $.
+    $d y z $.
+    $d y B $.
+    $d y N $.
+    $d y R $.
+    $d z B $.
+    $d z N $.
+    $d z R $.
+    $( Normal form for Sigma-1 formulas, existential quantifier: the
+       variable is bounded by the witness plus one, which is a kernel by
+       monotonicity.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepexsem $p |- ( ( ( N e. NN0 /\ B e. ( SForm ` ( N + 1 ) ) /\ R e.
+        ( SForm ` ( ( N + 1 ) + 1 ) ) ) /\ A. u e. ( NN0 ^m NN0 ) A. v e. ( NN0
+        ^m NN0 ) A. w e. ( NN0 ^m NN0 ) ( ( ( v |` ( 0 ..^ ( N + 1 ) ) ) = ( w
+        |` ( 0 ..^ ( N + 1 ) ) ) /\ ( v ` ( N + 1 ) ) <_ ( w ` ( N + 1 ) ) /\ v
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` R ) u ) -> w ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` R ) u ) /\ A. u e. ( NN0 ^m NN0 ) A. z e. ( NN0 ^m NN0 ) ( z
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` B ) u <-> E. s e. ( NN0 ^m NN0 ) ( ( s
+        |` ( 0 ..^ ( N + 1 ) ) ) = ( z |` ( 0 ..^ ( N + 1 ) ) ) /\ s ( ( Satn `
+        ( CCfld |`s NN0 ) ) ` R ) u ) ) ) -> A. f e. ( NN0 ^m NN0 ) A. b e. (
+        NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` B ) ) f <->
+        E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\
+        c ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh `
+        ( ( BVar ` N ) +n 1n ) ) ) /\n R ) ) ) f ) ) ) $=
+      ( cn0 wcel c1 caddc co csform cfv w3a cv cc0 cfzo cres wceq cle wbr
+      ccnfld cress csatn wi cmap wral wa wrex wb cexn cbvar conen cpln ctbsh
+      cltn cann vj cconsn va simpr cbs cvv ovex a1i sformss id simp1d simp2d
+      sselid adantr satnexb syl2anc simprd stdnmap eleqtrdi simpld jca ibar syl
+      bitr4d stdnbas rexeq mpbid oveq1d breq1d cbvrexvw sylib vx simp3d breq2d
+      anbi2d rexbidv bibi12d ralbidv rspcv mpd consncl reseq1d eqeq2d anbi1d
+      eqeq1d anbi12d bibi2i vd wf elmapi peano2nn0 ffvelcdmd nn0addcl
+      pamnrepext syl3anc vi ctvaln clt cr nn0red nn0addge1 breqtrrd nn0leltp1
+      pamnreptv satniconsnres eqtr4d nn0addge2 consnp1 eqtrd 3jca biidd
+      3anbi123d imbi12d fveq1d imbi1d rspcev csterm ltp1d stermbvar mpbird
+      stermone stermplncl rznsexsat rexlimddv ex impbid ralrimivva ) HLMZEHNOPZ
+      QRZMZFUUKNOPQRMZSZCTZUAUUKUBPZUCZBTZUUQUCZUDZUUKUUPRZUUKUUSRZUEUFZUUPDTZF
+      UGLUHPZUIRZRZUFZSZUUSUVEUVHUFZUJZBLLUKPZULZCUVMULZDUVMULZATZUVEEUVGRZUFZI
+      TZUUQUCZUVQUUQUCZUDZUVTUVEUVHUFZUMZIUVMUNZUOZAUVMULZDUVMULZSZJTZGTZEUPRUV
+      GRUFZKTZUAHUBPZUCZUWKUWOUCZUDZUWNUWLUAUQRHUQRZURUSPZUTRVAPFVBPUPRUVGRZUFZ
+      UMZKUVMUNZUOGJUVMUVMUWJUWLUVMMZUWKUVMMZUMZUMZUWMUXDUXHUWMUXDUXHUWMUMZVCTZ
+      UWKVDPZUWLUVRUFZUXDVCLUXIVETZUWKVDPZUWLUVRUFZVELUNZUXLVCLUNUXIUWMUXPUXHUW
+      MVFUXHUWMUXPUOZUWMUXHUWMUXOVEUVFVGRZUNZUXPUXHUWMUWKUXRLUKPZMZUWLUXTMZUMZU
+      XSUMZUXSUXHUVFVHMZELMZUWMUYDUOUYEUXHUGLUHVIVJUWJUYFUXGUWJUULLEUUKVKUWJUUJ
+      UUMUUNUWJUUOUVPUWIUWJVLZVMZVNVOVPEUWKUWLVHUVFVEVQVRUXHUYCUXSUYDUOUXHUYAUY
+      BUXHUWKUVMUXTUXHUXEUXFUWJUXGVFZVSZVTWAUXHUWLUVMUXTUXHUXEUXFUYIWBZVTWAWCUY
+      CUXSWDWEWFUXHLUXRUDZUXPUXSUOUYLUXHWGVJUXOVELUXRWHWEWFZVPWIUXOUXLVEVCLUXMU
+      XJUDZUXNUXKUWLUVRUYNUXMUXJUWKVDUYNVLWJWKZWLWMUXIUXJLMZUXLUMZUMZWNTZUUQUCZ
+      UXKUUQUCZUDZUYSUWLUVHUFZUMZUXDWNUVMUYRUWNUUQUCZVUAUDZUWNUWLUVHUFZUMZKUVMU
+      NZVUDWNUVMUNUYRUXLVUIUYRUYPUXLUXIUYQVFZVSUYRUXLUWAVUAUDZUVTUWLUVHUFZUMZIU
+      VMUNZUOZUXLVUIUOZUYRUVQUWLUVRUFZUWCVULUMZIUVMUNZUOZAUVMULZVUOUYRUWIVVAUXI
+      UWIUYQUXHUWIUWMUWJUWIUXGUWJUUOUVPUWIUYGWOVPZVPVPUYRUXEUWIVVAUJZUXIUXEUYQU
+      XHUXEUWMUYKVPVPZUWHVVADUWLUVMUVEUWLUDZUWGVUTAUVMVVEUVSVUQUWFVUSVVEUVEUWLU
+      VQUVRVVEVLZWPVVEUWEVURIUVMVVEUWDVULUWCVVEUVEUWLUVTUVHVVFWPWQWRWSWTXAZWEXB
+      UYRUXKUVMMZVVAVUOUJZUYRUYPUXFVVHUYRUYPUXLVUJWBZUXIUXFUYQUXHUXFUWMUYJVPVPZ
+      UXJUWKLXCZVRVUTVUOAUXKUVMUVQUXKUDZVUQUXLVUSVUNVVMUVQUXKUWLUVRVVMVLZWKVVMV
+      URVUMIUVMVVMUWCVUKVULVVMUWBVUAUWAVVMUVQUXKUUQVVNXDXEXFWRWSXAZWEXBVUNVUIUX
+      LVUMVUHIKUVMUVTUWNUDZVUKVUFVULVUGVVPUWAVUEVUAVVPUVTUWNUUQVVPVLZXDXGVVPUVT
+      UWNUWLUVHVVQWKXHWLXIZWMWIVUHVUDKWNUVMUWNUYSUDZVUFVUBVUGVUCVVSVUEUYTVUAVVS
+      UWNUYSUUQVVSVLZXDXGVVSUWNUYSUWLUVHVVTWKXHWLWMUYRUYSUVMMZVUDUMZUMZXJTZUWOU
+      CZUWQUDZHVWDRZUXJUUKUYSRZOPZUDZUMZUXDXJUVMVWCUUJUXFVWILMZVWKXJUVMUNUYRUUJ
+      VWBUXIUUJUYQUXHUUJUWMUWJUUJUXGUWJUUJUUMUUNUYHVMZVPZVPVPVPZUYRUXFVWBVVKVPZ
+      VWCUYPVWHLMZVWLUYRUYPVWBVVJVPZVWCLLUUKUYSVWCVWALLUYSXKVWCVWAVUDUYRVWBVFZW
+      BZUYSLLXLWEUYRUUKLMZVWBUXIVXAUYQUXHVXAUWMUWJVXAUXGUWJUUJVXAVWMHXMWEZVPVPV
+      PVPXNZUXJVWHXOVRUWKVWIHXJXPXQVWCVWDUVMMZVWKUMZUMZVXDVWFVWDUWLUXAUFZUMZUXD
+      VXFVXDVWKVWCVXEVFZWBZVXFVWFVXGVXFVWFVWJVXFVXDVWKVXIVSZWBZVXFVXGXRTZVWDUWL
+      UWTUVFXSRRZPZXTUFZVXMVWDVDPZUWLUVHUFZUMZXRLUNZVXFUYPUXJVXOXTUFZUXJVWDVDPZ
+      UWLUVHUFZUMZVXTVWCUYPVXEVWRVPZVXFVYAVYCVXFUXJVWGNOPZVXOXTVXFUXJVWGUEUFZUX
+      JVYFXTUFZVXFUXJVWIVWGUEVXFUXJYAMVWQUXJVWIUEUFVXFUXJVYEYBVWCVWQVXEVXCVPZUX
+      JVWHYCVRVXFVWFVWJVXKVSZYDVXFUYPVWGLMVYGVYHUOVYEVXFLLHVWDVXFVXDLLVWDXKVXJV
+      WDLLXLWEVWCUUJVXEVWOVPZXNUXJVWGYEVRWIVXFUUJVXDUXEUMZVXOVYFUDVYKVXFVXDUXEV
+      XJVWCUXEVXEUYRUXEVWBVVDVPVPZWCZVWDUWLHYFVRYDVXFUYTVYBUUQUCZUDZVWHUUKVYBRZ
+      UEUFZVUCSZVYCVXFVYPVYRVUCVXFUYTVUAVYOVWCVUBVXEVWCVUBVUCVWCVWAVUDVWSVSZWBV
+      PVXFVWFVYOVUAUDZVXLVXFUYPVXDUXFUMUUJVWFWUAUJVYEVXFVXDUXFVXJVWCUXFVXEVWPVP
+      WCVYKVWDUWKHUXJLYGXQXBYHVXFVWHVWIVYQUEVXFVWHYAMUYPVWHVWIUEUFVXFVWHVYIYBVY
+      EVWHUXJYIVRVXFVYQVWGVWIVXFUYPVXDUUJVYQVWGUDVYEVXJVYKUXJVWDHLUVMYJXQVYJYKY
+      DVWCVUCVXEVWCVUBVUCVYTVSVPYLVXFUYTUUTUDZVWHUVCUEUFZVUCSZUUSUWLUVHUFZUJZBU
+      VMULZVYSVYCUJZVXFUVAUVDUUPUWLUVHUFZSZWUEUJZBUVMULZCUVMULZWUGVXFUVPWUMVWCU
+      VPVXEUYRUVPVWBUXIUVPUYQUXHUVPUWMUWJUVPUXGUWJUUOUVPUWIUYGVNVPVPVPVPVPVXFUX
+      EUVPWUMUJVYMUVOWUMDUWLUVMVVEUVNWULCUVMVVEUVLWUKBUVMVVEUVJWUJUVKWUEVVEUVAU
+      VAUVDUVDUVIWUIVVEUVAYMVVEUVDYMVVEUVEUWLUUPUVHVVFWPYNVVEUVEUWLUUSUVHVVFWPY
+      OWTWTXAWEXBVXFVWAWUMWUGUJVWCVWAVXEVWTVPWULWUGCUYSUVMUUPUYSUDZWUKWUFBUVMWU
+      NWUJWUDWUEWUNUVAWUBUVDWUCWUIVUCWUNUURUYTUUTWUNUUPUYSUUQWUNVLZXDXGWUNUVBVW
+      HUVCUEWUNUUKUUPUYSWUOYPWKWUNUUPUYSUWLUVHWUOWKYNYQWTXAWEXBVXFVYBUVMMZWUGWU
+      HUJVXFUYPVXDWUPVYEVXJUXJVWDLXCVRWUFWUHBVYBUVMUUSVYBUDZWUDVYSWUEVYCWUQWUBV
+      YPWUCVYRVUCVUCWUQUUTVYOUYTWUQUUSVYBUUQWUQVLZXDXEWUQUVCVYQVWHUEWUQUUKUUSVY
+      BWURYPWPWUQVUCYMYNWUQUUSVYBUWLUVHWURWKYOXAWEXBXBWCVXSVYDXRUXJLVXMUXJUDZVX
+      PVYAVXRVYCWUSVXMUXJVXOXTWUSVLZWKWUSVXQVYBUWLUVHWUSVXMUXJVWDVDWUTWJWKXHYRV
+      RVXFVYLUWTUUKYSRZMZUUNVXGVXTUOVYNVWCWVBVXEUYRWVBVWBUXIWVBUYQUXHWVBUWMUWJW
+      VBUXGUWJUWSWVAMZURWVAMZWVBUWJWVCHUUKXTUFZUWJHUWJHVWMYBYTUWJVXAUUJWVCWVEUO
+      VXBVWMHUUKUUAVRUUBUWJVXAWVDVXBUUKUUCWEUWSURUUKUUDVRVPZVPVPVPVPVWCUUNVXEUY
+      RUUNVWBUXIUUNUYQUXHUUNUWMUWJUUNUXGUWJUUJUUMUUNUYHWOVPZVPVPVPVPUWTFXRVWDUW
+      LUUKUUEXQUUBWCUXCVXHKVWDUVMUWNVWDUDZUWRVWFUXBVXGWVHUWPVWEUWQWVHUWNVWDUWOW
+      VHVLZXDXGWVHUWNVWDUWLUXAWVIWKXHYRVRUUFUUFUUFUUGUXHUXDUWMUXHUXDUMZUYSUWOUC
+      ZUWQUDZUYSUWLUXAUFZUMZUWMWNUVMWVJUXDWVNWNUVMUNUXHUXDVFUXCWVNKWNUVMVVSUWRW
+      VLUXBWVMVVSUWPWVKUWQVVSUWNUYSUWOVVTXDXGVVSUWNUYSUWLUXAVVTWKXHWLWMWVJVWAWV
+      NUMZUMZUXJUYSUWLVXNPZXTUFZUXJUYSVDPZUWLUVHUFZUMZUWMVCLWVPVXMWVQXTUFZVXMUY
+      SVDPZUWLUVHUFZUMZXRLUNZWWAVCLUNWVPWVMWWFWVPWVLWVMWVPVWAWVNWVJWVOVFZVSZVSW
+      VPVWAUXEUMWVBUUNWVMWWFUOWVPVWAUXEWVPVWAWVNWWGWBZWVJUXEWVOUXHUXEUXDUYKVPVP
+      ZWCWVJWVBWVOUXHWVBUXDWVFVPVPWVJUUNWVOUXHUUNUXDWVGVPVPUWTFXRUYSUWLUUKUUEXQ
+      WIWWEWWAXRVCLWUSWWBWVRWWDWVTWUSVXMUXJWVQXTWUTWKWUSWWCWVSUWLUVHWUSVXMUXJUY
+      SVDWUTWJWKXHWLWMWVPUYPWWAUMZUMZUWMUXPWWLUYPUXLUXPWWLUYPWWAWVPWWKVFZWBZWWL
+      UXLVUIWWLWVSUVMMZWVSUUQUCZVUAUDZWVTUMZVUIWWLUYPVWAWWOWWNWVPVWAWWKWWIVPZUX
+      JUYSLXCVRWWLWWQWVTWWLWVLWWQWVPWVLWWKWVPWVLWVMWWHWBVPWWLUYPVWAUXFUMUUJWVLW
+      WQUJWWNWWLVWAUXFWWSWVPUXFWWKWVJUXFWVOUXHUXFUXDUYJVPVPVPZWCWVPUUJWWKWVJUUJ
+      WVOUXHUUJUXDVWNVPVPVPUYSUWKHUXJLYGXQXBWWLWVRWVTWWLUYPWWAWWMVSVSWCVUHWWRKW
+      VSUVMUWNWVSUDZVUFWWQVUGWVTWXAVUEWWPVUAWXAUWNWVSUUQWXAVLZXDXGWXAUWNWVSUWLU
+      VHWXBWKXHYRVRWWLVUOVUPWWLVVAVUOWWLUWIVVAWVPUWIWWKWVJUWIWVOUXHUWIUXDVVBVPV
+      PVPWWLUXEVVCWVPUXEWWKWWJVPVVGWEXBWWLVVHVVIWWLUYPUXFVVHWWNWWTVVLVRVVOWEXBV
+      VRWMUUBUXOUXLVEUXJLUYOYRVRWVPUXQWWKWVJUXQWVOUXHUXQUXDUYMVPVPVPUUBUUFUUFUU
+      GUUHUUI $.
+  $}
+
+  ${
+    $( The bound formula ` ( ( BVar `` 0 ) <n ( TBSh `` ( ( BVar `` N ) +n
+       1n ) ) ) ` has no free variables.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepfshx $p |- ( N e. NN0 -> ( FSh ` ( ( BVar ` 0 ) <n ( TBSh ` ( (
+        BVar ` N ) +n 1n ) ) ) ) = ( ( BVar ` 0 ) <n ( TBSh ` ( ( BVar ` N ) +n
+        1n ) ) ) ) $=
+      ( cn0 wcel cc0 cbvar cfv conen cpln co ctbsh cltn cfsh ctsh wa wceq 0nn0
+      a1i tcbvarcl syl c1 caddc id tconenn0 tbshpln syl2anc tbshbvar tbshone
+      oveq12d eqtrd peano2nn0 tcplncl eqeltrd jca tshbvar fveq2d tshpln tshone
+      eqtr4d fshlt ) ABCZDEFZAEFZGHIJFZKIZLFZVAMFZVCMFZKIZVDUTVABCZVCBCZNVFBCZV
+      GBCZNVEVHOUTVIVJUTDBCZVIVMUTPQZDRSZUTVCATUAIZEFZGHIZBUTVCVBJFZGJFZHIZVRUT
+      VBBCZGBCZVCWAOUTUTWBUTUBZARSWCUTUCQZVBGUDUEUTVSVQVTGHUTUTVSVQOWDAUFSVTGOU
+      TUGQUHUIZUTVQBCZWCVRBCUTVPBCZWGUTUTWHWDAUJSZVPRSZWEVQGUKUEULZUMUTVKVLUTVF
+      VABUTVMVFVAOVNDUNSZVOULUTVGVCBUTVGVRVCUTVGVRMFZVRUTVCVRMWFUOUTWMVQMFZGMFZ
+      HIZVRUTWGWCWMWPOWJWEVQGUPUEUTWNVQWOGHUTWHWNVQOWIVPUNSWOGOUTUQQUHUIUIWFURZ
+      WKULUMVAVCUSUEUTVFVAVGVCKWLWQUHUI $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a B $.
+    $d a N $.
+    $d a T $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b B $.
+    $d b N $.
+    $d b T $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c B $.
+    $d c N $.
+    $d c T $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d B $.
+    $d d N $.
+    $d d T $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e B $.
+    $d e N $.
+    $d e T $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f B $.
+    $d f N $.
+    $d f T $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g B $.
+    $d g N $.
+    $d g T $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h B $.
+    $d h N $.
+    $d h T $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i B $.
+    $d i N $.
+    $d i T $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j B $.
+    $d j N $.
+    $d j T $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k B $.
+    $d k N $.
+    $d k T $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l B $.
+    $d l N $.
+    $d l T $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s B $.
+    $d s N $.
+    $d s T $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u B $.
+    $d u N $.
+    $d u T $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v B $.
+    $d v N $.
+    $d v T $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w B $.
+    $d w N $.
+    $d w T $.
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x N $.
+    $d x T $.
+    $d y z $.
+    $d y B $.
+    $d y N $.
+    $d y T $.
+    $d z B $.
+    $d z N $.
+    $d z T $.
+    $( Normal form for Sigma-1 formulas: closure under the bounded
+       existential quantifier.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepbex $p |- ( ( ( N e. NN0 /\ T e. ( STerm ` N ) ) /\ ( B e. (
+        SForm ` ( N + 1 ) ) /\ E. g ( ( ( ( N + 1 ) + 1 ) Delta0n g /\ ( ( FSh
+        ` B ) = B -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. (
+        NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ ( N + 1 ) ) ) =
+        ( d |` ( 0 ..^ ( N + 1 ) ) ) /\ ( c ` ( N + 1 ) ) <_ ( d ` ( N + 1 ) )
+        /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 )
+        ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` B ) f <-> E. c e. ( NN0 ^m NN0 ) (
+        ( c |` ( 0 ..^ ( N + 1 ) ) ) = ( b |` ( 0 ..^ ( N + 1 ) ) ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) ) ) -> E. g ( ( ( N + 1 )
+        Delta0n g /\ ( ( FSh ` ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` T ) ) /\n B
+        ) ) ) = ( E.n ` ( ( ( BVar ` 0 ) <n ( TBSh ` T ) ) /\n B ) ) -> ( FSh `
+        g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. (
+        NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N
+        ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e.
+        ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( E.n ` ( ( ( BVar
+        ` 0 ) <n ( TBSh ` T ) ) /\n B ) ) ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c
+        |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` g ) f ) ) ) ) $=
+      ( cn0 wcel csterm cfv wa c1 caddc co csform cv cdelta0n wbr cfsh wceq wi
+      cc0 cfzo cres cle ccnfld cress csatn w3a cmap wral wrex wb wex vx cbvar
+      ctbsh cltn cann cexn id simprd breq2d fveq2d eqeq12d imbi2d anbi12d biidd
+      eqidd breq123d 3anbi123d imbi12d ralbidv anbi2d rexbidv bibi2d cbvexvw
+      sylib cuz wss simpld cz nn0zd uzid syl peano2uz stermmono syl2anc sseldd
+      adantr simpr simp1d delta0nbex clt nn0p1gt0 peano2nn0 0nn0 a1i stermbvar
+      mpbird stermoptbshcl jca tcbvarcl stermelnn0 sformlt syl3anc sformss
+      delta0nsf sselid sforman pamnrepfshex mpbid pamnrepfshan mpd ex vv vw vu
+      ctvaln 3jca simp2d reseq1d eqeq1d fveq1d breq1d imbi1d eqeq2d cbvral3vw
+      pamnrepvmo oveq2d breq12d oveq1d pamnrepbexmo vz vs simp3d cbvrexvw
+      bibi2i 2ralbii bibi12d anbi1d cbvral2vw bitri pamnrepbexsem cvv fvex
+      spcegv exlimddv ) EIJZBEKLZJZMZAENOPZQLZJZUUONOPZDRZSTZAUALAUBZUUSUALZUUS
+      UBZUCZMZGRZUDUUOUEPZUFZHRZUVGUFZUBZUUOUVFLZUUOUVILZUGTZUVFCRZUUSUHIUIPZUJ
+      LZLZTZUKZUVIUVOUVRTZUCZHIIULPZUMZGUWCUMZCUWCUMZFRZUVOAUVQLZTZUVHUWGUVGUFZ
+      UBZUVSMZGUWCUNZUOZFUWCUMZCUWCUMZUKZDUPZMZMZUURUQRZSTZUVAUXAUALZUXAUBZUCZM
+      ZUVKUVNUVFUVOUXAUVQLZTZUKZUVIUVOUXGTZUCZHUWCUMZGUWCUMZCUWCUMZUWIUWKUXHMZG
+      UWCUNZUOZFUWCUMZCUWCUMZUKZUUOUUSSTZUDURLZBUSLZUTPZAVAPZVBLZUALUYFUBZUVCUC
+      ZMZUVFUDEUEPZUFZUVIUYJUFZUBZEUVFLZEUVILZUGTZUVSUKZUWAUCZHUWCUMZGUWCUMZCUW
+      CUMZUWGUVOUYFUVQLTZUYKUWGUYJUFUBZUVSMZGUWCUNZUOZFUWCUMZCUWCUMZUKZDUPZUQUW
+      TUWRUXTUQUPUWTUUQUWRUWTUUNUWSUWTVCZVDZVDUWQUXTDUQUUSUXAUBZUVEUXFUWFUXNUWP
+      UXSVUMUUTUXBUVDUXEVUMUUSUXAUURSVUMVCZVEVUMUVCUXDUVAVUMUVBUXCUUSUXAVUMUUSU
+      XAUAVUNVFVUNVGVHVIVUMUWEUXMCUWCVUMUWDUXLGUWCVUMUWBUXKHUWCVUMUVTUXIUWAUXJV
+      UMUVKUVKUVNUVNUVSUXHVUMUVKVJVUMUVNVJVUMUVFUVFUVOUVOUVRUXGVUMUVFVKVUMUUSUX
+      AUVQVUNVFZVUMUVOVKZVLZVMVUMUVIUVIUVOUVOUVRUXGVUMUVIVKVUOVUPVLVNVOVOVOVUMU
+      WOUXRCUWCVUMUWNUXQFUWCVUMUWMUXPUWIVUMUWLUXOGUWCVUMUVSUXHUWKVUQVPVQVRVOVOV
+      MVSVTUWTUXTMZUUOUYDUXAVAPZVBLZSTZUYGVUTUALZVUTUBZUCZMZUYMUYPUVFUVOVUTUVQL
+      ZTZUKZUVIUVOVVFTZUCZHUWCUMZGUWCUMZCUWCUMZVUBVUCVVGMZGUWCUNZUOZFUWCUMZCUWC
+      UMZUKZVUJVURVVEVVMVVRVURVVAVVDVURBUUOKLZJZUXBVVAUWTVWAUXTUWTUULVVTBUWTUUK
+      UUOEWALZJZUULVVTWBUWTUUKUUMUWTUUNUWSVUKWCZWCZUWTEVWBJZVWCUWTEWDJVWFUWTEVW
+      EWEEWFWGEEWHWGUUOEWIWJUWTUUKUUMVWDVDZWKZWLZVURUXBUXEVURUXFUXNUXSUWTUXTWMZ
+      WNZWCZUXABUUOWOWJVURUYGVVCVURUYGMZVVCVUSUALVUSUBZVWMVWNUYDUALUYDUBZUXDMZV
+      WMVWOUXDVWMVWOUVAVWMUYEUALUYEUBZVWOUVAMZVWMUYGVWQVURUYGWMVWMUYEUUPJZUYGVW
+      QUOVWMVWSUYDUUPJZUUQMZVWMVWTUUQVWMVWTUYBVVTJZUYCVVTJZMZVWMVXBVXCVWMVXBUDU
+      UOWPTZVWMUUKVXEVURUUKUYGUWTUUKUXTVWEWLZWLEWQWGVWMUUOIJZUDIJZVXBVXEUOVURVX
+      GUYGUWTVXGUXTUWTUUKVXGVWEEWRWGWLZWLZVURVXHUYGVXHVURWSWTZWLZUDUUOXAWJXBVUR
+      VXCUYGUWTVXCUXTUWTUUMVXCVWGBEXCWGWLWLZXDVWMVXGUYBIJZUYCIJZVWTVXDUOVXJVWMV
+      XHVXNVXLUDXEZWGVWMVXCVXOVXMUYCUUOXFWGUYBUYCUUOXGXHXBZVURUUQUYGUWTUUQUXTUW
+      TUUQUWRVULWCWLZWLZXDVWMVXGUYDIJZAIJVWSVXAUOVXJVURVXTUYGVURUURQLZIUYDUURXI
+      ZVURUYDVYAJZUYBUURKLZJZUYCVYDJZMZVURVYEVYFVURVYEUDUURWPTZVURVXGVYHVXIUUOW
+      QWGVURUURIJZVXHVYEVYHUOVURVYIUXAVYAJZVURUXBVYIVYJMVWLUXAUURXJWGZWCZVXKUDU
+      URXAWJXBUWTVYFUXTUWTVWAVYFVWHBUUOXCWGWLZXDVURVYIVXNVXOVYCVYGUOVYLVURVXHVX
+      NVXKVXPWGVURVYFVXOVYMUYCUURXFWGUYBUYCUURXGXHXBZXKZWLVWMUUPIAUUOXIVXSXKUYD
+      AUUOXLXHXBUYEUUOXMWGXNVWMVWTUUQVWQVWRUOVXQVXSUYDAUUOXOWJXNZWCVWMUVAUXDVWM
+      VWOUVAVYPVDVURUXEUYGVURUXBUXEVWKVDWLXPXDVWMVYCVYJVWNVWPUOVURVYCUYGVYNWLVU
+      RVYJUYGVURVYIVYJVYKVDZWLUYDUXAUURXOWJXBVWMVUSVYAJZVVCVWNUOVURVYRUYGVURVYR
+      VYCVYJMZVURVYCVYJVYNVYQXDVURVYIVXTUXAIJVYRVYSUOVYLVYOVURVYAIUXAVYBVYQXKUY
+      DUXAUURXLXHXBWLVUSUURXMWGXBXQXDVURUUKVWAVYJUKXRRZUVGUFZXSRZUVGUFZUBZUUOVY
+      TLZUUOWUBLZUGTZVYTXTRZUXGTZUKZWUBWUHUXGTZUCZXSUWCUMXRUWCUMXTUWCUMZVYTUYJU
+      FZWUBUYJUFZUBZEVYTLZEWUBLZUGTZMZVYTWUHBUVPYALLZPZWUBWUHWVAPZUGTZUCZXSUWCU
+      MXRUWCUMXTUWCUMZVVMVURUUKVWAVYJVXFVWIVYQYBVURUXNWUMVURUXFUXNUXSVWJYCUXKWU
+      LUVKUVNUVFWUHUXGTZUKZUVIWUHUXGTZUCWUAUVJUBZWUEUVMUGTZWUIUKZWVIUCCGHXTXRXS
+      UWCUWCUWCUVOWUHUBZUXIWVHUXJWVIWVMUVKUVKUVNUVNUXHWVGWVMUVKVJWVMUVNVJWVMUVO
+      WUHUVFUXGWVMVCZVEVMWVMUVOWUHUVIUXGWVNVEVNUVFVYTUBZWVHWVLWVIWVOUVKWVJUVNWV
+      KWVGWUIWVOUVHWUAUVJWVOUVFVYTUVGWVOVCZYDYEWVOUVLWUEUVMUGWVOUUOUVFVYTWVPYFY
+      GWVOUVFVYTWUHUXGWVPYGVMYHUVIWUBUBZWVLWUJWVIWUKWVQWVJWUDWVKWUGWUIWUIWVQUVJ
+      WUCWUAWVQUVIWUBUVGWVQVCZYDYIWVQUVMWUFWUEUGWVQUUOUVIWUBWVRYFVEWVQWUIVJVMWV
+      QUVIWUBWUHUXGWVRYGVNYJVTZVURUYMUYPMZUVFUVOWVAPZUVIUVOWVAPZUGTZUCZHUWCUMGU
+      WCUMCUWCUMZWVFVURUUKUUMWWEVXFUWTUUMUXTVWGWLZBCEGHYKWJWWDWVEWVTUVFWUHWVAPZ
+      UVIWUHWVAPZUGTZUCWUNUYLUBZWUQUYOUGTZMZWVBWWHUGTZUCCGHXTXRXSUWCUWCUWCWVMWW
+      CWWIWVTWVMWWAWWGWWBWWHUGWVMUVOWUHUVFWVAWVNYLWVMUVOWUHUVIWVAWVNYLYMVHWVOWV
+      TWWLWWIWWMWVOUYMWWJUYPWWKWVOUYKWUNUYLWVOUVFVYTUYJWVPYDYEWVOUYNWUQUYOUGWVO
+      EUVFVYTWVPYFYGVIWVOWWGWVBWWHUGWVOUVFVYTWUHWVAWVPYNYGVNWVQWWLWUTWWMWVDWVQW
+      WJWUPWWKWUSWVQUYLWUOWUNWVQUVIWUBUYJWVRYDYIWVQUYOWURWUQUGWVQEUVIWUBWVRYFVE
+      VIWVQWWHWVCWVBUGWVQUVIWUBWUHWVAWVRYNVEVNYJVTXSXRXTUXABCEGHYOXHVURUUKUUMUU
+      QVYJMZUKWUMYPRZWUHUWHTZYQRZUVGUFZWWOUVGUFZUBZWWQWUHUXGTZMZYQUWCUNZUOZYPUW
+      CUMXTUWCUMZVVRVURUUKUUMWWNVXFWWFVURUUQVYJVXRVYQXDYBWVSVURUXSWXEVURUXFUXNU
+      XSVWJYRUXSUWIWWRUWJUBZWWQUVOUXGTZMZYQUWCUNZUOZFUWCUMCUWCUMWXEUXQWXJCFUWCU
+      WCUXPWXIUWIUXOWXHGYQUWCUVFWWQUBZUWKWXFUXHWXGWXKUVHWWRUWJWXKUVFWWQUVGWXKVC
+      ZYDYEWXKUVFWWQUVOUXGWXLYGVIYSYTUUAWXJWXDUWGWUHUWHTZWXFWXAMZYQUWCUNZUOCFXT
+      YPUWCUWCWVMUWIWXMWXIWXOWVMUVOWUHUWGUWHWVNVEWVMWXHWXNYQUWCWVMWXGWXAWXFWVMU
+      VOWUHWWQUXGWVNVEVPVQUUBUWGWWOUBZWXMWWPWXOWXCWXPUWGWWOWUHUWHWXPVCZYGWXPWXN
+      WXBYQUWCWXPWXFWWTWXAWXPUWJWWSWWRWXPUWGWWOUVGWXQYDYIUUCVQUUBUUDUUEVTYPXSXR
+      XTAUXABCEYQFGUUFXHYBVURVUTUUGJZVVSVUJUCWXRVURVUSVBUUHWTVUIVVSDVUTUUGUUSVU
+      TUBZUYIVVEVUAVVMVUHVVRWXSUYAVVAUYHVVDWXSUUSVUTUUOSWXSVCZVEWXSUVCVVCUYGWXS
+      UVBVVBUUSVUTWXSUUSVUTUAWXTVFWXTVGVHVIWXSUYTVVLCUWCWXSUYSVVKGUWCWXSUYRVVJH
+      UWCWXSUYQVVHUWAVVIWXSUYMUYMUYPUYPUVSVVGWXSUYMVJWXSUYPVJWXSUVFUVFUVOUVOUVR
+      VVFWXSUVFVKWXSUUSVUTUVQWXTVFZWXSUVOVKZVLZVMWXSUVIUVIUVOUVOUVRVVFWXSUVIVKW
+      YAWYBVLVNVOVOVOWXSVUGVVQCUWCWXSVUFVVPFUWCWXSVUEVVOVUBWXSVUDVVNGUWCWXSUVSV
+      VGVUCWYCVPVQVRVOVOVMUUIWGXPUUJ $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a B $.
+    $d a N $.
+    $d a T $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b B $.
+    $d b N $.
+    $d b T $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c B $.
+    $d c N $.
+    $d c T $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d B $.
+    $d d N $.
+    $d d T $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e B $.
+    $d e N $.
+    $d e T $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f B $.
+    $d f N $.
+    $d f T $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g B $.
+    $d g N $.
+    $d g T $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h B $.
+    $d h N $.
+    $d h T $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i B $.
+    $d i N $.
+    $d i T $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j B $.
+    $d j N $.
+    $d j T $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k B $.
+    $d k N $.
+    $d k T $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l B $.
+    $d l N $.
+    $d l T $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s B $.
+    $d s N $.
+    $d s T $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u B $.
+    $d u N $.
+    $d u T $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v B $.
+    $d v N $.
+    $d v T $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w B $.
+    $d w N $.
+    $d w T $.
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x N $.
+    $d x T $.
+    $d y z $.
+    $d y B $.
+    $d y N $.
+    $d y T $.
+    $d z B $.
+    $d z N $.
+    $d z T $.
+    $( Normal form for Sigma-1 formulas: closure under the bounded universal
+       quantifier.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepbal $p |- ( ( ( N e. NN0 /\ T e. ( STerm ` N ) ) /\ ( B e. (
+        SForm ` ( N + 1 ) ) /\ E. g ( ( ( ( N + 1 ) + 1 ) Delta0n g /\ ( ( FSh
+        ` B ) = B -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. (
+        NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ ( N + 1 ) ) ) =
+        ( d |` ( 0 ..^ ( N + 1 ) ) ) /\ ( c ` ( N + 1 ) ) <_ ( d ` ( N + 1 ) )
+        /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 )
+        ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` B ) f <-> E. c e. ( NN0 ^m NN0 ) (
+        ( c |` ( 0 ..^ ( N + 1 ) ) ) = ( b |` ( 0 ..^ ( N + 1 ) ) ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) ) ) -> E. g ( ( ( N + 1 )
+        Delta0n g /\ ( ( FSh ` ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` T ) ) \/n
+        B ) ) ) = ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` T ) ) \/n B ) ) -> (
+        FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d
+        e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ (
+        c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b
+        e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( A.n ` ( ( (
+        BVar ` 0 ) -.<n ( TBSh ` T ) ) \/n B ) ) ) f <-> E. c e. ( NN0 ^m NN0 )
+        ( ( c |` ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` g ) f ) ) ) ) $=
+      ( cn0 wcel csterm cfv wa c1 caddc co csform cv cdelta0n wbr cfsh wceq wi
+      cc0 cfzo cres cle ccnfld cress csatn w3a cmap wral wrex wb wex vx cbvar
+      ctbsh cnltn corn caln id simprd breq2d fveq2d eqeq12d imbi2d anbi12d
+      biidd eqidd breq123d 3anbi123d imbi12d ralbidv anbi2d rexbidv bibi2d
+      cbvexvw sylib cuz wss simpld cz nn0zd uzid syl peano2uz stermmono syl2anc
+      sseldd adantr simpr simp1d delta0nbal clt nn0p1gt0 peano2nn0 0nn0 a1i
+      stermbvar mpbird stermoptbshcl jca tcbvarcl stermelnn0 sformnlt syl3anc
+      sformss delta0nsf sselid sformor pamnrepfshal mpbid pamnrepfshor mpd ex
+      vv vw vu 3jca simp2d reseq1d eqeq1d fveq1d breq1d imbi1d eqeq2d cbvral3vw
+      pamnrepbalmo vz vs simp3d cbvrexvw bibi2i 2ralbii bibi12d anbi1d
+      cbvral2vw bitri pamnrepbalsem cvv fvex spcegv exlimddv ) EIJZBEKLZJZMZAEN
+      OPZQLZJZUUJNOPZDRZSTZAUALAUBZUUNUALZUUNUBZUCZMZGRZUDUUJUEPZUFZHRZUVBUFZUB
+      ZUUJUVALZUUJUVDLZUGTZUVACRZUUNUHIUIPUJLZLZTZUKZUVDUVJUVLTZUCZHIIULPZUMZGU
+      VQUMZCUVQUMZFRZUVJAUVKLZTZUVCUWAUVBUFZUBZUVMMZGUVQUNZUOZFUVQUMZCUVQUMZUKZ
+      DUPZMZMZUUMUQRZSTZUUPUWOUALZUWOUBZUCZMZUVFUVIUVAUVJUWOUVKLZTZUKZUVDUVJUXA
+      TZUCZHUVQUMZGUVQUMZCUVQUMZUWCUWEUXBMZGUVQUNZUOZFUVQUMZCUVQUMZUKZUUJUUNSTZ
+      UDURLZBUSLZUTPZAVAPZVBLZUALUXTUBZUURUCZMZUVAUDEUEPZUFZUVDUYDUFUBZEUVALEUV
+      DLUGTZUVMUKZUVOUCZHUVQUMZGUVQUMZCUVQUMZUWAUVJUXTUVKLTZUYEUWAUYDUFUBZUVMMZ
+      GUVQUNZUOZFUVQUMZCUVQUMZUKZDUPZUQUWNUWLUXNUQUPUWNUULUWLUWNUUIUWMUWNVCZVDZ
+      VDUWKUXNDUQUUNUWOUBZUUTUWTUVTUXHUWJUXMVUDUUOUWPUUSUWSVUDUUNUWOUUMSVUDVCZV
+      EVUDUURUWRUUPVUDUUQUWQUUNUWOVUDUUNUWOUAVUEVFVUEVGVHVIVUDUVSUXGCUVQVUDUVRU
+      XFGUVQVUDUVPUXEHUVQVUDUVNUXCUVOUXDVUDUVFUVFUVIUVIUVMUXBVUDUVFVJVUDUVIVJVU
+      DUVAUVAUVJUVJUVLUXAVUDUVAVKVUDUUNUWOUVKVUEVFZVUDUVJVKZVLZVMVUDUVDUVDUVJUV
+      JUVLUXAVUDUVDVKVUFVUGVLVNVOVOVOVUDUWIUXLCUVQVUDUWHUXKFUVQVUDUWGUXJUWCVUDU
+      WFUXIGUVQVUDUVMUXBUWEVUHVPVQVRVOVOVMVSVTUWNUXNMZUUJUXRUWOVAPZVBLZSTZUYAVU
+      KUALZVUKUBZUCZMZUYFUYGUVAUVJVUKUVKLZTZUKZUVDUVJVUQTZUCZHUVQUMZGUVQUMZCUVQ
+      UMZUYMUYNVURMZGUVQUNZUOZFUVQUMZCUVQUMZUKZVUAVUIVUPVVDVVIVUIVULVUOVUIBUUJK
+      LZJZUWPVULUWNVVLUXNUWNUUGVVKBUWNUUFUUJEWALZJZUUGVVKWBUWNUUFUUHUWNUUIUWMVU
+      BWCZWCZUWNEVVMJZVVNUWNEWDJVVQUWNEVVPWEEWFWGEEWHWGUUJEWIWJUWNUUFUUHVVOVDZW
+      KZWLVUIUWPUWSVUIUWTUXHUXMUWNUXNWMZWNZWCZUWOBUUJWOWJVUIUYAVUNVUIUYAMZVUNVU
+      JUALVUJUBZVWCVWDUXRUALUXRUBZUWRMZVWCVWEUWRVWCVWEUUPVWCUXSUALUXSUBZVWEUUPM
+      ZVWCUYAVWGVUIUYAWMVWCUXSUUKJZUYAVWGUOVWCVWIUXRUUKJZUULMZVWCVWJUULVWCVWJUX
+      PVVKJZUXQVVKJZMZVWCVWLVWMVWCVWLUDUUJWPTZVWCUUFVWOVUIUUFUYAUWNUUFUXNVVPWLZ
+      WLEWQWGVWCUUJIJZUDIJZVWLVWOUOVUIVWQUYAUWNVWQUXNUWNUUFVWQVVPEWRWGWLZWLZVUI
+      VWRUYAVWRVUIWSWTZWLZUDUUJXAWJXBVUIVWMUYAUWNVWMUXNUWNUUHVWMVVRBEXCWGWLWLZX
+      DVWCVWQUXPIJZUXQIJZVWJVWNUOVWTVWCVWRVXDVXBUDXEZWGVWCVWMVXEVXCUXQUUJXFWGUX
+      PUXQUUJXGXHXBZVUIUULUYAUWNUULUXNUWNUULUWLVUCWCWLZWLZXDVWCVWQUXRIJZAIJVWIV
+      WKUOVWTVUIVXJUYAVUIUUMQLZIUXRUUMXIZVUIUXRVXKJZUXPUUMKLZJZUXQVXNJZMZVUIVXO
+      VXPVUIVXOUDUUMWPTZVUIVWQVXRVWSUUJWQWGVUIUUMIJZVWRVXOVXRUOVUIVXSUWOVXKJZVU
+      IUWPVXSVXTMVWBUWOUUMXJWGZWCZVXAUDUUMXAWJXBUWNVXPUXNUWNVVLVXPVVSBUUJXCWGWL
+      ZXDVUIVXSVXDVXEVXMVXQUOVYBVUIVWRVXDVXAVXFWGVUIVXPVXEVYCUXQUUMXFWGUXPUXQUU
+      MXGXHXBZXKZWLVWCUUKIAUUJXIVXIXKUXRAUUJXLXHXBUXSUUJXMWGXNVWCVWJUULVWGVWHUO
+      VXGVXIUXRAUUJXOWJXNZWCVWCUUPUWRVWCVWEUUPVYFVDVUIUWSUYAVUIUWPUWSVWAVDWLXPX
+      DVWCVXMVXTVWDVWFUOVUIVXMUYAVYDWLVUIVXTUYAVUIVXSVXTVYAVDZWLUXRUWOUUMXOWJXB
+      VWCVUJVXKJZVUNVWDUOVUIVYHUYAVUIVYHVXMVXTMZVUIVXMVXTVYDVYGXDVUIVXSVXJUWOIJ
+      VYHVYIUOVYBVYEVUIVXKIUWOVXLVYGXKUXRUWOUUMXLXHXBWLVUJUUMXMWGXBXQXDVUIUUFUU
+      HVXTUKXRRZUVBUFZXSRZUVBUFZUBZUUJVYJLZUUJVYLLZUGTZVYJXTRZUXATZUKZVYLVYRUXA
+      TZUCZXSUVQUMXRUVQUMXTUVQUMZVVDVUIUUFUUHVXTVWPUWNUUHUXNVVRWLZVYGYAVUIUXHWU
+      CVUIUWTUXHUXMVVTYBUXEWUBUVFUVIUVAVYRUXATZUKZUVDVYRUXATZUCVYKUVEUBZVYOUVHU
+      GTZVYSUKZWUGUCCGHXTXRXSUVQUVQUVQUVJVYRUBZUXCWUFUXDWUGWUKUVFUVFUVIUVIUXBWU
+      EWUKUVFVJWUKUVIVJWUKUVJVYRUVAUXAWUKVCZVEVMWUKUVJVYRUVDUXAWULVEVNUVAVYJUBZ
+      WUFWUJWUGWUMUVFWUHUVIWUIWUEVYSWUMUVCVYKUVEWUMUVAVYJUVBWUMVCZYCYDWUMUVGVYO
+      UVHUGWUMUUJUVAVYJWUNYEYFWUMUVAVYJVYRUXAWUNYFVMYGUVDVYLUBZWUJVYTWUGWUAWUOW
+      UHVYNWUIVYQVYSVYSWUOUVEVYMVYKWUOUVDVYLUVBWUOVCZYCYHWUOUVHVYPVYOUGWUOUUJUV
+      DVYLWUPYEVEWUOVYSVJVMWUOUVDVYLVYRUXAWUPYFVNYIVTZXSXRXTUWOBCEGHYJWJVUIUUFU
+      UHUULVXTMZUKWUCYKRZVYRUWBTZYLRZUVBUFZWUSUVBUFZUBZWVAVYRUXATZMZYLUVQUNZUOZ
+      YKUVQUMXTUVQUMZVVIVUIUUFUUHWURVWPWUDVUIUULVXTVXHVYGXDYAWUQVUIUXMWVIVUIUWT
+      UXHUXMVVTYMUXMUWCWVBUWDUBZWVAUVJUXATZMZYLUVQUNZUOZFUVQUMCUVQUMWVIUXKWVNCF
+      UVQUVQUXJWVMUWCUXIWVLGYLUVQUVAWVAUBZUWEWVJUXBWVKWVOUVCWVBUWDWVOUVAWVAUVBW
+      VOVCZYCYDWVOUVAWVAUVJUXAWVPYFVIYNYOYPWVNWVHUWAVYRUWBTZWVJWVEMZYLUVQUNZUOC
+      FXTYKUVQUVQWUKUWCWVQWVMWVSWUKUVJVYRUWAUWBWULVEWUKWVLWVRYLUVQWUKWVKWVEWVJW
+      UKUVJVYRWVAUXAWULVEVPVQYQUWAWUSUBZWVQWUTWVSWVGWVTUWAWUSVYRUWBWVTVCZYFWVTW
+      VRWVFYLUVQWVTWVJWVDWVEWVTUWDWVCWVBWVTUWAWUSUVBWWAYCYHYRVQYQYSYTVTYKXSXRXT
+      AUWOBCEYLFGUUAXHYAVUIVUKUUBJZVVJVUAUCWWBVUIVUJVBUUCWTUYTVVJDVUKUUBUUNVUKU
+      BZUYCVUPUYLVVDUYSVVIWWCUXOVULUYBVUOWWCUUNVUKUUJSWWCVCZVEWWCUURVUNUYAWWCUU
+      QVUMUUNVUKWWCUUNVUKUAWWDVFWWDVGVHVIWWCUYKVVCCUVQWWCUYJVVBGUVQWWCUYIVVAHUV
+      QWWCUYHVUSUVOVUTWWCUYFUYFUYGUYGUVMVURWWCUYFVJWWCUYGVJWWCUVAUVAUVJUVJUVLVU
+      QWWCUVAVKWWCUUNVUKUVKWWDVFZWWCUVJVKZVLZVMWWCUVDUVDUVJUVJUVLVUQWWCUVDVKWWE
+      WWFVLVNVOVOVOWWCUYRVVHCUVQWWCUYQVVGFUVQWWCUYPVVFUYMWWCUYOVVEGUVQWWCUVMVUR
+      UYNWWGVPVQVRVOVOVMUUDWGXPUUE $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a s $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a B $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b B $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c B $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d B $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e B $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f B $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g B $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h B $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i s $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i B $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j s $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j B $.
+    $d j N $.
+    $d k l $.
+    $d k s $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k B $.
+    $d k N $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l B $.
+    $d l N $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s B $.
+    $d s N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u B $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v B $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w B $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x N $.
+    $d y z $.
+    $d y B $.
+    $d y N $.
+    $d z B $.
+    $d z N $.
+    $( Normal form for Sigma-1 formulas: closure under the existential
+       quantifier.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepex $p |- ( ( N e. NN0 /\ ( B e. ( SForm ` ( N + 1 ) ) /\ E. g (
+        ( ( ( N + 1 ) + 1 ) Delta0n g /\ ( ( FSh ` B ) = B -> ( FSh ` g ) = g )
+        ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0
+        ) ( ( ( c |` ( 0 ..^ ( N + 1 ) ) ) = ( d |` ( 0 ..^ ( N + 1 ) ) ) /\ (
+        c ` ( N + 1 ) ) <_ ( d ` ( N + 1 ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. (
+        NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) )
+        ` B ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ ( N + 1 ) ) ) = ( b
+        |` ( 0 ..^ ( N + 1 ) ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f )
+        ) ) ) ) -> E. g ( ( ( N + 1 ) Delta0n g /\ ( ( FSh ` ( E.n ` B ) ) = (
+        E.n ` B ) -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. (
+        NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |` (
+        0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. (
+        NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) )
+        ` ( E.n ` B ) ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = (
+        b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) )
+        $=
+      ( cn0 wcel c1 caddc co csform cfv cv cdelta0n wbr cfsh wceq wi wa cc0
+      cfzo cres cle ccnfld cress csatn w3a cmap wral wrex wb wex vx cexn id
+      simprd breq2d fveq2d eqeq12d imbi2d anbi12d biidd eqidd breq123d
+      3anbi123d imbi12d ralbidv anbi2d rexbidv bibi2d cbvexvw sylib cbvar conen
+      cpln ctbsh cltn cann csterm clt simpld nn0red ltp1d peano2nn0 syl
+      stermbvar syl2anc mpbird stermone stermplncl adantr simpr simp1d
+      delta0nbex pamnrepfshx pamnrepfshex mpbid mpd jca nn0p1gt0 delta0nsf 0nn0
+      a1i stermoptbshcl tcbvarcl stermelnn0 sformlt syl3anc pamnrepfshan
+      sformss sselid sforman ex vv vw vu ctvaln 3jca simp2d reseq1d eqeq1d
+      fveq1d breq1d imbi1d eqeq2d cbvral3vw pamnrepvmotv oveq2d breq12d oveq1d
+      pamnrepbexmo vz vs simp3d cbvrexvw bibi2i 2ralbii bibi12d anbi1d
+      cbvral2vw bitri pamnrepexsem cvv fvex spcegv exlimddv ) DHIZADJKLZMNIZUUJ
+      JKLZCOZPQZARNASZUUMRNZUUMSZTZUAZFOZUBUUJUCLZUDZGOZUVAUDZSZUUJUUTNZUUJUVCN
+      ZUEQZUUTBOZUUMUFHUGLZUHNZNZQZUIZUVCUVIUVLQZTZGHHUJLZUKZFUVQUKZBUVQUKZEOZU
+      VIAUVKNZQZUVBUWAUVAUDZSZUVMUAZFUVQULZUMZEUVQUKZBUVQUKZUIZCUNZUAZUAZUULUOO
+      ZPQZUUOUWORNZUWOSZTZUAZUVEUVHUUTUVIUWOUVKNZQZUIZUVCUVIUXAQZTZGUVQUKZFUVQU
+      KZBUVQUKZUWCUWEUXBUAZFUVQULZUMZEUVQUKZBUVQUKZUIZUUJUUMPQZAUPNZRNUXPSZUUQT
+      ZUAZUUTUBDUCLZUDZUVCUXTUDZSZDUUTNZDUVCNZUEQZUVMUIZUVOTZGUVQUKZFUVQUKZBUVQ
+      UKZUWAUVIUXPUVKNQZUYAUWAUXTUDSZUVMUAZFUVQULZUMZEUVQUKZBUVQUKZUIZCUNZUOUWN
+      UWLUXNUOUNUWNUUKUWLUWNUUIUWMUWNUQZURZURUWKUXNCUOUUMUWOSZUUSUWTUVTUXHUWJUX
+      MVUCUUNUWPUURUWSVUCUUMUWOUULPVUCUQZUSVUCUUQUWRUUOVUCUUPUWQUUMUWOVUCUUMUWO
+      RVUDUTVUDVAVBVCVUCUVSUXGBUVQVUCUVRUXFFUVQVUCUVPUXEGUVQVUCUVNUXCUVOUXDVUCU
+      VEUVEUVHUVHUVMUXBVUCUVEVDVUCUVHVDVUCUUTUUTUVIUVIUVLUXAVUCUUTVEVUCUUMUWOUV
+      KVUDUTZVUCUVIVEZVFZVGVUCUVCUVCUVIUVIUVLUXAVUCUVCVEVUEVUFVFVHVIVIVIVUCUWIU
+      XLBUVQVUCUWHUXKEUVQVUCUWGUXJUWCVUCUWFUXIFUVQVUCUVMUXBUWEVUGVJVKVLVIVIVGVM
+      VNUWNUXNUAZUUJUBVONZDVONZVPVQLZVRNZVSLZUWOVTLZUPNZPQZUXQVUORNZVUOSZTZUAZU
+      YCUYFUUTUVIVUOUVKNZQZUIZUVCUVIVVAQZTZGUVQUKZFUVQUKZBUVQUKZUYLUYMVVBUAZFUV
+      QULZUMZEUVQUKZBUVQUKZUIZUYTVUHVUTVVHVVMVUHVUPVUSVUHVUKUUJWANZIZUWPVUPUWNV
+      VPUXNUWNVUJVVOIZVPVVOIZVVPUWNVVQDUUJWBQZUWNDUWNDUWNUUIUWMVUAWCZWDWEUWNUUJ
+      HIZUUIVVQVVSUMUWNUUIVWAVVTDWFWGZVVTDUUJWHWIWJUWNVWAVVRVWBUUJWKWGVUJVPUUJW
+      LWIZWMZVUHUWPUWSVUHUWTUXHUXMUWNUXNWNZWOZWCZUWOVUKUUJWPWIVUHUXQVURVUHUXQUA
+      ZVURVUNRNVUNSZVWHVWIVUMRNVUMSZUWRUAZVWHVWJUWRVWHUUIVWJVUHUUIUXQUWNUUIUXNV
+      VTWMZWMDWQWGVWHUUOUWRVWHUXQUUOVUHUXQWNVWHUUKUXQUUOUMVUHUUKUXQUWNUUKUXNUWN
+      UUKUWLVUBWCWMZWMAUUJWRWGWSVUHUWSUXQVUHUWPUWSVWFURWMWTXAVWHVUMUULMNZIZUWOV
+      WNIZVWIVWKUMVUHVWOUXQVUHVWOVUIUULWANZIZVULVWQIZUAZVUHVWRVWSVUHVWRUBUULWBQ
+      ZVUHVWAVXAUWNVWAUXNVWBWMUUJXBWGVUHUULHIZUBHIZVWRVXAUMVUHVXBVWPVUHUWPVXBVW
+      PUAVWGUWOUULXCWGZWCZVXCVUHXDXEZUBUULWHWIWJUWNVWSUXNUWNVVPVWSVWCVUKUUJXFWG
+      WMZXAVUHVXBVUIHIZVULHIZVWOVWTUMVXEVUHVXCVXHVXFUBXGWGVUHVWSVXIVXGVULUULXHW
+      GVUIVULUULXIXJWJZWMVUHVWPUXQVUHVXBVWPVXDURZWMVUMUWOUULXKWIWJVWHVUNVWNIZVU
+      RVWIUMVUHVXLUXQVUHVXLVWOVWPUAZVUHVWOVWPVXJVXKXAVUHVXBVUMHIUWOHIVXLVXMUMVX
+      EVUHVWNHVUMUULXLZVXJXMVUHVWNHUWOVXNVXKXMVUMUWOUULXNXJWJWMVUNUULWRWGWJXOXA
+      VUHUUIVVPVWPUIXPOZUVAUDZXQOZUVAUDZSZUUJVXONZUUJVXQNZUEQZVXOXROZUXAQZUIZVX
+      QVYCUXAQZTZXQUVQUKXPUVQUKXRUVQUKZVXOUXTUDZVXQUXTUDZSZDVXONZDVXQNZUEQZUAZV
+      XOVYCVUKUVJXSNNZLZVXQVYCVYPLZUEQZTZXQUVQUKXPUVQUKXRUVQUKZVVHVUHUUIVVPVWPV
+      WLVWDVXKXTVUHUXHVYHVUHUWTUXHUXMVWEYAUXEVYGUVEUVHUUTVYCUXAQZUIZUVCVYCUXAQZ
+      TVXPUVDSZVXTUVGUEQZVYDUIZWUDTBFGXRXPXQUVQUVQUVQUVIVYCSZUXCWUCUXDWUDWUHUVE
+      UVEUVHUVHUXBWUBWUHUVEVDWUHUVHVDWUHUVIVYCUUTUXAWUHUQZUSVGWUHUVIVYCUVCUXAWU
+      IUSVHUUTVXOSZWUCWUGWUDWUJUVEWUEUVHWUFWUBVYDWUJUVBVXPUVDWUJUUTVXOUVAWUJUQZ
+      YBYCWUJUVFVXTUVGUEWUJUUJUUTVXOWUKYDYEWUJUUTVXOVYCUXAWUKYEVGYFUVCVXQSZWUGV
+      YEWUDVYFWULWUEVXSWUFVYBVYDVYDWULUVDVXRVXPWULUVCVXQUVAWULUQZYBYGWULUVGVYAV
+      XTUEWULUUJUVCVXQWUMYDUSWULVYDVDVGWULUVCVXQVYCUXAWUMYEVHYHVNZVUHUYCUYFUAZU
+      UTUVIVYPLZUVCUVIVYPLZUEQZTZGUVQUKFUVQUKBUVQUKZWUAVUHUUIWUTVWLBDFGYIWGWUSV
+      YTWUOUUTVYCVYPLZUVCVYCVYPLZUEQZTVYIUYBSZVYLUYEUEQZUAZVYQWVBUEQZTBFGXRXPXQ
+      UVQUVQUVQWUHWURWVCWUOWUHWUPWVAWUQWVBUEWUHUVIVYCUUTVYPWUIYJWUHUVIVYCUVCVYP
+      WUIYJYKVBWUJWUOWVFWVCWVGWUJUYCWVDUYFWVEWUJUYAVYIUYBWUJUUTVXOUXTWUKYBYCWUJ
+      UYDVYLUYEUEWUJDUUTVXOWUKYDYEVCWUJWVAVYQWVBUEWUJUUTVXOVYCVYPWUKYLYEVHWULWV
+      FVYOWVGVYSWULWVDVYKWVEVYNWULUYBVYJVYIWULUVCVXQUXTWUMYBYGWULUYEVYMVYLUEWUL
+      DUVCVXQWUMYDUSVCWULWVBVYRVYQUEWULUVCVXQVYCVYPWUMYLUSVHYHVNXQXPXRUWOVUKBDF
+      GYMXJVUHUUIUUKVWPUIVYHYNOZVYCUWBQZYOOZUVAUDZWVHUVAUDZSZWVJVYCUXAQZUAZYOUV
+      QULZUMZYNUVQUKXRUVQUKZVVMVUHUUIUUKVWPVWLVWMVXKXTWUNVUHUXMWVRVUHUWTUXHUXMV
+      WEYPUXMUWCWVKUWDSZWVJUVIUXAQZUAZYOUVQULZUMZEUVQUKBUVQUKWVRUXKWWCBEUVQUVQU
+      XJWWBUWCUXIWWAFYOUVQUUTWVJSZUWEWVSUXBWVTWWDUVBWVKUWDWWDUUTWVJUVAWWDUQZYBY
+      CWWDUUTWVJUVIUXAWWEYEVCYQYRYSWWCWVQUWAVYCUWBQZWVSWVNUAZYOUVQULZUMBEXRYNUV
+      QUVQWUHUWCWWFWWBWWHWUHUVIVYCUWAUWBWUIUSWUHWWAWWGYOUVQWUHWVTWVNWVSWUHUVIVY
+      CWVJUXAWUIUSVJVKYTUWAWVHSZWWFWVIWWHWVPWWIUWAWVHVYCUWBWWIUQZYEWWIWWGWVOYOU
+      VQWWIWVSWVMWVNWWIUWDWVLWVKWWIUWAWVHUVAWWJYBYGUUAVKYTUUBUUCVNYNXQXPXRAUWOB
+      DYOEFUUDXJXTVUHVUOUUEIZVVNUYTTWWKVUHVUNUPUUFXEUYSVVNCVUOUUEUUMVUOSZUXSVUT
+      UYKVVHUYRVVMWWLUXOVUPUXRVUSWWLUUMVUOUUJPWWLUQZUSWWLUUQVURUXQWWLUUPVUQUUMV
+      UOWWLUUMVUORWWMUTWWMVAVBVCWWLUYJVVGBUVQWWLUYIVVFFUVQWWLUYHVVEGUVQWWLUYGVV
+      CUVOVVDWWLUYCUYCUYFUYFUVMVVBWWLUYCVDWWLUYFVDWWLUUTUUTUVIUVIUVLVVAWWLUUTVE
+      WWLUUMVUOUVKWWMUTZWWLUVIVEZVFZVGWWLUVCUVCUVIUVIUVLVVAWWLUVCVEWWNWWOVFVHVI
+      VIVIWWLUYQVVLBUVQWWLUYPVVKEUVQWWLUYOVVJUYLWWLUYNVVIFUVQWWLUVMVVBUYMWWPVJV
+      KVLVIVIVGUUGWGWTUUH $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a m $.
+    $d a n $.
+    $d a p $.
+    $d a q $.
+    $d a s $.
+    $d a t $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b m $.
+    $d b n $.
+    $d b p $.
+    $d b q $.
+    $d b s $.
+    $d b t $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c m $.
+    $d c n $.
+    $d c p $.
+    $d c q $.
+    $d c s $.
+    $d c t $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d m $.
+    $d d n $.
+    $d d p $.
+    $d d q $.
+    $d d s $.
+    $d d t $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e m $.
+    $d e n $.
+    $d e p $.
+    $d e q $.
+    $d e s $.
+    $d e t $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f m $.
+    $d f n $.
+    $d f p $.
+    $d f q $.
+    $d f s $.
+    $d f t $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g m $.
+    $d g n $.
+    $d g p $.
+    $d g q $.
+    $d g s $.
+    $d g t $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h m $.
+    $d h n $.
+    $d h p $.
+    $d h q $.
+    $d h s $.
+    $d h t $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i m $.
+    $d i n $.
+    $d i p $.
+    $d i q $.
+    $d i s $.
+    $d i t $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j m $.
+    $d j n $.
+    $d j p $.
+    $d j q $.
+    $d j s $.
+    $d j t $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j N $.
+    $d k l $.
+    $d k m $.
+    $d k n $.
+    $d k p $.
+    $d k q $.
+    $d k s $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k N $.
+    $d l m $.
+    $d l n $.
+    $d l p $.
+    $d l q $.
+    $d l s $.
+    $d l t $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l N $.
+    $d m n $.
+    $d m p $.
+    $d m q $.
+    $d m s $.
+    $d m t $.
+    $d m u $.
+    $d m v $.
+    $d m w $.
+    $d m x $.
+    $d m y $.
+    $d m z $.
+    $d m A $.
+    $d m N $.
+    $d n p $.
+    $d n q $.
+    $d n s $.
+    $d n t $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n x $.
+    $d n y $.
+    $d n z $.
+    $d n A $.
+    $d n N $.
+    $d p q $.
+    $d p s $.
+    $d p t $.
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p x $.
+    $d p y $.
+    $d p z $.
+    $d p A $.
+    $d p N $.
+    $d q s $.
+    $d q t $.
+    $d q u $.
+    $d q v $.
+    $d q w $.
+    $d q x $.
+    $d q y $.
+    $d q z $.
+    $d q A $.
+    $d q N $.
+    $d s t $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s N $.
+    $d t u $.
+    $d t v $.
+    $d t w $.
+    $d t x $.
+    $d t y $.
+    $d t z $.
+    $d t A $.
+    $d t N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x N $.
+    $d y z $.
+    $d y A $.
+    $d y N $.
+    $d z A $.
+    $d z N $.
+    $( Lemma for ~ pamnrepnf .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepgin $p |- ( ( N Sigma1n A /\ E. g ( ( ( N + 1 ) Delta0n g /\ ( (
+        FSh ` A ) = A -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e.
+        ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |`
+        ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e.
+        ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` A ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` (
+        0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) ) -> <. N
+        , A >. e. ( { <. m , a >. | E. g ( ( ( m + 1 ) Delta0n g /\ ( ( FSh ` a
+        ) = a -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m
+        NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ m ) ) = ( d |` ( 0 ..^
+        m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g
+        ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m
+        NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` a ) f
+        <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m )
+        ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) } i^i Sigma1n ) )
+        $=
+      ( csigma1n wbr c1 caddc co cv cdelta0n cfsh cfv wceq wi wa cc0 cfzo cres
+      cle ccnfld cn0 cress csatn w3a cmap wral wrex wb wex cop copab wcel cin
+      id simprd csform simpld sigma1nsf syl oveq1d breq1d anbi1d oveq2d reseq2d
+      eqeq12d fveq2d breq12d biidd 3anbi123d imbi1d ralbidv rexbidv bibi2d
+      exbidv anbi2d eqidd breq123d bibi1d opelopabg mpbird df-br sylib jca elin
+      sylibr ) EAJKZELMNZCOZPKZAQRZASZWNQRWNSZTZUAZHOZUBEUCNZUDZIOZXBUDZSZEXARZ
+      EXDRZUEKZXABOZWNUFUGUHNUIRZRZKZUJZXDXJXLKZTZIUGUGUKNZULZHXQULZBXQULZGOZXJ
+      AXKRZKZXCYAXBUDZSZXMUAZHXQUMZUNZGXQULZBXQULZUJZCUOZUAZEAUPZDOZLMNZWNPKZFO
+      ZQRZYRSZWRTZUAZXAUBYOUCNZUDZXDUUCUDZSZYOXARZYOXDRZUEKZXMUJZXOTZIXQULZHXQU
+      LZBXQULZYAXJYRXKRZKZUUDYAUUCUDZSZXMUAZHXQUMZUNZGXQULZBXQULZUJZCUOZDFUQZUR
+      ZYNJURZUAYNUVFJUSURYMUVGUVHYMUVGYLYMWLYLYMUTZVAYMEUGURAEVBRZURUAZUVGYLUNY
+      MWLUVKYMWLYLUVIVCZAEVDVEUVEWOUUAUAZXTUUPYGUNZGXQULZBXQULZUJZCUOYLDFEAUGUV
+      JYOESZUVDUVQCUVRUUBUVMUUNXTUVCUVPUVRYQWOUUAUVRYPWMWNPUVRYOELMUVRUTZVFVGVH
+      UVRUUMXSBXQUVRUULXRHXQUVRUUKXPIXQUVRUUJXNXOUVRUUFXFUUIXIXMXMUVRUUDXCUUEXE
+      UVRUUCXBXAUVRYOEUBUCUVSVIZVJZUVRUUCXBXDUVTVJVKUVRUUGXGUUHXHUEUVRYOEXAUVSV
+      LUVRYOEXDUVSVLVMUVRXMVNVOVPVQVQVQUVRUVBUVOBXQUVRUVAUVNGXQUVRUUTYGUUPUVRUU
+      SYFHXQUVRUURYEXMUVRUUDXCUUQYDUWAUVRUUCXBYAUVTVJVKVHVRVSVQVQVOVTYRASZUVQYK
+      CUWBUVMWTXTXTUVPYJUWBUUAWSWOUWBYTWQWRUWBYSWPYRAUWBYRAQUWBUTZVLUWCVKVPWAUW
+      BXTVNUWBUVOYIBXQUWBUVNYHGXQUWBUUPYCYGUWBYAYAXJXJUUOYBUWBYAWBUWBYRAXKUWCVL
+      UWBXJWBWCWDVQVQVOVTWEVEWFYMWLUVHUVLEAJWGWHWIYNUVFJWJWK $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a m $.
+    $d a n $.
+    $d a p $.
+    $d a q $.
+    $d a s $.
+    $d a t $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b m $.
+    $d b n $.
+    $d b p $.
+    $d b q $.
+    $d b s $.
+    $d b t $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c m $.
+    $d c n $.
+    $d c p $.
+    $d c q $.
+    $d c s $.
+    $d c t $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d m $.
+    $d d n $.
+    $d d p $.
+    $d d q $.
+    $d d s $.
+    $d d t $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e m $.
+    $d e n $.
+    $d e p $.
+    $d e q $.
+    $d e s $.
+    $d e t $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f m $.
+    $d f n $.
+    $d f p $.
+    $d f q $.
+    $d f s $.
+    $d f t $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g m $.
+    $d g n $.
+    $d g p $.
+    $d g q $.
+    $d g s $.
+    $d g t $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h m $.
+    $d h n $.
+    $d h p $.
+    $d h q $.
+    $d h s $.
+    $d h t $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i m $.
+    $d i n $.
+    $d i p $.
+    $d i q $.
+    $d i s $.
+    $d i t $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j m $.
+    $d j n $.
+    $d j p $.
+    $d j q $.
+    $d j s $.
+    $d j t $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j N $.
+    $d k l $.
+    $d k m $.
+    $d k n $.
+    $d k p $.
+    $d k q $.
+    $d k s $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k N $.
+    $d l m $.
+    $d l n $.
+    $d l p $.
+    $d l q $.
+    $d l s $.
+    $d l t $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l N $.
+    $d m n $.
+    $d m p $.
+    $d m q $.
+    $d m s $.
+    $d m t $.
+    $d m u $.
+    $d m v $.
+    $d m w $.
+    $d m x $.
+    $d m y $.
+    $d m z $.
+    $d m A $.
+    $d m N $.
+    $d n p $.
+    $d n q $.
+    $d n s $.
+    $d n t $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n x $.
+    $d n y $.
+    $d n z $.
+    $d n A $.
+    $d n N $.
+    $d p q $.
+    $d p s $.
+    $d p t $.
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p x $.
+    $d p y $.
+    $d p z $.
+    $d p A $.
+    $d p N $.
+    $d q s $.
+    $d q t $.
+    $d q u $.
+    $d q v $.
+    $d q w $.
+    $d q x $.
+    $d q y $.
+    $d q z $.
+    $d q A $.
+    $d q N $.
+    $d s t $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s N $.
+    $d t u $.
+    $d t v $.
+    $d t w $.
+    $d t x $.
+    $d t y $.
+    $d t z $.
+    $d t A $.
+    $d t N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x N $.
+    $d y z $.
+    $d y A $.
+    $d y N $.
+    $d z A $.
+    $d z N $.
+    $( Lemma for ~ pamnrepnf .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepgout $p |- ( <. N , A >. e. ( { <. m , a >. | E. g ( ( ( m + 1 )
+        Delta0n g /\ ( ( FSh ` a ) = a -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) } i^i Sigma1n ) -> ( N Sigma1n A /\ E. g ( ( ( N + 1 )
+        Delta0n g /\ ( ( FSh ` A ) = A -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ N ) ) = ( d |` ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` A ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ N ) ) = ( b |` ( 0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) ) ) $=
+      ( cop cv c1 caddc co cdelta0n wbr cfsh cfv wceq wi wa cc0 cfzo cres cle
+      ccnfld cn0 cress csatn w3a cmap wral wrex wb wex copab csigma1n cin wcel
+      id elin sylib simprd df-br sylibr simpld csform sigma1nsf syl oveq1d
+      breq1d anbi1d oveq2d reseq2d eqeq12d fveq2d breq12d biidd 3anbi123d
+      imbi1d ralbidv rexbidv bibi2d exbidv anbi2d eqidd breq123d bibi1d
+      opelopabg mpbid jca ) EAJZDKZLMNZCKZOPZFKZQRZWQSZWOQRWOSZTZUAZHKZUBWMUCNZ
+      UDZIKZXDUDZSZWMXCRZWMXFRZUEPZXCBKZWOUFUGUHNUIRZRZPZUJZXFXLXNPZTZIUGUGUKNZ
+      ULZHXSULZBXSULZGKZXLWQXMRZPZXEYCXDUDZSZXOUAZHXSUMZUNZGXSULZBXSULZUJZCUOZD
+      FUPZUQURUSZEAUQPZELMNZWOOPZAQRZASZWTTZUAZXCUBEUCNZUDZXFUUDUDZSZEXCRZEXFRZ
+      UEPZXOUJZXQTZIXSULZHXSULZBXSULZYCXLAXMRZPZUUEYCUUDUDZSZXOUAZHXSUMZUNZGXSU
+      LZBXSULZUJZCUOZYPWLUQUSZYQYPWLYOUSZUVGYPYPUVHUVGUAYPUTWLYOUQVAVBZVCEAUQVD
+      VEZYPUVHUVFYPUVHUVGUVIVFYPEUGUSAEVGRZUSUAZUVHUVFUNYPYQUVLUVJAEVHVIYNYSXAU
+      AZUUOYEUVAUNZGXSULZBXSULZUJZCUOUVFDFEAUGUVKWMESZYMUVQCUVRXBUVMYBUUOYLUVPU
+      VRWPYSXAUVRWNYRWOOUVRWMELMUVRUTZVJVKVLUVRYAUUNBXSUVRXTUUMHXSUVRXRUULIXSUV
+      RXPUUKXQUVRXHUUGXKUUJXOXOUVRXEUUEXGUUFUVRXDUUDXCUVRWMEUBUCUVSVMZVNZUVRXDU
+      UDXFUVTVNVOUVRXIUUHXJUUIUEUVRWMEXCUVSVPUVRWMEXFUVSVPVQUVRXOVRVSVTWAWAWAUV
+      RYKUVOBXSUVRYJUVNGXSUVRYIUVAYEUVRYHUUTHXSUVRYGUUSXOUVRXEUUEYFUURUWAUVRXDU
+      UDYCUVTVNVOVLWBWCWAWAVSWDWQASZUVQUVECUWBUVMUUCUUOUUOUVPUVDUWBXAUUBYSUWBWS
+      UUAWTUWBWRYTWQAUWBWQAQUWBUTZVPUWCVOVTWEUWBUUOVRUWBUVOUVCBXSUWBUVNUVBGXSUW
+      BYEUUQUVAUWBYCYCXLXLYDUUPUWBYCWFUWBWQAXMUWCVPUWBXLWFWGWHWAWAVSWDWIVIWJWK
+      $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a m $.
+    $d a n $.
+    $d a p $.
+    $d a q $.
+    $d a s $.
+    $d a t $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b m $.
+    $d b n $.
+    $d b p $.
+    $d b q $.
+    $d b s $.
+    $d b t $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c m $.
+    $d c n $.
+    $d c p $.
+    $d c q $.
+    $d c s $.
+    $d c t $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d m $.
+    $d d n $.
+    $d d p $.
+    $d d q $.
+    $d d s $.
+    $d d t $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e m $.
+    $d e n $.
+    $d e p $.
+    $d e q $.
+    $d e s $.
+    $d e t $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f m $.
+    $d f n $.
+    $d f p $.
+    $d f q $.
+    $d f s $.
+    $d f t $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g m $.
+    $d g n $.
+    $d g p $.
+    $d g q $.
+    $d g s $.
+    $d g t $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h m $.
+    $d h n $.
+    $d h p $.
+    $d h q $.
+    $d h s $.
+    $d h t $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i m $.
+    $d i n $.
+    $d i p $.
+    $d i q $.
+    $d i s $.
+    $d i t $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d j k $.
+    $d j l $.
+    $d j m $.
+    $d j n $.
+    $d j p $.
+    $d j q $.
+    $d j s $.
+    $d j t $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d k l $.
+    $d k m $.
+    $d k n $.
+    $d k p $.
+    $d k q $.
+    $d k s $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d l m $.
+    $d l n $.
+    $d l p $.
+    $d l q $.
+    $d l s $.
+    $d l t $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d m n $.
+    $d m p $.
+    $d m q $.
+    $d m s $.
+    $d m t $.
+    $d m u $.
+    $d m v $.
+    $d m w $.
+    $d m x $.
+    $d m y $.
+    $d m z $.
+    $d n p $.
+    $d n q $.
+    $d n s $.
+    $d n t $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n x $.
+    $d n y $.
+    $d n z $.
+    $d p q $.
+    $d p s $.
+    $d p t $.
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p x $.
+    $d p y $.
+    $d p z $.
+    $d q s $.
+    $d q t $.
+    $d q u $.
+    $d q v $.
+    $d q w $.
+    $d q x $.
+    $d q y $.
+    $d q z $.
+    $d s t $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d t u $.
+    $d t v $.
+    $d t w $.
+    $d t x $.
+    $d t y $.
+    $d t z $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d x y $.
+    $d x z $.
+    $d y z $.
+    $( Lemma for ~ pamnrepnf : the closure conditions of ~ sigma1nind2 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepcl $p |- A. n e. NN0 ( ( A. p ( n Delta0n p -> <. n , p >. e. (
+        { <. m , a >. | E. g ( ( ( m + 1 ) Delta0n g /\ ( ( FSh ` a ) = a -> (
+        FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d
+        e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ (
+        c ` m ) <_ ( d ` m ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b
+        e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c
+        e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) } i^i Sigma1n ) ) /\ A. p (
+        <. ( n + 1 ) , p >. e. ( { <. m , a >. | E. g ( ( ( m + 1 ) Delta0n g
+        /\ ( ( FSh ` a ) = a -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 )
+        A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ m ) )
+        = ( d |` ( 0 ..^ m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f
+        ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` a ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ m
+        ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f
+        ) ) ) } i^i Sigma1n ) -> <. n , ( E.n ` p ) >. e. ( { <. m , a >. | E.
+        g ( ( ( m + 1 ) Delta0n g /\ ( ( FSh ` a ) = a -> ( FSh ` g ) = g ) )
+        /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 )
+        ( ( ( c |` ( 0 ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ ( c ` m ) <_ ( d ` m
+        ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 )
+        ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c e. ( NN0 ^m NN0 ) (
+        ( c |` ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` g ) f ) ) ) } i^i Sigma1n ) ) ) /\ A. p A. q ( ( <. n , p >.
+        e. ( { <. m , a >. | E. g ( ( ( m + 1 ) Delta0n g /\ ( ( FSh ` a ) = a
+        -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 )
+        A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ m ) ) = ( d |` ( 0 ..^ m ) )
+        /\ ( c ` m ) <_ ( d ` m ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f )
+        -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 )
+        A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` a ) f <->
+        E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\
+        c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) } i^i Sigma1n ) /\ <. n
+        , q >. e. ( { <. m , a >. | E. g ( ( ( m + 1 ) Delta0n g /\ ( ( FSh ` a
+        ) = a -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m
+        NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ m ) ) = ( d |` ( 0 ..^
+        m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g
+        ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m
+        NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` a ) f
+        <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m )
+        ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) } i^i Sigma1n ) )
+        -> ( <. n , ( p /\n q ) >. e. ( { <. m , a >. | E. g ( ( ( m + 1 )
+        Delta0n g /\ ( ( FSh ` a ) = a -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) } i^i Sigma1n ) /\ <. n , ( p \/n q ) >. e. ( { <. m ,
+        a >. | E. g ( ( ( m + 1 ) Delta0n g /\ ( ( FSh ` a ) = a -> ( FSh ` g )
+        = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0
+        ^m NN0 ) ( ( ( c |` ( 0 ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ ( c ` m )
+        <_ ( d ` m ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e.
+        ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c e. (
+        NN0 ^m NN0 ) ( ( c |` ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) } i^i Sigma1n ) ) ) /\ A. t e.
+        ( STerm ` n ) A. p ( <. ( n + 1 ) , p >. e. ( { <. m , a >. | E. g ( (
+        ( m + 1 ) Delta0n g /\ ( ( FSh ` a ) = a -> ( FSh ` g ) = g ) ) /\ A. f
+        e. ( NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c
+        |` ( 0 ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s
+        NN0 ) ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b
+        ( ( Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c
+        |` ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` g ) f ) ) ) } i^i Sigma1n ) -> ( <. n , ( A.n ` ( ( ( BVar ` 0 )
+        -.<n ( TBSh ` t ) ) \/n p ) ) >. e. ( { <. m , a >. | E. g ( ( ( m + 1
+        ) Delta0n g /\ ( ( FSh ` a ) = a -> ( FSh ` g ) = g ) ) /\ A. f e. (
+        NN0 ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` (
+        0 ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) } i^i Sigma1n ) /\ <. n , ( E.n ` ( ( ( BVar ` 0 ) <n (
+        TBSh ` t ) ) /\n p ) ) >. e. ( { <. m , a >. | E. g ( ( ( m + 1 )
+        Delta0n g /\ ( ( FSh ` a ) = a -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0
+        ^m NN0 ) A. c e. ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0
+        ..^ m ) ) = ( d |` ( 0 ..^ m ) ) /\ ( c ` m ) <_ ( d ` m ) /\ c ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) /\ A. f e. ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( (
+        Satn ` ( CCfld |`s NN0 ) ) ` a ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |`
+        ( 0 ..^ m ) ) = ( b |` ( 0 ..^ m ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` g ) f ) ) ) } i^i Sigma1n ) ) ) ) $=
+      ( cv cdelta0n wbr cop c1 caddc co cfsh cfv wceq wi wa cc0 cfzo cres cle
+      ccnfld cn0 cress csatn w3a cmap wral wrex wb wex copab csigma1n cin wcel
+      wal cexn cann corn cbvar ctbsh cnltn caln cltn csterm wtru simpr
+      sigma1nd0 syl pamnrepd0 pamnrepgin syl2anc ex alrimiv adantr pamnrepgout
+      simpld sigma1nexn csform sigma1nsf simprd jca pamnrepex sigma1nan
+      pamnrepan sigma1nor pamnrepor alrimivv sigma1nbal pamnrepbal sigma1nbex
+      pamnrepbex ralrimiva 3jca mptru ) ELZGLZMNZXBXCODLZPQRCLZMNHLZSTXGUAXFSTX
+      FUAZUBUCJLZUDXEUERZUFZKLZXJUFUAXEXITXEXLTUGNXIBLZXFUHUIUJRUKTZTZNZULXLXMX
+      ONZUBKUIUIUMRZUNJXRUNBXRUNILZXMXGXNTNXKXSXJUFUAXPUCJXRUOUPIXRUNBXRUNULCUQ
+      DHURUSUTZVAZUBZGVBZXBPQRZXCOXTVAZXBXCVCTZOXTVAZUBZGVBZUCZYAXBFLZOXTVAZUCZ
+      XBXCYKVDRZOXTVAZXBXCYKVERZOXTVAZUCZUBZFVBGVBZYEXBUDVFTZALZVGTZVHRXCVERVIT
+      ZOXTVAZXBUUAUUCVJRXCVDRVCTZOXTVAZUCZUBZGVBZAXBVKTZUNZULZEUIUNVLUUMEUIVLXB
+      UIVAZUCZYJYTUULUUOYCYIUUOYBGUUOXDYAUUOXDUCZXBXCUSNZYDXFMNZXCSTXCUAXHUBZUC
+      XIUDXBUERZUFZXLUUTUFUAXBXITXBXLTUGNXPULXQUBKXRUNJXRUNBXRUNZXSXMXCXNTNZUVA
+      XSUUTUFUAXPUCJXRUOZUPIXRUNBXRUNULCUQZYAUUPXDUUQUUOXDVMZXCXBVNVOUUPXDUVEUV
+      FXCBCXBIJKVPVOXCBCDXBHIJKVQVRVSVTUUOYHGUUOYEYGUUOYEUCZXBYFUSNZUURYFSTYFUA
+      XHUBUCUVBXSXMYFXNTNUVDUPIXRUNBXRUNULCUQZYGUVGUUNYDXCUSNZUVHUUOUUNYEVLUUNV
+      MZWAZUVGUVJYDPQRXFMNUUSUCXIUDYDUERZUFZXLUVMUFUAYDXITYDXLTUGNXPULXQUBKXRUN
+      JXRUNBXRUNUVCUVNXSUVMUFUAXPUCJXRUOUPIXRUNBXRUNULCUQZUVGYEUVJUVOUCZUUOYEVM
+      XCBCDYDHIJKWBZVOZWCZXCXBWDVRUVGUUNXCYDWETVAZUVOUCZUVIUVLUVGUVTUVOUVGYDUIV
+      AZUVTUVGUVJUWBUVTUCZUVSXCYDWFZVOWGUVGUVJUVOUVRWGWHXCBCXBIJKWIVRYFBCDXBHIJ
+      KVQVRVSVTWHUUOYSGFUUOYMYRUUOYMUCZYOYQUWEXBYNUSNZUURYNSTYNUAXHUBUCUVBXSXMY
+      NXNTNUVDUPIXRUNBXRUNULCUQZYOUWEUUQXBYKUSNZUWFUWEUUQUVEUWEYAUUQUVEUCUWEYAY
+      LUUOYMVMZWCXCBCDXBHIJKWBVOZWCZUWEUWHUURYKSTYKUAXHUBUCUVBXSXMYKXNTNUVDUPIX
+      RUNBXRUNULCUQZUWEYLUWHUWLUCUWEYAYLUWIWGYKBCDXBHIJKWBVOZWCZXCYKXBWJVRUWEUU
+      NXCXBWETZVAZYKUWOVAZUCZUCZUVEUWLUCZUWGUWEUUNUWRUWEUUNUWQUWEUWHUUNUWQUCUWN
+      YKXBWFVOZWCUWEUWPUWQUWEUUNUWPUWEUUQUUNUWPUCUWKXCXBWFVOWGUWEUUNUWQUXAWGWHW
+      HZUWEUVEUWLUWEUUQUVEUWJWGUWEUWHUWLUWMWGWHZXCYKBCXBIJKWKVRYNBCDXBHIJKVQVRU
+      WEXBYPUSNZUURYPSTYPUAXHUBUCUVBXSXMYPXNTNUVDUPIXRUNBXRUNULCUQZYQUWEUUQUWHU
+      XDUWKUWNXCYKXBWLVRUWEUWSUWTUXEUXBUXCXCYKBCXBIJKWMVRYPBCDXBHIJKVQVRWHVSWNU
+      UOUUJAUUKUUOUUBUUKVAZUCZUUIGUXGYEUUHUXGYEUCZUUEUUGUXHXBUUDUSNZUURUUDSTUUD
+      UAXHUBUCUVBXSXMUUDXNTNUVDUPIXRUNBXRUNULCUQZUUEUXHUXFUVJUXIUXGUXFYEUUOUXFV
+      MWAZUXHUVJUVOUXHYEUVPUXGYEVMUVQVOZWCZXCUUBXBWOVRUXHUUNUXFUCZUWAUXJUXHUUNU
+      XFUXGUUNYEUUOUUNUXFUVKWAWAUXKWHZUXHUVTUVOUXHUWBUVTUXHUVJUWCUXMUWDVOWGUXHU
+      VJUVOUXLWGWHZXCUUBBCXBIJKWPVRUUDBCDXBHIJKVQVRUXHXBUUFUSNZUURUUFSTUUFUAXHU
+      BUCUVBXSXMUUFXNTNUVDUPIXRUNBXRUNULCUQZUUGUXHUXFUVJUXQUXKUXMXCUUBXBWQVRUXH
+      UXNUWAUXRUXOUXPXCUUBBCXBIJKWRVRUUFBCDXBHIJKVQVRWHVSVTWSWTWSXA $.
+  $}
+
+  ${
+    $d a b $.
+    $d a c $.
+    $d a d $.
+    $d a e $.
+    $d a f $.
+    $d a g $.
+    $d a h $.
+    $d a i $.
+    $d a j $.
+    $d a k $.
+    $d a l $.
+    $d a m $.
+    $d a n $.
+    $d a p $.
+    $d a q $.
+    $d a s $.
+    $d a t $.
+    $d a u $.
+    $d a v $.
+    $d a w $.
+    $d a x $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a N $.
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b l $.
+    $d b m $.
+    $d b n $.
+    $d b p $.
+    $d b q $.
+    $d b s $.
+    $d b t $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b A $.
+    $d b N $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c l $.
+    $d c m $.
+    $d c n $.
+    $d c p $.
+    $d c q $.
+    $d c s $.
+    $d c t $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c N $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d i $.
+    $d d j $.
+    $d d k $.
+    $d d l $.
+    $d d m $.
+    $d d n $.
+    $d d p $.
+    $d d q $.
+    $d d s $.
+    $d d t $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d A $.
+    $d d N $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e l $.
+    $d e m $.
+    $d e n $.
+    $d e p $.
+    $d e q $.
+    $d e s $.
+    $d e t $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e A $.
+    $d e N $.
+    $d f g $.
+    $d f h $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f l $.
+    $d f m $.
+    $d f n $.
+    $d f p $.
+    $d f q $.
+    $d f s $.
+    $d f t $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f A $.
+    $d f N $.
+    $d g h $.
+    $d g i $.
+    $d g j $.
+    $d g k $.
+    $d g l $.
+    $d g m $.
+    $d g n $.
+    $d g p $.
+    $d g q $.
+    $d g s $.
+    $d g t $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g A $.
+    $d g N $.
+    $d h i $.
+    $d h j $.
+    $d h k $.
+    $d h l $.
+    $d h m $.
+    $d h n $.
+    $d h p $.
+    $d h q $.
+    $d h s $.
+    $d h t $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h A $.
+    $d h N $.
+    $d i j $.
+    $d i k $.
+    $d i l $.
+    $d i m $.
+    $d i n $.
+    $d i p $.
+    $d i q $.
+    $d i s $.
+    $d i t $.
+    $d i u $.
+    $d i v $.
+    $d i w $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i A $.
+    $d i N $.
+    $d j k $.
+    $d j l $.
+    $d j m $.
+    $d j n $.
+    $d j p $.
+    $d j q $.
+    $d j s $.
+    $d j t $.
+    $d j u $.
+    $d j v $.
+    $d j w $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j A $.
+    $d j N $.
+    $d k l $.
+    $d k m $.
+    $d k n $.
+    $d k p $.
+    $d k q $.
+    $d k s $.
+    $d k t $.
+    $d k u $.
+    $d k v $.
+    $d k w $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k A $.
+    $d k N $.
+    $d l m $.
+    $d l n $.
+    $d l p $.
+    $d l q $.
+    $d l s $.
+    $d l t $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l A $.
+    $d l N $.
+    $d m n $.
+    $d m p $.
+    $d m q $.
+    $d m s $.
+    $d m t $.
+    $d m u $.
+    $d m v $.
+    $d m w $.
+    $d m x $.
+    $d m y $.
+    $d m z $.
+    $d m A $.
+    $d m N $.
+    $d n p $.
+    $d n q $.
+    $d n s $.
+    $d n t $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n x $.
+    $d n y $.
+    $d n z $.
+    $d n A $.
+    $d n N $.
+    $d p q $.
+    $d p s $.
+    $d p t $.
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p x $.
+    $d p y $.
+    $d p z $.
+    $d p A $.
+    $d p N $.
+    $d q s $.
+    $d q t $.
+    $d q u $.
+    $d q v $.
+    $d q w $.
+    $d q x $.
+    $d q y $.
+    $d q z $.
+    $d q A $.
+    $d q N $.
+    $d s t $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s A $.
+    $d s N $.
+    $d t u $.
+    $d t v $.
+    $d t w $.
+    $d t x $.
+    $d t y $.
+    $d t z $.
+    $d t A $.
+    $d t N $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u A $.
+    $d u N $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v A $.
+    $d v N $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w A $.
+    $d w N $.
+    $d x y $.
+    $d x z $.
+    $d x A $.
+    $d x N $.
+    $d y z $.
+    $d y A $.
+    $d y N $.
+    $d z A $.
+    $d z N $.
+    $( Normal form for Sigma-1 formulas in the standard model: every Sigma-1
+       formula with ` N ` bound variables is the projection along place ` N `
+       of a bounded formula ` g ` that is monotone in that place, and ` g ` has
+       no free variables if ` A ` has none.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepnf $p |- ( N Sigma1n A -> E. g ( ( ( N + 1 ) Delta0n g /\ ( (
+        FSh ` A ) = A -> ( FSh ` g ) = g ) ) /\ A. f e. ( NN0 ^m NN0 ) A. c e.
+        ( NN0 ^m NN0 ) A. d e. ( NN0 ^m NN0 ) ( ( ( c |` ( 0 ..^ N ) ) = ( d |`
+        ( 0 ..^ N ) ) /\ ( c ` N ) <_ ( d ` N ) /\ c ( ( Satn ` ( CCfld |`s NN0
+        ) ) ` g ) f ) -> d ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) /\ A. f e.
+        ( NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` A ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ N ) ) = ( b |` (
+        0 ..^ N ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` g ) f ) ) ) ) $=
+      ( csigma1n wbr cop vm cv c1 caddc co cdelta0n va cfsh cfv wceq wi wa cc0
+      cfzo cres cle ccnfld cn0 cress csatn w3a cmap wral wrex wb wex copab wcel
+      vn vp cin wal cexn vq cann corn cbvar vt ctbsh cnltn caln cltn csterm wss
+      pamnrepcl a1i sigma1nind2 syl id df-br sylib sseldd csform sigma1nsf
+      oveq1d breq1d anbi1d oveq2d reseq2d eqeq12d fveq2d breq12d biidd
+      3anbi123d imbi1d ralbidv rexbidv bibi2d exbidv anbi2d eqidd breq123d
+      bibi1d opelopabg mpbid ) DAHIZDAJZKLZMNOZCLZPIZQLZRSZXLTZXJRSXJTZUAZUBZFL
+      ZUCXHUDOZUEZGLZXSUEZTZXHXRSZXHYASZUFIZXRBLZXJUGUHUIOUJSZSZIZUKZYAYGYIIZUA
+      ZGUHUHULOZUMZFYNUMZBYNUMZELZYGXLYHSZIZXTYRXSUEZTZYJUBZFYNUNZUOZEYNUMZBYNU
+      MZUKZCUPZKQUQZURZDMNOZXJPIZARSZATZXOUAZUBZXRUCDUDOZUEZYAUURUEZTZDXRSZDYAS
+      ZUFIZYJUKZYLUAZGYNUMZFYNUMZBYNUMZYRYGAYHSZIZUUSYRUURUEZTZYJUBZFYNUNZUOZEY
+      NUMZBYNUMZUKZCUPZXFHUUJXGXFUSLZUTLZPIUWAUWBJUUJHVAZURZUAUTVBUWAMNOUWBJUWC
+      URZUWAUWBVCSJUWCURUAUTVBUBUWDUWAVDLZJUWCURUBUWAUWBUWFVEOJUWCURUWAUWBUWFVF
+      OJUWCURUBUAVDVBUTVBUWEUWAUCVGSZVHLVISZVJOUWBVFOVKSJUWCURUWAUWGUWHVLOUWBVE
+      OVCSJUWCURUBUAUTVBVHUWAVMSUMUKUSUHUMZHUUJVNUWIXFVHBCKUSVDUTQEFGVOVPVHUUJU
+      SVDUTVQVRXFXFXGHURXFVSZDAHVTWAWBXFDUHURADWCSZURUBZUUKUVTUOXFXFUWLUWJADWDV
+      RUUIUUMXPUBZUVIYTUVOUOZEYNUMZBYNUMZUKZCUPUVTKQDAUHUWKXHDTZUUHUWQCUWRXQUWM
+      YQUVIUUGUWPUWRXKUUMXPUWRXIUULXJPUWRXHDMNUWRVSZWEWFWGUWRYPUVHBYNUWRYOUVGFY
+      NUWRYMUVFGYNUWRYKUVEYLUWRYCUVAYFUVDYJYJUWRXTUUSYBUUTUWRXSUURXRUWRXHDUCUDU
+      WSWHZWIZUWRXSUURYAUWTWIWJUWRYDUVBYEUVCUFUWRXHDXRUWSWKUWRXHDYAUWSWKWLUWRYJ
+      WMWNWOWPWPWPUWRUUFUWOBYNUWRUUEUWNEYNUWRUUDUVOYTUWRUUCUVNFYNUWRUUBUVMYJUWR
+      XTUUSUUAUVLUXAUWRXSUURYRUWTWIWJWGWQWRWPWPWNWSXLATZUWQUVSCUXBUWMUUQUVIUVIU
+      WPUVRUXBXPUUPUUMUXBXNUUOXOUXBXMUUNXLAUXBXLARUXBVSZWKUXCWJWOWTUXBUVIWMUXBU
+      WOUVQBYNUXBUWNUVPEYNUXBYTUVKUVOUXBYRYRYGYGYSUVJUXBYRXAUXBXLAYHUXCWKUXBYGX
+      AXBXCWPWPWNWSXDVRXE $.
+  $}
+
+  ${
+    $d x G $.
+    $d x H $.
+    $( Two functions on ` NN0 ` agree on ` ( 0 ..^ 1 ) ` when they agree at
+       place ` 0 ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepl1 $p |- ( ( ( G Fn NN0 /\ H Fn NN0 ) /\ ( G ` 0 ) = ( H ` 0 ) )
+        -> ( G |` ( 0 ..^ 1 ) ) = ( H |` ( 0 ..^ 1 ) ) ) $=
+      ( cn0 wfn wa cc0 cfv wceq c1 cfzo co cres vx cv wral id simprd csn fzo01
+      raleqi c0ex fveq2d eqeq12d ralsn bitri sylibr wss wb simpld fzo0ssnn0 a1i
+      fvreseq syl2anc mpbird ) ACDBCDEZFAGZFBGZHZEZAFIJKZLBUTLHZMNZAGZVBBGZHZMU
+      TOZUSURVFUSUOURUSPZQVFVEMFRZOURVEMUTVHSTVEURMFUAVBFHZVCUPVDUQVIVBFAVIPZUB
+      VIVBFBVJUBUCUDUEUFUSUOUTCUGZVAVFUHUSUOURVGUIVKUSIUJUKMCUTABULUMUN $.
+  $}
+
+  ${
+    $d x G $.
+    $d x H $.
+    $( Two functions on ` NN0 ` agree on ` ( 0 ..^ 2 ) ` when they agree at
+       the first 2 places.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepl2 $p |- ( ( ( G Fn NN0 /\ H Fn NN0 ) /\ ( ( G ` 0 ) = ( H ` 0 )
+        /\ ( G ` 1 ) = ( H ` 1 ) ) ) -> ( G |` ( 0 ..^ 2 ) ) = ( H |` ( 0 ..^ 2
+        ) ) ) $=
+      ( cn0 wfn wa cc0 cfv wceq c1 c2 cfzo co cres vx cv wral id simprd cpr
+      fzo0to2pr raleqi c0ex 1ex fveq2d eqeq12d ralpr bitri sylibr wss wb simpld
+      fzo0ssnn0 a1i fvreseq syl2anc mpbird ) ACDBCDEZFAGZFBGZHZIAGZIBGZHZEZEZAF
+      JKLZMBVFMHZNOZAGZVHBGZHZNVFPZVEVDVLVEUQVDVEQZRVLVKNFISZPVDVKNVFVNTUAVKUTV
+      CNFIUBUCVHFHZVIURVJUSVOVHFAVOQZUDVOVHFBVPUDUEVHIHZVIVAVJVBVQVHIAVQQZUDVQV
+      HIBVRUDUEUFUGUHVEUQVFCUIZVGVLUJVEUQVDVMUKVSVEJULUMNCVFABUNUOUP $.
+  $}
+
+  ${
+    $d x G $.
+    $d x H $.
+    $( Two functions on ` NN0 ` agree on ` ( 0 ..^ 3 ) ` when they agree at
+       the first 3 places.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepl3 $p |- ( ( ( G Fn NN0 /\ H Fn NN0 ) /\ ( ( G ` 0 ) = ( H ` 0 )
+        /\ ( G ` 1 ) = ( H ` 1 ) /\ ( G ` 2 ) = ( H ` 2 ) ) ) -> ( G |` ( 0 ..^
+        3 ) ) = ( H |` ( 0 ..^ 3 ) ) ) $=
+      ( cn0 wfn wa cc0 cfv wceq c1 c2 w3a c3 cfzo co cres vx cv wral id simprd
+      ctp fzo0to3tp raleqi c0ex 1ex 2ex fveq2d eqeq12d raltp bitri sylibr wss
+      wb simpld fzo0ssnn0 a1i fvreseq syl2anc mpbird ) ACDBCDEZFAGZFBGZHZIAGZIB
+      GZHZJAGZJBGZHZKZEZAFLMNZOBVLOHZPQZAGZVNBGZHZPVLRZVKVJVRVKUTVJVKSZTVRVQPFI
+      JUAZRVJVQPVLVTUBUCVQVCVFVIPFIJUDUEUFVNFHZVOVAVPVBWAVNFAWASZUGWAVNFBWBUGUH
+      VNIHZVOVDVPVEWCVNIAWCSZUGWCVNIBWDUGUHVNJHZVOVGVPVHWEVNJAWESZUGWEVNJBWFUGU
+      HUIUJUKVKUTVLCULZVMVRUMVKUTVJVSUNWGVKLUOUPPCVLABUQURUS $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k F $.
+    $d k L $.
+    $d k N $.
+    $d k R $.
+    $d k W $.
+    $( Renaming bound variables by a map ` R ` composes the assignment with
+       ` R ` , in any semiring; ~ sigma1rsatren for arbitrary structures.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepwren $p |- ( ( ( W e. SRing /\ R : NN0 --> ( 0 ..^ L ) ) /\ ( A
+        e. ( SForm ` N ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W
+        ) ^m NN0 ) ) ) ) -> ( B ( ( Satn ` W ) ` ( ( FRewn ` A ) ` ( BVar o. R
+        ) ) ) F <-> ( B o. R ) ( ( Satn ` W ) ` A ) F ) ) $=
+      ( csrg wcel cn0 cc0 cfzo co wf wa csform cfv cbs cmap cbvar ccom cfrewn
+      csatn wbr vk cv ctvaln cmpt wb id simprd simpld csterm wi sigma1rbvf syl
+      frewnsat syl3anc mpd wceq wss fzo0ssnn0 a1i fss syl2anc adantr simpr
+      fvco3 fveq2d oveqd ffvelcdmd tvalnbvar eqtrd mpteq2dva elmapi fcompt
+      eqtr4d breq1d bitrd ) GHIZJKELMZCNZOZAFPQIZBGRQZJSMZIZDWFIZOZOZOZBDTCUAZA
+      UBQQGUCQZQUDZUEJBDUEUFZWLQZGUGQZQZMZUHZDAWMQZUDZBCUAZDXAUDWKWDWNXBUIZWKWD
+      WIWKWCWJWKUJZUKZULWKVTJEUMQWLNZWIWDXDUNWKVTWBWKWCWJXEULZULZWKWBXGWKVTWBXH
+      UKZCEUOUPWKWDWIXFUKZABWLUEDEFGUQURUSWKWTXCDXAWKWTUEJWOCQZBQZUHZXCWKUEJWSX
+      MWKWOJIZOZWSBDXLTQZWQQZMZXMXPWRXRBDXPWPXQWQXPJJCNZXOWPXQUTWKXTXOWKWBWAJVA
+      ZXTXJYAWKEVBVCJWAJCVDVEZVFZWKXOVGZJJWOTCVHVEVIVJXPVTWIXLJIXSXMUTWKVTXOXIV
+      FWKWIXOXKVFXPJJWOCYCYDVKXLBDHGVLURVMVNWKJWEBNZXTXCXNUTWKWGYEWKWGWHXKULBWE
+      JVOUPYBUEBCJJWEVPVEVQVRVS $.
+  $}
+
+  ${
+    $d f k $.
+    $d f o $.
+    $d f p $.
+    $d f A $.
+    $d f E $.
+    $d f F $.
+    $d f N $.
+    $d f W $.
+    $d k o $.
+    $d k p $.
+    $d k A $.
+    $d k E $.
+    $d k F $.
+    $d k N $.
+    $d k W $.
+    $d o p $.
+    $d o A $.
+    $d o E $.
+    $d o F $.
+    $d o N $.
+    $d o W $.
+    $d p A $.
+    $d p E $.
+    $d p F $.
+    $d p N $.
+    $d p W $.
+    $( Absoluteness of bounded formulas without free variables between a
+       model of ` PAmn ` and the standard model, at standard assignments: the
+       model satisfies the formula at the numerals of ` E ` exactly when the
+       standard model satisfies it at ` E ` .  Uses ~ rzndcomp and ~ pamnrmrzn
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepabs $p |- ( ( ( W e. SRing /\ A. p e. PAmn W |=n p ) /\ ( N
+        Delta0n A /\ ( FSh ` A ) = A ) /\ ( E e. ( NN0 ^m NN0 ) /\ F e. ( (
+        Base ` W ) ^m NN0 ) ) ) -> ( ( o e. NN0 |-> ( ( E ` o ) ( .g ` W ) ( 1r
+        ` W ) ) ) ( ( Satn ` W ) ` A ) F <-> E ( ( Satn ` ( CCfld |`s NN0 ) ) `
+        A ) ( NN0 X. { 0 } ) ) ) $=
+      ( csrg wcel cv cmodn wbr cpamn wral wa cdelta0n cfsh cfv wceq cn0 cmap co
+      cbs w3a cur cmg cmpt csatn cc0 csn cxp ccnfld cress wn cnumn ccom cfrewn
+      cfneg vf crzn cprvn simpr wi id simp2d simpld simprd simp3d wf 0nn0 a1i
+      fconst6g syl cvv wb nn0ex elmapg syl2anc mpbird jca rzndcomp syl3anc
+      adantr mpd csform wss simp1d rznss pamnrmrzn prvnsnd csterm delta0nsf
+      elmapi rznsnumf frewncl sfnegcl cmnd srgmnd ffvelcdmd eqid srgidcl
+      mulgnn0cl fmptd fvex satnimodn0 mpbid breq2d rspcv satnfneg vk ctvaln
+      frewnsat fvco3 fveq2d oveqd stdnnum eqtrd mpteq2dva oveq1d cbvmptv breq1d
+      bitrd notbid ex con4d impbid ) FHIZFGJKLZGMNZOZEAPLZAQRASZOZCTTUAUBZIZDFU
+      CRZTUAUBZIZOZUDZBTBJZCRZFUERZFUFRZUBZUGZDAFUHRZRZLZCTUIUJUKZAULTUMUBUHRRL
+      ZYTUUKUUIYTUUKUNZUUIUNZYTUULOZUUFDUOCUPZAUQRRZUUGRZLZUNZUUMUUNUUFDUUPURRZ
+      UUGRZLZUUSUUNUUFUSJZUVALZUSYQNZUVBUUNFUUTKLZUVEUUNUTUUTVALZUVFUUNUULUVGYT
+      UULVBYTUULUVGVCZUULYTUUKUTUUPVALZVCZUVHYTYKYLYOUUJYNIZOUVJUVHOYTYKYLYTYJY
+      MYSYTVDZVEZVFZYTYKYLUVMVGYTYOUVKYTYOYRYTYJYMYSUVLVHZVFZYTUVKTTUUJVIZYTUIT
+      IZUVQUVRYTVJVKTUITVLVMYTTVNIZUVSUVKUVQVOUVSYTVPVKZUVTTTUUJVNVNVQVRVSVTACU
+      UJEWAWBZVGWCWDYTUVGUVFVCZUULYTYGUTUIWERZWFZYHGUTNZUWBYTYGYIYTYJYMYSUVLWGZ
+      VFZUWDYTWHVKZYTYGYIUWEUWGYTYGYIUWFVGFGWIVRZUUTUTFGWJWBWCWDUUNYGUUTUWCIZUU
+      FYQIZUVFUVEVOYTYGUULUWGWCZYTUWJUULYTUUPUWCIZUWJYTAEWERIZTUIWKRUUOVIZUWMYT
+      ETIZUWNYTYKUWPUWNOUVNAEWLVMVGZYTTTCVIZUWOYTYOUWRUVPCTTWMVMZCWNVMZAUUOUIEW
+      OVRZUUPUIWPVMWCYTUWKUULYTUWKTYPUUFVIZYTBTUUEYPUUFYTUUATIZOZFWQIZUUBTIUUCY
+      PIZUUEYPIUXDYGUXEYTYGUXCUWGWCZFWRVMUXDTTUUACYTUWRUXCUWSWCYTUXCVBWSUXDYGUX
+      FUXGYPFUUCYPWTZUUCWTXAVMYPUUDFUUBUUCUXHUUDWTXBWBUUFWTXCYTYPVNIZUVSUWKUXBV
+      OUXIYTFUCXDVKUVTYPTUUFVNVNVQVRVSZWCUUTUUFUSHFXEWBXFUUNYRUVEUVBVCYTYRUULYT
+      YOYRUVOVGZWCUVDUVBUSDYQUVCDSZUVCDUUFUVAUXLVDZXGXHVMWDUUNYGUWMUWKYROZUVBUU
+      SVOUWLYTUWMUULUXAWCYTUXNUULYTUWKYRUXJUXKVTZWCUUPUUFDUIHFXIWBXFUUNUURUUIYT
+      UURUUIVOZUULYTUURXJTUUFDXJJZUUORZFXKRZRZUBZUGZDUUHLZUUIYTUWNUURUYCVOZUWQY
+      TYGUWOUXNUWNUYDVCUWGUWTUXOAUUFUUOXJDUIEFXLWBWDYTUYBUUFDUUHYTUYBXJTUXQCRZU
+      UCUUDUBZUGZUUFYTXJTUYAUYFYTUXQTIZOZUYAUUFDUYEUORZUXSRZUBZUYFUYIUXTUYKUUFD
+      UYIUXRUYJUXSUYIUWRUYHUXRUYJSYTUWRUYHUWSWCZYTUYHVBZTTUXQUOCXMVRXNXOUYIYGUX
+      NUYETIUYLUYFSYTYGUYHUWGWCYTUXNUYHUXOWCUYITTUXQCUYMUYNWSUUFDUYEFXPWBXQXRUY
+      GUUFSYTXJBTUYFUUEUXQUUASZUYEUUBUUCUUDUYOUXQUUACUYOVDXNXSXTVKXQYAYBZWCYCXF
+      YDYEYTUUKUUIYTUUKOZUURUUIUYQUUFUVCUUQLZUSYQNZUURUYQFUUPKLZUYSUYQUVIUYTUYQ
+      UUKUVIYTUUKVBYTUVJUUKYTUVJUVHUWAVFWCWDYTUVIUYTVCZUUKYTYGUWDUWEVUAUWGUWHUW
+      IUUPUTFGWJWBWCWDUYQYGUWMUWKUYTUYSVOYTYGUUKUWGWCYTUWMUUKUXAWCYTUWKUUKUXJWC
+      UUPUUFUSHFXEWBXFUYQYRUYSUURVCYTYRUUKUXKWCUYRUURUSDYQUXLUVCDUUFUUQUXMXGXHV
+      MWDYTUXPUUKUYPWCXFYDYF $.
+  $}
+
+  ${
+    $d b c $.
+    $d b f $.
+    $d b h $.
+    $d b j $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b F $.
+    $d b P $.
+    $d b Q $.
+    $d b X $.
+    $d b Y $.
+    $d c f $.
+    $d c h $.
+    $d c j $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c F $.
+    $d c P $.
+    $d c Q $.
+    $d c X $.
+    $d c Y $.
+    $d f h $.
+    $d f j $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f F $.
+    $d f P $.
+    $d f Q $.
+    $d f X $.
+    $d f Y $.
+    $d h j $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h F $.
+    $d h P $.
+    $d h Q $.
+    $d h X $.
+    $d h Y $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j F $.
+    $d j P $.
+    $d j Q $.
+    $d j X $.
+    $d j Y $.
+    $d x y $.
+    $d x z $.
+    $d x F $.
+    $d x P $.
+    $d x Q $.
+    $d x X $.
+    $d x Y $.
+    $d y z $.
+    $d y F $.
+    $d y P $.
+    $d y Q $.
+    $d y X $.
+    $d y Y $.
+    $d z F $.
+    $d z P $.
+    $d z Q $.
+    $d z X $.
+    $d z Y $.
+    $( In the standard model, a kernel ` Q ` of a Sigma-1 definition ` P `
+       of a relation ` F ` describes ` F ` with one existential quantifier.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepstd $p |- ( ( ( Q e. ( SForm ` 3 ) /\ A. f e. ( NN0 ^m NN0 ) A.
+        b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) ) ` P ) f <-> E. c
+        e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ 2 ) ) = ( b |` ( 0 ..^ 2 ) ) /\ c (
+        ( Satn ` ( CCfld |`s NN0 ) ) ` Q ) f ) ) ) /\ A. x e. NN0 A. y e. NN0 (
+        ( x Consn ( y Consn ( NN0 X. { 0 } ) ) ) ( ( Satn ` ( CCfld |`s NN0 ) )
+        ` P ) ( NN0 X. { 0 } ) <-> x F y ) /\ ( X e. NN0 /\ Y e. NN0 ) ) -> ( X
+        F Y <-> E. z e. NN0 ( X Consn ( Y Consn ( z Consn ( NN0 X. { 0 } ) ) )
+        ) ( ( Satn ` ( CCfld |`s NN0 ) ) ` Q ) ( NN0 X. { 0 } ) ) ) $=
+      ( c3 csform cfv wcel cv ccnfld cn0 cress co csatn wbr cc0 c2 cfzo cres
+      wceq wa cmap wrex wb wral csn cxp cconsn w3a id simp2d wi simp3d simpld
+      oveq1d breq1d bibi12d ralbidv rspcv syl mpd simprd oveq2d breq2d simp1d
+      wf 0nn0 a1i fconst6g cvv nn0ex elmapg syl2anc mpbird anbi2d rexbidv
+      consncl reseq1d eqeq2d anbi1d bitr3d vh simpr eqeq1d anbi12d cbvrexvw
+      sylib elmapi 2nn0 ffvelcdmd adantr 3jca wfn c1 ffn jca cz clt nn0z 2pos
+      elfzo0z sylibr fvres fveq1d eqtr3d eqtrd consn0 eqtr4d 1nn0 1lt2 caddc
+      0p1e1 fveq2d consnp1 syl3anc 1p1e2 eqcomd pamnrepl3 pamnrepsat0re mpbid
+      rspcev rexlimddv ex vj pamnrepl2 impbid bitrd ) ELMNOZJPZFPZDQRSTUANZNZUB
+      ZKPZUCUDUETZUFZYPUUBUFZUGZUUAYQEYRNZUBZUHZKRRUITZUJZUKZJUUIULZFUUIULZUHZA
+      PZBPZRUCUMUNZUOTZUOTZUUQYSUBZUUOUUPGUBZUKZBRULZARULZHROZIROZUHZUPZHIGUBZU
+      UCHIUUQUOTZUOTZUUBUFZUGZUUAUUQUUFUBZUHZKUUIUJZHICPZUUQUOTZUOTZUOTZUUQUUFU
+      BZCRUJZUVHUVKUUQYSUBZUVIUVPUVHHUURUOTZUUQYSUBZHUUPGUBZUKZBRULZUWCUVIUKZUV
+      HUVDUWHUVHUUNUVDUVGUVHUQZURUVHUVEUVDUWHUSUVHUVEUVFUVHUUNUVDUVGUWJUTZVAZUV
+      CUWHAHRUUOHUGZUVBUWGBRUWMUUTUWEUVAUWFUWMUUSUWDUUQYSUWMUUOHUURUOUWMUQZVBVC
+      UWMUUOHUUPGUWNVCVDVEVFVGVHUVHUVFUWHUWIUSUVHUVEUVFUWKVIZUWGUWIBIRUUPIUGZUW
+      EUWCUWFUVIUWPUWDUVKUUQYSUWPUURUVJHUOUWPUUPIUUQUOUWPUQZVBVJVCUWPUUPIHGUWQV
+      KVDVFVGVHUVHYPUUQYSUBZUUEUVNUHZKUUIUJZUKZJUUIULZUWCUVPUKZUVHUUMUXBUVHYOUU
+      MUVHUUNUVDUVGUWJVLZVIUVHUUQUUIOZUUMUXBUSUVHUXERRUUQVMZUVHUCROZUXFUXGUVHVN
+      VOZRUCRVPVGUVHRVQOZUXIUXEUXFUKUXIUVHVRVOZUXJRRUUQVQVQVSVTWAZUULUXBFUUQUUI
+      YQUUQUGZUUKUXAJUUIUXLYTUWRUUJUWTUXLYQUUQYPYSUXLUQZVKUXLUUHUWSKUUIUXLUUGUV
+      NUUEUXLYQUUQUUAUUFUXMVKWBWCVDVEVFVGVHUVHUVKUUIOZUXBUXCUSUVHUVEUVJUUIOZUXN
+      UWLUVHUVFUXEUXOUWOUXKIUUQRWDVTZHUVJRWDVTZUXAUXCJUVKUUIYPUVKUGZUWRUWCUWTUV
+      PUXRYPUVKUUQYSUXRUQZVCUXRUWSUVOKUUIUXRUUEUVMUVNUXRUUDUVLUUCUXRYPUVKUUBUXS
+      WEWFWGWCVDVFVGVHWHUVHUVPUWBUVHUVPUWBUVHUVPUHZWIPZUUBUFZUVLUGZUYAUUQUUFUBZ
+      UHZUWBWIUUIUXTUVPUYEWIUUIUJZUVHUVPWJUVOUYEKWIUUIUUAUYAUGZUVMUYCUVNUYDUYGU
+      UCUYBUVLUYGUUAUYAUUBUYGUQZWEWKUYGUUAUYAUUQUUFUYHVCWLWMWNUXTUYAUUIOZUYEUHZ
+      UHZUDUYANZROZHIUYLUUQUOTZUOTZUOTZUUQUUFUBZUWBUYKRRUDUYAUYKUYIRRUYAVMZUYKU
+      YIUYEUXTUYJWJZVAZUYARRWOVGZUDROZUYKWPVOZWQZUYKUYDUYQUYKUYCUYDUYKUYIUYEUYS
+      VIZVIUYKYOUYIUYPUUIOZUXEUPUYAUCLUETZUFUYPVUGUFUGZUYDUYQUKUXTYOUYJUVHYOUVP
+      UVHYOUUMUXDVAWRWRUYKUYIVUFUXEUYTUYKUVEUYOUUIOZVUFUXTUVEUYJUVHUVEUVPUWLWRW
+      RZUYKUVFUYNUUIOZVUIUXTUVFUYJUVHUVFUVPUWOWRWRZUYKUYMUXEVUKVUDUXTUXEUYJUVHU
+      XEUVPUXKWRWRZUYLUUQRWDVTZIUYNRWDVTZHUYORWDVTZVUMWSUYKUYARWTZUYPRWTZUHUCUY
+      ANZUCUYPNZUGZXAUYANZXAUYPNZUGZUYLUDUYPNZUGZUPVUHUYKVUQVURUYKUYRVUQVUARRUY
+      AXBVGUYKRRUYPVMZVURUYKVUFVVGVUPUYPRRWOVGRRUYPXBVGXCUYKVVAVVDVVFUYKVUSHVUT
+      UYKVUSUCUVKNZHUYKVUSUCUVLNZVVHUYKUCUYBNZVUSVVIUYKUCUUBOZVVJVUSUGUYKUXGUDX
+      DOZUCUDXEUBZUPVVKUYKUXGVVLVVMUXTUXGUYJUVHUXGUVPUXHWRWRZUYKVUBVVLVUCUDXFVG
+      ZVVMUYKXGVOWSUCUDXHXIZUCUUBUYAXJVGUYKUCUYBUVLUYKUYCUYDVUEVAZXKXLUYKVVKVVI
+      VVHUGVVPUCUUBUVKXJVGXMUYKUVEUXOVVHHUGZVUJUXTUXOUYJUVHUXOUVPUXPWRWRZHUVJRU
+      UIXNZVTXMUYKUVEVUIVUTHUGVUJVUOHUYORUUIXNVTXOUYKVVBIVVCUYKVVBXAUVKNZIUYKVV
+      BXAUVLNZVWAUYKXAUYBNZVVBVWBUYKXAUUBOZVWCVVBUGUYKXAROZVVLXAUDXEUBZUPVWDUYK
+      VWEVVLVWFVWEUYKXPVOZVVOVWFUYKXQVOWSXAUDXHXIZXAUUBUYAXJVGUYKXAUYBUVLVVQXKX
+      LUYKVWDVWBVWAUGVWHXAUUBUVKXJVGXMUYKVWAUCUVJNZIUYKUCXAXRTZUVKNZVWAVWIUYKVW
+      JXAUVKVWJXAUGZUYKXSVOZXTUYKUVEUXOUXGVWKVWIUGZVUJVVSVVNHUVJUCRUUIYAZYBXLUY
+      KUVFUXEVWIIUGZVULVUMIUUQRUUIXNZVTXMXMUYKVVCUCUYONZIUYKVWJUYPNZVVCVWRUYKVW
+      JXAUYPVWMXTUYKUVEVUIUXGVWSVWRUGVUJVUOVVNHUYOUCRUUIYAYBXLUYKUVFVUKVWRIUGVU
+      LVUNIUYNRUUIXNVTXMXOUYKVVEUYLUYKVVEXAUYONZUYLUYKXAXAXRTZUYPNZVVEVWTUYKVXA
+      UDUYPVXAUDUGUYKYCVOXTUYKUVEVUIVWEVXBVWTUGVUJVUOVWGHUYOXARUUIYAYBXLUYKVWTU
+      CUYNNZUYLUYKVWJUYONZVWTVXCUYKVWJXAUYOVWMXTUYKUVFVUKUXGVXDVXCUGVULVUNVVNIU
+      YNUCRUUIYAYBXLUYKUYMUXEVXCUYLUGVUDVUMUYLUUQRUUIXNVTXMXMYDWSUYAUYPYEVTEUYA
+      UYPUUQLYFYBYGUWAUYQCUYLRUVQUYLUGZUVTUYPUUQUUFVXEUVSUYOHUOVXEUVRUYNIUOVXEU
+      VQUYLUUQUOVXEUQVBVJVJVCYHVTYIYJUVHUWBUVPUVHUWBUHZHIYKPZUUQUOTZUOTZUOTZUUQ
+      UUFUBZUVPYKRVXFUWBVXKYKRUJUVHUWBWJUWAVXKCYKRUVQVXGUGZUVTVXJUUQUUFVXLUVSVX
+      IHUOVXLUVRVXHIUOVXLUVQVXGUUQUOVXLUQVBVJVJVCWMWNVXFVXGROZVXKUHZUHZUYFUVPVX
+      OVXJUUIOZVXJUUBUFZUVLUGZVXKUHZUYFVXOUVEVXIUUIOZVXPVXFUVEVXNUVHUVEUWBUWLWR
+      WRZVXOUVFVXHUUIOZVXTVXFUVFVXNUVHUVFUWBUWOWRWRZVXOVXMUXEVYBVXOVXMVXKVXFVXN
+      WJZVAVXFUXEVXNUVHUXEUWBUXKWRWRZVXGUUQRWDVTZIVXHRWDVTZHVXIRWDVTZVXOVXRVXKV
+      XOVXJRWTZUVKRWTZUHUCVXJNZVVHUGZXAVXJNZVWAUGZUHVXRVXOVYIVYJVXORRVXJVMZVYIV
+      XOVXPVYOVYHVXJRRWOVGRRVXJXBVGVXORRUVKVMZVYJVXOUXNVYPVXFUXNVXNUVHUXNUWBUXQ
+      WRWRUVKRRWOVGRRUVKXBVGXCVXOVYLVYNVXOVYKHVVHVXOUVEVXTVYKHUGVYAVYGHVXIRUUIX
+      NVTVXOUVEUXOVVRVYAVXFUXOVXNUVHUXOUWBUXPWRWRZVVTVTXOVXOVYMIVWAVXOVYMUCVXIN
+      ZIVXOVWJVXJNZVYMVYRVXOVWJXAVXJVWLVXOXSVOZXTVXOUVEVXTUXGVYSVYRUGVYAVYGVXFU
+      XGVXNUVHUXGUWBUXHWRWRZHVXIUCRUUIYAYBXLVXOUVFVYBVYRIUGVYCVYFIVXHRUUIXNVTXM
+      VXOVWAVWIIVXOVWKVWAVWIVXOVWJXAUVKVYTXTVXOUVEUXOUXGVWNVYAVYQWUAVWOYBXLVXOU
+      VFUXEVWPVYCVYEVWQVTXMXOXCVXJUVKYLVTVXOVXMVXKVYDVIXCUYEVXSWIVXJUUIUYAVXJUG
+      ZUYCVXRUYDVXKWUBUYBVXQUVLWUBUYAVXJUUBWUBUQZWEWKWUBUYAVXJUUQUUFWUCVCWLYHVT
+      UYEUVOWIKUUIUYAUUAUGZUYCUVMUYDUVNWUDUYBUUCUVLWUDUYAUUAUUBWUDUQZWEWKWUDUYA
+      UUAUUQUUFWUEVCWLWMWNYIYJYMYN $.
+  $}
+
+  ${
+    $d a c $.
+    $d a y $.
+    $d a z $.
+    $d a A $.
+    $d a B $.
+    $d a F $.
+    $d a Q $.
+    $d a W $.
+    $d a Y $.
+    $d c y $.
+    $d c z $.
+    $d c A $.
+    $d c B $.
+    $d c F $.
+    $d c Q $.
+    $d c W $.
+    $d c Y $.
+    $d y z $.
+    $d y A $.
+    $d y B $.
+    $d y F $.
+    $d y Q $.
+    $d y W $.
+    $d y Y $.
+    $d z A $.
+    $d z B $.
+    $d z F $.
+    $d z Q $.
+    $d z W $.
+    $d z Y $.
+    $( Satisfaction of the strongly representing formula built from a kernel
+       ` Q ` , in any semiring.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepsatp $p |- ( ( ( W e. SRing /\ Q e. ( SForm ` 3 ) ) /\ ( A e. (
+        Base ` W ) /\ Y e. ( Base ` W ) ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\
+        F e. ( ( Base ` W ) ^m NN0 ) ) ) -> ( ( A Consn ( Y Consn B ) ) ( (
+        Satn ` W ) ` ( E.n ` ( ( ( FRewn ` Q ) ` ( BVar o. ( 1 Consn ( 2 Consn
+        ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) /\n ( A.n ` ( ( ( BVar ` 0 ) -.<n
+        ( TBSh ` ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) +n 1n ) ) ) \/n ( A.n ` ( (
+        ( BVar ` 0 ) -.<n ( TBSh ` ( TBSh ` ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) )
+        +n 1n ) ) ) ) \/n ( ( ( FRewn ` Q ) ` ( BVar o. ( 3 Consn ( 1 Consn ( 0
+        Consn ( NN0 X. { 0 } ) ) ) ) ) ) ->n ( ( BVar ` 1 ) =n ( BVar ` 4 ) ) )
+        ) ) ) ) ) ) ) F <-> E. c e. ( Base ` W ) ( ( A Consn ( Y Consn ( c
+        Consn B ) ) ) ( ( Satn ` W ) ` Q ) F /\ A. y e. ( Base ` W ) ( y ( lt `
+        W ) ( ( Y ( +g ` W ) c ) ( +g ` W ) ( 1r ` W ) ) -> A. z e. ( Base ` W
+        ) ( z ( lt ` W ) ( ( Y ( +g ` W ) c ) ( +g ` W ) ( 1r ` W ) ) -> ( ( A
+        Consn ( y Consn ( z Consn B ) ) ) ( ( Satn ` W ) ` Q ) F -> y = Y ) ) )
+        ) ) ) $=
+      ( csrg wcel c3 csform cfv wa cbs cn0 cmap co w3a cconsn cbvar c1 c2 cc0
+      csn cxp ccom cfrewn cpln conen ctbsh cnltn c4 ceqn cimn corn caln cann
+      cexn csatn wbr cv wrex cplusg cur cplt wceq wi wral va wb id simp1d
+      simpld sformss csterm wf simprd cfzo cz clt 1nn0 a1i 3nn0 nn0z syl 1lt3
+      3jca elfzo0z sylibr 2nn0 2lt3 0nn0 3pos fconst6g cvv ovex nn0ex elmapg
+      syl2anc mpbird consncl elmapi sigma1rbvf frewncl sselid tcbvarcl caddc
+      stermbvar stermplncl stermone stermoptbshcl 3p1e4 fveq2d eleqtrd
+      stermelnn0 fcnltnn0 c5 4p1e5 5nn0 3lt5 1lt5 5pos 4lt5 4nn0 jca sformeq
+      syl3anc lkndimcln fcornn0 fcalnn0 fcannn0 satnexb simp2d simp3d ibar
+      bitr4d oveq1d breq1d cbvrexvw bitrd adantr satnanb simpr pamnrepwren cres
+      wss fzo0ssnn0 fss fco fvex wfn ffn fvco3 consn0 eqtrd 0p1e1 consnp1
+      eqtr3d eqtr4d 1p1e2 pamnrepl3 satnireseq satnalb cbvralvw wn wo satnorb
+      ctvaln satnnltb tvalnbvar tvalnsbsh tcplncl tconenn0 tvalnpln oveq12d
+      tvalnone breq12d notbid eqthnmim 2p1e3 satneqb eqeq12d imbi12d orbi12d
+      imor ralbidva anbi12d rexbidva ) GJKZELMNZKZOZCGPNZKZHUWOKZOZDUWOQRSZKZFU
+      WSKZOZTZCHDUASZUASZFUBUCUDUEQUEUFUGZUASZUASZUASZUHZEUINZNZUEUBNZUDUBNZUXM
+      UJSZUKUJSZULNZUMSZUXMUXQULNZUMSZUBLUCUXGUASZUASZUHZUXKNZUCUBNZUNUBNZUOSZU
+      PSZUQSZURNZUQSZURNZUSSZUTNGVANZNVBZIVCZUXEUASZFUYMUYNNZVBZIUWOVDZCHUYPDUA
+      SZUASZUASZFEUYNNZVBZAVCZHUYPGVENZSZGVFNZVUGSZGVGNZVBZBVCZVUJVUKVBZCVUFVUM
+      DUASZUASZUASZFVUDVBZVUFHVHZVIZVIZBUWOVJZVIZAUWOVJZOZIUWOVDUXCUYOVKVCZUXEU
+      ASZFUYRVBZVKUWOVDZUYTUXCUYOUXEUWSKZUXAOZVVIOZVVIUXCUWKUYMQKZUYOVVLVLUXCUW
+      KUWMUXCUWNUWRUXBUXCVMZVNZVOZUXCUXLQKZUYLQKZVVMUXCUWLQUXLLVPUXCUWMQLVQNZUX
+      JVRZUXLUWLKUXCUWKUWMVVOVSZUXCQUELVTSZUXIVRZVVTUXCUXIVWBQRSZKZVWCUXCUCVWBK
+      ZUXHVWDKZVWEUXCUCQKZLWAKZUCLWBVBZTVWFUXCVWHVWIVWJVWHUXCWCWDZUXCLQKZVWIVWL
+      UXCWEWDZLWFWGZVWJUXCWHWDWIUCLWJWKZUXCUDVWBKZUXGVWDKZVWGUXCUDQKZVWIUDLWBVB
+      ZTVWPUXCVWRVWIVWSVWRUXCWLWDZVWNVWSUXCWMWDZWIUDLWJWKZUXCUEVWBKZUXFVWDKZVWQ
+      UXCUEQKZVWIUELWBVBZTVXCUXCVXEVWIVXFVXEUXCWNWDZVWNVXFUXCWOWDZWIUELWJWKZUXC
+      VXDQVWBUXFVRZUXCVXCVXJVXIQUEVWBWPWGUXCVWBWQKZQWQKZVXDVXJVLVXKUXCUELVTWRWD
+      VXLUXCWSWDZVWBQUXFWQWQWTXAXBZUEUXFVWBXCXAZUDUXGVWBXCXAZUCUXHVWBXCXAUXIVWB
+      QXDWGZUXILXEWGEUXJLLXFXAXGZUXCUYKQKZVVRUXCUXRQKZUYJQKZVXSUXCUXMQKZUXQQKZV
+      XTUXCVXEVYBVXGUEXHWGZUXCUXQUNVQNZKZVYCUXCUXQLUCXISZVQNZVYEUXCUXPVVSKZUXQV
+      YHKUXCUXOVVSKZUKVVSKZVYIUXCUXNVVSKZUXMVVSKZVYJUXCVYLVWSVXAUXCVWLVWRVYLVWS
+      VLVWMVWTUDLXJXAXBUXCVYMVXFVXHUXCVWLVXEVYMVXFVLVWMVXGUELXJXAXBUXNUXMLXKXAU
+      XCVWLVYKVWMLXLWGUXOUKLXKXAZUXPLXMWGUXCVYGUNVQVYGUNVHZUXCXNWDZXOXPZUXQUNXQ
+      WGZUXMUXQXRXAZUXCUYIQKZVYAUXCUXTQKZUYHQKZVYTUXCVYBUXSQKZWUAVYDUXCUXSXSVQN
+      ZKWUCUXCUXSUNUCXISZVQNZWUDUXCVYFUXSWUFKVYQUXQUNXMWGUXCWUEXSVQWUEXSVHUXCXT
+      WDXOXPUXSXSXQWGZUXMUXSXRXAZUXCXSMNZQUYHXSVPUXCUYDWUIKZUYGWUIKZUYHWUIKUXCU
+      WMQWUDUYCVRZWUJVWAUXCQUEXSVTSZUYBVRZWULUXCUYBWUMQRSZKZWUNUXCLWUMKZUYAWUOK
+      ZWUPUXCVWLXSWAKZLXSWBVBZTWUQUXCVWLWUSWUTVWMUXCXSQKZWUSWVAUXCYAWDZXSWFWGZW
+      UTUXCYBWDWILXSWJWKZUXCUCWUMKZUXGWUOKZWURUXCVWHWUSUCXSWBVBZTWVEUXCVWHWUSWV
+      GVWKWVCWVGUXCYCWDZWIUCXSWJWKZUXCUEWUMKZUXFWUOKZWVFUXCVXEWUSUEXSWBVBZTWVJU
+      XCVXEWUSWVLVXGWVCWVLUXCYDWDWIUEXSWJWKZUXCWVKQWUMUXFVRZUXCWVJWVNWVMQUEWUMW
+      PWGUXCWUMWQKZVXLWVKWVNVLWVOUXCUEXSVTWRWDVXMWUMQUXFWQWQWTXAXBUEUXFWUMXCXAZ
+      UCUXGWUMXCXAZLUYAWUMXCXAUYBWUMQXDWGZUYBXSXEWGEUYCXSLXFXAZUXCWUKUYEWUDKZUY
+      FWUDKZOZUXCWVTWWAUXCWVTWVGWVHUXCWVAVWHWVTWVGVLWVBVWKUCXSXJXAXBUXCWWAUNXSW
+      BVBZWWCUXCYEWDUXCWVAUNQKZWWAWWCVLWVBWWDUXCYFWDZUNXSXJXAXBYGUXCWVAUYEQKZUY
+      FQKZWUKWWBVLWVBUXCVWHWWFVWKUCXHWGZUXCWWDWWGWWEUNXHWGZUYEUYFXSYHYIXBZUYDUY
+      GXSYJXAXGZUXTUYHYKXAZUYIYLWGZUXRUYJYKXAZUYKYLWGZUXLUYLYMXAUYMUXEFJGVKYNXA
+      UXCVVKVVIVVLVLUXCVVJUXAUXCUWPUXDUWSKZVVJUXCUWPUWQUXCUWNUWRUXBVVNYOZVOZUXC
+      UWQUWTWWPUXCUWPUWQWWQVSZUXCUWTUXAUXCUWNUWRUXBVVNYPZVOZHDUWOXCXAZCUXDUWOXC
+      XAZUXCUWTUXAWWTVSZYGVVKVVIYQWGYRVVIUYTVLUXCVVHUYSVKIUWOVVFUYPVHZVVGUYQFUY
+      RWXEVVFUYPUXEUAWXEVMYSYTUUAWDUUBUXCUYSVVEIUWOUXCUYPUWOKZOZUYSUYQFUXLUYNNV
+      BZUYQFUYLUYNNVBZOZVVEWXGUWKVVQVVRUYSWXJVLUXCUWKWXFVVPUUCZUXCVVQWXFVXRUUCU
+      XCVVRWXFWWOUUCUXLUYQUYLFJGUUDYIWXGWXHVUEWXIVVDWXGWXHUYQUXIUHZFVUDVBZVUEWX
+      GUWKVWCOUWMUYQUWSKZUXAOZOWXHWXMVLWXGUWKVWCWXKUXCVWCWXFVXQUUCZYGWXGUWMWXOU
+      XCUWMWXFVWAUUCZWXGWXNUXAWXGWXFVVJWXNUXCWXFUUEZUXCVVJWXFWXCUUCZUYPUXEUWOXC
+      XAZUXCUXAWXFWXDUUCZYGZYGEUYQUXIFLLGUUFXAWXGUWKUWMWXLUWSKZVUCUWSKZUXATZWXL
+      VWBUUGVUCVWBUUGVHZOWXMVUEVLWXKWXQWXGWYEWYFWXGWYCWYDUXAWXGWYCQUWOWXLVRZWXG
+      QUWOUYQVRZQQUXIVRZWYGWXGWXNWYHWXTUYQUWOQXDWGWXGVWCVWBQUUHZWYIWXPWYJWXGLUU
+      IWDQVWBQUXIUUJXAZQQUWOUYQUXIUUKXAWXGUWOWQKZVXLWYCWYGVLWYLWXGGPUULWDZUXCVX
+      LWXFVXMUUCZUWOQWXLWQWQWTXAXBZWXGUWPVUBUWSKZWYDUXCUWPWXFWWRUUCZWXGUWQVUAUW
+      SKZWYPUXCUWQWXFWWSUUCZWXGWXFUWTWYRWXRUXCUWTWXFWXAUUCZUYPDUWOXCXAZHVUAUWOX
+      CXAZCVUBUWOXCXAZWYAWIWXGWXLQUUMZVUCQUUMZOUEWXLNZUEVUCNZVHZUCWXLNZUCVUCNZV
+      HZUDWXLNZUDVUCNZVHZTWYFWXGXUDXUEWXGWYGXUDWXGWYCWYGWYOWXLUWOQXDWGQUWOWXLUU
+      NWGWXGQUWOVUCVRZXUEWXGWYDXUOXUCVUCUWOQXDWGQUWOVUCUUNWGYGWXGXUHXUKXUNWXGXU
+      FCXUGWXGXUFUCUYQNZCWXGXUFUEUXINZUYQNZXUPWXGWYIVXEXUFXURVHWYKUXCVXEWXFVXGU
+      UCZQQUEUYQUXIUUOXAWXGXUQUCUYQWXGVWFVWGXUQUCVHUXCVWFWXFVWOUUCZUXCVWGWXFVXP
+      UUCZUCUXHVWBVWDUUPXAXOUUQWXGXUPUEUXENZCWXGUEUCXISZUYQNZXUPXVBWXGXVCUCUYQX
+      VCUCVHZWXGUURWDZXOWXGWXFVVJVXEXVDXVBVHZWXRWXSXUSUYPUXEUEUWOUWSUUSZYIUUTWX
+      GUWPWWPXVBCVHZWYQUXCWWPWXFWXBUUCZCUXDUWOUWSUUPXAZUUQUUQWXGUWPWYPXUGCVHWYQ
+      XUBCVUBUWOUWSUUPXAUVAWXGXUIHXUJWXGXUIUDUYQNZHWXGXUIUCUXINZUYQNZXVLWXGWYIV
+      WHXUIXVNVHWYKUXCVWHWXFVWKUUCZQQUCUYQUXIUUOXAWXGXVMUDUYQWXGXVMUEUXHNZUDWXG
+      XVCUXINZXVMXVPWXGXVCUCUXIXVFXOWXGVWFVWGVXEXVQXVPVHXUTXVAXUSUCUXHUEVWBVWDU
+      USYIUUTWXGVWPVWQXVPUDVHUXCVWPWXFVXBUUCZUXCVWQWXFVXOUUCZUDUXGVWBVWDUUPXAUU
+      QXOUUQWXGXVLUCUXENZHWXGUCUCXISZUYQNZXVLXVTWXGXWAUDUYQXWAUDVHZWXGUVBWDZXOW
+      XGWXFVVJVWHXWBXVTVHZWXRWXSXVOUYPUXEUCUWOUWSUUSZYIUUTWXGXVTUEUXDNZHWXGXVCU
+      XENZXVTXWGWXGXVCUCUXEXVFXOWXGUWPWWPVXEXWHXWGVHZWYQXVJXUSCUXDUEUWOUWSUUSZY
+      IUUTWXGUWQUWTXWGHVHZWYSWYTHDUWOUWSUUPXAZUUQUUQZUUQWXGXUJUEVUBNZHWXGXVCVUC
+      NZXUJXWNWXGXVCUCVUCXVFXOWXGUWPWYPVXEXWOXWNVHWYQXUBXUSCVUBUEUWOUWSUUSYIUUT
+      WXGUWQWYRXWNHVHWYSXUAHVUAUWOUWSUUPXAUUQUVAWXGXULUYPXUMWXGXULUEUYQNZUYPWXG
+      XULUDUXINZUYQNZXWPWXGWYIVWRXULXWRVHWYKUXCVWRWXFVWTUUCZQQUDUYQUXIUUOXAWXGX
+      WQUEUYQWXGXWQUCUXHNZUEWXGXWAUXINZXWQXWTWXGXWAUDUXIXWDXOWXGVWFVWGVWHXXAXWT
+      VHXUTXVAXVOUCUXHUCVWBVWDUUSYIUUTWXGXWTUEUXGNZUEWXGXVCUXHNZXWTXXBWXGXVCUCU
+      XHXVFXOWXGVWPVWQVXEXXCXXBVHXVRXVSXUSUDUXGUEVWBVWDUUSYIUUTWXGVXCVXDXXBUEVH
+      ZUXCVXCWXFVXIUUCUXCVXDWXFVXNUUCUEUXFVWBVWDUUPXAZUUQUUQXOUUQWXGWXFVVJXWPUY
+      PVHWXRWXSUYPUXEUWOUWSUUPXAZUUQWXGXUMUCVUBNZUYPWXGXWAVUCNZXUMXXGWXGXWAUDVU
+      CXWDXOWXGUWPWYPVWHXXHXXGVHWYQXUBXVOCVUBUCUWOUWSUUSYIUUTWXGXXGUEVUANZUYPWX
+      GXVCVUBNZXXGXXIWXGXVCUCVUBXVFXOWXGUWQWYRVXEXXJXXIVHWYSXUAXUSHVUAUEUWOUWSU
+      USYIUUTWXGWXFUWTXXIUYPVHWXRWYTUYPDUWOUWSUUPXAUUQUUQUVAWIWXLVUCUVCXAYGEWXL
+      VUCFLJGUVDYIUUBWXGWXIVUFUYQUASZFUYKUYNNZVBZAUWOVJZVVDWXGWXIVVFUYQUASZFXXL
+      VBZVKUWOVJZXXNWXGWXIWXOXXQOZXXQWXGUWKVXSWXIXXRVLWXKUXCVXSWXFWWNUUCUYKUYQF
+      JGVKUVEXAWXGWXOXXQXXRVLWYBWXOXXQYQWGYRXXQXXNVLWXGXXPXXMVKAUWOVVFVUFVHZXXO
+      XXKFXXLXXSVVFVUFUYQUAXXSVMYSYTUVFWDUUBWXGXXMVVCAUWOWXGVUFUWOKZOZXXMVULUVG
+      ZVVBUVHZVVCXYAXXMXXKFUXRUYNNVBZXXKFUYJUYNNVBZUVHZXYCXYAUWKVXTVYAXXMXYFVLW
+      XGUWKXXTWXKUUCZWXGVXTXXTUXCVXTWXFVYSUUCUUCWXGVYAXXTUXCVYAWXFWWMUUCUUCUXRX
+      XKUYJFJGUVIYIXYAXYDXYBXYEVVBXYAXYDXXKFUXMGUVJNZNZSZXXKFUXQXYHNSZVUKVBZUVG
+      ZXYBXYAXYDXXKUWSKZUXAOZXYMOZXYMXYAUWKVYBVYCXYDXYPVLXYGWXGVYBXXTUXCVYBWXFV
+      YDUUCZUUCZWXGVYCXXTUXCVYCWXFVYRUUCUUCUXMXXKUXQFJGUVKYIXYAXYOXYMXYPVLXYAXY
+      NUXAXYAXXTWXNXYNWXGXXTUUEZWXGWXNXXTWXTUUCZVUFUYQUWOXCXAZWXGUXAXXTWYAUUCZY
+      GZXYOXYMYQWGYRXYAXYLVULXYAXYJVUFXYKVUJVUKXYAXYJUEXXKNZVUFXYAUWKXYOVXEXYJY
+      UDVHXYGYUCWXGVXEXXTXUSUUCZUEXXKFJGUVLYIXYAXXTWXNYUDVUFVHZXYSXYTVUFUYQUWOU
+      WSUUPXAZUUQXYAUYQFUXPXYHNSZXYKVUJXYAUWKWXOXXTVYIOYUHXYKVHXYGWXGWXOXXTWYBU
+      UCXYAXXTVYIXYSWXGVYIXXTUXCVYIWXFVYNUUCUUCYGUXPUYQFLJGVUFUVMYIWXGYUHVUJVHX
+      XTWXGYUHUYQFUXOXYHNSZUYQFUKXYHNSZVUGSZVUJWXGUWKWXOUXOQKZUKQKZOYUHYUKVHWXK
+      WYBWXGYULYUMWXGUXNQKZVYBYULWXGVWRYUNXWSUDXHWGZXYQUXNUXMUVNXAYUMWXGUVOWDYG
+      UXOUYQUKFJGUVPYIWXGYUIVUHYUJVUIVUGWXGYUIUYQFUXNXYHNSZUYQFXYISZVUGSZVUHWXG
+      UWKWXOYUNVYBOYUIYURVHWXKWYBWXGYUNVYBYUOXYQYGUXNUYQUXMFJGUVPYIWXGYUPHYUQUY
+      PVUGWXGYUPXVLHWXGUWKWXOVWRYUPXVLVHWXKWYBXWSUDUYQFJGUVLYIXWMUUQWXGYUQXWPUY
+      PWXGUWKWXOVXEYUQXWPVHWXKWYBXUSUEUYQFJGUVLYIXXFUUQUVQUUQWXGUWKWXOYUJVUIVHW
+      XKWYBUYQFJGUVRXAUVQUUQUUCUUTZUVSUVTUUBXYAXYEVUMXXKUASZFUYIUYNNZVBZBUWOVJZ
+      VVBXYAXYEVVFXXKUASZFYVAVBZVKUWOVJZYVCXYAXYEXYOYVFOZYVFXYAUWKVYTXYEYVGVLXY
+      GWXGVYTXXTUXCVYTWXFWWLUUCUUCUYIXXKFJGVKUVEXAXYAXYOYVFYVGVLYUCXYOYVFYQWGYR
+      YVFYVCVLXYAYVEYVBVKBUWOVVFVUMVHZYVDYUTFYVAYVHVVFVUMXXKUAYVHVMYSYTUVFWDUUB
+      XYAYVBVVABUWOXYAVUMUWOKZOZYVBVUNUVGZVUTUVHZVVAYVJYVBYUTFUXTUYNNVBZYUTFUYH
+      UYNNVBZUVHZYVLYVJUWKWUAWUBYVBYVOVLXYAUWKYVIXYGUUCZXYAWUAYVIWXGWUAXXTUXCWU
+      AWXFWUHUUCUUCUUCXYAWUBYVIWXGWUBXXTUXCWUBWXFWWKUUCUUCUUCUXTYUTUYHFJGUVIYIY
+      VJYVMYVKYVNVUTYVJYVMYUTFXYISZYUTFUXSXYHNSZVUKVBZUVGZYVKYVJYVMYUTUWSKZUXAO
+      ZYVTOZYVTYVJUWKVYBWUCYVMYWCVLYVPXYAVYBYVIXYRUUCXYAWUCYVIWXGWUCXXTUXCWUCWX
+      FWUGUUCUUCUUCUXMYUTUXSFJGUVKYIYVJYWBYVTYWCVLYVJYWAUXAYVJYVIXYNYWAXYAYVIUU
+      EZXYAXYNYVIYUAUUCZVUMXXKUWOXCXAZXYAUXAYVIYUBUUCZYGZYWBYVTYQWGYRYVJYVSVUNY
+      VJYVQVUMYVRVUJVUKYVJYVQUEYUTNZVUMYVJUWKYWBVXEYVQYWIVHYVPYWHXYAVXEYVIYUEUU
+      CZUEYUTFJGUVLYIYVJYVIXYNYWIVUMVHYWDYWEVUMXXKUWOUWSUUPXAZUUQYVJXYKYVRVUJYV
+      JUWKXYOYVIVYFOXYKYVRVHYVPXYAXYOYVIYUCUUCYVJYVIVYFYWDXYAVYFYVIWXGVYFXXTUXC
+      VYFWXFVYQUUCUUCUUCYGUXQXXKFUNJGVUMUVMYIXYAXYKVUJVHYVIYUSUUCUUTUVSUVTUUBYV
+      JYVNYUTFUYDUYNNVBZYUTFUYGUYNNVBZVIZVUTYVJUWKWUJWUKOZOYWBYVNYWNVLYVJUWKYWO
+      YVPYVJWUJWUKXYAWUJYVIWXGWUJXXTUXCWUJWXFWVSUUCUUCUUCXYAWUKYVIWXGWUKXXTUXCW
+      UKWXFWWJUUCUUCUUCYGYGYWHUYDYUTUYGFXSJGUWAXAYVJYWLVURYWMVUSYVJYWLYUTUYBUHZ
+      FVUDVBZVURYVJUWKWUNOUWMYWBOYWLYWQVLYVJUWKWUNYVPXYAWUNYVIWXGWUNXXTUXCWUNWX
+      FWVRUUCUUCUUCZYGYVJUWMYWBXYAUWMYVIWXGUWMXXTWXQUUCUUCZYWHYGEYUTUYBFXSLGUUF
+      XAYVJUWKUWMYWPUWSKZVUQUWSKZUXATZYWPVWBUUGVUQVWBUUGVHZOYWQVURVLYVPYWSYVJYX
+      BYXCYVJYWTYXAUXAYVJYWTQUWOYWPVRZYVJQUWOYUTVRZQQUYBVRZYXDYVJYWAYXEYWFYUTUW
+      OQXDWGYVJWUNWUMQUUHZYXFYWRYXGYVJXSUUIWDQWUMQUYBUUJXAZQQUWOYUTUYBUUKXAYVJW
+      YLVXLYWTYXDVLXYAWYLYVIWXGWYLXXTWYMUUCUUCXYAVXLYVIWXGVXLXXTWYNUUCUUCUWOQYW
+      PWQWQWTXAXBZYVJUWPVUPUWSKZYXAXYAUWPYVIWXGUWPXXTWYQUUCUUCZYVJXXTVUOUWSKZYX
+      JXYAXXTYVIXYSUUCZYVJYVIUWTYXLYWDXYAUWTYVIWXGUWTXXTWYTUUCUUCZVUMDUWOXCXAZV
+      UFVUOUWOXCXAZCVUPUWOXCXAZYWGWIYVJYWPQUUMZVUQQUUMZOUEYWPNZUEVUQNZVHZUCYWPN
+      ZUCVUQNZVHZUDYWPNZUDVUQNZVHZTYXCYVJYXRYXSYVJYXDYXRYVJYWTYXDYXIYWPUWOQXDWG
+      QUWOYWPUUNWGYVJQUWOVUQVRZYXSYVJYXAYYIYXQVUQUWOQXDWGQUWOVUQUUNWGYGYVJYYBYY
+      EYYHYVJYXTCYYAYVJYXTLYUTNZCYVJYXTUEUYBNZYUTNZYYJYVJYXFVXEYXTYYLVHYXHYWJQQ
+      UEYUTUYBUUOXAYVJYYKLYUTYVJWUQWURYYKLVHXYAWUQYVIWXGWUQXXTUXCWUQWXFWVDUUCUU
+      CUUCZXYAWURYVIWXGWURXXTUXCWURWXFWVQUUCUUCUUCZLUYAWUMWUOUUPXAXOUUQYVJYYJUD
+      XXKNZCYVJUDUCXISZYUTNZYYJYYOYVJYYPLYUTYYPLVHYVJUWBWDZXOYVJYVIXYNVWRYYQYYO
+      VHYWDYWEXYAVWRYVIWXGVWRXXTXWSUUCUUCZVUMXXKUDUWOUWSUUSYIUUTYVJYYOXUPCYVJXW
+      AXXKNZYYOXUPYVJXWAUDXXKXYAXWCYVIWXGXWCXXTXWDUUCUUCZXOYVJXXTWXNVWHYYTXUPVH
+      YXMXYAWXNYVIXYTUUCZXYAVWHYVIWXGVWHXXTXVOUUCUUCZVUFUYQUCUWOUWSUUSYIUUTYVJX
+      UPXVBCYVJXVDXUPXVBYVJXVCUCUYQXYAXVEYVIWXGXVEXXTXVFUUCUUCZXOYVJWXFVVJVXEXV
+      GXYAWXFYVIWXGWXFXXTWXRUUCUUCZXYAVVJYVIWXGVVJXXTWXSUUCUUCZYWJXVHYIUUTXYAXV
+      IYVIWXGXVIXXTXVKUUCUUCUUQUUQUUQUUQYVJUWPYXJYYACVHYXKYXPCVUPUWOUWSUUPXAUVA
+      YVJYYCVUFYYDYVJYYCUCYUTNZVUFYVJYYCUCUYBNZYUTNZUUUGYVJYXFVWHYYCUUUIVHYXHUU
+      UCQQUCYUTUYBUUOXAYVJUUUHUCYUTYVJUUUHUEUYANZUCYVJXVCUYBNZUUUHUUUJYVJXVCUCU
+      YBUUUDXOYVJWUQWURVXEUUUKUUUJVHYYMYYNYWJLUYAUEWUMWUOUUSYIUUTYVJWVEWVFUUUJU
+      CVHXYAWVEYVIWXGWVEXXTUXCWVEWXFWVIUUCUUCUUCZXYAWVFYVIWXGWVFXXTUXCWVFWXFWVP
+      UUCUUCUUCZUCUXGWUMWUOUUPXAUUQXOUUQYVJUUUGYUDVUFYVJXVCYUTNZUUUGYUDYVJXVCUC
+      YUTUUUDXOYVJYVIXYNVXEUUUNYUDVHYWDYWEYWJVUMXXKUEUWOUWSUUSYIUUTXYAYUFYVIYUG
+      UUCUUQZUUQYVJYYDUEVUPNZVUFYVJXVCVUQNZYYDUUUPYVJXVCUCVUQUUUDXOYVJUWPYXJVXE
+      UUUQUUUPVHYXKYXPYWJCVUPUEUWOUWSUUSYIUUTYVJXXTYXLUUUPVUFVHYXMYXOVUFVUOUWOU
+      WSUUPXAUUQUVAYVJYYFVUMYYGYVJYYFYWIVUMYVJYYFUDUYBNZYUTNZYWIYVJYXFVWRYYFUUU
+      SVHYXHYYSQQUDYUTUYBUUOXAYVJUUURUEYUTYVJUUURUCUYANZUEYVJXWAUYBNZUUURUUUTYV
+      JXWAUDUYBUUUAXOYVJWUQWURVWHUUVAUUUTVHYYMYYNUUUCLUYAUCWUMWUOUUSYIUUTYVJUUU
+      TXXBUEYVJXVCUYANZUUUTXXBYVJXVCUCUYAUUUDXOYVJWVEWVFVXEUUVBXXBVHUUULUUUMYWJ
+      UCUXGUEWUMWUOUUSYIUUTXYAXXDYVIWXGXXDXXTXXEUUCUUCUUQUUQXOUUQYWKUUQYVJYYGUC
+      VUPNZVUMYVJXWAVUQNZYYGUUVCYVJXWAUDVUQUUUAXOYVJUWPYXJVWHUUVDUUVCVHYXKYXPUU
+      UCCVUPUCUWOUWSUUSYIUUTYVJUUVCUEVUONZVUMYVJXVCVUPNZUUVCUUVEYVJXVCUCVUPUUUD
+      XOYVJXXTYXLVXEUUVFUUVEVHYXMYXOYWJVUFVUOUEUWOUWSUUSYIUUTYVJYVIUWTUUVEVUMVH
+      YWDYXNVUMDUWOUWSUUPXAUUQUUQUVAWIYWPVUQUVCXAYGEYWPVUQFLJGUVDYIUUBYVJYWMYUT
+      FUYEXYHNSZYUTFUYFXYHNSZVHZVUSYVJYWMYWBUUVIOZUUVIYVJUWKWWFWWGYWMUUVJVLYVPX
+      YAWWFYVIWXGWWFXXTUXCWWFWXFWWHUUCUUCUUCXYAWWGYVIWXGWWGXXTUXCWWGWXFWWIUUCUU
+      CUUCUYEYUTUYFFJGUWCYIYVJYWBUUVIUUVJVLYWHYWBUUVIYQWGYRYVJUUVGVUFUUVHHYVJUU
+      VGUUUGVUFYVJUWKYWBVWHUUVGUUUGVHYVPYWHUUUCUCYUTFJGUVLYIUUUOUUQYVJUUVHUNYUT
+      NZHYVJUWKYWBWWDUUVHUUVKVHYVPYWHXYAWWDYVIWXGWWDXXTUXCWWDWXFWWEUUCUUCUUCUNY
+      UTFJGUVLYIYVJUUVKLXXKNZHYVJVYGYUTNZUUVKUUVLYVJVYGUNYUTXYAVYOYVIWXGVYOXXTU
+      XCVYOWXFVYPUUCUUCUUCXOYVJYVIXYNVWLUUVMUUVLVHYWDYWEXYAVWLYVIWXGVWLXXTUXCVW
+      LWXFVWMUUCUUCUUCVUMXXKLUWOUWSUUSYIUUTYVJUUVLXVLHYVJYYPXXKNZUUVLXVLYVJYYPL
+      XXKYYRXOYVJXXTWXNVWRUUVNXVLVHYXMUUUBYYSVUFUYQUDUWOUWSUUSYIUUTYVJXVLXVTHYV
+      JXWBXVLXVTYVJXWAUDUYQUUUAXOYVJWXFVVJVWHXWEUUUEUUUFUUUCXWFYIUUTYVJXVTXWGHY
+      VJXWHXVTXWGYVJXVCUCUXEUUUDXOYVJUWPWWPVXEXWIYXKXYAWWPYVIWXGWWPXXTXVJUUCUUC
+      YWJXWJYIUUTXYAXWKYVIWXGXWKXXTXWLUUCUUCUUQUUQUUQUUQUUQUWDUUBUWEUUBUWFUUBVV
+      AYVLVLYVJVUNVUTUWGWDYRUWHUUBUWFUUBVVCXYCVLXYAVULVVBUWGWDYRUWHUUBUWIUUBUWJ
+      UUB $.
+  $}
+
+  ${
+    $d o p $.
+    $d o B $.
+    $d o H $.
+    $d o Q $.
+    $d o W $.
+    $d o X $.
+    $d o Y $.
+    $d o Z $.
+    $d p B $.
+    $d p H $.
+    $d p Q $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d p Z $.
+    $( Absoluteness of a bounded formula with three bound variables at
+       numerals, ~ pamnrepabs for assignments given as lists.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepabs3 $p |- ( ( ( W e. SRing /\ A. p e. PAmn W |=n p ) /\ ( 3
+        Delta0n Q /\ ( FSh ` Q ) = Q ) /\ ( ( X e. NN0 /\ Y e. NN0 /\ Z e. NN0
+        ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ H e. ( ( Base ` W ) ^m NN0 ) ) )
+        ) -> ( ( ( X ( .g ` W ) ( 1r ` W ) ) Consn ( ( Y ( .g ` W ) ( 1r ` W )
+        ) Consn ( ( Z ( .g ` W ) ( 1r ` W ) ) Consn B ) ) ) ( ( Satn ` W ) ` Q
+        ) H <-> ( X Consn ( Y Consn ( Z Consn ( NN0 X. { 0 } ) ) ) ) ( ( Satn `
+        ( CCfld |`s NN0 ) ) ` Q ) ( NN0 X. { 0 } ) ) ) $=
+      ( csrg wcel cv cmodn wbr cpamn wral wa c3 cdelta0n cfsh cfv wceq cn0 w3a
+      cbs cmap co vo cc0 csn cxp cconsn cur cmg cmpt csatn ccnfld cress csform
+      cfzo cres wb id simp1d simpld simp2d delta0nsf syl simprd wf cmnd adantr
+      srgmnd simp3d 0nn0 a1i fconst6g cvv nn0ex elmapg syl2anc mpbird consncl
+      elmapi simpr ffvelcdmd eqid srgidcl mulgnn0cl syl3anc fmptd fvex 3jca wfn
+      c1 c2 ffn jca eqidd fveq2d oveq1d consn0 eqtrd fvmptd eqtr4d caddc 0p1e1
+      consnp1 eqtr3d 1nn0 1p1e2 2nn0 pamnrepl3 satnireseq pamnrepabs bitr3d ) D
+      IJZDHKLMHNOZPZQBRMZBSTBUAZPZEUBJZFUBJZGUBJZUCZADUDTZUBUEUFZJZCYGJZPZPZUCZ
+      UGUBUGKZEFGUBUHUIUJZUKUFZUKUFZUKUFZTZDULTZDUMTZUFZUNZCBDUOTTZMZEYSYTUFZFY
+      SYTUFZGYSYTUFZAUKUFZUKUFZUKUFZCUUCMZYQYNBUPUBUQUFUOTTMZYLXPBQURTJZUUBYGJZ
+      UUJYGJZYIUCZUUBUHQUSUFZUTUUJUUQUTUAZPUUDUUKVAYLXPXQYLXRYAYKYLVBZVCZVDZYLQ
+      UBJZUUMYLXSUVBUUMPYLXSXTYLXRYAYKUUSVEZVDBQVFVGVHYLUUPUURYLUUNUUOYIYLUUNUB
+      YFUUBVIZYLUGUBUUAYFUUBYLYMUBJZPZDVJJZYRUBJYSYFJZUUAYFJUVFXPUVGYLXPUVEUVAV
+      KZDVLZVGUVFUBUBYMYQYLUBUBYQVIZUVEYLYQUBUBUEUFZJZUVKYLYBYPUVLJZUVMYLYBYCYD
+      YLYEYJYLXRYAYKUUSVMZVDZVCZYLYCYOUVLJZUVNYLYBYCYDUVPVEZYLYDYNUVLJZUVRYLYBY
+      CYDUVPVMZYLUVTUBUBYNVIZYLUHUBJZUWBUWCYLVNVOZUBUHUBVPVGYLUBVQJZUWEUVTUWBVA
+      UWEYLVRVOZUWFUBUBYNVQVQVSVTWAZGYNUBWBVTZFYOUBWBVTZEYPUBWBVTZYQUBUBWCVGVKY
+      LUVEWDWEUVFXPUVHUVIYFDYSYFWFZYSWFWGZVGYFYTDYRYSUWKYTWFZWHWIUUBWFWJYLYFVQJ
+      ZUWEUUNUVDVAUWNYLDUDWKVOUWFYFUBUUBVQVQVSVTWAZYLUUEYFJZUUIYGJZUUOYLUVGYBUV
+      HUWPYLXPUVGUVAUVJVGZUVQYLXPUVHUVAUWLVGZYFYTDEYSUWKUWMWHWIZYLUUFYFJZUUHYGJ
+      ZUWQYLUVGYCUVHUXAUWRUVSUWSYFYTDFYSUWKUWMWHWIZYLUUGYFJZYHUXBYLUVGYDUVHUXDU
+      WRUWAUWSYFYTDGYSUWKUWMWHWIZYLYHYIYLYEYJUVOVHZVDZUUGAYFWBVTZUUFUUHYFWBVTZU
+      UEUUIYFWBVTZYLYHYIUXFVHZWLYLUUBUBWMZUUJUBWMZPUHUUBTZUHUUJTZUAZWNUUBTZWNUU
+      JTZUAZWOUUBTZWOUUJTZUAZUCUURYLUXLUXMYLUVDUXLYLUUNUVDUWOUUBYFUBWCVGUBYFUUB
+      WPVGYLUBYFUUJVIZUXMYLUUOUYCUXJUUJYFUBWCVGUBYFUUJWPVGWQYLUXPUXSUYBYLUXNUUE
+      UXOYLUGUHUUAUUEUBUUBYFYLUUBWRZYLYMUHUAZPZUUAUHYQTZYSYTUFZUUEUYFYRUYGYSYTU
+      YFYMUHYQYLUYEWDWSWTYLUYHUUEUAUYEYLUYGEYSYTYLYBUVNUYGEUAUVQUWIEYPUBUVLXAVT
+      WTVKXBUWDUWTXCYLUWPUWQUXOUUEUAUWTUXIUUEUUIYFYGXAVTXDYLUXQUUFUXRYLUGWNUUAU
+      UFUBUUBYFUYDYLYMWNUAZPZUUAWNYQTZYSYTUFZUUFUYJYRUYKYSYTUYJYMWNYQYLUYIWDWSW
+      TYLUYLUUFUAUYIYLUYKFYSYTYLUYKUHYPTZFYLUHWNXEUFZYQTZUYKUYMYLUYNWNYQUYNWNUA
+      YLXFVOZWSYLYBUVNUWCUYOUYMUAUVQUWIUWDEYPUHUBUVLXGWIXHYLYCUVRUYMFUAUVSUWHFY
+      OUBUVLXAVTXBWTVKXBWNUBJZYLXIVOZUXCXCYLUXRUHUUITZUUFYLUYNUUJTZUXRUYSYLUYNW
+      NUUJUYPWSYLUWPUWQUWCUYTUYSUAUWTUXIUWDUUEUUIUHYFYGXGWIXHYLUXAUXBUYSUUFUAUX
+      CUXHUUFUUHYFYGXAVTXBXDYLUXTUUGUYAYLUGWOUUAUUGUBUUBYFUYDYLYMWOUAZPZUUAWOYQ
+      TZYSYTUFZUUGVUBYRVUCYSYTVUBYMWOYQYLVUAWDWSWTYLVUDUUGUAVUAYLVUCGYSYTYLVUCW
+      NYPTZGYLWNWNXEUFZYQTZVUCVUEYLVUFWOYQVUFWOUAYLXJVOZWSYLYBUVNUYQVUGVUEUAUVQ
+      UWIUYREYPWNUBUVLXGWIXHYLVUEUHYOTZGYLUYNYPTZVUEVUIYLUYNWNYPUYPWSYLYCUVRUWC
+      VUJVUIUAUVSUWHUWDFYOUHUBUVLXGWIXHYLYDUVTVUIGUAUWAUWGGYNUBUVLXAVTXBXBWTVKX
+      BWOUBJYLXKVOUXEXCYLUYAWNUUITZUUGYLVUFUUJTZUYAVUKYLVUFWOUUJVUHWSYLUWPUWQUY
+      QVULVUKUAUWTUXIUYRUUEUUIWNYFYGXGWIXHYLVUKUHUUHTZUUGYLUYNUUITZVUKVUMYLUYNW
+      NUUIUYPWSYLUXAUXBUWCVUNVUMUAUXCUXHUWDUUFUUHUHYFYGXGWIXHYLUXDYHVUMUUGUAUXE
+      UXGUUGAYFYGXAVTXBXBXDWLUUBUUJXLVTWQBUUBUUJCQIDXMWIYLXRYAUVMYIPUUDUULVAUUT
+      UVCYLUVMYIUWJUXKWQBUGYQCQDHXNWIXO $.
+  $}
+
+  ${
+    $d b c $.
+    $d b e $.
+    $d b f $.
+    $d b i $.
+    $d b j $.
+    $d b k $.
+    $d b p $.
+    $d b u $.
+    $d b v $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b B $.
+    $d b F $.
+    $d b H $.
+    $d b N $.
+    $d b P $.
+    $d b Q $.
+    $d b W $.
+    $d b Y $.
+    $d c e $.
+    $d c f $.
+    $d c i $.
+    $d c j $.
+    $d c k $.
+    $d c p $.
+    $d c u $.
+    $d c v $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c B $.
+    $d c F $.
+    $d c H $.
+    $d c N $.
+    $d c P $.
+    $d c Q $.
+    $d c W $.
+    $d c Y $.
+    $d e f $.
+    $d e i $.
+    $d e j $.
+    $d e k $.
+    $d e p $.
+    $d e u $.
+    $d e v $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e B $.
+    $d e F $.
+    $d e H $.
+    $d e N $.
+    $d e P $.
+    $d e Q $.
+    $d e W $.
+    $d e Y $.
+    $d f i $.
+    $d f j $.
+    $d f k $.
+    $d f p $.
+    $d f u $.
+    $d f v $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f B $.
+    $d f F $.
+    $d f H $.
+    $d f N $.
+    $d f P $.
+    $d f Q $.
+    $d f W $.
+    $d f Y $.
+    $d i j $.
+    $d i k $.
+    $d i p $.
+    $d i u $.
+    $d i v $.
+    $d i x $.
+    $d i y $.
+    $d i z $.
+    $d i B $.
+    $d i F $.
+    $d i H $.
+    $d i N $.
+    $d i P $.
+    $d i Q $.
+    $d i W $.
+    $d i Y $.
+    $d j k $.
+    $d j p $.
+    $d j u $.
+    $d j v $.
+    $d j x $.
+    $d j y $.
+    $d j z $.
+    $d j B $.
+    $d j F $.
+    $d j H $.
+    $d j N $.
+    $d j P $.
+    $d j Q $.
+    $d j W $.
+    $d j Y $.
+    $d k p $.
+    $d k u $.
+    $d k v $.
+    $d k x $.
+    $d k y $.
+    $d k z $.
+    $d k B $.
+    $d k F $.
+    $d k H $.
+    $d k N $.
+    $d k P $.
+    $d k Q $.
+    $d k W $.
+    $d k Y $.
+    $d p u $.
+    $d p v $.
+    $d p x $.
+    $d p y $.
+    $d p z $.
+    $d p B $.
+    $d p F $.
+    $d p H $.
+    $d p N $.
+    $d p P $.
+    $d p Q $.
+    $d p W $.
+    $d p Y $.
+    $d u v $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u B $.
+    $d u F $.
+    $d u H $.
+    $d u N $.
+    $d u P $.
+    $d u Q $.
+    $d u W $.
+    $d u Y $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v B $.
+    $d v F $.
+    $d v H $.
+    $d v N $.
+    $d v P $.
+    $d v Q $.
+    $d v W $.
+    $d v Y $.
+    $d x y $.
+    $d x z $.
+    $d x B $.
+    $d x F $.
+    $d x H $.
+    $d x N $.
+    $d x P $.
+    $d x Q $.
+    $d x W $.
+    $d x Y $.
+    $d y z $.
+    $d y B $.
+    $d y F $.
+    $d y H $.
+    $d y N $.
+    $d y P $.
+    $d y Q $.
+    $d y W $.
+    $d y Y $.
+    $d z B $.
+    $d z F $.
+    $d z H $.
+    $d z N $.
+    $d z P $.
+    $d z Q $.
+    $d z W $.
+    $d z Y $.
+    $( Strong representability, semantic form: in every model of ` PAmn ` ,
+       the formula built from a kernel ` Q ` of a Sigma-1 definition of a
+       function ` F ` holds at the numeral of ` N ` and ` Y ` exactly when ` Y
+       ` is the numeral of ` ( F `` N ) ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepw $p |- ( ( ( ( ( 3 Delta0n Q /\ ( FSh ` Q ) = Q ) /\ A. f e. (
+        NN0 ^m NN0 ) A. b e. ( NN0 ^m NN0 ) ( b ( ( Satn ` ( CCfld |`s NN0 ) )
+        ` P ) f <-> E. c e. ( NN0 ^m NN0 ) ( ( c |` ( 0 ..^ 2 ) ) = ( b |` ( 0
+        ..^ 2 ) ) /\ c ( ( Satn ` ( CCfld |`s NN0 ) ) ` Q ) f ) ) /\ A. u e.
+        NN0 A. v e. NN0 ( ( u Consn ( v Consn ( NN0 X. { 0 } ) ) ) ( ( Satn ` (
+        CCfld |`s NN0 ) ) ` P ) ( NN0 X. { 0 } ) <-> u F v ) ) /\ F : NN0 -->
+        NN0 ) /\ ( W e. SRing /\ A. p e. PAmn W |=n p ) /\ ( N e. NN0 /\ Y e. (
+        Base ` W ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ H e. ( ( Base ` W ) ^m
+        NN0 ) ) ) ) -> ( ( ( N ( .g ` W ) ( 1r ` W ) ) Consn ( Y Consn B ) ) (
+        ( Satn ` W ) ` ( E.n ` ( ( ( FRewn ` Q ) ` ( BVar o. ( 1 Consn ( 2
+        Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) /\n ( A.n ` ( ( ( BVar ` 0 )
+        -.<n ( TBSh ` ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) +n 1n ) ) ) \/n ( A.n
+        ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` ( TBSh ` ( ( ( BVar ` 2 ) +n ( BVar `
+        0 ) ) +n 1n ) ) ) ) \/n ( ( ( FRewn ` Q ) ` ( BVar o. ( 3 Consn ( 1
+        Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ->n ( ( BVar ` 1 ) =n ( BVar
+        ` 4 ) ) ) ) ) ) ) ) ) ) H <-> Y = ( ( F ` N ) ( .g ` W ) ( 1r ` W ) ) )
+        ) $=
+      ( c3 cdelta0n wbr cfsh cfv wceq wa cv ccnfld cn0 cress co csatn cc0 c2
+      cfzo cres cmap wrex wb wral csn cxp cconsn w3a wf csrg wcel cmodn cpamn
+      cbs vk cur cmg cbvar c1 ccom cfrewn cpln conen ctbsh cnltn c4 ceqn cimn
+      corn caln cann cexn vz eqidd wfn id simp1d simprd ffn syl simp3d fnbrfvb
+      syl2anc mpbid csform vx vy simpld delta0nsf simp2d jca oveq1d breq1d
+      bibi12d oveq2d breq2d cbvral2vw sylib ffvelcdmd pamnrepstd syl3anc
+      cbvrexvw ve cplusg cplt wi simpr adantr cmnd srgmnd eqid srgidcl
+      mulgnn0cl pamnrepsatp imbi1d ralbidv imbi12d anbi12d caddc 3jca
+      pamnrepabs3 mpbird wo c0g pamnoleaddr srg0cl pamnmaddcom mulgnn0dir
+      eqcomd eqbrtrd mndcl pamnolelttr mpd eqeq1d imbi2d rspcv ex wn vi
+      pamnoltp1 nn0addcl pamnonlt pamnoltletr pamnrltnum vj eqeq2d elfzonn0
+      rspcev eqtr4d rexlimddv pm2.61d mulgnn0p1 breqtrd peano2nn0 ralrimiva
+      impbid ) OEPQZERSETZUAZMUBZFUBZDUCUDUEUFUGSZSZQNUBZUHUIUJUFZUKUVKUVPUKTUV
+      OUVLEUVMSZQUANUDUDULUFZUMUNMUVRUOFUVRUOZBUBZAUBZUDUHUPUQZURUFZURUFZUWBUVN
+      QZUVTUWAGQZUNZAUDUOBUDUOZUSZUDUDGUTZUAZJVAVBZJLUBVCQLVDUOZUAZIUDVBZKJVESZ
+      VBZCUWPUDULUFZVBHUWRVBUAZUSZUSZIIGSZVFUBZUWBURUFZURUFZURUFZUWBUVQQZIJVGSZ
+      JVHSZUFZKCURUFURUFHVIVJUIUHUWBURUFZURUFURUFVKEVLSZSUHVISZUIVISUXMVMUFVNVM
+      UFVOSZVPUFUXMUXNVOSVPUFVIOVJUXKURUFURUFVKUXLSVJVISVQVISVRUFVSUFVTUFWASVTU
+      FWASWBUFWCSJUGSZSQZKUXBUXHUXIUFZTZUNVFUDUXAIUXBWDUBZUWBURUFZURUFZURUFZUWB
+      UVQQZWDUDUMZUXGVFUDUMUXAIUXBGQZUYDUXAUXBUXBTZUYEUXAUXBWEUXAGUDWFZUWOUYFUY
+      EUNUXAUWJUYGUXAUWIUWJUXAUWKUWNUWTUXAWGZWHZWIZUDUDGWJWKZUXAUWOUWQUWSUXAUWK
+      UWNUWTUYHWLZWHZUDIUXBGWMWNWOUXAEOWPSVBZUVSUAZWQUBZWRUBZUWBURUFZURUFZUWBUV
+      NQZUYPUYQGQZUNZWRUDUOWQUDUOZUWOUXBUDVBZUAUYEUYDUNUXAUYNUVSUXAOUDVBZUYNUXA
+      UVHVUEUYNUAUXAUVHUVIUXAUVJUVSUWHUXAUWIUWJUYIWSZWHZWSEOWTWKWIZUXAUVJUVSUWH
+      VUFXAXBZUXAUWHVUCUXAUVJUVSUWHVUFWLUWGVUBUYPUWCURUFZUWBUVNQZUYPUWAGQZUNBAW
+      QWRUDUDUVTUYPTZUWEVUKUWFVULVUMUWDVUJUWBUVNVUMUVTUYPUWCURVUMWGZXCXDVUMUVTU
+      YPUWAGVUNXDXEUWAUYQTZVUKUYTVULVUAVUOVUJUYSUWBUVNVUOUWCUYRUYPURVUOUWAUYQUW
+      BURVUOWGZXCXFXDVUOUWAUYQUYPGVUPXGXEXHXIZUXAUWOVUDUYMUXAUDUDIGUYJUYMXJZXBW
+      QWRWDDEFGIUXBMNXKXLWOUYCUXGWDVFUDUXSUXCTZUYBUXFUWBUVQVUSUYAUXEIURVUSUXTUX
+      DUXBURVUSUXSUXCUWBURVUSWGXCXFXFXDXMXIUXAUXCUDVBZUXGUAZUAZUXPUXRVVBUXPUXRV
+      VBUXPUAZUXJKXNUBZCURUFZURUFZURUFZHEUXOSZQZUYQKVVDJXOSZUFZUXHVVJUFZJXPSZQZ
+      UXSVVLVVMQZUXJUYQUXSCURUFZURUFZURUFZHVVHQZUYQKTZXQZXQZWDUWPUOZXQZWRUWPUOZ
+      UAZUXRXNUWPVVCUXJKUVOCURUFZURUFZURUFZHVVHQZUYQKUVOVVJUFZUXHVVJUFZVVMQZUXS
+      VWLVVMQZVWAXQZWDUWPUOZXQZWRUWPUOZUAZNUWPUMZVWFXNUWPUMVVCUXPVWTVVBUXPXRVVB
+      UXPVWTUNZUXPVVBUWLUYNUAUXJUWPVBZUWQUAUWSVXAVVBUWLUYNUXAUWLVVAUXAUWLUWMUXA
+      UWKUWNUWTUYHXAZWSZXSZUXAUYNVVAVUHXSXBVVBVXBUWQUXAVXBVVAUXAJXTVBZUWOUXHUWP
+      VBZVXBUXAUWLVXFVXDJYAWKZUYMUXAUWLVXGVXDUWPJUXHUWPYBZUXHYBZYCWKZUWPUXIJIUX
+      HVXIUXIYBZYDXLXSUXAUWQVVAUXAUWOUWQUWSUYLXAXSZXBUXAUWSVVAUXAUWOUWQUWSUYLWL
+      XSZWRWDUXJCEHJKNYEXLZXSWOVWSVWFNXNUWPUVOVVDTZVWJVVIVWRVWEVXPVWIVVGHVVHVXP
+      VWHVVFUXJURVXPVWGVVEKURVXPUVOVVDCURVXPWGZXCXFXFXDVXPVWQVWDWRUWPVXPVWMVVNV
+      WPVWCVXPVWLVVLUYQVVMVXPVWKVVKUXHVVJVXPUVOVVDKVVJVXQXFXCZXGVXPVWOVWBWDUWPV
+      XPVWNVVOVWAVXPVWLVVLUXSVVMVXRXGYFYGYHYGYIXMXIVVCVVDUWPVBZVWFUAZUAZUXBUXCY
+      JUFZUXHUXIUFZVVLVVMQZUXRVYAVYDUXRVYAVYDUAZUXQKVYEUXJUXQUXCUXHUXIUFZCURUFZ
+      URUFZURUFZHVVHQZUXQKTZVYAVYJVYDVVCVYJVXTVVBVYJUXPVVBVYJUXGVVBVUTUXGUXAVVA
+      XRZWIVVBUWNUVJUWOVUDVUTUSZUWSUAVYJUXGUNUXAUWNVVAVXCXSZUXAUVJVVAVUGXSZVVBV
+      YMUWSVVBUWOVUDVUTUXAUWOVVAUYMXSZUXAVUDVVAVURXSZVVBVUTUXGVYLWSZYKVXNXBCEHJ
+      IUXBUXCLYLXLYMZXSXSXSVYEVYFVVLVVMQZVYJVYKXQZVYEVYFVYFUXQVVJUFZVVMQVYFWUBT
+      YNZWUBVVLVVMQZUAZVYTVYEWUCWUDVYEVYEVYFUWPVBZUXQUWPVBZWUCVYEWGZVYAWUFVYDVV
+      CWUFVXTVVBWUFUXPVVBVXFVUTVXGWUFUXAVXFVVAVXHXSZVYRUXAVXGVVAVXKXSZUWPUXIJUX
+      CUXHVXIVXLYDXLZXSXSXSZVYAWUGVYDVVCWUGVXTVVBWUGUXPUXAWUGVVAUXAVXFVUDVXGWUG
+      VXHVURVXKUWPUXIJUXBUXHVXIVXLYDXLXSXSXSXSZVYEUWPVVJVVMJVYFUXQJYOSZLVXIVVJY
+      BZWUNYBZVVMYBZVYAUWLVYDVVCUWLVXTVVBUWLUXPVXEXSXSZXSZVYAUWMVYDVVCUWMVXTVVB
+      UWMUXPUXAUWMVVAUXAUWLUWMVXCWIXSZXSXSZXSZYPXLVYEWUBUXQVYFVVJUFZVVLVVMVYEWU
+      NUWPVBZUWMUAZWUFWUGUAWUBWVCTVYEWVDUWMVYEUWLWVDWUSUWPJWUNVXIWUPYQZWKWVBXBV
+      YEWUFWUGWULWUMXBUWPVVJJVYFUXQWUNLVXIWUOWUPYRWNVYEWVCVYCVVLVVMVYEVYCWVCVYA
+      VYCWVCTZVYDVVCWVGVXTVVBWVGUXPVVBVXFVUDVUTVXGUSWVGWUIVVBVUDVUTVXGVYQVYRWUJ
+      YKUWPVVJUXIJUXBUXCUXHVXIVXLWUOYSWNZXSXSXSYTVYAVYDXRUUAZUUAXBVYEVYEWUFWUBU
+      WPVBZVVLUWPVBZUSWUEVYTXQWUHVYEWUFWVJWVKWULVYEVXFWUFWUGWVJVYAVXFVYDVVCVXFV
+      XTVVBVXFUXPWUIXSXSZXSZWULWUMUWPVVJJVYFUXQVXIWUOUUBXLVYAWVKVYDVYAVXFVVKUWP
+      VBZVXGWVKWVLVYAVXFUWQVXSWVNWVLVVCUWQVXTVVBUWQUXPVXMXSXSZVYAVXSVWFVVCVXTXR
+      ZWSZUWPVVJJKVVDVXIWUOUUBXLZVVCVXGVXTVVBVXGUXPWUJXSXSUWPVVJJVVKUXHVXIWUOUU
+      BXLZXSZYKVYEUWPVVMJVYFWUBWUNVVLLVXIWUPWUQWUSWVBUUCWNUUDVYEVVOUXJUXQVVPURU
+      FZURUFZHVVHQZVYKXQZXQZWDUWPUOZVYTWUAXQZVYEUXQVVLVVMQZWWFVYEUXQWVCVVMQUXQW
+      VCTYNZWVCVVLVVMQZUAZWWHVYEWWIWWJVYEVYEWUGWUFWWIWUHWUMWULVYEUWPVVJVVMJUXQV
+      YFWUNLVXIWUOWUPWUQWUSWVBYPXLWVIXBVYEVYEWUGWVCUWPVBZWVKUSWWKWWHXQWUHVYEWUG
+      WWLWVKWUMVYEVXFWUGWUFWWLWVMWUMWULUWPVVJJUXQVYFVXIWUOUUBXLWVTYKVYEUWPVVMJU
+      XQWVCWUNVVLLVXIWUPWUQWUSWVBUUCWNUUDVYEVWEWWHWWFXQZVYAVWEVYDVYAVVIVWEVYAVX
+      SVWFWVPWIZWIXSVYEWUGVWEWWMXQWUMVWDWWMWRUXQUWPUYQUXQTZVVNWWHVWCWWFWWOUYQUX
+      QVVLVVMWWOWGZXDWWOVWBWWEWDUWPWWOVWAWWDVVOWWOVVSWWCVVTVYKWWOVVRWWBHVVHWWOV
+      VQWWAUXJURWWOUYQUXQVVPURWWPXCXFXDWWOUYQUXQKWWPUUEYHUUFYGYHUUGWKUUDUUDVYEW
+      UFWWFWWGXQWULWWEWWGWDVYFUWPUXSVYFTZVVOVYTWWDWUAWWQUXSVYFVVLVVMWWQWGZXDWWQ
+      WWCVYJVYKWWQWWBVYIHVVHWWQWWAVYHUXJURWWQVVPVYGUXQURWWQUXSVYFCURWWRXCXFXFXD
+      YFYHUUGWKUUDUUDUUDYTUUHVYAVYDUUIZUXRVYAWWSUAZKUUJUBZUXHUXIUFZTZUXRUUJUHVY
+      BUJUFZWWTKVYCVVMQZWXCUUJWXDUMZWWTKVVLVVMQZVVLVYCVVMQVVLVYCTYNZUAZWXEWWTWX
+      GWXHWWTKVVKVVMQKVVKTYNZVVKVVLVVMQZUAZWXGWWTWXJWXKWWTWWTUWQVXSWXJWWTWGZVYA
+      UWQWWSWVOXSZVYAVXSWWSWVQXSZWWTUWPVVJVVMJKVVDWUNLVXIWUOWUPWUQVYAUWLWWSWURX
+      SZVYAUWMWWSWVAXSZYPXLWWTWWTWVNWXKWXMVYAWVNWWSWVRXSZWWTUWPVVJVVMUXHJVVKWUN
+      LVXIWUOWUPVXJWUQWXPWXQUUKWNZXBWWTWWTUWQWVNWVKUSWXLWXGXQWXMWWTUWQWVNWVKWXN
+      WXRVYAWVKWWSWVSXSZYKWWTUWPVVMJKVVKWUNVVLLVXIWUPWUQWXPWXQUUCWNUUDWWTWWSWXH
+      VYAWWSXRWWTWWTVYCUWPVBZWVKWWSWXHUNWXMVYAWYAWWSVVCWYAVXTVVBWYAUXPVVBVXFVYB
+      UDVBZVXGWYAWUIVVBVUDVUTWYBVYQVYRUXBUXCUULWNZWUJUWPUXIJVYBUXHVXIVXLYDXLXSX
+      SXSZWXTWWTUWPVVMJVYCVVLWUNLVXIWUPWUQWXPWXQUUMXLWOZXBWWTWWTUWQWVKWYAUSWXIW
+      XEXQWXMWWTUWQWVKWYAWXNWXTWYDYKWWTUWPVVMJKVVLWUNVYCLVXIWUPWUQWXPWXQUUNWNUU
+      DWWTWWTUWQWYBWXEWXFUNWXMWXNVYAWYBWWSVVCWYBVXTVVBWYBUXPWYCXSXSXSZWWTUWPVVJ
+      VVMUXHUUJVYBJKWUNLVXIWUOWUPVXJWUQWXPWXQUUOXLWOWWTWXAWXDVBZWXCUAZUAZVVDUUP
+      UBZUXHUXIUFZTZUXRUUPWXDWWTWYLUUPWXDUMZWYHWWTVVDWXBTZUUJWXDUMZWYMWWTVVDVYC
+      VVMQZWYOWWTVVDVVLVVMQZWXHUAZWYPWWTWYQWXHWWTVVDVVDKVVJUFZVVMQVVDWYSTYNZWYS
+      VVLVVMQZUAZWYQWWTWYTXUAWWTWWTVXSUWQWYTWXMWXOWXNWWTUWPVVJVVMJVVDKWUNLVXIWU
+      OWUPWUQWXPWXQYPXLWWTWYSVVKVVLVVMWWTWVEVXSUWQUAWYSVVKTWWTWVDUWMWWTUWLWVDWX
+      PWVFWKWXQXBWWTVXSUWQWXOWXNXBUWPVVJJVVDKWUNLVXIWUOWUPYRWNWXSUUAXBWWTWWTVXS
+      WYSUWPVBZWVKUSXUBWYQXQWXMWWTVXSXUCWVKWXOWWTVXFVXSUWQXUCVYAVXFWWSWVLXSWXOW
+      XNUWPVVJJVVDKVXIWUOUUBXLWXTYKWWTUWPVVMJVVDWYSWUNVVLLVXIWUPWUQWXPWXQUUCWNU
+      UDWYEXBWWTWWTVXSWVKWYAUSWYRWYPXQWXMWWTVXSWVKWYAWXOWXTWYDYKWWTUWPVVMJVVDVV
+      LWUNVYCLVXIWUPWUQWXPWXQUUNWNUUDWWTWWTVXSWYBWYPWYOUNWXMWXOWYFWWTUWPVVJVVMU
+      XHUUJVYBJVVDWUNLVXIWUOWUPVXJWUQWXPWXQUUOXLWOWYNWYLUUJUUPWXDWXAWYJTZWXBWYK
+      VVDXUDWXAWYJUXHUXIXUDWGXCZUUQXMXIXSWYIWYJWXDVBZWYLUAZUAZKWXBUXQWYIWXCXUGW
+      YIWYGWXCWWTWYHXRZWIXSZXUHUXBWXAUXHUXIXUHUXBWXATZIWXAGQZXUHXULIWXAUXTURUFZ
+      URUFZUWBUVQQZWDUDUMZXUHWYJUDVBZIWXAWYJUWBURUFZURUFZURUFZUWBUVQQZXUPXUHXUF
+      XUQXUHXUFWYLWYIXUGXRZWSWYJVYBUURWKZXUHUXJWXBWYKCURUFZURUFZURUFZHVVHQZXVAX
+      UHUXJWXBVVEURUFZURUFZHVVHQZXVGXUHVVIXVJWYIVVIXUGWWTVVIWYHVYAVVIWWSVYAVVIV
+      WEWWNWSXSXSXSXUHVVGXVIHVVHXUHVVFXVHUXJURXUHKWXBVVEURXUJXCXFXDWOXUHXVIXVFH
+      VVHXUHXVHXVEUXJURXUHVVEXVDWXBURXUHVVDWYKCURXUHXUFWYLXVBWIXCXFXFXDWOXUHUWN
+      UVJUWOWXAUDVBZXUQUSZUWSUAZXVGXVAUNZWYIUWNXUGWWTUWNWYHVYAUWNWWSVVCUWNVXTVV
+      BUWNUXPVYNXSXSXSXSXSWYIUVJXUGWWTUVJWYHVYAUVJWWSVVCUVJVXTVVBUVJUXPVYOXSXSX
+      SXSXSXUHXVLUWSXUHUWOXVKXUQWYIUWOXUGWWTUWOWYHVYAUWOWWSVVCUWOVXTVVBUWOUXPVY
+      PXSXSXSXSXSZWYIXVKXUGWYIWYGXVKWYIWYGWXCXUIWSWXAVYBUURWKXSZXVCYKWYIUWSXUGW
+      WTUWSWYHVYAUWSWWSVVCUWSVXTVVBUWSUXPVXNXSXSXSXSXSXBCEHJIWXAWYJLYLZXLWOXUOX
+      VAWDWYJUDUXSWYJTZXUNXUTUWBUVQXVRXUMXUSIURXVRUXTXURWXAURXVRUXSWYJUWBURXVRW
+      GXCXFXFXDUUSZWNXUHUYOVUCUWOXVKUAZXULXUPUNZWYIUYOXUGWWTUYOWYHVYAUYOWWSVVCU
+      YOVXTVVBUYOUXPUXAUYOVVAVUIXSZXSXSXSXSXSWYIVUCXUGWWTVUCWYHVYAVUCWWSVVCVUCV
+      XTVVBVUCUXPUXAVUCVVAVUQXSZXSXSXSXSXSXUHUWOXVKXVOXVPXBWQWRWDDEFGIWXAMNXKZX
+      LYMXUHUYGUWOXUKXULUNZWYIUYGXUGWWTUYGWYHVYAUYGWWSVVCUYGVXTVVBUYGUXPUXAUYGV
+      VAUYKXSZXSXSXSXSXSXVOUDIWXAGWMZWNYMXCUUTUVAUVAUUHUVBUVAUUHVVBUXRUXPVVBUXR
+      UAZUXPVWTXWHWUFUXJKVYGURUFZURUFZHVVHQZUYQKVYFVVJUFZUXHVVJUFZVVMQZUXSXWMVV
+      MQZVWAXQZWDUWPUOZXQZWRUWPUOZUAZVWTVVBWUFUXRWUKXSXWHXWKXWSXWHXWKVYJVVBVYJU
+      XRVYSXSXWHXWJVYIHVVHXWHXWIVYHUXJURXWHKUXQVYGURVVBUXRXRZXCXFXDYMXWHXWRWRUW
+      PXWHUYQUWPVBZUAZXWNXWQXXCXWNUAZXWPWDUWPXXDUXSUWPVBZUAZXWOVWAXXFXWOUAZVVSV
+      VTXXGVVSUAZUYQWXBTZVVTUUJUHVYBVJYJUFZUJUFZXXGXXIUUJXXKUMZVVSXXFXXLXWOXXDX
+      XLXXEXXDUYQXXJUXHUXIUFZVVMQZXXLXXDUYQXWMXXMVVMXXCXWNXRXXCXWMXXMTZXWNXWHXX
+      OXXBXWHXWMVYCUXHVVJUFZXXMXWHXWLVYCUXHVVJXWHXWLWVCVYCXWHKUXQVYFVVJXXAXCVVB
+      WVGUXRWVHXSUUTXCXWHVXFWYBVXGXXMXXPTVVBVXFUXRWUIXSVVBWYBUXRWYCXSZVVBVXGUXR
+      WUJXSUWPVVJUXIJVYBUXHVXIVXLWUOUVCXLUUTXSXSZUVDXXDXXDXXBXXJUDVBZXXNXXLUNXX
+      DWGXXCXXBXWNXWHXXBXRXSXXCXXSXWNXWHXXSXXBXWHWYBXXSXXQVYBUVEWKXSXSZXXDUWPVV
+      JVVMUXHUUJXXJJUYQWUNLVXIWUOWUPVXJWUQXXCUWLXWNXWHUWLXXBVVBUWLUXRVXEXSXSXSZ
+      XXCUWMXWNXWHUWMXXBVVBUWMUXRWUTXSXSXSZUUOXLWOXSXSXSXXHWXAXXKVBZXXIUAZUAZUX
+      SWYKTZVVTUUPXXKXXHXYFUUPXXKUMZXYDXXGXYGVVSXXGUXSWXBTZUUJXXKUMZXYGXXGUXSXX
+      MVVMQZXYIXXGUXSXWMXXMVVMXXFXWOXRXXFXXOXWOXXDXXOXXEXXRXSXSUVDXXGXXGXXEXXSX
+      YJXYIUNXXGWGXXFXXEXWOXXDXXEXRXSXXFXXSXWOXXDXXSXXEXXTXSXSXXGUWPVVJVVMUXHUU
+      JXXJJUXSWUNLVXIWUOWUPVXJWUQXXFUWLXWOXXDUWLXXEXYAXSXSXXFUWMXWOXXDUWMXXEXYB
+      XSXSUUOXLWOXYHXYFUUJUUPXXKXUDWXBWYKUXSXUEUUQXMXIXSXSXYEWYJXXKVBZXYFUAZUAZ
+      UYQUXQKXYMUYQWXBUXQXYEXXIXYLXYEXYCXXIXXHXYDXRZWIXSZXYMUXBWXAUXHUXIXYMXUKX
+      ULXYMXULXUPXYMXUQXVAXUPXYMXYKXUQXYMXYKXYFXYEXYLXRZWSWYJXXJUURWKZXYMXVGXVA
+      XYMUXJWXBVVPURUFZURUFZHVVHQZXVGXYMVVSXYTXYEVVSXYLXXHVVSXYDXXGVVSXRXSXSXYM
+      VVRXYSHVVHXYMVVQXYRUXJURXYMUYQWXBVVPURXYOXCXFXDWOXYMXYSXVFHVVHXYMXYRXVEUX
+      JURXYMVVPXVDWXBURXYMUXSWYKCURXYMXYKXYFXYPWIXCXFXFXDWOXYMUWNUVJXVMXVNXYEUW
+      NXYLXXHUWNXYDXXGUWNVVSXXFUWNXWOXXDUWNXXEXXCUWNXWNXWHUWNXXBVVBUWNUXRVYNXSX
+      SXSXSXSXSXSXSXYEUVJXYLXXHUVJXYDXXGUVJVVSXXFUVJXWOXXDUVJXXEXXCUVJXWNXWHUVJ
+      XXBVVBUVJUXRVYOXSXSXSXSXSXSXSXSXYMXVLUWSXYMUWOXVKXUQXYEUWOXYLXXHUWOXYDXXG
+      UWOVVSXXFUWOXWOXXDUWOXXEXXCUWOXWNXWHUWOXXBVVBUWOUXRVYPXSXSXSXSXSXSXSXSZXY
+      EXVKXYLXYEXYCXVKXYEXYCXXIXYNWSWXAXXJUURWKXSZXYQYKXYEUWSXYLXXHUWSXYDXXGUWS
+      VVSXXFUWSXWOXXDUWSXXEXXCUWSXWNXWHUWSXXBVVBUWSUXRVXNXSXSXSXSXSXSXSXSXBXVQX
+      LWOXVSWNXYMUYOVUCXVTXWAXYEUYOXYLXXHUYOXYDXXGUYOVVSXXFUYOXWOXXDUYOXXEXXCUY
+      OXWNXWHUYOXXBVVBUYOUXRXWBXSXSXSXSXSXSXSXSXYEVUCXYLXXHVUCXYDXXGVUCVVSXXFVU
+      CXWOXXDVUCXXEXXCVUCXWNXWHVUCXXBVVBVUCUXRXWCXSXSXSXSXSXSXSXSXYMUWOXVKYUAYU
+      BXBXWDXLYMXYMUYGUWOXWEXYEUYGXYLXXHUYGXYDXXGUYGVVSXXFUYGXWOXXDUYGXXEXXCUYG
+      XWNXWHUYGXXBVVBUYGUXRXWFXSXSXSXSXSXSXSXSYUAXWGWNYMXCUUTXYEUXRXYLXXHUXRXYD
+      XXGUXRVVSXXFUXRXWOXXDUXRXXEXXCUXRXWNXWHUXRXXBXXAXSXSXSXSXSXSXSUUTUVAUVAUU
+      HUUHUVFUUHUVFXBVWSXWTNVYFUWPUVOVYFTZVWJXWKVWRXWSYUCVWIXWJHVVHYUCVWHXWIUXJ
+      URYUCVWGVYGKURYUCUVOVYFCURYUCWGZXCXFXFXDYUCVWQXWRWRUWPYUCVWMXWNVWPXWQYUCV
+      WLXWMUYQVVMYUCVWKXWLUXHVVJYUCUVOVYFKVVJYUDXFXCZXGYUCVWOXWPWDUWPYUCVWNXWOV
+      WAYUCVWLXWMUXSVVMYUEXGYFYGYHYGYIUUSWNVVBVXAUXRVXOXSYMUUHUVGUVA $.
+  $}
+
+  ${
+    $( The strongly representing formula has two bound variables.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrepsfp $p |- ( Q e. ( SForm ` 3 ) -> ( E.n ` ( ( ( FRewn ` Q ) ` (
+        BVar o. ( 1 Consn ( 2 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) /\n (
+        A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) )
+        +n 1n ) ) ) \/n ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` ( TBSh ` ( ( (
+        BVar ` 2 ) +n ( BVar ` 0 ) ) +n 1n ) ) ) ) \/n ( ( ( FRewn ` Q ) ` (
+        BVar o. ( 3 Consn ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ->n (
+        ( BVar ` 1 ) =n ( BVar ` 4 ) ) ) ) ) ) ) ) ) e. ( SForm ` 2 ) ) $=
+      ( c3 csform cfv wcel cbvar c1 c2 cc0 cn0 csn cxp cconsn co ccom cfrewn
+      cpln conen ctbsh cnltn c4 ceqn cimn corn caln cann cexn caddc wa csterm
+      wf id cfzo cmap cz clt wbr w3a 1nn0 a1i 3nn0 nn0z syl 1lt3 3jca elfzo0z
+      sylibr 2nn0 2lt3 0nn0 3pos fconst6g cvv wb ovex nn0ex elmapg syl2anc
+      mpbird consncl elmapi sigma1rbvf frewncl 4pos 4nn0 stermbvar stermplncl
+      stermone stermoptbshcl wceq 3p1e4 fveq2d eleqtrd jca tcbvarcl stermelnn0
+      sformnlt syl3anc c5 5pos 5nn0 4p1e5 3lt5 1lt5 4lt5 sformeq lkndimcln
+      sformss sselid sformor eleqtrrd sformaln sforman 2p1e3 sformexn ) ABCDZEZ
+      FGHIJIKLZMNZMNZMNZOZAPDZDZIFDZHFDZYEQNZRQNZSDZTNZYEYISDZTNZFBGXSMNZMNZOZY
+      CDZGFDZUAFDZUBNZUCNZUDNZUEDZUDNZUEDZUFNZUGDHCDEZUUEHGUHNZCDZEZXQUUEXPUUHX
+      QUUEXPEZYDXPEZUUDXPEZUIZXQUUKUULXQXQJBUJDZYBUKZUUKXQULZXQJIBUMNZYAUKZUUOX
+      QYAUUQJUNNZEZUURXQGUUQEZXTUUSEZUUTXQGJEZBUOEZGBUPUQZURUVAXQUVCUVDUVEUVCXQ
+      USUTZXQBJEZUVDUVGXQVAUTZBVBVCZUVEXQVDUTVEGBVFVGXQHUUQEZXSUUSEZUVBXQHJEZUV
+      DHBUPUQZURUVJXQUVLUVDUVMUVLXQVHUTZUVIUVMXQVIUTZVEHBVFVGXQIUUQEZXRUUSEZUVK
+      XQIJEZUVDIBUPUQZURUVPXQUVRUVDUVSUVRXQVJUTZUVIUVSXQVKUTZVEIBVFVGZXQUVQJUUQ
+      XRUKZXQUVPUWCUWBJIUUQVLVCXQUUQVMEZJVMEZUVQUWCVNUWDXQIBUMVOUTUWEXQVPUTZUUQ
+      JXRVMVMVQVRVSIXRUUQVTVRHXSUUQVTVRGXTUUQVTVRYAUUQJWAVCYABWBVCAYBBBWCVRZXQU
+      ULUUCBGUHNZCDZEZXQUUCUACDZUWIXQUUCUWKEZYJUWKEZUUBUWKEZUIZXQUWMUWNXQUWMYEU
+      AUJDZEZYIUWPEZUIZXQUWQUWRXQUWQIUAUPUQZUWTXQWDUTXQUAJEZUVRUWQUWTVNUXAXQWEU
+      TZUVTIUAWFVRVSXQYIUWHUJDZUWPXQYHUUNEZYIUXCEXQYGUUNEZRUUNEZUXDXQYFUUNEZYEU
+      UNEZUXEXQUXGUVMUVOXQUVGUVLUXGUVMVNUVHUVNHBWFVRVSXQUXHUVSUWAXQUVGUVRUXHUVS
+      VNUVHUVTIBWFVRVSYFYEBWGVRXQUVGUXFUVHBWHVCYGRBWGVRYHBWIVCXQUWHUAUJUWHUAWJX
+      QWKUTZWLWMZWNXQUXAYEJEZYIJEZUWMUWSVNUXBXQUVRUXKUVTIWOVCZXQUWRUXLUXJYIUAWP
+      VCYEYIUAWQWRVSZXQUWNUUAUAGUHNZCDZEZXQUUAWSCDZUXPXQUUAUXREZYLUXREZYTUXREZU
+      IZXQUXTUYAXQUXTYEWSUJDZEZYKUYCEZUIZXQUYDUYEXQUYDIWSUPUQZUYGXQWTUTZXQWSJEZ
+      UVRUYDUYGVNUYIXQXAUTZUVTIWSWFVRVSXQYKUXOUJDZUYCXQUWRYKUYKEUXJYIUAWIVCXQUX
+      OWSUJUXOWSWJXQXBUTZWLWMZWNXQUYIUXKYKJEZUXTUYFVNUYJUXMXQUYEUYNUYMYKWSWPVCY
+      EYKWSWQWRVSZXQYPUXREZYSUXREZUYAXQXQJUYCYOUKZUYPUUPXQJIWSUMNZYNUKZUYRXQYNU
+      YSJUNNZEZUYTXQBUYSEZYMVUAEZVUBXQUVGWSUOEZBWSUPUQZURVUCXQUVGVUEVUFUVHXQUYI
+      VUEUYJWSVBVCZVUFXQXCUTVEBWSVFVGXQGUYSEZXSVUAEZVUDXQUVCVUEGWSUPUQZURVUHXQU
+      VCVUEVUJUVFVUGVUJXQXDUTZVEGWSVFVGXQIUYSEZXRVUAEZVUIXQUVRVUEUYGURVULXQUVRV
+      UEUYGUVTVUGUYHVEIWSVFVGZXQVUMJUYSXRUKZXQVULVUOVUNJIUYSVLVCXQUYSVMEZUWEVUM
+      VUOVNVUPXQIWSUMVOUTUWFUYSJXRVMVMVQVRVSIXRUYSVTVRGXSUYSVTVRBYMUYSVTVRYNUYS
+      JWAVCYNWSWBVCAYOWSBWCVRXQUYQYQUYCEZYRUYCEZUIZXQVUQVURXQVUQVUJVUKXQUYIUVCV
+      UQVUJVNUYJUVFGWSWFVRVSXQVURUAWSUPUQZVUTXQXEUTXQUYIUXAVURVUTVNUYJUXBUAWSWF
+      VRVSWNXQUYIYQJEZYRJEZUYQVUSVNUYJXQUVCVVAUVFGWOVCXQUXAVVBUXBUAWOVCYQYRWSXF
+      WRVSYPYSWSXGVRZWNXQUYIYLJEYTJEUXSUYBVNUYJXQUXRJYLWSXHZUYOXIXQUXRJYTVVDVVC
+      XIYLYTWSXJWRVSZXQUXOWSCUYLWLXKXQUXAUUAJEUWNUXQVNUXBXQUXRJUUAVVDVVEXIUUAUA
+      XLVRVSZWNXQUXAYJJEUUBJEUWLUWOVNUXBXQUWKJYJUAXHZUXNXIXQUWKJUUBVVGVVFXIYJUU
+      BUAXJWRVSZXQUWHUACUXIWLXKXQUVGUUCJEUULUWJVNUVHXQUWKJUUCVVGVVHXIUUCBXLVRVS
+      ZWNXQUVGYDJEUUDJEUUJUUMVNUVHXQXPJYDBXHZUWGXIXQXPJUUDVVJVVIXIYDUUDBXMWRVSZ
+      XQUUGBCUUGBWJXQXNUTWLXKXQUVLUUEJEUUFUUIVNUVNXQXPJUUEVVJVVKXIUUEHXOVRVS $.
+  $}
+
+  ${
+    $( The strongly representing formula has no free variables when its
+       kernel has none.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamnrepfshp $p |- ( ( Q e. ( SForm ` 3 ) /\ ( FSh ` Q ) = Q ) -> ( FSh
+        ` ( E.n ` ( ( ( FRewn ` Q ) ` ( BVar o. ( 1 Consn ( 2 Consn ( 0 Consn (
+        NN0 X. { 0 } ) ) ) ) ) ) /\n ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` ( (
+        ( BVar ` 2 ) +n ( BVar ` 0 ) ) +n 1n ) ) ) \/n ( A.n ` ( ( ( BVar ` 0 )
+        -.<n ( TBSh ` ( TBSh ` ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) +n 1n ) ) ) )
+        \/n ( ( ( FRewn ` Q ) ` ( BVar o. ( 3 Consn ( 1 Consn ( 0 Consn ( NN0
+        X. { 0 } ) ) ) ) ) ) ->n ( ( BVar ` 1 ) =n ( BVar ` 4 ) ) ) ) ) ) ) ) )
+        ) = ( E.n ` ( ( ( FRewn ` Q ) ` ( BVar o. ( 1 Consn ( 2 Consn ( 0 Consn
+        ( NN0 X. { 0 } ) ) ) ) ) ) /\n ( A.n ` ( ( ( BVar ` 0 ) -.<n ( TBSh ` (
+        ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) +n 1n ) ) ) \/n ( A.n ` ( ( ( BVar ` 0
+        ) -.<n ( TBSh ` ( TBSh ` ( ( ( BVar ` 2 ) +n ( BVar ` 0 ) ) +n 1n ) ) )
+        ) \/n ( ( ( FRewn ` Q ) ` ( BVar o. ( 3 Consn ( 1 Consn ( 0 Consn ( NN0
+        X. { 0 } ) ) ) ) ) ) ->n ( ( BVar ` 1 ) =n ( BVar ` 4 ) ) ) ) ) ) ) ) )
+        ) $=
+      ( c3 csform cfv wcel cfsh wceq wa cbvar c1 c2 cc0 cn0 csn cxp cconsn co
+      ccom cfrewn cpln conen ctbsh cnltn c4 ceqn cimn corn caln cann cexn
+      csterm wf ctsh id simpld cfzo cmap cz clt wbr w3a 1nn0 a1i 3nn0 nn0z syl
+      1lt3 3jca elfzo0z sylibr 2nn0 2lt3 0nn0 3pos fconst6g cvv wb ovex nn0ex
+      elmapg syl2anc mpbird consncl elmapi sigma1rbvf wss fzo0ssnn0 fss
+      sigma1rtshbv simprd jca sigma1rfsh syl3anc tcbvarcl caddc stermbvar
+      stermplncl stermone stermoptbshcl 3p1e4 fveq2d eleqtrd stermelnn0 tshbvar
+      eqeltrd stermoptshtbsh tcplncl tconenn0 tshpln oveq12d eqtrd tshone
+      fshnlt c5 4p1e5 cfneg sformss 5nn0 3lt5 1lt5 5pos frewncl sselid 4lt5
+      4nn0 sformeq lkndimval sfnegopsh fsheq sfnegcl pamnrepfshor eqtr4d
+      sformnlt lkndimcln sformor pamnrepfshal 4pos eleqtrrd sformaln
+      pamnrepfshan sforman pamnrepfshex ) ABCDZEZAFDAGZHZIJKLMLNOZPQZPQZPQZRZAS
+      DZDZLIDZKIDZUUNTQZUATQZUBDZUCQZUUNUURUBDZUCQZIBJUUHPQZPQZRZUULDZJIDZUDIDZ
+      UEQZUFQZUGQZUHDZUGQZUHDZUIQZUJDZFDUVOGZUVNFDUVNGZUUFUVQUUMFDUUMGZUVMFDUVM
+      GZHZUUFUVRUVSUUFUUDMBUKDZUUKULZUMUUKRUUKGZUUEHUVRUUFUUDUUEUUFUNZUOZUUFMLB
+      UPQZUUJULZUWBUUFUUJUWFMUQQZEZUWGUUFJUWFEZUUIUWHEZUWIUUFJMEZBUREZJBUSUTZVA
+      UWJUUFUWLUWMUWNUWLUUFVBVCZUUFBMEZUWMUWPUUFVDVCZBVEVFZUWNUUFVGVCVHJBVIVJUU
+      FKUWFEZUUHUWHEZUWKUUFKMEZUWMKBUSUTZVAUWSUUFUXAUWMUXBUXAUUFVKVCZUWRUXBUUFV
+      LVCZVHKBVIVJUUFLUWFEZUUGUWHEZUWTUUFLMEZUWMLBUSUTZVAUXEUUFUXGUWMUXHUXGUUFV
+      MVCZUWRUXHUUFVNVCZVHLBVIVJZUUFUXFMUWFUUGULZUUFUXEUXLUXKMLUWFVOVFUUFUWFVPE
+      ZMVPEZUXFUXLVQUXMUUFLBUPVRVCUXNUUFVSVCZUWFMUUGVPVPVTWAWBLUUGUWFWCWAKUUHUW
+      FWCWAJUUIUWFWCWAUUJUWFMWDVFZUUJBWEVFZUUFUWCUUEUUFMMUUJULZUWCUUFUWGUWFMWFZ
+      UXRUXPUXSUUFBWGVCMUWFMUUJWHWAUUJWIVFUUFUUDUUEUWDWJZWKAUUKBBWLWMUUFUVSUVLF
+      DUVLGZUUFUYAUUSFDZUUSGZUVKFDUVKGZHZUUFUYCUYDUUFUYBUUNUMDZUURUMDZUCQZUUSUU
+      FUUNMEZUURMEZHUYFMEZUYGMEZHUYBUYHGUUFUYIUYJUUFUXGUYIUXILWNVFZUUFUURUDUKDZ
+      EZUYJUUFUURBJWOQZUKDZUYNUUFUUQUWAEZUURUYQEUUFUUPUWAEZUAUWAEZUYRUUFUUOUWAE
+      ZUUNUWAEZUYSUUFVUAUXBUXDUUFUWPUXAVUAUXBVQUWQUXCKBWPWAWBUUFVUBUXHUXJUUFUWP
+      UXGVUBUXHVQUWQUXILBWPWAWBUUOUUNBWQWAUUFUWPUYTUWQBWRVFUUPUABWQWAZUUQBWSVFU
+      UFUYPUDUKUYPUDGUUFWTVCZXAXBZUURUDXCVFZWKUUFUYKUYLUUFUYFUUNMUUFUXGUYFUUNGU
+      XILXDVFZUYMXEZUUFUYGUURMUUFUYGUUQUMDZUBDZUURUUFUYRUYGVUJGVUCUUQBXFVFUUFVU
+      IUUQUBUUFVUIUUPUMDZUAUMDZTQZUUQUUFUUPMEZUAMEZVUIVUMGUUFUUOMEZUYIVUNUUFUXA
+      VUPUXCKWNVFZUYMUUOUUNXGWAVUOUUFXHVCUUPUAXIWAUUFVUKUUPVULUATUUFVUKUUOUMDZU
+      YFTQZUUPUUFVUPUYIVUKVUSGVUQUYMUUOUUNXIWAUUFVURUUOUYFUUNTUUFUXAVURUUOGUXCK
+      XDVFVUGXJXKVULUAGUUFXLVCXJXKXAXKZVUFXEWKUUNUURXMWAUUFUYFUUNUYGUURUCVUGVUT
+      XJXKUUFUYDUVJFDUVJGZUUFVVAUVAFDZUVAGZUVIFDZUVIGZHZUUFVVCVVEUUFVVBUYFUUTUM
+      DZUCQZUVAUUFUYIUUTMEZHUYKVVGMEZHVVBVVHGUUFUYIVVIUYMUUFUUTXNUKDZEZVVIUUFUU
+      TUDJWOQZUKDZVVKUUFUYOUUTVVNEVUEUURUDWSVFUUFVVMXNUKVVMXNGUUFXOVCZXAXBZUUTX
+      NXCVFZWKUUFUYKVVJVUHUUFVVGUUTMUUFVVGUYGUBDZUUTUUFUYOVVGVVRGVUEUURUDXFVFUU
+      FUYGUURUBVUTXAXKZVVQXEWKUUNUUTXMWAUUFUYFUUNVVGUUTUCVUGVVSXJXKUUFVVDUVEXPD
+      ZUVHUGQZUVIUUFVVDVWAFDZVWAUUFUVIVWAFUUFUVEMEUVHMEUVIVWAGUUFXNCDZMUVEXNXQZ
+      UUFUUDMVVKUVDULZUVEVWCEZUWEUUFMLXNUPQZUVCULZVWEUUFUVCVWGMUQQZEZVWHUUFBVWG
+      EZUVBVWIEZVWJUUFUWPXNUREZBXNUSUTZVAVWKUUFUWPVWMVWNUWQUUFXNMEZVWMVWOUUFXRV
+      CZXNVEVFZVWNUUFXSVCVHBXNVIVJUUFJVWGEZUUHVWIEZVWLUUFUWLVWMJXNUSUTZVAVWRUUF
+      UWLVWMVWTUWOVWQVWTUUFXTVCZVHJXNVIVJUUFLVWGEZUUGVWIEZVWSUUFUXGVWMLXNUSUTZV
+      AVXBUUFUXGVWMVXDUXIVWQVXDUUFYAVCZVHLXNVIVJZUUFVXCMVWGUUGULZUUFVXBVXGVXFML
+      VWGVOVFUUFVWGVPEZUXNVXCVXGVQVXHUUFLXNUPVRVCUXOVWGMUUGVPVPVTWAWBLUUGVWGWCW
+      AJUUHVWGWCWABUVBVWGWCWAUVCVWGMWDVFZUVCXNWEVFZAUVDXNBYBWAZYCUUFVWCMUVHVWDU
+      UFUVHVWCEZUVFVVKEZUVGVVKEZHZUUFVXMVXNUUFVXMVWTVXAUUFVWOUWLVXMVWTVQVWPUWOJ
+      XNWPWAWBUUFVXNUDXNUSUTZVXPUUFYDVCUUFVWOUDMEZVXNVXPVQVWPVXQUUFYEVCZUDXNWPW
+      AWBWKUUFVWOUVFMEZUVGMEZVXLVXOVQVWPUUFUWLVXSUWOJWNVFZUUFVXQVXTVXRUDWNVFZUV
+      FUVGXNYFWMWBZYCUVEUVHYGWAZXAUUFVWBVWAGZVVTFDZVVTGZUVHFDZUVHGZHZUUFVYGVYIU
+      UFVYFUVEFDZXPDZVVTUUFVWFVYFVYLGVXKUVEXNYHVFUUFVYKUVEXPUUFUUDVWEUMUVDRUVDG
+      ZUUEHVYKUVEGUWEVXJUUFVYMUUEUUFMMUVCULZVYMUUFVWHVWGMWFZVYNVXIVYOUUFXNWGVCM
+      VWGMUVCWHWAUVCWIVFUXTWKAUVDXNBWLWMXAXKUUFVYHUVFUMDZUVGUMDZUEQZUVHUUFVXSVX
+      THVYPMEZVYQMEZHVYHVYRGUUFVXSVXTVYAVYBWKUUFVYSVYTUUFVYPUVFMUUFUWLVYPUVFGUW
+      OJXDVFZVYAXEUUFVYQUVGMUUFVXQVYQUVGGVXRUDXDVFZVYBXEWKUVFUVGYIWAUUFVYPUVFVY
+      QUVGUEWUAWUBXJXKWKUUFVVTVWCEZVXLVYEVYJVQUUFVWFWUCVXKUVEXNYJVFVYCVVTUVHXNY
+      KWAWBXKVYDYLWKUUFUVAVWCEZUVIVWCEZVVAVVFVQUUFWUDUUNVVKEZVVLHZUUFWUFVVLUUFW
+      UFVXDVXEUUFVWOUXGWUFVXDVQVWPUXILXNWPWAWBVVPWKUUFVWOUYIVVIWUDWUGVQVWPUYMVV
+      QUUNUUTXNYMWMWBZUUFVWFVXLWUEVXKVYCUVEUVHXNYNWAZUVAUVIXNYKWAWBUUFUVJVWCEZU
+      YDVVAVQUUFWUJWUDWUEHZUUFWUDWUEWUHWUIWKUUFVWOUVAMEUVIMEWUJWUKVQVWPUUFVWCMU
+      VAVWDWUHYCUUFVWCMUVIVWDWUIYCUVAUVIXNYOWMWBZUVJXNYPVFWBWKUUFUUSUDCDZEZUVKW
+      UMEZUYAUYEVQUUFWUNUUNUYNEZUYOHZUUFWUPUYOUUFWUPLUDUSUTZWURUUFYQVCUUFVXQUXG
+      WUPWURVQVXRUXILUDWPWAWBVUEWKUUFVXQUYIUYJWUNWUQVQVXRUYMVUFUUNUURUDYMWMWBZU
+      UFWUOUVJVVMCDZEZUUFUVJVWCWUTWULUUFVVMXNCVVOXAYRUUFVXQUVJMEWUOWVAVQVXRUUFV
+      WCMUVJVWDWULYCUVJUDYSWAWBZUUSUVKUDYKWAWBUUFUVLWUMEZUVSUYAVQUUFWVCWUNWUOHZ
+      UUFWUNWUOWUSWVBWKUUFVXQUUSMEUVKMEWVCWVDVQVXRUUFWUMMUUSUDXQZWUSYCUUFWUMMUV
+      KWVEWVBYCUUSUVKUDYOWMWBZUVLUDYPVFWBWKUUFUUMUUCEZUVMUUCEZUVQUVTVQUUFUUDUWB
+      WVGUWEUXQAUUKBBYBWAZUUFWVHUVLUYPCDZEZUUFUVLWUMWVJWVFUUFUYPUDCVUDXAYRUUFUW
+      PUVLMEWVHWVKVQUWQUUFWUMMUVLWVEWVFYCUVLBYSWAWBZUUMUVMBYTWAWBUUFUVNUUCEZUVP
+      UVQVQUUFWVMWVGWVHHZUUFWVGWVHWVIWVLWKUUFUWPUUMMEUVMMEWVMWVNVQUWQUUFUUCMUUM
+      BXQZWVIYCUUFUUCMUVMWVOWVLYCUUMUVMBUUAWMWBUVNBUUBVFWB $.
+  $}
+
+  ${
+    $d b c $.
+    $d b d $.
+    $d b e $.
+    $d b f $.
+    $d b g $.
+    $d b h $.
+    $d b l $.
+    $d b n $.
+    $d b o $.
+    $d b p $.
+    $d b r $.
+    $d b s $.
+    $d b u $.
+    $d b v $.
+    $d b w $.
+    $d b x $.
+    $d b y $.
+    $d b z $.
+    $d b F $.
+    $d c d $.
+    $d c e $.
+    $d c f $.
+    $d c g $.
+    $d c h $.
+    $d c l $.
+    $d c n $.
+    $d c o $.
+    $d c p $.
+    $d c r $.
+    $d c s $.
+    $d c u $.
+    $d c v $.
+    $d c w $.
+    $d c x $.
+    $d c y $.
+    $d c z $.
+    $d c F $.
+    $d d e $.
+    $d d f $.
+    $d d g $.
+    $d d h $.
+    $d d l $.
+    $d d n $.
+    $d d o $.
+    $d d p $.
+    $d d r $.
+    $d d s $.
+    $d d u $.
+    $d d v $.
+    $d d w $.
+    $d d x $.
+    $d d y $.
+    $d d z $.
+    $d d F $.
+    $d e f $.
+    $d e g $.
+    $d e h $.
+    $d e l $.
+    $d e n $.
+    $d e o $.
+    $d e p $.
+    $d e r $.
+    $d e s $.
+    $d e u $.
+    $d e v $.
+    $d e w $.
+    $d e x $.
+    $d e y $.
+    $d e z $.
+    $d e F $.
+    $d f g $.
+    $d f h $.
+    $d f l $.
+    $d f n $.
+    $d f o $.
+    $d f p $.
+    $d f r $.
+    $d f s $.
+    $d f u $.
+    $d f v $.
+    $d f w $.
+    $d f x $.
+    $d f y $.
+    $d f z $.
+    $d f F $.
+    $d g h $.
+    $d g l $.
+    $d g n $.
+    $d g o $.
+    $d g p $.
+    $d g r $.
+    $d g s $.
+    $d g u $.
+    $d g v $.
+    $d g w $.
+    $d g x $.
+    $d g y $.
+    $d g z $.
+    $d g F $.
+    $d h l $.
+    $d h n $.
+    $d h o $.
+    $d h p $.
+    $d h r $.
+    $d h s $.
+    $d h u $.
+    $d h v $.
+    $d h w $.
+    $d h x $.
+    $d h y $.
+    $d h z $.
+    $d h F $.
+    $d l n $.
+    $d l o $.
+    $d l p $.
+    $d l r $.
+    $d l s $.
+    $d l u $.
+    $d l v $.
+    $d l w $.
+    $d l x $.
+    $d l y $.
+    $d l z $.
+    $d l F $.
+    $d n o $.
+    $d n p $.
+    $d n r $.
+    $d n s $.
+    $d n u $.
+    $d n v $.
+    $d n w $.
+    $d n x $.
+    $d n y $.
+    $d n z $.
+    $d n F $.
+    $d o p $.
+    $d o r $.
+    $d o s $.
+    $d o u $.
+    $d o v $.
+    $d o w $.
+    $d o x $.
+    $d o y $.
+    $d o z $.
+    $d o F $.
+    $d p r $.
+    $d p s $.
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p x $.
+    $d p y $.
+    $d p z $.
+    $d p F $.
+    $d r s $.
+    $d r u $.
+    $d r v $.
+    $d r w $.
+    $d r x $.
+    $d r y $.
+    $d r z $.
+    $d r F $.
+    $d s u $.
+    $d s v $.
+    $d s w $.
+    $d s x $.
+    $d s y $.
+    $d s z $.
+    $d s F $.
+    $d u v $.
+    $d u w $.
+    $d u x $.
+    $d u y $.
+    $d u z $.
+    $d u F $.
+    $d v w $.
+    $d v x $.
+    $d v y $.
+    $d v z $.
+    $d v F $.
+    $d w x $.
+    $d w y $.
+    $d w z $.
+    $d w F $.
+    $d x y $.
+    $d x z $.
+    $d x F $.
+    $d y z $.
+    $d y F $.
+    $d z F $.
+    $( Strong representability of primitive recursive functions in ` PAmn `
+       , semantic form: for ` F e. PrimRec ` there is a formula ` r ` with two
+       bound variables and no free variables such that, in every model of `
+       PAmn ` , ` r ` holds at the numeral of ` n ` and an element ` y `
+       exactly when ` y ` is the numeral of ` ( F `` n ) ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamnrep $p |- ( F e. PrimRec -> E. r ( ( r e. ( SForm ` 2 ) /\ ( FSh `
+        r ) = r ) /\ A. w e. SRing ( A. p e. PAmn w |=n p -> A. n e. NN0 A. y
+        e. ( Base ` w ) A. l e. ( ( Base ` w ) ^m NN0 ) A. o e. ( ( Base ` w )
+        ^m NN0 ) ( ( ( n ( .g ` w ) ( 1r ` w ) ) Consn ( y Consn l ) ) ( ( Satn
+        ` w ) ` r ) o <-> y = ( ( F ` n ) ( .g ` w ) ( 1r ` w ) ) ) ) ) ) $=
+      ( cprimrec wcel c2 ve cv csigma1n wbr cfsh cfv wceq wa vu vv cn0 cc0 csn
+      cxp cconsn co ccnfld cress csatn wb wral csform cmodn cpamn cur cmg cbs
+      cmap wi csrg wex vx wss csigma1rel sigma1pprimrec a1i id sseldd
+      sigma1relel sylib simprd oveq1d breq1d bibi12d oveq2d breq2d cbvral2vw
+      anbi2i exbii fveq2d eqeq12d anbi12d eqidd breq123d bibi1d ralbidv cbvexvw
+      c1 caddc vh cdelta0n vc cfzo cres vd cle vf w3a vb wrex vg simpr simpld
+      pamnrepnf syl imbi2d biidd 3anbi123d imbi12d anbi2d rexbidv bibi2d cbvar
+      ccom cfrewn cpln conen ctbsh cnltn c3 c4 ceqn cimn corn caln cann cexn
+      simp1d 2p1e3 mpbid delta0nsf pamnrepsfp adantr mpd pamnrepfshp syl2anc
+      jca wf simp3d 3jca primrecf pamnrepw syl3anc ralrimivva ex ralrimiva cvv
+      fvex eleq1d spcegv exlimddv ) EIJZKLMZNOZUUNPQZUUNRZSZTMZUAMZUBUCUDUEZUFU
+      GZUFUGZUVAUUNUHUBUIUGUJQZQZOZUUSUUTEOZUKZUAUBULZTUBULZSZFMZKUMQZJZUVLPQZU
+      VLRZSZBMZGMZUNOGUOULZCMZUVRUPQZUVRUQQZUGAMZHMZUFUGUFUGZDMZUVLUVRUJQZQZOZU
+      WDUWAEQUWBUWCUGRZUKZDUVRURQZUBUSUGZULZHUWNULZAUWMULZCUBULZUTZBVAULZSZFVBZ
+      LUUMKUVSNOZUVSPQZUVSRZSZUVCUVAUVSUVDQZOZUVGUKZUAUBULZTUBULZSZGVBZUVKLVBUU
+      MUXFVCMZUWDUVAUFUGZUFUGZUVAUXGOZUXNUWDEOZUKZAUBULVCUBULZSZGVBZUXMUUMEUBUB
+      UEVDZUYBUUMEVEJUYCUYBSUUMIVEEIVEVDUUMVFVGUUMVHZVIVCAEGVJVKVLUYAUXLGUXTUXK
+      UXFUXSUXIUUSUXOUFUGZUVAUXGOZUUSUWDEOZUKVCATUAUBUBUXNUUSRZUXQUYFUXRUYGUYHU
+      XPUYEUVAUXGUYHUXNUUSUXOUFUYHVHZVMVNUYHUXNUUSUWDEUYIVNVOUWDUUTRZUYFUXHUYGU
+      VGUYJUYEUVCUVAUXGUYJUXOUVBUUSUFUYJUWDUUTUVAUFUYJVHZVMVPVNUYJUWDUUTUUSEUYK
+      VQVOVRVSVTVKUXLUVKGLUVSUUNRZUXFUURUXKUVJUYLUXCUUOUXEUUQUYLUVSUUNKNUYLVHZV
+      QUYLUXDUUPUVSUUNUYLUVSUUNPUYMWAUYMWBWCUYLUXJUVITUBUYLUXIUVHUAUBUYLUXHUVFU
+      VGUYLUVCUVCUVAUVAUXGUVEUYLUVCWDUYLUVSUUNUVDUYMWAUYLUVAWDWEWFWGWGWCWHVKUUM
+      UVKSZKWIWJUGZWKMZWLOZUUQUYPPQZUYPRZUTZSZWMMZUCKWNUGZWOZWPMZVUCWORZKVUBQKV
+      UEQWQOZVUBWRMZUYPUVDQZOZWSZVUEVUHVUIOZUTZWPUBUBUSUGZULZWMVUNULZWRVUNULZWT
+      MZVUHUVEOZVUDVURVUCWORZVUJSZWMVUNXAZUKZWTVUNULZWRVUNULZWSZUXBWKUYNUYOXBMZ
+      WLOZUUQVVGPQZVVGRZUTZSZVUFVUGVUBVUHVVGUVDQZOZWSZVUEVUHVVMOZUTZWPVUNULZWMV
+      UNULZWRVUNULZVUSVUTVVNSZWMVUNXAZUKZWTVUNULZWRVUNULZWSZXBVBZVVFWKVBUYNUUOV
+      WGUYNUUOUUQUYNUURUVJUUMUVKXCZXDZXDUUNWRXBKWTWMWPXEXFVWFVVFXBWKVVGUYPRZVVL
+      VUAVVTVUQVWEVVEVWJVVHUYQVVKUYTVWJVVGUYPUYOWLVWJVHZVQVWJVVJUYSUUQVWJVVIUYR
+      VVGUYPVWJVVGUYPPVWKWAVWKWBXGWCVWJVVSVUPWRVUNVWJVVRVUOWMVUNVWJVVQVUMWPVUNV
+      WJVVOVUKVVPVULVWJVUFVUFVUGVUGVVNVUJVWJVUFXHVWJVUGXHVWJVUBVUBVUHVUHVVMVUIV
+      WJVUBWDVWJVVGUYPUVDVWKWAZVWJVUHWDZWEZXIVWJVUEVUEVUHVUHVVMVUIVWJVUEWDVWLVW
+      MWEXJWGWGWGVWJVWDVVDWRVUNVWJVWCVVCWTVUNVWJVWBVVBVUSVWJVWAVVAWMVUNVWJVVNVU
+      JVUTVWNXKXLXMWGWGXIWHVKUYNVVFSZXNWIKUCUVAUFUGZUFUGUFUGXOUYPXPQZQUCXNQZKXN
+      QVWRXQUGXRXQUGXSQZXTUGVWRVWSXSQXTUGXNYAWIVWPUFUGUFUGXOVWQQWIXNQYBXNQYCUGY
+      DUGYEUGYFQYEUGYFQYGUGZYHQZUVMJZVXAPQZVXARZSZUVTUWFUWGVXAUWHQZOZUWKUKZDUWN
+      ULZHUWNULZAUWMULZCUBULZUTZBVAULZSZUXBVWOVXEVXNVWOVXBVXDVWOUYPYAUMQJZVXBVW
+      OYAUBJZVXPVWOYAUYPWLOZVXQVXPSVWOUYQVXRVWOUYQUYTVWOVUAVUQVVEUYNVVFXCZYIZXD
+      VWOUYOYAUYPWLUYOYARVWOYJVGVNYKZUYPYAYLXFVLZUYPYMXFVWOVXPUYSVXDVYBVWOUUQUY
+      SUYNUUQVVFUYNUUOUUQVWIVLYNVWOUYQUYTVXTVLYOZUYPYPYQYRVWOVXMBVAVWOUVRVAJZSZ
+      UVTVXLVYEUVTSZVXJCAUBUWMVYFUWAUBJZUWDUWMJZSZSZVXHHDUWNUWNVYJUWEUWNJUWGUWN
+      JSZSZVXRUYSSZVVEUVJWSZUBUBEYSZSVYDUVTSVYGVYHVYKWSVXHVYLVYNVYOVYLVYMVVEUVJ
+      VYLVXRUYSVYJVXRVYKVYFVXRVYIVYEVXRUVTVWOVXRVYDVYAYNYNYNYNVYJUYSVYKVYFUYSVY
+      IVYEUYSUVTVWOUYSVYDVYCYNYNYNYNYRVYJVVEVYKVYFVVEVYIVYEVVEUVTVWOVVEVYDVWOVU
+      AVUQVVEVXSYTYNYNYNYNVYJUVJVYKVYFUVJVYIVYEUVJUVTVWOUVJVYDUYNUVJVVFUYNUURUV
+      JVWHVLYNYNYNYNYNUUAVYJVYOVYKVYFVYOVYIVYEVYOUVTVWOVYOVYDUYNVYOVVFUUMVYOUVK
+      UUMUUMVYOUYDEUUBXFYNYNYNYNYNYNYRVYLVYDUVTVYJVYDVYKVYFVYDVYIVYEVYDUVTVWOVY
+      DXCYNYNYNVYJUVTVYKVYFUVTVYIVYEUVTXCYNYNYRVYLVYGVYHVYKVYJVYGVYKVYJVYGVYHVY
+      FVYIXCZXDYNVYJVYHVYKVYJVYGVYHVYPVLYNVYJVYKXCUUAUATUWEUUNUYPWREUWGUWAUVRUW
+      DGWTWMUUCUUDUUEUUEUUFUUGYRVWOVXAUUHJZVXOUXBUTVYQVWOVWTYHUUIVGUXAVXOFVXAUU
+      HUVLVXARZUVQVXEUWTVXNVYRUVNVXBUVPVXDVYRUVLVXAUVMVYRVHZUUJVYRUVOVXCUVLVXAV
+      YRUVLVXAPVYSWAVYSWBWCVYRUWSVXMBVAVYRUWRVXLUVTVYRUWQVXKCUBVYRUWPVXJAUWMVYR
+      UWOVXIHUWNVYRUWLVXHDUWNVYRUWJVXGUWKVYRUWFUWFUWGUWGUWIVXFVYRUWFWDVYRUVLVXA
+      UWHVYSWAVYRUWGWDWEWFWGWGWGWGXGWGWCUUKXFYOUULUUL $.
+  $}
+
+  ${
+    $d p A $.
+    $d p N $.
+    $( Substituting a numeral into a formula with one bound variable and no
+       free variables gives a sentence.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndiagsent $p |- ( ( A e. ( SForm ` 1 ) /\ ( FSh ` A ) = A /\ N e.
+        NN0 ) -> ( 0 ( FSubst ` A ) ( Numn ` N ) ) e. Sentn ) $=
+      ( c1 csform cfv wcel cfsh wceq cn0 w3a cc0 cnumn cfsubst co vp cv crab
+      csentn wa caddc csterm id simp1d 0p1e1 a1i fveq2d eleqtrrd simp3d 0nn0
+      numnsterm syl2anc sformopsubstlw ctsh 1nn0 sformopshsubst syl3anc simp2d
+      eqidd numntsh syl oveq123d eqtrd jca eqeq12d elrab sylibr df-sentn ) ACDE
+      ZFZAGEZAHZBIFZJZKBLEZAMEZNZOPZGEZVQHZOKDEZQZRVMVPVTFZVPGEZVPHZSVPWAFVMWBW
+      DVMAKCTNZDEZFVNKUAEFZWBVMAVHWFVMVIVKVLVMUBZUCZVMWECDWECHVMUDUEUFUGVMVLKIF
+      ZWGVMVIVKVLWHUHZWJVMUIUEZKBUJUKAVNKULUKVMWCKVNUMEZVJMEZNZVPVMVIVNCUAEFZWJ
+      WCWOHWIVMVLCIFZWPWKWQVMUNUECBUJUKWLAVNKCUOUPVMKKWMVNWNVOVMVJAMVMVIVKVLWHU
+      QUFVMKURVMVLWMVNHWKBUSUTVAVBVCVSWDOVPVTVQVPHZVRWCVQVPWRVQVPGWRUBZUFWSVDVE
+      VFRWAHVMOVGUEUG $.
+  $}
+
+  ${
+    $d a l $.
+    $d a n $.
+    $d a o $.
+    $d a p $.
+    $d a w $.
+    $d a y $.
+    $d a A $.
+    $d a B $.
+    $d a D $.
+    $d a F $.
+    $d a R $.
+    $d a W $.
+    $d l n $.
+    $d l o $.
+    $d l p $.
+    $d l w $.
+    $d l y $.
+    $d l A $.
+    $d l B $.
+    $d l D $.
+    $d l F $.
+    $d l R $.
+    $d l W $.
+    $d n o $.
+    $d n p $.
+    $d n w $.
+    $d n y $.
+    $d n A $.
+    $d n B $.
+    $d n D $.
+    $d n F $.
+    $d n R $.
+    $d n W $.
+    $d o p $.
+    $d o w $.
+    $d o y $.
+    $d o A $.
+    $d o B $.
+    $d o D $.
+    $d o F $.
+    $d o R $.
+    $d o W $.
+    $d p w $.
+    $d p y $.
+    $d p A $.
+    $d p B $.
+    $d p D $.
+    $d p F $.
+    $d p R $.
+    $d p W $.
+    $d w y $.
+    $d w A $.
+    $d w B $.
+    $d w D $.
+    $d w F $.
+    $d w R $.
+    $d w W $.
+    $d y A $.
+    $d y B $.
+    $d y D $.
+    $d y F $.
+    $d y R $.
+    $d y W $.
+    $( Lemma for ~ pamndiag : in a model of ` PAmn ` , the diagonal sentence
+       and the substitution of its numeral into ` A ` are satisfied by the same
+       assignments.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pamndiagsat $p |- ( ( ( A. n e. ( SForm ` 1 ) ( D ` n ) = ( FNeg ` ( 0
+        ( FSubst ` n ) ( Numn ` n ) ) ) /\ ( ( R e. ( SForm ` 2 ) /\ ( FSh ` R
+        ) = R ) /\ A. w e. SRing ( A. p e. PAmn w |=n p -> A. n e. NN0 A. y e.
+        ( Base ` w ) A. l e. ( ( Base ` w ) ^m NN0 ) A. o e. ( ( Base ` w ) ^m
+        NN0 ) ( ( ( n ( .g ` w ) ( 1r ` w ) ) Consn ( y Consn l ) ) ( ( Satn `
+        w ) ` R ) o <-> y = ( ( D ` n ) ( .g ` w ) ( 1r ` w ) ) ) ) ) /\ ( A e.
+        ( SForm ` 1 ) /\ ( FSh ` A ) = A ) ) /\ ( W e. SRing /\ A. p e. PAmn W
+        |=n p ) /\ ( B e. ( ( Base ` W ) ^m NN0 ) /\ F e. ( ( Base ` W ) ^m NN0
+        ) ) ) -> ( B ( ( Satn ` W ) ` ( FNeg ` ( 0 ( FSubst ` ( E.n ` ( ( (
+        FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) )
+        /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) )
+        ) ) ) ) ) ( Numn ` ( E.n ` ( ( ( FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0
+        Consn ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o.
+        ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ) ) ) F <-> B ( ( Satn ` W ) `
+        ( 0 ( FSubst ` A ) ( Numn ` ( FNeg ` ( 0 ( FSubst ` ( E.n ` ( ( ( FRewn
+        ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) /\n (
+        FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) )
+        ) ) ( Numn ` ( E.n ` ( ( ( FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn
+        ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0
+        Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ) ) ) ) ) F ) ) $=
+      ( cv cfv cc0 cnumn cfsubst co cfneg wceq c1 csform wral c2 wcel cfsh wa
+      cmodn wbr cpamn cur cmg cconsn csatn wb cbs cn0 cmap wi csrg w3a cbvar
+      csn cxp ccom cfrewn cann cexn wn id simp2d simpld crab csentn caddc
+      csterm wf simp1d cfzo cz clt 1nn0 a1i 2nn0 nn0z syl 1lt2 3jca elfzo0z
+      sylibr 0nn0 2pos fconst6g cvv ovex nn0ex elmapg syl2anc mpbird consncl
+      elmapi sigma1rbvf frewncl simp3d sfnegcl jca sformss sselid sforman
+      syl3anc 1p1e2 fveq2d eleqtrrd sformexn ctsh wss fzo0ssnn0 fss
+      sigma1rtshbv simprd sigma1rfsh sfnegopsh eqtrd pamnrepfshan pamnrepfshex
+      pamndiagsent df-sentn eleqtrd eqeq12d elrab sylib satnfneg ctvaln
+      numnsterm satnssubst0 stdnnum oveq1d breq1d bitrd va wrex satnexb cmnd
+      srgmnd eqid srgidcl mulgnn0cl ibar bitr4d adantr satnanb simpr
+      pamnrepwren cres fco fvex wfn ffn fvco3 consn0 0p1e1 consnp1 eqtr3d
+      eqtr4d pamnrepl2 satnireseq ralbidv eqidd oveq123d fveq1d breq123d eqeq2d
+      bibi12d raleqbidv imbi12d rspcv mpd oveq2d eqeq1d bibi1d breq2d pamnrepl1
+      notbid anbi12d rexbidva cmplsneg ceqsrexv notnotb ) GMZENZOUWIPNZUWIQNZRZ
+      SNZTZGUAUBNZUCZFUDUBNZUEZFUFNFTZUGZBMZKMZUHUIZKUJUCZUWIUXBUKNZUXBULNZRZAM
+      ZLMZUMRZUMRZHMZFUXBUNNZNZUIZUXIUWJUXFUXGRZTZUOZHUXBUPNZUQURRZUCZLUYAUCZAU
+      XTUCZGUQUCZUSZBUTUCZUGZCUWPUEZCUFNCTZUGZVAZJUTUEZJUXCUHUIZKUJUCZUGZDJUPNZ
+      UQURRZUEZIUYRUEZUGZVAZDIOVBUAOUQOVCVDZUMRZUMRZVEZFVFNNZVBVUDVEZCVFNNZSNZV
+      GRZVHNZPNZVULQNZRZSNZJUNNZNUIZVUPJUKNZJULNZRZDUMRZICVUQNZUIZDIOVUPPNZCQNR
+      VUQNUIZVUBVURVVDVIZVIZVVDVUBVURDIVUOVUQNUIZVIZVVHVUBUYMVUOOUBNZUEZVUAVURV
+      VJUOVUBUYMUYOVUBUYLUYPVUAVUBVJZVKZVLZVUBVVLVUOUFNZVUOTZVUBVUOUXCUFNZUXCTZ
+      KVVKVMZUEVVLVVQUGVUBVUOVNVVTVUBVULUWPUEZVULUFNVULTZVULUQUEZVUOVNUEZVUBVWA
+      VUKUAUAVORZUBNZUEZVUBVUKUWRVWFVUBVUKUWRUEZVUGUWRUEZVUJUWRUEZUGZVUBVWIVWJV
+      UBUWSUQUDVPNZVUFVQZVWIVUBUWSUWTVUBUXAUYGVUBUWQUYHUYKVUBUYLUYPVUAVVMVRZVKZ
+      VLZVLZVUBUQOUDVSRZVUEVQZVWMVUBVUEVWRUQURRZUEZVWSVUBUAVWRUEZVUDVWTUEZVXAVU
+      BUAUQUEZUDVTUEZUAUDWAUIZVAVXBVUBVXDVXEVXFVXDVUBWBWCZVUBUDUQUEZVXEVXHVUBWD
+      WCZUDWEWFZVXFVUBWGWCWHUAUDWIWJZVUBOVWRUEZVUCVWTUEZVXCVUBOUQUEZVXEOUDWAUIZ
+      VAVXLVUBVXNVXEVXOVXNVUBWKWCZVXJVXOVUBWLWCWHOUDWIWJZVUBVXMUQVWRVUCVQZVUBVX
+      LVXRVXQUQOVWRWMWFVUBVWRWNUEZUQWNUEZVXMVXRUOVXSVUBOUDVSWOWCVXTVUBWPWCZVWRU
+      QVUCWNWNWQWRWSZOVUCVWRWTWRZUAVUDVWRWTWRVUEVWRUQXAWFZVUEUDXBWFZFVUFUDUDXCW
+      RZVUBVUIUWRUEZVWJVUBUYIUQVWLVUHVQZVYGVUBUYIUYJVUBUWQUYHUYKVWNXDZVLZVUBUQV
+      WRVUDVQZVYHVUBVXCVYKVYCVUDVWRUQXAWFZVUDUDXBWFZCVUHUDUAXCWRZVUIUDXEWFZXFVU
+      BVXHVUGUQUEZVUJUQUEZVWHVWKUOVXIVUBUWRUQVUGUDXGZVYFXHZVUBUWRUQVUJVYRVYOXHZ
+      VUGVUJUDXIXJWSZVUBVWEUDUBVWEUDTVUBXKWCXLXMVUBVXDVUKUQUEZVWAVWGUOVXGVUBUWR
+      UQVUKVYRWUAXHZVUKUAXNWRWSZVUBVWBVUKUFNVUKTZVUBWUEVUGUFNVUGTZVUJUFNZVUJTZU
+      GZVUBWUFWUHVUBUWSVWMXOVUFVEVUFTZUWTUGWUFVWQVYEVUBWUJUWTVUBUQUQVUEVQZWUJVU
+      BVWSVWRUQXPZWUKVYDWULVUBUDXQWCZUQVWRUQVUEXRZWRVUEXSWFVUBUWSUWTVWPXTXFFVUF
+      UDUDYAXJVUBWUGVUIUFNZSNZVUJVUBVYGWUGWUPTVYNVUIUDYBWFVUBWUOVUISVUBUYIVYHXO
+      VUHVEVUHTZUYJUGWUOVUITVYJVYMVUBWUQUYJVUBUQUQVUDVQZWUQVUBVYKWULWURVYLWUMUQ
+      VWRUQVUDXRZWRVUDXSWFVUBUYIUYJVYIXTXFCVUHUDUAYAXJXLYCXFVUBVWIVWJWUEWUIUOVY
+      FVYOVUGVUJUDYDWRWSVUBVWHVWBWUEUOWUAVUKUDYEWFWSVUBUWPUQVULUAXGWUDXHZVULVUL
+      YFXJZVNVVTTVUBKYGWCZYHVVSVVQKVUOVVKUXCVUOTZVVRVVPUXCVUOWVCUXCVUOUFWVCVJZX
+      LWVDYIYJYKVLVUBUYLUYPVUAVVMXDZVUODIOUTJYLXJVUBVVIVVGVUBVVIVULVUSVUTRZDUMR
+      ZIVULVUQNZUIZVVGVUBVVIDIVUMJYMNZNRZDUMRZIWVHUIZWVIVUBUYMVWAVUMOVPNZUEZVUA
+      UGVVIWVMUOVVOWUDVUBWVOVUAVUBVWCVXNWVOWUTVXPOVULYNWRWVEXFVULDVUMIJYOXJVUBW
+      VLWVGIWVHVUBWVKWVFDUMVUBUYMVUAVWCWVKWVFTVVOWVEWUTDIVULJYPXJYQYRYSVUBWVIYT
+      MZVVATZWVPDUMRZIVVCUIZVIZUGZYTUYQUUAZVVGVUBWVIWVPWVGUMRZIVUKVUQNUIZYTUYQU
+      UAZWWBVUBWVIWVGUYRUEZUYTUGZWWEUGZWWEVUBUYMWUBWVIWWHUOVVOWUCVUKWVGIUTJYTUU
+      BWRVUBWWGWWEWWHUOVUBWWFUYTVUBWVFUYQUEZUYSWWFVUBJUUCUEZVWCVUSUYQUEZWWIVUBU
+      YMWWJVVOJUUDWFZWUTVUBUYMWWKVVOUYQJVUSUYQUUEZVUSUUEUUFWFZUYQVUTJVULVUSWWMV
+      UTUUEZUUGXJZVUBUYSUYTWVEVLZWVFDUYQWTWRZVUBUYSUYTWVEXTZXFWWGWWEUUHWFUUIVUB
+      WWDWWAYTUYQVUBWVPUYQUEZUGZWWDWWCIVUGVUQNUIZWWCIVUJVUQNUIZUGZWWAWXAUYMVYPV
+      YQWWDWXDUOVUBUYMWWTVVOUUJZVUBVYPWWTVYSUUJVUBVYQWWTVYTUUJVUGWWCVUJIUTJUUKX
+      JWXAWXBWVQWXCWVTWXAWXBWVPVULENZVUSVUTRZTZWVQWXAWXBWVFWVRUMRZIFVUQNZUIZWXH
+      WXAWXBWWCVUEVEZIWXJUIZWXKWXAUYMVWSUGUWSWWCUYRUEZUYTUGZUGWXBWXMUOWXAUYMVWS
+      WXEVUBVWSWWTVYDUUJZXFWXAUWSWXOVUBUWSWWTVWQUUJZWXAWXNUYTWXAWWTWWFWXNVUBWWT
+      UULZVUBWWFWWTWWRUUJZWVPWVGUYQWTWRZVUBUYTWWTWWSUUJZXFZXFFWWCVUEIUDUDJUUMWR
+      WXAUYMUWSWXLUYRUEZWXIUYRUEZUYTVAZWXLVWRUUNWXIVWRUUNTZUGWXMWXKUOWXEWXQWXAW
+      YEWYFWXAWYCWYDUYTWXAWYCUQUYQWXLVQZWXAUQUYQWWCVQZWUKWYGWXAWXNWYHWXTWWCUYQU
+      QXAWFZWXAVWSWULWUKWXPVUBWULWWTWUMUUJZWUNWRZUQUQUYQWWCVUEUUOWRWXAUYQWNUEZV
+      XTWYCWYGUOWYLWXAJUPUUPWCZVUBVXTWWTVYAUUJZUYQUQWXLWNWNWQWRWSZWXAWWIWVRUYRU
+      EZWYDVUBWWIWWTWWPUUJZWXAWWTUYSWYPWXRVUBUYSWWTWWQUUJZWVPDUYQWTWRZWVFWVRUYQ
+      WTWRZWYAWHWXAWXLUQUUQZWXIUQUUQZUGOWXLNZOWXINZTZUAWXLNZUAWXINZTZUGWYFWXAXU
+      AXUBWXAWYGXUAWXAWYCWYGWYOWXLUYQUQXAWFUQUYQWXLUURWFWXAUQUYQWXIVQZXUBWXAWYD
+      XUIWYTWXIUYQUQXAWFUQUYQWXIUURWFXFWXAXUEXUHWXAXUCWVFXUDWXAXUCUAWWCNZWVFWXA
+      XUCOVUENZWWCNZXUJWXAWUKVXNXUCXULTWYKVUBVXNWWTVXPUUJZUQUQOWWCVUEUUSWRWXAXU
+      KUAWWCWXAVXBVXCXUKUATVUBVXBWWTVXKUUJZVUBVXCWWTVYCUUJZUAVUDVWRVWTUUTWRXLYC
+      WXAXUJOWVGNZWVFWXAOUAVORZWWCNZXUJXUPWXAXUQUAWWCXUQUATWXAUVAWCZXLWXAWWTWWF
+      VXNXURXUPTWXRWXSXUMWVPWVGOUYQUYRUVBXJUVCWXAWWIUYSXUPWVFTWYQWYRWVFDUYQUYRU
+      UTWRYCYCWXAWWIWYPXUDWVFTWYQWYSWVFWVRUYQUYRUUTWRUVDWXAXUFWVPXUGWXAXUFOWWCN
+      ZWVPWXAXUFUAVUENZWWCNZXUTWXAWUKVXDXUFXVBTWYKVUBVXDWWTVXGUUJUQUQUAWWCVUEUU
+      SWRWXAXVAOWWCWXAXVAOVUDNZOWXAXUQVUENZXVAXVCWXAXUQUAVUEXUSXLWXAVXBVXCVXNXV
+      DXVCTXUNXUOXUMUAVUDOVWRVWTUVBXJUVCWXAVXLVXMXVCOTVUBVXLWWTVXQUUJVUBVXMWWTV
+      YBUUJOVUCVWRVWTUUTWRZYCXLYCWXAWWTWWFXUTWVPTWXRWXSWVPWVGUYQUYRUUTWRZYCWXAX
+      UGOWVRNZWVPWXAXUQWXINZXUGXVGWXAXUQUAWXIXUSXLWXAWWIWYPVXNXVHXVGTWYQWYSXUMW
+      VFWVROUYQUYRUVBXJUVCWXAWWTUYSXVGWVPTWXRWYRWVPDUYQUYRUUTWRZYCUVDXFWXLWXIUV
+      EWRXFFWXLWXIIUDUTJUVFXJYSWXAWXIUXMWXJUIZWXHUOZHUYRUCZWXKWXHUOZWXAWVFWVPUX
+      JUMRZUMRZUXMWXJUIZWXHUOZHUYRUCZLUYRUCZXVLWXAWVFUXKUMRZUXMWXJUIZUXIWXGTZUO
+      ZHUYRUCZLUYRUCZAUYQUCZXVSWXAUWIVUSVUTRZUXKUMRZUXMWXJUIZUXIUWJVUSVUTRZTZUO
+      ZHUYRUCZLUYRUCZAUYQUCZGUQUCZXWFWXAUYOXWPVUBUYOWWTVUBUYMUYOVVNXTUUJWXAUYGU
+      YOXWPUSZVUBUYGWWTVUBUXAUYGVWOXTUUJWXAUYMUYGXWQUSWXEUYFXWQBJUTUXBJTZUXEUYO
+      UYEXWPXWRUXDUYNKUJXWRUXBJUXCUHXWRVJZYRUVGXWRUYDXWOGUQXWRUYCXWNAUXTUYQXWRU
+      XBJUPXWSXLZXWRUYBXWMLUYAUYRXWRUXTUYQUQURXWTYQZXWRUXSXWLHUYAUYRXXAXWRUXPXW
+      IUXRXWKXWRUXLXWHUXMUXMUXOWXJXWRUXHXWGUXKUMXWRUWIUWIUXFVUSUXGVUTXWRUXBJULX
+      WSXLZXWRUWIUVHXWRUXBJUKXWSXLZUVIYQXWRFUXNVUQXWRUXBJUNXWSXLUVJXWRUXMUVHUVK
+      XWRUXQXWJUXIXWRUWJUWJUXFVUSUXGVUTXXBXWRUWJUVHXXCUVIUVLUVMUVNUVNUVNUVGUVOU
+      VPWFUVQUVQWXAVWCXWPXWFUSVUBVWCWWTWUTUUJXWOXWFGVULUQUWIVULTZXWNXWEAUYQXXDX
+      WMXWDLUYRXXDXWLXWCHUYRXXDXWIXWAXWKXWBXXDXWHXVTUXMWXJXXDXWGWVFUXKUMXXDUWIV
+      ULVUSVUTXXDVJZYQYQYRXXDXWJWXGUXIXXDUWJWXFVUSVUTXXDUWIVULEXXEXLZYQUVLUVMUV
+      GUVGUVGUVPWFUVQWXAWWTXWFXVSUSWXRXWEXVSAWVPUYQUXIWVPTZXWDXVRLUYRXXGXWCXVQH
+      UYRXXGXWAXVPXWBWXHXXGXVTXVOUXMWXJXXGUXKXVNWVFUMXXGUXIWVPUXJUMXXGVJZYQUVRY
+      RXXGUXIWVPWXGXXHUVSUVMUVGUVGUVPWFUVQWXAUYSXVSXVLUSWYRXVRXVLLDUYRUXJDTZXVQ
+      XVKHUYRXXIXVPXVJWXHXXIXVOWXIUXMWXJXXIXVNWVRWVFUMXXIUXJDWVPUMXXIVJUVRUVRYR
+      UVTUVGUVPWFUVQWXAUYTXVLXVMUSWYAXVKXVMHIUYRUXMITZXVJWXKWXHXXJUXMIWXIWXJXXJ
+      VJUWAUVTUVPWFUVQYSWXAWXGVVAWVPWXAWXFVUPVUSVUTVUBWXFVUPTZWWTVUBUWQXXKVUBUW
+      QUYHUYKVWNVRVUBVWAUWQXXKUSWUDUWOXXKGVULUWPXXDUWJWXFUWNVUPXXFXXDUWMVUOSXXD
+      OOUWKVUMUWLVUNXXDUWIVULQXXEXLXXDOUVHXXDUWIVULPXXEXLUVIXLYIUVPWFUVQUUJYQUV
+      LYSWXAWXCWWCIVUIVUQNUIZVIZWVTWXAUYMVYGWXOWXCXXMUOWXEVUBVYGWWTVYNUUJWYBVUI
+      WWCIUDUTJYLXJWXAXXLWVSWXAXXLWWCVUDVEZIVVCUIZWVSWXAUYMVYKUGUYIWXOUGXXLXXOU
+      OWXAUYMVYKWXEVUBVYKWWTVYLUUJZXFWXAUYIWXOVUBUYIWWTVYJUUJZWYBXFCWWCVUDIUDUA
+      JUUMWRWXAUYMUYIXXNUYRUEZWYPUYTVAZXXNOUAVSRZUUNWVRXXTUUNTZUGXXOWVSUOWXEXXQ
+      WXAXXSXYAWXAXXRWYPUYTWXAXXRUQUYQXXNVQZWXAWYHWURXYBWYIWXAVYKWULWURXXPWYJWU
+      SWRZUQUQUYQWWCVUDUUOWRWXAWYLVXTXXRXYBUOWYMWYNUYQUQXXNWNWNWQWRWSZWYSWYAWHW
+      XAXXNUQUUQZWVRUQUUQZUGOXXNNZXVGTXYAWXAXYEXYFWXAXYBXYEWXAXXRXYBXYDXXNUYQUQ
+      XAWFUQUYQXXNUURWFWXAUQUYQWVRVQZXYFWXAWYPXYHWYSWVRUYQUQXAWFUQUYQWVRUURWFXF
+      WXAXYGWVPXVGWXAXYGXUTWVPWXAXYGXVCWWCNZXUTWXAWURVXNXYGXYITXYCXUMUQUQOWWCVU
+      DUUSWRWXAXVCOWWCXVEXLYCXVFYCXVIUVDXXNWVRUWBWRXFCXXNWVRIUAUTJUVFXJYSUWCYSU
+      WDYSUWEYSVUBVVAUYQUEZWWBVVGUOVUBWWJVUPUQUEZWWKXYJWWLVUBVVKUQVUPOXGVUBVUPV
+      VKUEZVUPUFNZVUPTZVUBVUPVVTUEXYLXYNUGVUBVUPVNVVTVUBVWDVUPVNUEWVAVUOUWFWFWV
+      BYHVVSXYNKVUPVVKUXCVUPTZVVRXYMUXCVUPXYOUXCVUPUFXYOVJZXLXYPYIYJYKVLXHZWWNU
+      YQVUTJVUPVUSWWMWWOUUGXJWVTVVGYTVVAUYQWVQWVSVVDWVQWVRVVBIVVCWVQWVPVVADUMWV
+      QVJYQYRUWCUWGWFYSYSUWCYSVVDVVHUOVUBVVDUWHWCUUIVUBVVFDIVVEWVJNRZDUMRZIVVCU
+      IZVVDVUBUYMUYIVVEWVNUEZVUAUGVVFXYTUOVVOVYJVUBYUAVUAVUBXYKVXNYUAXYQVXPOVUP
+      YNWRWVEXFCDVVEIJYOXJVUBXYSVVBIVVCVUBXYRVVADUMVUBUYMVUAXYKXYRVVATVVOWVEXYQ
+      DIVUPJYPXJYQYRYSUUI $.
+  $}
+
+  ${
+    $d f l $.
+    $d f n $.
+    $d f o $.
+    $d f p $.
+    $d f v $.
+    $d f w $.
+    $d f y $.
+    $d f A $.
+    $d f D $.
+    $d f R $.
+    $d f T $.
+    $d l n $.
+    $d l o $.
+    $d l p $.
+    $d l v $.
+    $d l w $.
+    $d l y $.
+    $d l A $.
+    $d l D $.
+    $d l R $.
+    $d l T $.
+    $d n o $.
+    $d n p $.
+    $d n v $.
+    $d n w $.
+    $d n y $.
+    $d n A $.
+    $d n D $.
+    $d n R $.
+    $d n T $.
+    $d o p $.
+    $d o v $.
+    $d o w $.
+    $d o y $.
+    $d o A $.
+    $d o D $.
+    $d o R $.
+    $d o T $.
+    $d p v $.
+    $d p w $.
+    $d p y $.
+    $d p A $.
+    $d p D $.
+    $d p R $.
+    $d p T $.
+    $d v w $.
+    $d v y $.
+    $d v A $.
+    $d v D $.
+    $d v R $.
+    $d v T $.
+    $d w y $.
+    $d w A $.
+    $d w D $.
+    $d w R $.
+    $d w T $.
+    $d y A $.
+    $d y D $.
+    $d y R $.
+    $d y T $.
+    $( Lemma for ~ pamndiag : the diagonal sentence built from a strongly
+       representing formula ` R ` of the diagonal function ` D ` is a fixed
+       point of ` A ` , provably in every theory containing ` PAmn ` , by ~
+       pamndiagsat and the completeness theorem ~ cmplthm .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndiagt $p |- ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A. n e. ( SForm `
+        1 ) ( D ` n ) = ( FNeg ` ( 0 ( FSubst ` n ) ( Numn ` n ) ) ) /\ ( ( R
+        e. ( SForm ` 2 ) /\ ( FSh ` R ) = R ) /\ A. w e. SRing ( A. p e. PAmn w
+        |=n p -> A. n e. NN0 A. y e. ( Base ` w ) A. l e. ( ( Base ` w ) ^m NN0
+        ) A. o e. ( ( Base ` w ) ^m NN0 ) ( ( ( n ( .g ` w ) ( 1r ` w ) ) Consn
+        ( y Consn l ) ) ( ( Satn ` w ) ` R ) o <-> y = ( ( D ` n ) ( .g ` w ) (
+        1r ` w ) ) ) ) ) /\ ( A e. ( SForm ` 1 ) /\ ( FSh ` A ) = A ) ) ) -> (
+        ( FNeg ` ( 0 ( FSubst ` ( E.n ` ( ( ( FRewn ` R ) ` ( BVar o. ( 1 Consn
+        ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` ( ( FRewn ` A ) ` (
+        BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ( Numn ` ( E.n ` ( ( (
+        FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) )
+        /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) )
+        ) ) ) ) ) ) ) e. Sentn /\ T |-n ( ( FNeg ` ( 0 ( FSubst ` ( E.n ` ( ( (
+        FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) )
+        /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) )
+        ) ) ) ) ) ( Numn ` ( E.n ` ( ( ( FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0
+        Consn ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o.
+        ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ) ) ->n ( 0 ( FSubst ` A ) (
+        Numn ` ( FNeg ` ( 0 ( FSubst ` ( E.n ` ( ( ( FRewn ` R ) ` ( BVar o. (
+        1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` ( ( FRewn ` A )
+        ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ( Numn ` ( E.n ` (
+        ( ( FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) )
+        ) /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) )
+        ) ) ) ) ) ) ) ) ) ) ) /\ T |-n ( ( 0 ( FSubst ` A ) ( Numn ` ( FNeg ` (
+        0 ( FSubst ` ( E.n ` ( ( ( FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn
+        ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0
+        Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ( Numn ` ( E.n ` ( ( ( FRewn ` R )
+        ` ( BVar o. ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` (
+        ( FRewn ` A ) ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ) )
+        ) ) ->n ( FNeg ` ( 0 ( FSubst ` ( E.n ` ( ( ( FRewn ` R ) ` ( BVar o. (
+        1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) /\n ( FNeg ` ( ( FRewn ` A )
+        ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ) ) ( Numn ` ( E.n ` (
+        ( ( FRewn ` R ) ` ( BVar o. ( 1 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) )
+        ) /\n ( FNeg ` ( ( FRewn ` A ) ` ( BVar o. ( 0 Consn ( NN0 X. { 0 } ) )
+        ) ) ) ) ) ) ) ) ) ) ) $=
+      ( cpamn wss csentn wa cv cfv cc0 cnumn cfsubst co cfneg wceq c1 csform
+      wral c2 wcel cfsh cmodn wbr cur cmg cconsn csatn wb cbs cn0 cmap wi csrg
+      w3a cbvar csn cxp ccom cfrewn cann cexn cimn cprvn caddc csterm wf id
+      simprd simp2d simpld cfzo cz clt 1nn0 a1i 2nn0 nn0z syl 1lt2 3jca elfzo0z
+      sylibr 0nn0 2pos fconst6g cvv ovex nn0ex elmapg syl2anc mpbird consncl
+      elmapi sigma1rbvf frewncl simp3d sfnegcl jca sformss sselid sforman
+      syl3anc 1p1e2 fveq2d eleqtrrd sformexn ctsh fzo0ssnn0 fss sigma1rtshbv
+      sigma1rfsh sfnegopsh eqtrd pamnrepfshan pamnrepfshex pamndiagsent
+      cmplsneg vv c0g vf adantr simpr ssralv mpd eqid srg0cl fvex pamndiagsat
+      biimpd crab df-sentn eleqtrd eqeq12d elrab sylib eqthnmim ralrimiva
+      lkndimcln corn lkndimval pamnrepfshor eqtr4d satnimodn0 ex breq1d ralbidv
+      imbi12d cbvralvw cmplthm biimprd ) KFLZFMLZNZGOZDPZQUVARPUVASPTUAPUBGUCUD
+      PZUEZEUFUDPZUGZEUHPEUBZNZBOZIOZUIUJZIKUEUVAUVIUKPZUVIULPZTAOZJOUMTUMTHOEU
+      VIUNPPUJUVNUVBUVLUVMTUBUOHUVIUPPZUQURTZUEJUVPUEAUVOUEGUQUEUSBUTUEZNZCUVCU
+      GZCUHPCUBZNZVAZNZQVBUCQUQQVCVDZUMTZUMTZVEZEVFPPZVBUWEVEZCVFPPZUAPZVGTZVHP
+      ZRPUWMSPTZUAPZMUGZFUWOQUWORPCSPTZVITZVJUJZFUWQUWOVITZVJUJZUWCUWNMUGZUWPUW
+      CUWMUVCUGZUWMUHPUWMUBZUWMUQUGUXBUWCUXCUWLUCUCVKTZUDPZUGZUWCUWLUVEUXFUWCUW
+      LUVEUGZUWHUVEUGZUWKUVEUGZNZUWCUXIUXJUWCUVFUQUFVLPZUWGVMZUXIUWCUVFUVGUWCUV
+      HUVQUWCUVDUVRUWAUWCUUTUWBUWCVNZVOZVPVQZVQZUWCUQQUFVRTZUWFVMZUXMUWCUWFUXRU
+      QURTZUGZUXSUWCUCUXRUGZUWEUXTUGZUYAUWCUCUQUGZUFVSUGZUCUFVTUJZVAUYBUWCUYDUY
+      EUYFUYDUWCWAWBZUWCUFUQUGZUYEUYHUWCWCWBZUFWDWEZUYFUWCWFWBWGUCUFWHWIUWCQUXR
+      UGZUWDUXTUGZUYCUWCQUQUGZUYEQUFVTUJZVAUYKUWCUYMUYEUYNUYMUWCWJWBUYJUYNUWCWK
+      WBWGQUFWHWIZUWCUYLUQUXRUWDVMZUWCUYKUYPUYOUQQUXRWLWEUWCUXRWMUGZUQWMUGZUYLU
+      YPUOUYQUWCQUFVRWNWBUYRUWCWOWBZUXRUQUWDWMWMWPWQWRQUWDUXRWSWQZUCUWEUXRWSWQU
+      WFUXRUQWTWEZUWFUFXAWEZEUWGUFUFXBWQZUWCUWJUVEUGZUXJUWCUVSUQUXLUWIVMZVUDUWC
+      UVSUVTUWCUVDUVRUWAUXOXCZVQZUWCUQUXRUWEVMZVUEUWCUYCVUHUYTUWEUXRUQWTWEZUWEU
+      FXAWEZCUWIUFUCXBWQZUWJUFXDWEZXEUWCUYHUWHUQUGUWKUQUGUXHUXKUOUYIUWCUVEUQUWH
+      UFXFZVUCXGUWCUVEUQUWKVUMVULXGUWHUWKUFXHXIWRZUWCUXEUFUDUXEUFUBUWCXJWBXKXLU
+      WCUYDUWLUQUGUXCUXGUOUYGUWCUVEUQUWLVUMVUNXGUWLUCXMWQWRZUWCUXDUWLUHPUWLUBZU
+      WCVUPUWHUHPUWHUBZUWKUHPZUWKUBZNZUWCVUQVUSUWCUVFUXMXNUWGVEUWGUBZUVGNVUQUXQ
+      VUBUWCVVAUVGUWCUQUQUWFVMZVVAUWCUXSUXRUQLZVVBVUAVVCUWCUFXOWBZUQUXRUQUWFXPW
+      QUWFXQWEUWCUVFUVGUXPVOXEEUWGUFUFXRXIUWCVURUWJUHPZUAPZUWKUWCVUDVURVVFUBVUK
+      UWJUFXSWEUWCVVEUWJUAUWCUVSVUEXNUWIVEUWIUBZUVTNVVEUWJUBVUGVUJUWCVVGUVTUWCU
+      QUQUWEVMZVVGUWCVUHVVCVVHVUIVVDUQUXRUQUWEXPWQUWEXQWEUWCUVSUVTVUFVOZXECUWIU
+      FUCXRXIXKXTXEUWCUXIUXJVUPVUTUOVUCVULUWHUWKUFYAWQWRUWCUXHUXDVUPUOVUNUWLUFY
+      BWEWRUWCUVCUQUWMUCXFVUOXGUWMUWMYCXIUWNYDWEZUWCUVKIFUEZUVIUWRUIUJZUSZBUTUE
+      ZUWSUWCYEOZUVJUIUJZIFUEZVVOUWRUIUJZUSZYEUTUEVVNUWCVVSYEUTUWCVVOUTUGZNZVVQ
+      VVRVWAVVQNZVVRUQVVOYFPZVCVDZYGOZUWRVVOUNPZPUJZYGVVOUPPZUQURTZUEZVWBVWGYGV
+      WIVWBVWEVWIUGZNZVWGVWDVWEUWOVWFPUJZVWDVWEUWQVWFPUJZUSZVWLVWMVWNVWLUWBVVTV
+      VPIKUEZNVWDVWIUGZVWKNZVWMVWNUOVWBUWBVWKVWAUWBVVQUWCUWBVVTUXOYHYHYHVWLVVTV
+      WPVWBVVTVWKVWAVVTVVQUWCVVTYIYHZYHZVWBVWPVWKVWBVVQVWPVWAVVQYIVWBUURVVQVWPU
+      SVWAUURVVQUWCUURVVTUWCUURUUSUWCUUTUWBUXNVQZVQZYHYHVVPIKFYJWEYKYHXEVWLVWQV
+      WKVWBVWQVWKVWBVWQUQVWHVWDVMZVWBVWCVWHUGZVXCVWBVVTVXDVWSVWHVVOVWCVWHYLVWCY
+      LYMWEUQVWCVWHWLWEVWBVWHWMUGZUYRVWQVXCUOVXEVWBVVOUPYNWBVWAUYRVVQUWCUYRVVTU
+      YSYHYHVWHUQVWDWMWMWPWQWRZYHVWBVWKYIXEZABCVWDDEGHVWEVVOIJYOXIZYPVWLVVTUWOQ
+      UDPZUGZUWQVXIUGZNZNVWRVWGVWOUOVWLVVTVXLVWTVWLVXJVXKVWBVXJVWKVWAVXJVVQUWCV
+      XJVVTUWCVXJUWOUHPZUWOUBZUWCUWOUVJUHPZUVJUBZIVXIYQZUGVXJVXNNUWCUWOMVXQVVJM
+      VXQUBUWCIYRWBZYSVXPVXNIUWOVXIUVJUWOUBZVXOVXMUVJUWOVXSUVJUWOUHVXSVNZXKVXTY
+      TUUAUUBZVQZYHYHYHZVWBVXKVWKVWAVXKVVQUWCVXKVVTUWCVXKUWQUHPZUWQUBZUWCUWQVXQ
+      UGVXKVYENUWCUWQMVXQUWCUVSUVTUWOUQUGZUWQMUGVUGVVIUWCVXIUQUWOQXFZVYBXGZCUWO
+      YCXIVXRYSVXPVYEIUWQVXIUVJUWQUBZVXOVYDUVJUWQVYIUVJUWQUHVYIVNZXKVYJYTUUAUUB
+      ZVQZYHYHYHZXEXEVXGUWOVWDUWQVWEQUTVVOUUCWQWRUUDVWBVVTUWRVXIUGZVWQVVRVWJUOV
+      WSVWAVYNVVQUWCVYNVVTUWCVYNUWRUHPZUWRUBZUWCUWRVXQUGZVYNVYPNZUWCUWRMVXQUWCU
+      WRVXQMUWCVYRVYQUWCVYNVYPUWCVXJVXKVYNVYBVYLUWOUWQQUUEWQUWCVYOUWOUAPZUWQUUF
+      TZUWRUWCVYOVYTUHPZVYTUWCUWRVYTUHUWCVYFUWQUQUGZUWRVYTUBVYHUWCVXIUQUWQVYGVY
+      LXGZUWOUWQUUGWQZXKUWCWUAVYTUBZVYSUHPZVYSUBZVYENZUWCWUGVYEUWCWUFVXMUAPZVYS
+      UWCVXJWUFWUIUBVYBUWOQXSWEUWCVXMUWOUAUWCVXJVXNVYAVOZXKXTUWCVXKVYEVYKVOZXEU
+      WCVYSVXIUGZVXKWUEWUHUOUWCVXJWULVYBUWOQXDWEVYLVYSUWQQUUHWQWRXTWUDUUIXEVXPV
+      YPIUWRVXIUVJUWRUBZVXOVYOUVJUWRWUMUVJUWRUHWUMVNZXKWUNYTUUAZWIVXRXLZVXRYSWU
+      OUUBVQYHYHVXFUWRVWDYGUTVVOUUJXIWRUUKUUDVVSVVMYEBUTVVOUVIUBZVVQVVKVVRVVLWU
+      QVVPUVKIFWUQVVOUVIUVJUIWUQVNZUULUUMZWUQVVOUVIUWRUIWURUULUUNUUOUUBUWCUURUU
+      SUWRMUGVVNUWSUSVXBUWCUURUUSVXAVOZWUPBUWRFIUUPXIYKUWCVVKUVIUWTUIUJZUSZBUTU
+      EZUXAUWCVVQVVOUWTUIUJZUSZYEUTUEWVCUWCWVEYEUTVWAVVQWVDVWBWVDVWDVWEUWTVWFPU
+      JZYGVWIUEZVWBWVFYGVWIVWLWVFVWNVWMUSZVWLVWMVWNVXHUUQVWLVVTVXKVXJNZNVWRWVFW
+      VHUOVWLVVTWVIVWTVWLVXKVXJVYMVYCXEXEVXGUWQVWDUWOVWEQUTVVOUUCWQWRUUDVWBVVTU
+      WTVXIUGZVWQWVDWVGUOVWSVWAWVJVVQUWCWVJVVTUWCWVJUWTUHPZUWTUBZUWCUWTVXQUGZWV
+      JWVLNZUWCUWTMVXQUWCUWTVXQMUWCWVNWVMUWCWVJWVLUWCVXKVXJWVJVYLVYBUWQUWOQUUEW
+      QUWCWVKUWQUAPZUWOUUFTZUWTUWCWVKWVPUHPZWVPUWCUWTWVPUHUWCWUBVYFUWTWVPUBWUCV
+      YHUWQUWOUUGWQZXKUWCWVQWVPUBZWVOUHPZWVOUBZVXNNZUWCWWAVXNUWCWVTVYDUAPZWVOUW
+      CVXKWVTWWCUBVYLUWQQXSWEUWCVYDUWQUAWUKXKXTWUJXEUWCWVOVXIUGZVXJWVSWWBUOUWCV
+      XKWWDVYLUWQQXDWEVYBWVOUWOQUUHWQWRXTWVRUUIXEVXPWVLIUWTVXIUVJUWTUBZVXOWVKUV
+      JUWTWWEUVJUWTUHWWEVNZXKWWFYTUUAZWIVXRXLZVXRYSWWGUUBVQYHYHVXFUWTVWDYGUTVVO
+      UUJXIWRUUKUUDWVEWVBYEBUTWUQVVQVVKWVDWVAWUSWUQVVOUVIUWTUIWURUULUUNUUOUUBUW
+      CUURUUSUWTMUGWVCUXAUSVXBWUTWWHBUWTFIUUPXIYKWG $.
+  $}
+
+  ${
+    $d e g $.
+    $d e l $.
+    $d e n $.
+    $d e o $.
+    $d e p $.
+    $d e r $.
+    $d e w $.
+    $d e y $.
+    $d e A $.
+    $d e T $.
+    $d g l $.
+    $d g n $.
+    $d g o $.
+    $d g p $.
+    $d g r $.
+    $d g w $.
+    $d g y $.
+    $d g A $.
+    $d g T $.
+    $d l n $.
+    $d l o $.
+    $d l p $.
+    $d l r $.
+    $d l w $.
+    $d l y $.
+    $d l A $.
+    $d l T $.
+    $d n o $.
+    $d n p $.
+    $d n r $.
+    $d n w $.
+    $d n y $.
+    $d n A $.
+    $d n T $.
+    $d o p $.
+    $d o r $.
+    $d o w $.
+    $d o y $.
+    $d o A $.
+    $d o T $.
+    $d p r $.
+    $d p w $.
+    $d p y $.
+    $d p A $.
+    $d p T $.
+    $d r w $.
+    $d r y $.
+    $d r A $.
+    $d r T $.
+    $d w y $.
+    $d w A $.
+    $d w T $.
+    $d y A $.
+    $d y T $.
+    $( The diagonal (fixed point) lemma for theories containing ` PAmn ` :
+       for every formula ` A ` with one bound variable and no free variables
+       there is a sentence ` g ` such that ` T ` proves ` g ` equivalent to ` A
+       ` applied to the numeral of ` g ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndiag $p |- ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm ` 1 )
+        /\ ( FSh ` A ) = A ) ) -> E. g e. Sentn ( T |-n ( g ->n ( 0 ( FSubst `
+        A ) ( Numn ` g ) ) ) /\ T |-n ( ( 0 ( FSubst ` A ) ( Numn ` g ) ) ->n g
+        ) ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq vn cv ve cc0 cnumn
+      cfsubst co cfneg wral cimn cprvn wbr wrex cprimrec prsynfdiag a1i id
+      fveq1d eqeq1d ralbidv cbvrexvw sylib vr c2 vw vp cmodn cur cmg vy vl
+      cconsn vo csatn wb cbs cn0 cmap wi csrg wex simpr simpld pamnrep syl
+      cbvar csn cxp ccom cfrewn cann cexn w3a adantr simprd 3jca pamndiagt
+      syl2anc simp1d simp2d simp3d jca fveq2d oveq2d oveq12d breq2d anbi12d
+      rspcev exlimddv rexlimddv ) DBEBFEGZAHIJZKALJAMGZGZNOZPOZJZQXHRJXHSJTUAJZ
+      MZNXEUBZBCOZQXNRJZASJZTZUCTZUDUEZBXQXNUCTZUDUEZGZCFUFZPUGXGXHXNJZXKMZNXEU
+      BZCUGUFZXMPUGUFYGXGCNUHUIYFXMCPUGXNXIMZYEXLNXEYHYDXJXKYHXHXNXIYHUJUKULUMU
+      NUOXGXIUGKZXMGZGZUPOZUQIJKYLLJYLMGUROZUSOUTUEUSDUBXHYMVAJZYMVBJZTVCOZVDOV
+      ETVETVFOYLYMVGJJUEYPXJYNYOTMVHVFYMVIJZVJVKTZUBVDYRUBVCYQUBNVJUBVLURVMUBGZ
+      YCUPYKYIYSUPVNYKYIXMXGYJVOZVPVCURNVFXIUPUSVDVQVRYKYSGZQVSHQVJQVTWAVETZVET
+      WBYLWCJJVSUUBWBAWCJJUAJWDTWEJZRJUUCSJTUAJZFKZBUUDQUUDRJZXPTZUCTZUDUEZBUUG
+      UUDUCTZUDUEZGZYCUUAUUEUUIUUKUUAXDXMYSXFWFUUEUUIUUKWFYKXDYSXGXDYJXGXDXFXGU
+      JZVPWGWGUUAXMYSXFYKXMYSYKYIXMYTWHWGYKYSVOYKXFYSXGXFYJXGXDXFUUMWHWGWGWIVCU
+      RAXIYLBNVFUSVDWJWKZWLUUAUUIUUKUUAUUEUUIUUKUUNWMUUAUUEUUIUUKUUNWNWOYBUULCU
+      UDFXNUUDMZXSUUIYAUUKUUOXRUUHBUDUUOXNUUDXQUUGUCUUOUJZUUOXOUUFQXPUUOXNUUDRU
+      UPWPWQZWRWSUUOXTUUJBUDUUOXQUUGXNUUDUCUUQUUPWRWSWTXAWKXBXC $.
+  $}
+
+  ${
+    $d g A $.
+    $( The diagonal lemma for ` PAmn ` itself, ~ pamndiag .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndiagpa $p |- ( ( A e. ( SForm ` 1 ) /\ ( FSh ` A ) = A ) -> E. g e.
+        Sentn ( PAmn |-n ( g ->n ( 0 ( FSubst ` A ) ( Numn ` g ) ) ) /\ PAmn
+        |-n ( ( 0 ( FSubst ` A ) ( Numn ` g ) ) ->n g ) ) ) $=
+      ( c1 csform cfv wcel cfsh wceq wa cpamn wss csentn cv cc0 cnumn cfsubst
+      co cimn cprvn wbr wrex ssid a1i pamnsent jca id pamndiag syl2anc ) ACDEFA
+      GEAHIZJJKZJLKZIUIJBMZNULOEAPEQZRQSTJUMULRQSTIBLUAUIUJUKUJUIJUBUCUKUIUDUCU
+      EUIUFAJBUGUH $.
+  $}
+
+  ${
+    $d g p $.
+    $d g x $.
+    $d g A $.
+    $d g T $.
+    $d p x $.
+    $d p A $.
+    $d p T $.
+    $d x A $.
+    $d x T $.
+    $( The diagonal lemma in the form used by ~ prvninc2 : a sentence ` g `
+       with ` T ` proving ` g ` equivalent to the negation ` ( B ->n F.n ) ` of
+       ` A ` applied to the numeral of ` g ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pamndiagbot $p |- ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm ` 1
+        ) /\ ( FSh ` A ) = A ) ) -> E. g e. Sentn ( T |-n ( g ->n ( ( 0 (
+        FSubst ` A ) ( Numn ` g ) ) ->n F.n ) ) /\ T |-n ( ( ( 0 ( FSubst ` A )
+        ( Numn ` g ) ) ->n F.n ) ->n g ) ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq vx cv cc0 cnumn cbotn0
+      cimn co cfsubst cprvn wbr wrex id simpld simprd cn0 1nn0 a1i sformbot syl
+      lkndimcln syl2anc cfneg corn sformss sselid lkndimval fveq2d sfnegopsh
+      eqtrd fshbot jca wb sfnegcl pamnrepfshor mpbird eqtr4d pamndiag oveq2d
+      oveq12d breq2d anbi12d cbvrexvw sylib simpr csterm adantr vp crab
+      df-sentn eleqtrd eqeq12d elrab numnsterm 0nn0 eqthnpsbim sformopsubstid
+      mpbid oveq1d rspcev rexlimddv ) DBEBFEGZAHIJZKZALJZAMZGZGZBNOZPXAQJZARSTZ
+      UAJZTZSTZUBUCZBXEXASTZUBUCZGZBCOZPXKQJZAUAJZTZRSTZSTZUBUCZBXOXKSTZUBUCZGZ
+      CFUDZNFWTBXKPXLXDTZSTZUBUCZBYBXKSTZUBUCZGZCFUDZXJNFUDWTWNXCWOKZXCLJZXCMZG
+      YHWTWNWSWTUEZUFWTYIYKWTWPRWOKZYIWTWPWRWTWNWSYLUGZUFZWTHUHKZYMYPWTUIUJZHUK
+      ULZARHUMUNWTYJAUOJZRUPTZXCWTYJYTLJZYTWTXCYTLWTAUHKRUHKXCYTMWTWOUHAHUQZYOU
+      RWTWOUHRUUBYRURARUSUNZUTWTUUAYTMZYSLJZYSMZRLJRMZGZWTUUFUUGWTUUEWQUOJZYSWT
+      WPUUEUUIMYOAHVAULWTWQAUOWTWPWRYNUGUTVBUUGWTVCUJVDWTYSWOKZYMUUDUUHVEWTWPUU
+      JYOAHVFULYRYSRHVGUNVHVBUUCVIVDXCBCVJUNYGXJCNFXKXAMZYDXGYFXIUUKYCXFBUBUUKX
+      KXAYBXESUUKUEZUUKXLXBPXDUUKXKXAQUULUTZVKZVLVMUUKYEXHBUBUUKYBXEXKXASUUNUUL
+      VLVMVNVOVPWTXAFKZXJGZGZUUOBXAPXBXMTZRSTZSTZUBUCZBUUSXASTZUBUCZGZYAUUQUUOX
+      JWTUUPVQZUFZUUQUVAUVCUUQXGUVAUUQXGXIUUQUUOXJUVEUGZUFUUQXFUUTBUBUUQXEUUSXA
+      SUUQXEUURPXBRUAJTZSTZUUSUUQWPYMGXBHVRJKZPUHKZGXEUVIMUUQWPYMWTWPUUPYOVSWTY
+      MUUPYRVSVDUUQUVJUVKUUQXAUHKYPUVJUUQPIJZUHXAPUQUUQXAUVLKZXALJZXAMZUUQXAVTO
+      ZLJZUVPMZVTUVLWAZKUVMUVOGUUQXAFUVSUVFFUVSMUUQVTWBUJWCUVRUVOVTXAUVLUVPXAMZ
+      UVQUVNUVPXAUVTUVPXALUVTUEZUTUWAWDWEVPUFURWTYPUUPYQVSHXAWFUNZWTUVKUUPUVKWT
+      WGUJZVSVDARXBPHWHUNUUQUVHRUURSUUQRUVLKZUVJUVHRMWTUWDUUPWTUVKUWDUWCPUKULVS
+      UWBRXBPHWIUNVKVBZVKVMWJUUQXIUVCUUQXGXIUVGUGUUQXHUVBBUBUUQXEUUSXASUWEWKVMW
+      JVDXTUVDCXAFUUKXQUVAXSUVCUUKXPUUTBUBUUKXKXAXOUUSSUULUUKXNUURRSUUKXLXBPXMU
+      UMVKWKZVLVMUUKXRUVBBUBUUKXOUUSXKXASUWFUULVLVMVNWLUNWM $.
+  $}
+
+  ${
     $d a g p t $.
     $( The first incompleteness theorem for PA minus ~ df-pamn , true form:
        some sentence true in the standard model of arithmetic is not provable

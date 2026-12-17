@@ -150,9 +150,9 @@ proc readingGuide*(entries: seq[Assertion], ctx: FormatContext): string =
 </nav>
 <section class="reading-guide" aria-labelledby="zfc">
 <h2 id="zfc">Axioms of ZFC</h2>
-<p>Forematics uses Zermelo–Fraenkel set theory with the axiom of choice (ZFC).
-<a href="https://us.metamath.org/mpeuni/mmset.html#zfcaxioms">Metamath</a>
-adds these seven axioms to first-order logic with equality.</p>
+<p>In Forematics, mathematics starts with
+<a href="https://us.metamath.org/mpeuni/mmset.html#zfcaxioms">these seven axioms</a>
+of Zermelo–Fraenkel set theory with the axiom of choice (ZFC).</p>
 <ul class="axiom-list">
 """
   for (name, label, meaning) in axioms:

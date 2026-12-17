@@ -631005,6 +631005,101 @@ $(
   theory is the domain of a partial recursive function.
 $)
 
+  $c LSetn $.
+
+  $( Extend class notation with the constant ` LSetn ` . $)
+  clsetn $a class LSetn $.
+
+  ${
+    $d i l $.
+    $( Define the finite set coded by a nonnegative integer: the set of the
+       nonzero entries of the sequence it codes, see ~ df-ncnth .  It is
+       used for sequents, whose members are codes of formulas and so are
+       nonzero.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-lsetn $a |- LSetn = ( l e. NN0 |-> ( ran ( i e. NN0 |-> ( l NCNth
+      i ) ) \ { 0 } ) ) $.
+  $}
+
+  $c Dcn $.
+
+  $( Extend class notation with the constant ` Dcn ` . $)
+  cdcn $a class Dcn $.
+
+  ${
+    $d s x $.
+    $( Define the code of a derivation step: the code of the sequent it
+       derives, paired with the rule and its data.  One is added so that a
+       derivation is larger than the derivations it uses.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-dcn $a |- Dcn = ( s e. NN0 , x e. NN0 |-> ( ( s NCPair x ) + 1 ) )
+      $.
+  $}
+
+  $c DConcn $.
+
+  $( Extend class notation with the constant ` DConcn ` . $)
+  cdconcn $a class DConcn $.
+
+  ${
+    $( Define the conclusion of a coded derivation: the code of the sequent
+       it derives.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-dconcn $a |- DConcn = ( d e. NN |-> ( NC1st ` ( d - 1 ) ) ) $.
+  $}
+
+  $c Drvn $.
+
+  $( Extend class notation with the constant ` Drvn ` . $)
+  cdrvn $a class Drvn $.
+
+  ${
+    $d d e g h p q s u v $.
+    $( Define the set of codes of derivations of the sequent calculus for
+       arithmetic.  Each rule of ~ df-lkn has a tag from zero to seven: a
+       formula with its negation, the true formula, weakening, disjunction,
+       conjunction, the universal quantifier, the existential quantifier
+       and cut.  A derivation records the derivations of its premises and
+       the side formulas and principal formulas of its last rule, so that a
+       primitive recursive function can check it.  It follows the coded
+       derivations of the Foundation library for Lean.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-drvn $a |- Drvn = |^| { v | ( ( A. s e. NN0 A. p e. ( SForm ` 0 )
+      ( ( LSetn ` s ) = { p , ( FNeg ` p ) } -> ( s Dcn ( 0 NCPair p ) )
+      e. v ) /\ A. s e. NN0 ( ( LSetn ` s ) = { T.n } -> ( s Dcn ( 1
+      NCPair 0 ) ) e. v ) /\ A. s e. NN0 A. d e. v ( ( ( LSetn ` ( DConcn
+      ` d ) ) C_ ( LSetn ` s ) /\ ( LSetn ` s ) C_ ( SForm ` 0 ) ) -> ( s
+      Dcn ( 2 NCPair d ) ) e. v ) ) /\ A. s e. NN0 A. g e. NN0 ( ( LSetn
+      ` g ) C_ ( SForm ` 0 ) -> ( A. p e. ( SForm ` 0 ) A. q e. ( SForm `
+      0 ) ( A. d e. v ( ( ( LSetn ` ( DConcn ` d ) ) = ( ( LSetn ` g ) u.
+      { p , q } ) /\ ( LSetn ` s ) = ( ( LSetn ` g ) u. { ( p \/n q ) } )
+      ) -> ( s Dcn ( 3 NCPair ( d NCPair ( g NCPair ( p NCPair q ) ) ) )
+      ) e. v ) /\ A. d e. v A. e e. v ( ( ( LSetn ` ( DConcn ` d ) ) = (
+      ( LSetn ` g ) u. { p } ) /\ ( LSetn ` ( DConcn ` e ) ) = ( ( LSetn
+      ` g ) u. { q } ) /\ ( LSetn ` s ) = ( ( LSetn ` g ) u. { ( p /\n q
+      ) } ) ) -> ( s Dcn ( 4 NCPair ( d NCPair ( e NCPair ( g NCPair ( p
+      NCPair q ) ) ) ) ) ) e. v ) ) /\ A. p e. ( SForm ` 1 ) ( A. d e. v
+      ( ( ( LSetn ` ( DConcn ` d ) ) = ( ( FSh " ( LSetn ` g ) ) u. { ( 0
+      ( FSubst ` ( FSh ` p ) ) ( FVar ` 0 ) ) } ) /\ ( LSetn ` s ) = ( (
+      LSetn ` g ) u. { ( A.n ` p ) } ) ) -> ( s Dcn ( 5 NCPair ( d NCPair
+      ( g NCPair p ) ) ) ) e. v ) /\ A. u e. ( STerm ` 0 ) A. d e. v ( (
+      ( LSetn ` ( DConcn ` d ) ) = ( ( LSetn ` g ) u. { ( 0 ( FSubst ` p
+      ) u ) } ) /\ ( LSetn ` s ) = ( ( LSetn ` g ) u. { ( E.n ` p ) } ) )
+      -> ( s Dcn ( 6 NCPair ( d NCPair ( g NCPair ( p NCPair u ) ) ) ) )
+      e. v ) ) /\ A. h e. NN0 A. p e. ( SForm ` 0 ) A. d e. v A. e e. v (
+      ( ( ( LSetn ` h ) C_ ( SForm ` 0 ) /\ ( LSetn ` ( DConcn ` d ) ) =
+      ( ( LSetn ` g ) u. { p } ) /\ ( LSetn ` ( DConcn ` e ) ) = ( (
+      LSetn ` h ) u. { ( FNeg ` p ) } ) ) /\ ( LSetn ` s ) = ( ( LSetn `
+      g ) u. ( LSetn ` h ) ) ) -> ( s Dcn ( 7 NCPair ( d NCPair ( e
+      NCPair ( g NCPair ( h NCPair p ) ) ) ) ) ) e. v ) ) ) ) } $.
+  $}
+
   ${
     $d a f $.
     $d a T $.
@@ -647787,6 +647882,18 @@ htmldef "FRewn" as 'FRewn ';
 htmldef "Sigma1Rel" as 'Sigma1Rel ';
  althtmldef "Sigma1Rel" as '&Sigma;<sub>1</sub>Rel ';
  latexdef "Sigma1Rel" as "\Sigma_1\mathrm{Rel}";
+htmldef "LSetn" as 'LSetn ';
+ althtmldef "LSetn" as 'LSet<sub>n</sub> ';
+ latexdef "LSetn" as "\mathrm{LSet}_n";
+htmldef "Dcn" as 'Dcn ';
+ althtmldef "Dcn" as 'Dc<sub>n</sub> ';
+ latexdef "Dcn" as "\mathrm{Dc}_n";
+htmldef "DConcn" as 'DConcn ';
+ althtmldef "DConcn" as 'DConc<sub>n</sub> ';
+ latexdef "DConcn" as "\mathrm{DConc}_n";
+htmldef "Drvn" as 'Drvn ';
+ althtmldef "Drvn" as 'Drv<sub>n</sub> ';
+ latexdef "Drvn" as "\mathrm{Drv}_n";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

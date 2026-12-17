@@ -624909,6 +624909,2038 @@ $)
       UCBMTMFUCUBUADFTLSUADNOPQR $.
   $}
 
+  ${
+    $( Transitivity of ` ( A = B \/ A ( t* `` R ) B ) ` , the relation
+       "equal or related by the reflexive-transitive closure".  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    rtrclortr $p |- ( ( ( R e. V /\ Rel R ) /\ ( A = B \/ A ( t* ` R ) B )
+        /\ ( B = C \/ B ( t* ` R ) C ) ) -> ( A = C \/ A ( t* ` R ) C ) ) $=
+      ( wcel wrel wa wceq crtcl cfv wbr w3a simpl simp3 syl simpr olcd mpjaodan
+      wo eqeq1d breq1d orbi12d mpbird breq2d mpbid simp1 rtrcltr syl3anc simp2
+      ) DEFDGHZABIZABDJKZLZTZBCIZBCUMLZTZMZULACIZACUMLZTZUNUSULHZVBURVCUSURUSUL
+      NUKUOUROZPVCUTUPVAUQVCABCUSULQZUAVCABCUMVEUBUCUDUSUNHZUPVBUQVFUPHZVAUTVGU
+      NVAVGVFUNVFUPNUSUNQZPVGBCAUMVFUPQUEUFRVFUQHZVAUTVIUKUNUQVAVIUSUKVIVFUSVFU
+      QNZUSUNNZPUKUOURUGPVIVFUNVJVHPVFUQQABCDEUHUIRVFUSURVKVDPSUKUOURUJS $.
+  $}
+
+  ${
+    $( Extending ` ( A = B \/ A ( t* `` R ) B ) ` by one step of ` R ` gives
+       the reflexive-transitive closure.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rtrclorstep $p |- ( ( ( R e. V /\ Rel R ) /\ ( A = B \/ A ( t* ` R ) B
+        ) /\ B R C ) -> A ( t* ` R ) C ) $=
+      ( wcel wrel wa wceq crtcl cfv wbr wo w3a simpl simp1 simp3 rtrclbr1 simpr
+      syl syl2anc breq1d mpbird rtrclstepr syl3anc simp2 mpjaodan ) DEFDGHZABIZ
+      ABDJKZLZMZBCDLZNZUIACUJLZUKUNUIHZUOBCUJLZUPUHUMUQUPUNUHUNUIOZUHULUMPZTUPU
+      NUMURUHULUMQZTBCDERUAUPABCUJUNUISUBUCUNUKHZUHUKUMUOVAUNUHUNUKOZUSTUNUKSVA
+      UNUMVBUTTABCDEUDUEUHULUMUFUG $.
+  $}
+
+  ${
+    $d A x y $.
+    $d B x y $.
+    $d P x y $.
+    $d R x y $.
+    $d V x y $.
+    $( A set ` P ` closed under the steps of ` R ` contains every point that
+       is equal to or reached from a point of ` P ` , see ~ rtrclinv .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rtrclorinv $p |- ( ( ( R e. V /\ Rel R ) /\ A. x e. P A. y ( x R y -> y
+        e. P ) /\ ( A e. P /\ ( A = B \/ A ( t* ` R ) B ) ) ) -> B e. P ) $=
+      ( wcel wrel wa cv wbr wi wal wral wceq crtcl simpl syl simpr cfv wo simp3
+      w3a eleq1d mpbid simp1 simp2 jca rtrclinv syl3anc mpjaodan ) FGHFIJZAKBKZ
+      FLUNEHMBNAEOZCEHZCDPZCDFQUALZUBZJZUDZUQDEHZURVAUQJZUPVBVCUTUPVCVAUTVAUQRU
+      MUOUTUCZSUPUSRZSVCCDEVAUQTUEUFVAURJZUMUOUPURJVBVFVAUMVAURRZUMUOUTUGSVFVAU
+      OVGUMUOUTUHSVFUPURVFUTUPVFVAUTVGVDSVESVAURTUIABCDEFGUJUKVAUTUSVDUPUSTSUL
+      $.
+  $}
+
+  ${
+    $( ` ( A = B \/ A ( t* `` R ) B ) ` is monotone in the relation ` R ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rtrclorss $p |- ( ( ( S e. W /\ Rel S /\ R C_ S ) /\ ( A = B \/ A ( t*
+        ` R ) B ) ) -> ( A = B \/ A ( t* ` S ) B ) ) $=
+      ( wcel wrel wss w3a wceq crtcl cfv wbr wo simpr simpl rtrclfvss syl ssbrd
+      wa orim2d mpd ) DEFDGCDHIZABJZABCKLZMZNZTZUGUDABDKLZMZNUCUGOUHUFUJUDUHUEU
+      IABUHUCUEUIHUCUGPCDEQRSUAUB $.
+  $}
+
+  ${
+    $d A z $.
+    $d B z $.
+    $d R z $.
+    $d V z $.
+    $( A point equal to or reached from ` A ` is ` A ` itself or in the
+       range of ` R ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    rtrclorrn $p |- ( ( ( R e. V /\ Rel R ) /\ ( A = B \/ A ( t* ` R ) B )
+        ) -> ( A = B \/ B e. ran R ) ) $=
+      ( vz wcel wrel wa wceq crtcl cfv wbr wo crn simpr orcd simpl syl syl2anc
+      ex cv wex simprd relelrn olcd exlimdv rtrclcaser mpjaod mpjaodan ) CDFZCG
+      ZHZABIZABCJKZLZMZHZUMUMBCNFZMZUOUQUMHUMURUQUMOPUQUOHZUMUSAEUAZUNLZVABCLZH
+      ZEUBZUTUMUSUTUMHUMURUTUMOPTUTVDUSEUTVDUSUTVDHZURUMVFUKVCURVFUJUKVFUQULVFU
+      TUQUTVDQUQUOQZRULUPQZRUCVFVDVCUTVDOVBVCORVABCUDSUETUFUTULUOUMVEMUTUQULVGV
+      HRUQUOOEABCDUGSUHULUPOUI $.
+  $}
+
+  ${
+    $d A x y z $.
+    $d B x y z $.
+    $d F x y z $.
+    $d R x y z $.
+    $d S x y z $.
+    $d V x y z $.
+    $d W x y z $.
+    $( A map ` F ` that sends steps of ` R ` to steps of ` S ` sends ` ( A =
+       B \/ A ( t* `` R ) B ) ` to the same relation for ` S ` , see ~ rtrclimg
+       .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rtrclorimg $p |- ( ( ( ( R e. V /\ Rel R ) /\ ( S e. W /\ Rel S ) /\ A.
+        x A. y ( x R y -> ( F ` x ) S ( F ` y ) ) ) /\ ( A = B \/ A ( t* ` R )
+        B ) ) -> ( ( F ` A ) = ( F ` B ) \/ ( F ` A ) ( t* ` S ) ( F ` B ) ) )
+        $=
+      ( vz wcel wa wbr cfv wceq simpr fveq2d simpl syl cvv wrel cv wi wal crtcl
+      w3a wo orcd wex ex cdm crn cun fvex a1i simp3 simprd brrelex1 syl2anc vex
+      simp1 breq12d imbi12d mpd breldmg syl3anc elun1 jca rtrclimg olcd exlimdv
+      spc2gv rtrclcasel mpjaod mpjaodan ) EHKZEUAZLZFIKFUALZAUBZBUBZEMZVTGNZWAG
+      NZFMZUCZBUDAUDZUFZCDOZCDEUENZMZUGZLZWICGNZDGNZOZWNWOFUENMZUGZWKWMWILZWPWQ
+      WSCDGWMWIPQUHWMWKLZWIWRCJUBZEMZXADWJMZLZJUIZWTWIWRWTWILZWPWQXFCDGWTWIPQUH
+      UJWTXDWRJWTXDWRWTXDLZWQWPXGWHWKWNFUKZFULZUMKZLWQXGWMWHXGWTWMWTXDRZWMWKRZS
+      WHWLRZSZXGWKXJXGWTWKXKWMWKPZSXGWNXHKZXJXGWNTKZXAGNZTKZWNXRFMZXPXQXGCGUNUO
+      XSXGXAGUNUOXGXBXTXGXDXBWTXDPXBXCRSZXGWGXBXTUCZXGWHWGXNVRVSWGUPSXGCTKZXATK
+      ZWGYBUCXGVQXBYCXGVPVQXGWHVRXNVRVSWGVAZSUQYACXAEURUSYDXGJUTUOWFYBABCXATTVT
+      COZWAXAOZLZWBXBWEXTYHVTCWAXAEYFYGRZYFYGPZVBYHWCWNWDXRFYHVTCGYIQYHWAXAGYJQ
+      VBVCVLUSVDVDWNXRTTFVEVFWNXHXIVGSVHABCDEFGHIVIUSVJUJVKWTVRWKWIXEUGWTWHVRWT
+      WMWHXLXMSYESXOJCDEHVMUSVNWHWLPVO $.
+  $}
+
+  ${
+    $d A u v z $.
+    $d B u v z $.
+    $d P u v x y $.
+    $d P z u v $.
+    $d R u v x y $.
+    $d R z u v $.
+    $d S u v x y $.
+    $d V u v $.
+    $d W u v $.
+    $( If every step of ` S ` from a point of ` P ` is a step of ` R ` that
+       stays in ` P ` , then a point equal to or reached from ` A ` in ` P ` by
+       the steps of ` S ` is also reached by the steps of ` R ` , and is in ` P
+       ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    rtrclorres $p |- ( ( ( ( R e. V /\ Rel R ) /\ ( S e. W /\ Rel S ) ) /\
+        A. x e. P A. y ( x S y -> ( x R y /\ y e. P ) ) /\ ( A e. P /\ ( A = B
+        \/ A ( t* ` S ) B ) ) ) -> ( ( A = B \/ A ( t* ` R ) B ) /\ B e. P ) )
+        $=
+      ( vz vu vv wcel wa cv wbr wi wceq wo syl wrel wal wral crtcl cfv w3a crab
+      simp1 simpr simpl simp2 eqeq2 breq2 orbi12d elrab simpld id breq1d anbi1d
+      sylib imbi12d albidv rspcv breq2d eleq1d anbi12d spvv rtrclorstep syl3anc
+      mpd simprd olcd sylanbrc alrimiv ralrimiva simp3 eqid orci a1i rtrclorinv
+      ex jca ) FHMFUANZGIMGUANZNZAOZBOZGPZWFWGFPZWGEMZNZQZBUBZAEUCZCEMZCDRZCDGU
+      DUEPSZNZUFZWPCDFUDUEZPZSZDEMZWSXCXBWSDCJOZRZCXDWTPZSZJEUGZMZXCXBNWSWDKOZL
+      OZGPZXKXHMZQZLUBZKXHUCCXHMZWQNXIWSWEWDWEWNWRUHZWCWDUITWSXOKXHWSXJXHMZNZXN
+      LXSXLXMXSXLNZXKEMZCXKRZCXKWTPZSZXMXTXJXKFPZYAXTXLYEYANZXSXLUIXTXJWGGPZXJW
+      GFPZWJNZQZBUBZXLYFQZXTWNYKXTWSWNXTXSWSXSXLUJZWSXRUJTZWEWNWRUKTXTXJEMZWNYK
+      QXTYOCXJRZCXJWTPZSZXTXRYOYRNXTXSXRYMWSXRUITXGYRJXJEXDXJRXEYPXFYQXDXJCULXD
+      XJCWTUMUNUOUTZUPWMYKAXJEWFXJRZWLYJBYTWHYGWKYIYTWFXJWGGYTUQZURYTWIYHWJYTWF
+      XJWGFUUAURUSVAVBVCTVJYJYLBLWGXKRZYGXLYIYFUUBWGXKXJGUUBUQZVDUUBYHYEWJYAUUB
+      WGXKXJFUUCVDUUBWGXKEUUCVEVFVAVGTVJZVKXTYCYBXTWCYRYEYCXTWEWCXTWSWEYNXQTWCW
+      DUJTXTYOYRYSVKXTYEYAUUDUPCXJXKFHVHVIVLXGYDJXKEXDXKRXEYBXFYCXDXKCULXDXKCWT
+      UMUNUOVMWAVNVOWSXPWQWSWOCCRZCCWTPZSZXPWSWRWOWEWNWRVPZWOWQUJTUUGWSUUEUUFCV
+      QVRVSXGUUGJCEXDCRXEUUEXFUUFXDCCULXDCCWTUMUNUOVMWSWRWQUUHWOWQUITWBKLCDXHGI
+      VTVIXGXBJDEXDDRXEWPXFXAXDDCULXDDCWTUMUNUOUTZVKWSXCXBUUIUPWB $.
+  $}
+
+  ${
+    $( The step function of any class is a set and a relation.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmsteprelv $p |- ( ( TMStep ` D ) e. _V /\ Rel ( TMStep ` D ) ) $=
+      ( ctmstep cfv cvv wcel wrel fvex wfun tmstepfun funrel ax-mp pm3.2i ) ABC
+      ZDEMFZABGMHNAIMJKL $.
+  $}
+
+  ${
+    $( Reflexivity of ` ( X = Y \/ X ( t* `` ( TMStep `` D ) ) Y ) ` , the
+       relation "` Y ` is reached from ` X ` in zero or more steps of the
+       machine ` D ` ".  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachrefl $p |- ( X = X \/ X ( t* ` ( TMStep ` D ) ) X ) $=
+      ( wceq ctmstep cfv crtcl wbr eqid orci ) BBCBBADEFEGBHI $.
+  $}
+
+  ${
+    $( Transitivity of ` ( X = Y \/ X ( t* `` ( TMStep `` D ) ) Y ) ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachtr $p |- ( ( ( X = Y \/ X ( t* ` ( TMStep ` D ) ) Y ) /\ ( Y = Z
+        \/ Y ( t* ` ( TMStep ` D ) ) Z ) ) -> ( X = Z \/ X ( t* ` ( TMStep ` D
+        ) ) Z ) ) $=
+      ( wceq ctmstep cfv crtcl wbr wo wa cvv wcel wrel tmsteprelv a1i rtrclortr
+      simpl simpr syl3anc ) BCEBCAFGZHGZIJZCDECDUBIJZKZUALMUANKZUCUDBDEBDUBIJUF
+      UEAOPUCUDRUCUDSBCDUALQT $.
+  $}
+
+  ${
+    $( Extending a run of a machine by one step.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreachstep $p |- ( ( ( X = Y \/ X ( t* ` ( TMStep ` D ) ) Y ) /\ Y (
+        TMStep ` D ) Z ) -> ( X = Z \/ X ( t* ` ( TMStep ` D ) ) Z ) ) $=
+      ( wceq ctmstep cfv crtcl wbr wo wa wcel wrel tmsteprelv simpl rtrclorstep
+      cvv a1i simpr syl3anc olcd ) BCEBCAFGZHGZIJZCDUBIZKZBDUCIZBDEUFUBQLUBMKZU
+      DUEUGUHUFANRUDUEOUDUESBCDUBQPTUA $.
+  $}
+
+  ${
+    $( One step of a machine is a run.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreach1 $p |- ( X ( TMStep ` D ) Y -> ( X = Y \/ X ( t* ` ( TMStep ` D
+        ) ) Y ) ) $=
+      ( ctmstep cfv wbr crtcl wceq cvv wcel wrel wa tmsteprelv rtrclbr1 syl2anc
+      a1i id olcd ) BCADEZFZBCSGEFZBCHTSIJSKLZTUAUBTAMPTQBCSINOR $.
+  $}
+
+  ${
+    $( A machine is deterministic:  a halting configuration reached from ` X
+       ` is unique.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachhalt $p |- ( ( ( ( X = Y \/ X ( t* ` ( TMStep ` D ) ) Y ) /\ -.
+        Y e. dom ( TMStep ` D ) ) /\ ( ( X = Z \/ X ( t* ` ( TMStep ` D ) ) Z )
+        /\ -. Z e. dom ( TMStep ` D ) ) ) -> Y = Z ) $=
+      ( wceq ctmstep cfv crtcl wbr wo cdm wcel wn wa cvv wfun a1i tmstepfun jca
+      fvex simpl simpr rtrclfunhalt2 syl3anc ) BCEBCAFGZHGZIJCUEKZLMNZBDEBDUFIJ
+      DUGLMNZNZUEOLZUEPZNUHUICDEUJUKULUKUJAFTQULUJARQSUHUIUAUHUIUBBCDUEOUCUD $.
+  $}
+
+  ${
+    $d D x y $.
+    $d P x y $.
+    $d X x y $.
+    $d Y x y $.
+    $( A set of configurations closed under the steps of a machine contains
+       every configuration reached from one of its elements.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmreachinv $p |- ( ( A. x e. P A. y ( x ( TMStep ` D ) y -> y e. P ) /\
+        X e. P /\ ( X = Y \/ X ( t* ` ( TMStep ` D ) ) Y ) ) -> Y e. P ) $=
+      ( cv ctmstep cfv wbr wcel wi wal wral wceq crtcl wo w3a cvv wa tmsteprelv
+      wrel a1i simp1 simp2 simp3 jca rtrclorinv syl3anc ) AGBGZCHIZJUJDKLBMADNZ
+      EDKZEFOEFUKPIJQZRZUKSKUKUBTZULUMUNTFDKUPUOCUAUCULUMUNUDUOUMUNULUMUNUEULUM
+      UNUFUGABEFDUKSUHUI $.
+  $}
+
+  ${
+    $d D e $.
+    $( The step function of a machine is defined only on configurations.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmstepdmss $p |- ( D e. V -> dom ( TMStep ` D ) C_ ( NN0 X. ( NN0 ^m ZZ
+        ) ) ) $=
+      ( ve wcel ctmstep cfv cdm cv c1st cc0 c2nd cop cn0 cz cmap co cxp crab id
+      wceq tmstepdm syl wss ssrab2 a1i eqsstrd ) ABDZAEFGZCHZIFJUIKFFLAGDZCMMNO
+      PQZRZUKUGUGUHULTUGSACBUAUBULUKUCUGUJCUKUDUEUF $.
+  $}
+
+  ${
+    $( Both sides of a step of a machine are configurations.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmstepbrcl $p |- ( ( D e. TM /\ X ( TMStep ` D ) Y ) -> ( X e. ( NN0 X.
+        ( NN0 ^m ZZ ) ) /\ Y e. ( NN0 X. ( NN0 ^m ZZ ) ) ) ) $=
+      ( ctm wcel ctmstep cfv wbr wa cn0 cz co cxp simpr wss simpl tmsteprel syl
+      cmap ssbrd mpd brxp sylib ) ADEZBCAFGZHZIZBCJJKSLMZUHMZHZBUHECUHEIUGUFUJU
+      DUFNUGUEUIBCUGUDUEUIOUDUFPAQRTUABCUHUHUBUC $.
+  $}
+
+  ${
+    $d D x y $.
+    $d X x y $.
+    $d Y x y $.
+    $( A configuration reached from a configuration is a configuration.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachcl $p |- ( ( D e. TM /\ X e. ( NN0 X. ( NN0 ^m ZZ ) ) /\ ( X = Y
+        \/ X ( t* ` ( TMStep ` D ) ) Y ) ) -> Y e. ( NN0 X. ( NN0 ^m ZZ ) ) )
+        $=
+      ( vx vy ctm wcel cn0 cz cmap co cxp wceq ctmstep cfv wbr cv wa simpl syl
+      crtcl wo w3a wi wal wral simp1 simpr tmstepbrcl syl2anc simprd ex alrimiv
+      ralrimiva simp2 simp3 tmreachinv syl3anc ) AFGZBHHIJKLZGZBCMBCANOZUAOPUBZ
+      UCZDQZEQZVBPZVFUTGZUDZEUEZDUTUFZVAVCCUTGVDUSVKUSVAVCUGUSVJDUTUSVEUTGZRZVI
+      EVMVGVHVMVGRZVLVHVNUSVGVLVHRVNVMUSVMVGSUSVLSTVMVGUHAVEVFUIUJUKULUMUNTUSVA
+      VCUOUSVAVCUPDEAUTBCUQUR $.
+  $}
+
+  ${
+    $( A configuration reached from ` X ` is ` X ` or the result of a step.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachrn $p |- ( ( X = Y \/ X ( t* ` ( TMStep ` D ) ) Y ) -> ( X = Y
+        \/ Y e. ran ( TMStep ` D ) ) ) $=
+      ( wceq ctmstep cfv crtcl wbr wo cvv wcel wrel wa crn tmsteprelv rtrclorrn
+      a1i id syl2anc ) BCDZBCAEFZGFHIZUAJKUALMZUBTCUANKIUCUBAOQUBRBCUAJPS $.
+  $}
+
+  ${
+    $d D e $.
+    $d D i $.
+    $d V i $.
+    $d X e $.
+    $d X i $.
+    $( A step of a machine from a configuration ` X ` in relation form:  the
+       state and scanned symbol of ` X ` have a transition, and ` Y ` is the
+       configuration after it.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmstepbrv $p |- ( ( D e. V /\ X e. ( NN0 X. ( NN0 ^m ZZ ) ) ) -> ( X (
+        TMStep ` D ) Y <-> ( <. ( 1st ` X ) , ( ( 2nd ` X ) ` 0 ) >. e. dom D
+        /\ Y = <. ( 1st ` ( 1st ` ( D ` <. ( 1st ` X ) , ( ( 2nd ` X ) ` 0 ) >.
+        ) ) ) , ( i e. ZZ |-> if ( ( i + ( 2nd ` ( D ` <. ( 1st ` X ) , ( ( 2nd
+        ` X ) ` 0 ) >. ) ) ) = 0 , ( 2nd ` ( 1st ` ( D ` <. ( 1st ` X ) , ( (
+        2nd ` X ) ` 0 ) >. ) ) ) , ( ( 2nd ` X ) ` ( i + ( 2nd ` ( D ` <. ( 1st
+        ` X ) , ( ( 2nd ` X ) ` 0 ) >. ) ) ) ) ) ) >. ) ) ) $=
+      ( ve wcel cn0 cz co wa cfv cdm wceq c1st cc0 c2nd cop wb syl cmap ctmstep
+      cxp wbr caddc cif cmpt wfun tmstepfun a1i funbrfv2b simpl simpr tmstepfv2
+      cv syl2anc eqeq1d eqcom bitrdi pm5.32d crab tmstepdm eleq2d fveq2d fveq1d
+      ex id opeq12d eleq1d elrab3 bitrd anbi1d 3bitrd ) ACGZDHHIUAJUCZGZKZDEAUB
+      LZUDZDVRMZGZDVRLZENZKZWAEDOLZPDQLZLZRZALZOLZOLBIBUOWIQLUEJZPNWJQLWKWFLUFU
+      GRZNZKWHAMZGZWMKVQVRUHZVSWDSWPVQAUIUJDEVRUKTVQWAWCWMVQWAWCWMSVQWAKZWCWLEN
+      WMWQWBWLEWQVNWAWBWLNWQVQVNVQWAULVNVPULZTVQWAUMDABCUNUPUQWLEURUSVFUTVQWAWO
+      WMVQWADFUOZOLZPWSQLZLZRZWNGZFVOVAZGZWOVQVTXEDVQVNVTXENWRAFCVBTVCVQVPXFWOS
+      VNVPUMXDWOFDVOWSDNZXCWHWNXGWTWEXBWGXGWSDOXGVGZVDXGPXAWFXGWSDQXHVDVEVHVIVJ
+      TVKVLVM $.
+  $}
+
+  ${
+    $d D i x y $.
+    $d E i x y $.
+    $( A machine contained in a machine ` E ` has fewer steps:  its step
+       function is contained in that of ` E ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmstepss $p |- ( ( E e. TM /\ D C_ E ) -> ( TMStep ` D ) C_ ( TMStep `
+        E ) ) $=
+      ( vi wcel wss wa cfv cvv simprd cv cop c1st cc0 c2nd cdm wceq syl syl2anc
+      cz fveq2d vx vy ctm ctmstep wrel tmsteprelv a1i wbr caddc cif simpl simpr
+      co cmpt dmss cn0 cmap cxp wb elex ssexg tmstepdmss sseldd tmstepbrv mpbid
+      releldm simpld wfun tmfun funssfv eqcomd oveq2d eqeq1d ifbieq12d mpteq2dv
+      syl3anc opeq12d eqtrd jca mpbird ex df-br 3imtr3g relssdv ) BUCDZABEZFZUA
+      UBAUDGZBUDGZWGWHHDZWHUEZWJWKFZWGAUFZUGIWGUAJZUBJZWHUHZWNWOWIUHZWNWOKZWHDW
+      RWIDWGWPWQWGWPFZWQWNLGMWNNGZGKZBOZDZWOXABGZLGZLGZCSCJZXDNGZUIUMZMPZXENGZX
+      IWTGZUJZUNZKZPZFZWSXCXPWSAOZXBXAWSWFXRXBEWSWGWFWGWPUKZWEWFULQZABUOQWSXAXR
+      DZWOXAAGZLGZLGZCSXGYBNGZUIUMZMPZYCNGZYFWTGZUJZUNZKZPZWSWPYAYMFZWGWPULZWSA
+      HDZWNUPUPSUQUMURZDZWPYNUSWSWFBHDZYPXTWSWEYSWSWGWEXSWEWFUKQZBUCUTQZABHVARZ
+      WSWHOZYQWNWSYPUUCYQEUUBAHVBQWSWKWPWNUUCDWSWJWKWLWSWMUGIYOWNWOWHVFRVCZACHW
+      NWOVDRVEZVGZVCWSWOYLXOWSYAYMUUEIWSYDXFYKXNWSYCXELWSYBXDLWSXDYBWSBVHZWFYAX
+      DYBPWSWEUUGYTBVIQXTUUFXABAVJVPVKZTZTWSCSYJXMWSYGXJYHYIXKXLWSYFXIMWSYEXHXG
+      UIWSYBXDNUUHTVLZVMWSYCXENUUITWSYFXIWTUUJTVNVOVQVRVSWSYSYRWQXQUSUUAUUDBCHW
+      NWOVDRVTWAWNWOWHWBWNWOWIWBWCWD $.
+  $}
+
+  ${
+    $( A step of a machine ` E ` from a configuration where the smaller
+       machine ` D ` has a transition is a step of ` D ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmstepssbr $p |- ( ( ( E e. TM /\ D C_ E ) /\ ( X e. dom ( TMStep ` D )
+        /\ X ( TMStep ` E ) Y ) ) -> X ( TMStep ` D ) Y ) $=
+      ( wcel wss wa ctmstep cfv wbr simpr simpl syl wfun tmstepfun a1i wceq mpd
+      mpbid wi ctm cdm wb funfvbrb tmstepss syl2anc ssbrd funbrfv eqtr3d breq2d
+      ) BUAEZABFZGZCAHIZUBEZCDBHIZJZGZGZCCUNIZUNJZCDUNJUSUOVAUSURUOUMURKZUOUQLM
+      USUNNZUOVAUCVCUSAOPCUNUDMSZUSUTDCUNUSCUPIZUTDUSCUTUPJZVEUTQZUSVAVFVDUSUNU
+      PCUTUSUKULUNUPFUSUMUKUMURLZUKULLMUSUMULVHUKULKMABUEUFUGRUSUPNZVFVGTVIUSBO
+      PZCUTUPUHMRUSUQVEDQZUSURUQVBUOUQKMUSVIUQVKTVJCDUPUHMRUIUJS $.
+  $}
+
+  ${
+    $( A run of a machine is a run of every machine containing it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachss $p |- ( ( ( E e. TM /\ D C_ E ) /\ ( X = Y \/ X ( t* ` (
+        TMStep ` D ) ) Y ) ) -> ( X = Y \/ X ( t* ` ( TMStep ` E ) ) Y ) ) $=
+      ( ctm wcel wss wa wceq ctmstep cfv crtcl wbr cvv wrel simpl simpr syl2anc
+      wo syl w3a tmsteprelv a1i simpld simprd tmstepss 3jca rtrclorss ) BEFZABG
+      ZHZCDIZCDAJKZLKMSZHZBJKZNFZUPOZUMUPGZUAUNULCDUPLKMSUOUQURUSUOUQURUQURHUOB
+      UBUCZUDUOUQURUTUEUOUIUJUSUOUKUIUKUNPZUIUJPTUOUKUJVAUIUJQTABUFRUGUKUNQCDUM
+      UPNUHR $.
+  $}
+
+  ${
+    $d D x y $.
+    $d E x y $.
+    $d P x y $.
+    $( A run of a machine ` E ` from ` X ` that stays in a set ` P ` of
+       configurations, from which ` E ` steps only where the smaller machine `
+       D ` has a transition, is a run of ` D ` .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachres $p |- ( ( ( E e. TM /\ D C_ E ) /\ A. x e. P A. y ( x (
+        TMStep ` E ) y -> ( x e. dom ( TMStep ` D ) /\ y e. P ) ) /\ ( X e. P
+        /\ ( X = Y \/ X ( t* ` ( TMStep ` E ) ) Y ) ) ) -> ( ( X = Y \/ X ( t*
+        ` ( TMStep ` D ) ) Y ) /\ Y e. P ) ) $=
+      ( wcel wa cv ctmstep cfv wbr wi wal cvv jca simpl syl simpr ctm wral wceq
+      wss cdm crtcl wo w3a tmsteprelv a1i simp2 simp1 simpld tmstepssbr syl2anc
+      wrel mpd simprd ex alimdv ralimdv simp3 rtrclorres syl3anc ) EUAHCEUDIZAJ
+      ZBJZEKLZMZVFCKLZUEHZVGDHZIZNZBOZADUBZFDHZFGUCZFGVHUFLMUGZIZUHZVJPHVJUPIZV
+      HPHVHUPIZIVIVFVGVJMZVLIZNZBOZADUBZVTVRFGVJUFLMUGGDHIWAWBWCWBWACUIUJWCWAEU
+      IUJQWAVPWHVEVPVTUKWAVEVPWHNVEVPVTULVEVOWGADVEVNWFBVEVNWFVEVNIZVIWEWIVIIZW
+      DVLWJVEVKVIIWDWJWIVEWIVIRZVEVNRSWJVKVIWJVKVLWJVIVMWIVITZWJWIVNWKVEVNTSUQZ
+      UMWLQCEVFVGUNUOWJVKVLWMURQUSUSUTVASUQWAVQVSWAVTVQVEVPVTVBZVQVSRSWAVTVSWNV
+      QVSTSQABFGDVJVHPPVCVD $.
+  $}
+
+  ${
+    $d D i $.
+    $d X i $.
+    $( A step of a machine from ` X ` to ` Y ` :  ` X ` is a configuration,
+       the transition used is in the range of the machine and ` Y ` is the
+       configuration after it.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmstepbrel $p |- ( ( D e. TM /\ X ( TMStep ` D ) Y ) -> ( X e. ( NN0 X.
+        ( NN0 ^m ZZ ) ) /\ ( D ` <. ( 1st ` X ) , ( ( 2nd ` X ) ` 0 ) >. ) e.
+        ran D /\ Y = <. ( 1st ` ( 1st ` ( D ` <. ( 1st ` X ) , ( ( 2nd ` X ) `
+        0 ) >. ) ) ) , ( i e. ZZ |-> if ( ( i + ( 2nd ` ( D ` <. ( 1st ` X ) ,
+        ( ( 2nd ` X ) ` 0 ) >. ) ) ) = 0 , ( 2nd ` ( 1st ` ( D ` <. ( 1st ` X )
+        , ( ( 2nd ` X ) ` 0 ) >. ) ) ) , ( ( 2nd ` X ) ` ( i + ( 2nd ` ( D ` <.
+        ( 1st ` X ) , ( ( 2nd ` X ) ` 0 ) >. ) ) ) ) ) ) >. ) ) $=
+      ( ctm wcel cfv wa cn0 cz co c1st cc0 c2nd cop wceq syl2anc simpld syl cvv
+      ctmstep wbr cmap cxp crn caddc cif cmpt simpl simpr tmstepbrcl wfun tmfun
+      cv cdm wb elex tmstepbrv mpbid fvelrn simprd 3jca ) AEFZCDAUAGUBZHZCIIJUC
+      KUDZFZCLGMCNGZGOZAGZAUEFZDVJLGZLGBJBUNVJNGUFKZMPVLNGVMVHGUGUHOPZVEVGDVFFZ
+      VEVCVDVGVOHVCVDUIZVCVDUJZACDUKQRZVEAULZVIAUOFZVKVEVCVSVPAUMSVEVTVNVEVDVTV
+      NHZVQVEATFZVGVDWAUPVEVCWBVPAEUQSVRABTCDURQUSZRVIAUTQVEVTVNWCVAVB $.
+  $}
+
+  ${
+    $d D i $.
+    $d Q i $.
+    $d T i $.
+    $d V i $.
+    $( A step of a machine from a configuration ` <. Q , T >. ` in relation
+       form, see ~ tmstepbrv .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmstepbrop $p |- ( ( D e. V /\ Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) -> ( <.
+        Q , T >. ( TMStep ` D ) Y <-> ( <. Q , ( T ` 0 ) >. e. dom D /\ Y = <.
+        ( 1st ` ( 1st ` ( D ` <. Q , ( T ` 0 ) >. ) ) ) , ( i e. ZZ |-> if ( (
+        i + ( 2nd ` ( D ` <. Q , ( T ` 0 ) >. ) ) ) = 0 , ( 2nd ` ( 1st ` ( D `
+        <. Q , ( T ` 0 ) >. ) ) ) , ( T ` ( i + ( 2nd ` ( D ` <. Q , ( T ` 0 )
+        >. ) ) ) ) ) ) >. ) ) ) $=
+      ( wcel cn0 cz co cop cfv c1st cc0 c2nd caddc wceq cif syl2anc fveq2d cmap
+      w3a ctmstep wbr cdm cv cmpt wa cxp wb simp1 simp2 simp3 opelxpi tmstepbrv
+      op1stg op2ndg fveq1d opeq12d eleq1d oveq2d eqeq1d fveq12d mpteq2dv eqeq2d
+      ifbieq12d anbi12d bitrd ) AEGZBHGZCHIUAJZGZUBZBCKZFAUCLUDZVNMLZNVNOLZLZKZ
+      AUEZGZFVSALZMLZMLZDIDUFZWBOLZPJZNQZWCOLZWGVQLZRZUGZKZQZUHZBNCLZKZVTGZFWQA
+      LZMLZMLZDIWEWSOLZPJZNQZWTOLZXCCLZRZUGZKZQZUHVMVIVNHVKUIGZVOWOUJVIVJVLUKVM
+      VJVLXKVIVJVLULZVIVJVLUMZBCHVKUNSADEVNFUOSVMWAWRWNXJVMVSWQVTVMVPBVRWPVMVJV
+      LVPBQXLXMBCHVKUPSVMNVQCVMVJVLVQCQXLXMBCHVKUQSZURUSZUTVMWMXIFVMWDXAWLXHVMW
+      CWTMVMWBWSMVMVSWQAXOTZTZTVMDIWKXGVMWHXDWIWJXEXFVMWGXCNVMWFXBWEPVMWBWSOXPT
+      VAZVBVMWCWTOXQTVMWGXCVQCXNXRVCVFVDUSVEVGVH $.
+  $}
+
+  ${
+    $d A i $.
+    $d D i $.
+    $d X i $.
+    $d Y i $.
+    $( Bounded alphabet:  if every symbol written by a machine is in ` A ` ,
+       a step from a configuration whose tape has all its symbols in ` A `
+       leads to such a configuration.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmstepsym $p |- ( ( ( D e. TM /\ ran D C_ ( ( NN0 X. A ) X. { -u 1 , 0
+        , 1 } ) /\ A C_ NN0 ) /\ ( X e. ( NN0 X. ( A ^m ZZ ) ) /\ X ( TMStep `
+        D ) Y ) ) -> Y e. ( NN0 X. ( A ^m ZZ ) ) ) $=
+      ( vi wcel cn0 cxp c1 cc0 wss w3a cz co cfv wa c1st syl syl2anc cvv ctm cv
+      crn cneg ctp cmap ctmstep wbr c2nd caddc wceq cmpt simpl simp1 tmstepbrel
+      cop cif simpr simp3d simp2 simp2d sseldd xp1st xp2nd elmapi neg1z 3pm3.2i
+      wf 0z 1z negex c0ex 1ex tpss mpbi a1i zaddcld ffvelcdmd ifcld fmptd simp3
+      eqid wb nn0ex ssexg zex elmapg mpbird opelxpi eqeltrd ) BUAFZBUCZGAHZIUDZ
+      JIUEZHZKZAGKZLZCGAMUFNZHZFZCDBUGOUHZPZPZDCQOJCUIOZOUPBOZQOZQOZEMEUBZXGUIO
+      ZUJNZJUKZXHUIOZXLXFOZUQZULZUPZXAXECGGMUFNHFZXGWLFZDXRUKZXEWKXCXSXTYALXEWS
+      WKWSXDUMZWKWQWRUNRXEXDXCWSXDURZXBXCURRBECDUOSZUSXEXIGFZXQWTFZXRXAFXEXHWMF
+      ZYEXEXGWPFZYGXEWLWPXGXEWSWQYBWKWQWRUTRXEXSXTYAYDVAVBZXGWMWOVCRZXHGAVCRXEY
+      FMAXQVHZXEEMXPAXQXEXJMFZPZXMXNXOAYMXEXNAFZXEYLUMZXEYGYNYJXHGAVDRRYMMAXLXF
+      YMXEMAXFVHZYOXEXFWTFZYPXEXBYQXEXDXBYCXBXCUMRCGWTVDRXFAMVERRYMXJXKXEYLURYM
+      XEXKMFYOXEWOMXKWOMKZXEWNMFZJMFZIMFZLYRYSYTUUAVFVIVJVGWNJIMIVKVLVMVNVOVPXE
+      YHXKWOFYIXGWMWOVDRVBRVQVRVSXQWBVTXEATFZMTFZYFYKWCXEWRGTFZUUBXEWSWRYBWKWQW
+      RWARUUDXEWDVPAGTWESUUCXEWFVPAMXQTTWGSWHXIXQGWTWISWJ $.
+  $}
+
+  ${
+    $d A x y $.
+    $d D x y $.
+    $d X x y $.
+    $d Y x y $.
+    $( Bounded alphabet:  if every symbol written by a machine is in ` A ` ,
+       every configuration reached from a configuration whose tape has all its
+       symbols in ` A ` is such a configuration.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachsym $p |- ( ( ( D e. TM /\ ran D C_ ( ( NN0 X. A ) X. { -u 1 , 0
+        , 1 } ) /\ A C_ NN0 ) /\ ( X e. ( NN0 X. ( A ^m ZZ ) ) /\ ( X = Y \/ X
+        ( t* ` ( TMStep ` D ) ) Y ) ) ) -> Y e. ( NN0 X. ( A ^m ZZ ) ) ) $=
+      ( vx vy ctm wcel crn cn0 cxp c1 wss cfv wbr wa cv simpl syl simpr cc0 ctp
+      cneg w3a cz cmap co wceq ctmstep crtcl wo wi wal jca tmstepsym syl2anc ex
+      wral alrimiv ralrimiva tmreachinv syl3anc ) BGHBIJAKLUCUALUBKMAJMUDZCJAUE
+      UFUGKZHZCDUHCDBUINZUJNOUKZPZPZEQZFQZVFOZVKVDHZULZFUMZEVDURZVEVGDVDHVIVCVP
+      VCVHRVCVOEVDVCVJVDHZPZVNFVRVLVMVRVLPZVCVQVLPVMVSVRVCVRVLRZVCVQRSVSVQVLVSV
+      RVQVTVCVQTSVRVLTUNABVJVKUOUPUQUSUTSVIVHVEVCVHTZVEVGRSVIVHVGWAVEVGTSEFBVDC
+      DVAVB $.
+  $}
+
+  ${
+    $( Bounded alphabet for runs written with ordered pairs, see ~
+       tmreachsym .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachsymop $p |- ( ( ( D e. TM /\ ran D C_ ( ( NN0 X. A ) X. { -u 1 ,
+        0 , 1 } ) /\ A C_ NN0 ) /\ ( Q e. NN0 /\ T e. ( A ^m ZZ ) ) /\ ( <. Q ,
+        T >. = <. R , U >. \/ <. Q , T >. ( t* ` ( TMStep ` D ) ) <. R , U >. )
+        ) -> U e. ( A ^m ZZ ) ) $=
+      ( ctm wcel crn cn0 cxp c1 cneg wss w3a wa cop cfv syl syl2anc cc0 cz cmap
+      ctp co wceq ctmstep crtcl wbr wo simp1 simp2 simpl simpr simp3 tmreachsym
+      opelxpi jca opelxp sylib simprd ) BGHBIJAKLMUALUDKNAJNOZCJHZEAUBUCUEZHZPZ
+      CEQZDFQZUFVGVHBUGRUHRUIUJZOZDJHZFVDHZVJVHJVDKZHZVKVLPVJVBVGVMHZVIPVNVBVFV
+      IUKVJVOVIVJVCVEVOVJVFVCVBVFVIULZVCVEUMSVJVFVEVPVCVEUNSCEJVDUQTVBVFVIUOURA
+      BVGVHUPTDFJVDUSUTVA $.
+  $}
+
+  ${
+    $d D i x $.
+    $d S x $.
+    $d X x $.
+    $d Y x $.
+    $( Bounded states:  if every state entered by a machine is in ` S ` ,
+       every configuration reached from a configuration with state in ` S ` has
+       its state in ` S ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmreachst $p |- ( ( ( D e. TM /\ ran D C_ ( ( S X. NN0 ) X. { -u 1 , 0
+        , 1 } ) ) /\ ( ( 1st ` X ) e. S /\ ( X = Y \/ X ( t* ` ( TMStep ` D ) )
+        Y ) ) ) -> ( 1st ` Y ) e. S ) $=
+      ( vx vi wcel crn cn0 cxp cc0 wa c1st cfv wceq simpl simpr syl c2nd cz ctm
+      c1 cneg ctp wss ctmstep crtcl wbr wo fveq2d eleq1d mpbid cv wex cvv elrng
+      wb elex cop caddc co cif cmpt cmap w3a tmstepbrel syl2anc simp3d fvex zex
+      mptex op1st eqtrdi simp2d sseldd xp1st eqeltrd exlimdv tmreachrn mpjaodan
+      ex mpd ) AUAGZAHZBIJZUBUCKUBUDZJZUEZLZCMNZBGZCDOZCDAUFNZUGNUHUIZLZLZWLDMN
+      ZBGZDWMHZGZWPWLLZWKWRXAWOWKXAWPWOWPWLPWIWOQZRWKWNPRXAWJWQBXACDMWPWLQUJUKU
+      LWPWTLZEUMZDWMUHZEUNZWRXCWTXFWPWTQZXCDUOGZWTXFUQXCWTXHXGDWSURREDWMUOUPRUL
+      XCXEWREXCXEWRXCXELZWQXDMNKXDSNZNUSANZMNZMNZBXIWQXMFTFUMXKSNUTVAZKOXLSNXNX
+      JNVBZVCZUSZMNXMXIDXQMXIXDIITVDVAJGZXKWDGZDXQOZXIWCXEXRXSXTVEXIWIWCXIWPWIX
+      IXCWPXCXEPWPWTPRWIWOPRZWCWHPRXCXEQAFXDDVFVGZVHUJXMXPXLMVIFTXOVJVKVLVMXIXL
+      WEGZXMBGXIXKWGGYCXIWDWGXKXIWIWHYAWCWHQRXIXRXSXTYBVNVOXKWEWFVPRXLBIVPRVQWA
+      VRWBWPWNWLWTUIWPWOWNXBWKWNQRACDVSRVT $.
+  $}
+
+  ${
+    $d D q $.
+    $d K q $.
+    $d p q $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  The
+       domain of ` E ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmshdmeq $p |- ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        -> dom E = { p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p )
+        >. e. dom D } ) $=
+      ( ctm wcel cn0 cv c1st cfv cmin co c2nd cop cdm cxp crab wceq cvv dmmptg
+      caddc cmpt w3a simp3 dmeqd wral opex rgenw ax-mp eqtrdi ) AFGZCHGZBDEIZJK
+      CLMUNNKOAPGEHHQRZDIZJKCLMUPNKOAKZJKZJKCUBMURNKOZUQNKZOZUCZSZUDZBPVBPZUOVD
+      BVBULUMVCUEUFVATGZDUOUGVEUOSVFDUOUSUTUHUIDUOVATUAUJUK $.
+  $}
+
+  ${
+    $d A p $.
+    $d D p q $.
+    $d K p q $.
+    $d S p $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  A
+       pair of a state and a symbol is in the domain of ` E ` if and only if
+       the pair with the state decreased by ` K ` is in the domain of ` D ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmshdmel $p |- ( ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        /\ ( A e. NN0 /\ S e. NN0 ) ) -> ( <. A , S >. e. dom E <-> <. ( A - K
+        ) , S >. e. dom D ) ) $=
+      ( wcel cn0 cv c1st cfv cmin co c2nd cop cdm wceq syl syl2anc ctm cxp crab
+      caddc cmpt w3a wa simpl tmshdmeq eleq2d wb simpr opelxpi id fveq2d oveq1d
+      opeq12d eleq1d elrab3 op1stg op2ndg 3bitrd ) BUAHEIHDFGJZKLZEMNZVCOLZPZBQ
+      ZHZGIIUBZUCZFJZKLEMNVLOLPBLZKLZKLEUDNVNOLPVMOLPUERUFZAIHZCIHZUGZUGZACPZDQ
+      ZHVTVKHZVTKLZEMNZVTOLZPZVHHZAEMNZCPZVHHVSWAVKVTVSVOWAVKRVOVRUHBDEFGUISUJV
+      SVTVJHZWBWGUKVSVPVQWJVSVRVPVOVRULZVPVQUHSZVSVRVQWKVPVQULSZACIIUMTVIWGGVTV
+      JVCVTRZVGWFVHWNVEWDVFWEWNVDWCEMWNVCVTKWNUNZUOUPWNVCVTOWOUOUQURUSSVSWFWIVH
+      VSWDWHWECVSWCAEMVSVPVQWCARWLWMACIIUTTUPVSVPVQWECRWLWMACIIVATUQURVB $.
+  $}
+
+  ${
+    $d D p q $.
+    $d K p q $.
+    $d Q p $.
+    $d S p $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  A
+       pair is in the domain of ` D ` if and only if the pair with the state
+       increased by ` K ` is in the domain of ` E ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmshdmel2 $p |- ( ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        /\ ( Q e. NN0 /\ S e. NN0 ) ) -> ( <. ( Q + K ) , S >. e. dom E <-> <.
+        Q , S >. e. dom D ) ) $=
+      ( wcel cn0 cv c1st cfv cmin co c2nd cop cdm caddc wa syl ctm cxp crab w3a
+      cmpt wceq wb simpl simpr simp2 nn0addcld tmshdmel syl2anc cc nn0cnd pncan
+      jca opeq1d eleq1d bitrd ) AUAHZEIHZDFGJZKLEMNVCOLPAQZHGIIUBUCFJZKLEMNVEOL
+      PALZKLZKLERNVGOLPVFOLPUEUFZUDZBIHZCIHZSZSZBERNZCPDQHZVNEMNZCPZVDHZBCPZVDH
+      VMVIVNIHZVKSVOVRUGVIVLUHZVMVTVKVMBEVMVLVJVIVLUIZVJVKUHTZVMVIVBWAVAVBVHUJT
+      ZUKVMVLVKWBVJVKUITUQVNACDEFGULUMVMVQVSVDVMVPBCVMBUNHEUNHVPBUFVMBWCUOVMEWD
+      UOBEUPUMURUSUT $.
+  $}
+
+  ${
+    $d D p q $.
+    $d K p q $.
+    $d Q p q $.
+    $d S p q $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  The
+       transition of ` E ` at a shifted state.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmshfv $p |- ( ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        /\ ( Q e. NN0 /\ S e. NN0 /\ <. Q , S >. e. dom D ) ) -> ( E ` <. ( Q +
+        K ) , S >. ) = <. <. ( ( 1st ` ( 1st ` ( D ` <. Q , S >. ) ) ) + K ) ,
+        ( 2nd ` ( 1st ` ( D ` <. Q , S >. ) ) ) >. , ( 2nd ` ( D ` <. Q , S >.
+        ) ) >. ) $=
+      ( wcel cn0 c1st cfv cmin co c2nd cop caddc wceq syl fveq2d opeq12d ctm cv
+      cdm cxp crab cmpt w3a wa simpl simp3 fveq1d eqid id oveq1d simpr wb simp1
+      cvv simp2 jca tmshdmel2 syl2anc mpbird tmshdmeq eleqtrd fvmptd3 nn0addcld
+      opex a1i op1stg cc nn0cnd pncan eqtrd op2ndg ) AUAHZEIHZDFGUBZJKELMVRNKOA
+      UCZHGIIUDUEZFUBZJKZELMZWANKZOZAKZJKZJKZEPMZWGNKZOZWFNKZOZUFZQZUGZBIHZCIHZ
+      BCOZVSHZUGZUHZBEPMZCOZDKXDWNKZWSAKZJKZJKZEPMZXGNKZOZXFNKZOZXBXDDWNXBWPWOW
+      PXAUIZVPVQWOUJRUKXBXEXDJKZELMZXDNKZOZAKZJKZJKZEPMZXTNKZOZXSNKZOZXMXBFXDWM
+      YFVTWNURWNULWAXDQZWKYDWLYEYGWIYBWJYCYGWHYAEPYGWGXTJYGWFXSJYGWEXRAYGWCXPWD
+      XQYGWBXOELYGWAXDJYGUMZSUNYGWAXDNYHSTSZSZSUNYGWGXTNYJSTYGWFXSNYISTXBXDDUCZ
+      VTXBXDYKHZWTXBXAWTWPXAUOZWQWRWTUJRXBWPWQWRUHYLWTUPXNXBWQWRXBXAWQYMWQWRWTU
+      QRZXBXAWRYMWQWRWTUSRZUTABCDEFGVAVBVCXBWPYKVTQXNADEFGVDRVEYFURHXBYDYEVHVIV
+      FXBYDXKYEXLXBYBXIYCXJXBYAXHEPXBXTXGJXBXSXFJXBXRWSAXBXPBXQCXBXPXCELMZBXBXO
+      XCELXBXCIHZWRXOXCQXBBEYNXBWPVQXNVPVQWOUSRZVGZYOXCCIIVJVBUNXBBVKHEVKHYPBQX
+      BBYNVLXBEYRVLBEVMVBVNXBYQWRXQCQYSYOXCCIIVOVBTSZSZSUNXBXTXGNUUASTXBXSXFNYT
+      STVNVN $.
+  $}
+
+  ${
+    $d D p q $.
+    $d K p q $.
+    $d K w q $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .
+       Then ` E ` is a machine.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmshtm $p |- ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X. NN0
+        ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. ( (
+        1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K )
+        , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        -> E e. TM ) $=
+      ( wcel cn0 c1st cfv co c2nd cop caddc wceq cfn cvv wa a1i syl syl2anc ctm
+      vw cv cmin cdm cxp crab cmpt w3a c1 cneg cc0 ctp cpm wf wss xpex tpex jca
+      nn0ex simp1 simp2 simpl simpr id fveq2d oveq1d opeq12d eleq1d elrab sylib
+      tmf simprd ffvelcdmd xp1st nn0addcld xp2nd opelxpi eqid fmptd simp3 feq1d
+      mpbird ssrab2 elpm2r cima wfun funmpt eltm dmfi imafi simpld 1st2nd2 opex
+      fvmpt ax-mp ovex fvex op1st oveq1i op2nd opeq12i eqtri nn0cnd npcan eqtrd
+      cc opeq1d eqcomd wfn fnmpti ssv fnfvima syl3anc eqeltrd ex ssrdv sylanbrc
+      ssfi mptfi ) AUAFZCGFZBDEUCZHIZCUDJZYCKIZLZAUEZFZEGGUFZUGZDUCZHIZCUDJZYLK
+      IZLZAIZHIZHIZCMJZYRKIZLZYQKIZLZUHZNZUIZBYJUJUKZULUJUMZUFZYJUNJZFZBOFZBUAF
+      UUGUUJPFZYJPFZQYKUUJBUOZYKYJUPZQUULUUGUUNUUOUUNUUGYJUUIGGUTUTUQZUUHULUJUR
+      UQRUUOUUGUURRUSUUGUUPUUQUUGUUPYKUUJUUEUOZUUGYAYBQZUUSUUGYAYBYAYBUUFVAZYAY
+      BUUFVBUSZUUTDYKUUDUUJUUEUUTYLYKFZQZUUBYJFZUUCUUIFZUUDUUJFUVDYTGFUUAGFZUVE
+      UVDYSCUVDYRYJFZYSGFUVDYQUUJFZUVHUVDYHUUJYPAUVDYAYHUUJAUOUVDUUTYAUUTUVCVCZ
+      YAYBVCSAVLSUVDYLYJFZYPYHFZUVDUVCUVKUVLQUUTUVCVDYIUVLEYLYJYCYLNZYGYPYHUVMY
+      EYNYFYOUVMYDYMCUDUVMYCYLHUVMVEZVFVGUVMYCYLKUVNVFVHVIVJVKZVMZVNZYQYJUUIVOS
+      ZYRGGVOSUVDUUTYBUVJYAYBVDSZVPUVDUVHUVGUVRYRGGVQSYTUUAGGVRTUVDUVIUVFUVQYQY
+      JUUIVQSUUBUUCYJUUIVRTUUEVSVTSUUGYKUUJBUUEYAYBUUFWAZWBWCUUQUUGYIEYJWDRUSUU
+      JYJYKBPPWETUUGUUMUUEOFZUUGYKOFZUWAUUGUBPUBUCZHIZCMJZUWCKIZLZUHZYHWFZOFZYK
+      UWIUPZUWBUUGUWHWGZYHOFZUWJUWLUUGUBPUWGWHRUUGAOFZUWMUUGAUUKFZUWNUUGYAUWOUW
+      NQUVAAWIVKVMAWJSUWHYHWKTUUGUUTUWKUVBUUTDYKUWIUUTUVCYLUWIFUVDYLYPUWHIZUWIU
+      VDYLYMYOLZUWPUVDUVKYLUWQNUVDUVKUVLUVOWLZYLGGWMSUVDUWPUWQUVDUWPYNCMJZYOLZU
+      WQUWPUWTNUVDUWPYPHIZCMJZYPKIZLZUWTYPPFUWPUXDNYNYOWNUBYPUWGUXDPUWHUWCYPNZU
+      WEUXBUWFUXCUXEUWDUXACMUXEUWCYPHUXEVEZVFVGUXEUWCYPKUXFVFVHUWHVSZUXBUXCWNWO
+      WPUXBUWSUXCYOUXAYNCMYNYOYMCUDWQZYLKWRZWSWTYNYOUXHUXIXAXBXCRUVDUWSYMYOUVDY
+      MXGFCXGFUWSYMNUVDYMUVDUVKYMGFUWRYLGGVOSXDUVDCUVSXDYMCXETXHXFXIXFUVDUWHPXJ
+      ZYHPUPZUVLUWPUWIFUXJUVDUBPUWGUWHUWEUWFWNUXGXKRUXKUVDYHXLRUVPPYHUWHYPXMXNX
+      OXPXQSUWIYKXSTDYKUUDXTSUUGBUUEOUVTVIWCBWIXR $.
+  $}
+
+  ${
+    $d D p q $.
+    $d K p q $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  The
+       states in the domain of ` E ` are at least ` K ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmshdmss $p |- ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        -> dom E C_ ( ( ZZ>= ` K ) X. NN0 ) ) $=
+      ( wcel cn0 cv c1st cfv cmin co c2nd cop cdm cxp wceq syl wa syl2anc caddc
+      ctm crab cmpt w3a cuz id tmshdmeq wss simp1 simp2 jca simpr fveq2d oveq1d
+      opeq12d eleq1d elrab sylib simpld 1st2nd2 cc xp1st nn0cnd simpl ovex fvex
+      npcan op1st a1i tmdmss simprd sseldd eqeltrrd nn0zd nn0pzuz xp2nd opelxpi
+      cz eqeltrd ex ssrdv eqsstrd ) AUBFZCGFZBDEHZIJZCKLZWFMJZNZAOZFZEGGPZUCZDH
+      ZIJZCKLZWOMJZNZAJZIJZIJCUALXAMJNWTMJNUDQZUEZBOZWNCUFJZGPZXCXCXDWNQXCUGABC
+      DEUHRXCWDWESZWNXFUIXCWDWEWDWEXBUJWDWEXBUKULXGDWNXFXGWOWNFZWOXFFXGXHSZWOWP
+      WRNZXFXIWOWMFZWOXJQXIXKWSWKFZXIXHXKXLSXGXHUMWLXLEWOWMWFWOQZWJWSWKXMWHWQWI
+      WRXMWGWPCKXMWFWOIXMUGZUNUOXMWFWOMXNUNUPUQURUSZUTZWOGGVARXIWPXEFWRGFZXJXFF
+      XIWQCUALZWPXEXIWPVBFCVBFXRWPQXIWPXIXKWPGFXPWOGGVCRVDXICXIXGWEXGXHVEZWDWEU
+      MRZVDWPCVHTXIWQGFCVSFXRXEFXIWSIJZWQGYAWQQXIWQWRWPCKVFWOMVGVIVJXIWSWMFYAGF
+      XIWKWMWSXIWDWKWMUIXIXGWDXSWDWEVERAVKRXIXKXLXOVLVMWSGGVCRVNXICXTVOWQCVPTVN
+      XIXKXQXPWOGGVQRWPWRXEGVRTVTWAWBRWC $.
+  $}
+
+  ${
+    $d D p q $.
+    $d K p q $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  The
+       states entered by ` E ` are at least ` K ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmshrnss $p |- ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        -> ran E C_ ( ( ( ZZ>= ` K ) X. NN0 ) X. { -u 1 , 0 , 1 } ) ) $=
+      ( wcel cn0 cv c1st cfv cmin co c2nd cop cxp wceq crn wa syl syl2anc caddc
+      ctm cdm crab cmpt w3a cuz c1 cneg cc0 ctp simp3 rneqd wss simp1 simp2 jca
+      wral cz wf simpl simpr id fveq2d oveq1d opeq12d eleq1d elrab sylib simprd
+      tmf ffvelcdmd xp1st nn0zd nn0pzuz xp2nd opelxpi ralrimiva rnmptss eqsstrd
+      eqid ) AUBFZCGFZBDEHZIJZCKLZWDMJZNZAUCZFZEGGOZUDZDHZIJZCKLZWMMJZNZAJZIJZI
+      JZCUALZWSMJZNZWRMJZNZUEZPZUFZBQXFQZCUGJZGOZUHUIUJUHUKZOZXHBXFWBWCXGULUMXH
+      XEXMFZDWLURZXIXMUNXHWBWCRZXOXHWBWCWBWCXGUOWBWCXGUPUQXPXNDWLXPWMWLFZRZXCXK
+      FZXDXLFZXNXRXAXJFZXBGFZXSXRWTGFZCUSFYAXRWSWKFZYCXRWRWKXLOZFZYDXRWIYEWQAXR
+      WBWIYEAUTXRXPWBXPXQVAZWBWCVASAVKSXRWMWKFZWQWIFZXRXQYHYIRXPXQVBWJYIEWMWKWD
+      WMPZWHWQWIYJWFWOWGWPYJWEWNCKYJWDWMIYJVCZVDVEYJWDWMMYKVDVFVGVHVIVJVLZWRWKX
+      LVMSZWSGGVMSXRCXRXPWCYGWBWCVBSVNWTCVOTXRYDYBYMWSGGVPSXAXBXJGVQTXRYFXTYLWR
+      WKXLVPSXCXDXKXLVQTVRSDWLXEXMXFXFWAVSSVT $.
+  $}
+
+  ${
+    $d D i p q $.
+    $d E i $.
+    $d K i p q $.
+    $d Q i p q $.
+    $d R i $.
+    $d T i p q $.
+    $d U i $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  A
+       step of ` D ` corresponds to a step of ` E ` between the configurations
+       with the states increased by ` K ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmshstep $p |- ( ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        /\ ( Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) /\ ( R e. NN0 /\ U e. ( NN0 ^m ZZ
+        ) ) ) -> ( <. Q , T >. ( TMStep ` D ) <. R , U >. <-> <. ( Q + K ) , T
+        >. ( TMStep ` E ) <. ( R + K ) , U >. ) ) $=
+      ( wcel cn0 c1st cfv co c2nd cop caddc wceq cvv syl vi ctm cv cmin cdm cxp
+      crab cmpt w3a cz cmap wa ctmstep wbr cc0 cif simp1 elex simp2 simpl simpr
+      wb tmstepbrop syl3anc simp3 opthg syl2anc wf elmapi 0z a1i ffvelcdmd 3jca
+      tmshfv fveq2d oveq2d eqeq1d ifbieq12d opeq12d opex fvex op1st fveq2i ovex
+      mpteq2dv eqtri op2nd eqtrd eqeq2d cc nn0cnd c1 cneg ctp tmf xp1st addcan2
+      anbi1d 3bitrd bitr4d ex pm5.32d jca tmshdmel2 bicomd tmshtm nn0addcld ) A
+      UBJZGKJZFHIUCZLMGUDNXJOMPAUEZJIKKUFZUGHUCZLMGUDNXMOMPAMZLMZLMGQNXOOMPXNOM
+      PUHRZUIZBKJZDKUJUKNZJZULZCKJZEXSJZULZUIZBDPCEPZAUMMUNZBGQNZUODMZPZFUEJZCG
+      QNZEPZYJFMZLMZLMZUAUJUAUCZYNOMZQNZUORZYOOMZYSDMZUPZUHZPZRZULZYHDPYMFUMMUN
+      ZYEYGBYIPZXKJZYFUUIAMZLMZLMZUAUJYQUUKOMZQNZUORZUULOMZUUODMZUPZUHZPRZULZUU
+      JUUFULUUGYEASJZXRXTYGUVBVBYEXHUVCYEXQXHXQYAYDUQZXHXIXPUQZTAUBURTYEYAXRXQY
+      AYDUSZXRXTUTZTZYEYAXTUVFXRXTVATZABDUASYFVCVDYEUUJUVAUUFYEUUJUVAUUFVBYEUUJ
+      ULZUVACUUMRZEUUTRZULZUUFUVJCSJZESJZUVAUVMVBUVJYBUVNUVJYDYBUVJYEYDYEUUJUTZ
+      XQYAYDVETZYBYCUTTZCKURTUVJYCUVOUVJYDYCUVQYBYCVATEXSURTZCEUUMUUTSSVFVGUVJU
+      UFYMUUMGQNZUUTPZRZYLUVTRZUVLULZUVMUVJUUEUWAYMUVJUUEUVTUUQPZUUNPZLMZLMZUAU
+      JYQUWFOMZQNZUORZUWGOMZUWJDMZUPZUHZPUWAUVJYPUWHUUDUWOUVJYOUWGLUVJYNUWFLUVJ
+      XQXRYIKJZUUJUIYNUWFRUVJYEXQUVPUVDTZUVJXRUWPUUJUVJYAXRUVJYEYAUVPUVFTUVGTUV
+      JYEUWPUVPYEUJKUODYEXTUJKDVHUVIDKUJVITUOUJJYEVJVKVLZTYEUUJVAZVMABYIFGHIVNV
+      GZVOZVOUVJUAUJUUCUWNUVJYTUWKUUAUUBUWLUWMUVJYSUWJUOUVJYRUWIYQQUVJYNUWFOUWT
+      VOVPZVQUVJYOUWGOUXAVOUVJYSUWJDUXBVOVRWEVSUVJUWHUVTUWOUUTUWHUVTRUVJUWHUWEL
+      MUVTUWGUWELUWEUUNUVTUUQVTZUUKOWAZWBZWCUVTUUQUUMGQWDZUULOWAZWBWFVKUVJUAUJU
+      WNUUSUVJUWKUUPUWLUWMUUQUURUVJUWJUUOUOUVJUWIUUNYQQUWIUUNRUVJUWEUUNUXCUXDWG
+      VKVPZVQUWLUUQRUVJUWLUWEOMUUQUWGUWEOUXEWCUVTUUQUXFUXGWGWFVKUVJUWJUUODUXHVO
+      VRWEVSWHWIUVJYLSJZUVOUWBUWDVBUXIUVJCGQWDVKUVSYLEUVTUUTSSVFVGUVJUWCUVKUVLU
+      VJCWJJUUMWJJGWJJUWCUVKVBUVJCUVRWKUVJUUMUVJUULXLJZUUMKJUVJUUKXLWLWMUOWLWNZ
+      UFZJUXJUVJXKUXLUUIAUVJXHXKUXLAVHUVJXQXHUWQUVETAWOTUWSVLUUKXLUXKWPTUULKKWP
+      TWKUVJGUVJXQXIUWQXHXIXPUSZTWKCUUMGWQVDWRWSWTXAXBYEUUJYKUUFYEYKUUJYEXQXRUW
+      PULYKUUJVBUVDYEXRUWPUVHUWRXCABYIFGHIXDVGXEWRWSYEFSJZYHKJXTUUHUUGVBYEFUBJZ
+      UXNYEXQUXOUVDAFGHIXFTFUBURTYEBGUVHYEXQXIUVDUXMTXGUVIFYHDUASYMVCVDWT $.
+  $}
+
+  ${
+    $d D p q $.
+    $d K p q $.
+    $d Q p $.
+    $d T p $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  A
+       configuration of ` D ` is halted if and only if the configuration with
+       the state increased by ` K ` is halted for ` E ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmshdmtm $p |- ( ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        /\ ( Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) ) -> ( <. ( Q + K ) , T >. e. dom
+        ( TMStep ` E ) <-> <. Q , T >. e. dom ( TMStep ` D ) ) ) $=
+      ( ctm wcel cn0 c1st cfv co c2nd cop cdm cz wa cvv syl cmin cxp crab caddc
+      cv cmpt wceq w3a cmap ctmstep cc0 simpl tmshtm elex simpr simp2 nn0addcld
+      wb tmstepdmel syl3anc wf elmapi a1i ffvelcdmd jca tmshdmel2 syl2anc bitrd
+      0z simp1 bitr4d ) AHIZEJIZDFGUEZKLEUAMVNNLOAPZIGJJUBUCFUEZKLEUAMVPNLOALZK
+      LZKLEUDMVRNLOVQNLOUFUGZUHZBJIZCJQUIMIZRZRZBEUDMZCODUJLPIZBUKCLZOVOIZBCOAU
+      JLPIZWDWFWEWGODPIZWHWDDSIZWEJIWBWFWJURWDDHIZWKWDVTWLVTWCULZADEFGUMTDHUNTW
+      DBEWDWCWAVTWCUOZWAWBULTZWDVTVMWMVLVMVSUPTUQWDWCWBWNWAWBUOTZDWECSUSUTWDVTW
+      AWGJIZRWJWHURWMWDWAWQWOWDQJUKCWDWBQJCVAWPCJQVBTUKQIWDVIVCVDVEABWGDEFGVFVG
+      VHWDASIZWAWBWIWHURWDVLWRWDVTVLWMVLVMVSVJTAHUNTWOWPABCSUSUTVK $.
+  $}
+
+  ${
+    $d D p q x y $.
+    $d E i x $.
+    $d E y x $.
+    $d K c x y $.
+    $d K p q x y $.
+    $d Q c x y $.
+    $d R c x y $.
+    $d T c x y $.
+    $d U c x y $.
+    $( For a machine ` D ` and ` K e. NN0 ` , ` E ` is the machine whose
+       transitions are those of ` D ` with all states increased by ` K ` .  A
+       run of ` D ` corresponds to a run of ` E ` between the configurations
+       with the states increased by ` K ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmshreach $p |- ( ( ( D e. TM /\ K e. NN0 /\ E = ( q e. { p e. ( NN0 X.
+        NN0 ) | <. ( ( 1st ` p ) - K ) , ( 2nd ` p ) >. e. dom D } |-> <. <. (
+        ( 1st ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) ) + K
+        ) , ( 2nd ` ( 1st ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) )
+        >. , ( 2nd ` ( D ` <. ( ( 1st ` q ) - K ) , ( 2nd ` q ) >. ) ) >. ) )
+        /\ ( Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) /\ ( R e. NN0 /\ U e. ( NN0 ^m ZZ
+        ) ) ) -> ( ( <. Q , T >. = <. R , U >. \/ <. Q , T >. ( t* ` ( TMStep `
+        D ) ) <. R , U >. ) <-> ( <. ( Q + K ) , T >. = <. ( R + K ) , U >. \/
+        <. ( Q + K ) , T >. ( t* ` ( TMStep ` E ) ) <. ( R + K ) , U >. ) ) )
+        $=
+      ( wcel cn0 c1st cfv co c2nd cop wceq cvv syl syl2anc vc vx vy vi ctm cmin
+      cv cdm cxp crab caddc cmpt w3a cz cmap wa ctmstep crtcl wbr wo tmsteprelv
+      wrel wi wal a1i simpl simp1 simpr tmstepbrcl simpld 1st2nd2 breq12d mpbid
+      simprd wb xp1st xp2nd jca tmshstep syl3anc vex fveq2d oveq1d opeq12d eqid
+      id opex fvmpt mpbird ex alrimiv 3jca rtrclorimg simp2 op1stg op2ndg eqtrd
+      simp3 eqeq12d orbi12d cc tmshtm nn0cnd opeq1d eqtr4d cuz cc0 wss tmshdmss
+      npcan cif elex tmstepbrv sseldd opelxp sylib uznn0sub crn c1 ctp tmshrnss
+      cneg tmreach1 tmreachst nn0addcld pncan impbid ) AUEJZGKJZFHIUGZLMGUFNYJO
+      MPAUHJIKKUIUJHUGZLMGUFNYKOMPAMZLMZLMGUKNYMOMPYLOMPULQZUMZBKJZDKUNUONZJZUP
+      ZCKJZEYQJZUPZUMZBDPZCEPZQZUUDUUEAUQMZURMZUSZUTZBGUKNZDPZCGUKNZEPZQZUULUUN
+      FUQMZURMZUSZUTZUUCUUJUUSUUCUUJUPZUUDUARUAUGZLMZGUKNZUVAOMZPZULZMZUUEUVFMZ
+      QZUVGUVHUUQUSZUTZUUSUUTUUGRJUUGVBUPZUUPRJUUPVBUPZUBUGZUCUGZUUGUSZUVNUVFMZ
+      UVOUVFMZUUPUSZVCZUCVDZUBVDZUMUUJUVKUUTUVLUVMUWBUVLUUTAVAZVEUVMUUTFVAZVEUU
+      TYOUWBUUTUUCYOUUCUUJVFZYOYSUUBVGZSYOUWAUBYOUVTUCYOUVPUVSYOUVPUPZUVSUVNLMZ
+      GUKNZUVNOMZPZUVOLMZGUKNZUVOOMZPZUUPUSZUWGUWHUWJPZUWLUWNPZUUGUSZUWPUWGUVPU
+      WSYOUVPVHZUWGUVNUWQUVOUWRUUGUWGUVNKYQUIZJZUVNUWQQZUWGUXBUVOUXAJZUWGYHUVPU
+      XBUXDUPZUWGYOYHYOUVPVFZYHYIYNVGSUWTAUVNUVOVITZVJZUVNKYQVKZSUWGUXDUVOUWRQZ
+      UWGUXBUXDUXGVNZUVOKYQVKZSVLVMUWGYOUWHKJZUWJYQJZUPUWLKJZUWNYQJZUPUWSUWPVOU
+      XFUWGUXMUXNUWGUXBUXMUXHUVNKYQVPZSUWGUXBUXNUXHUVNKYQVQZSVRUWGUXOUXPUWGUXDU
+      XOUXKUVOKYQVPZSUWGUXDUXPUXKUVOKYQVQZSVRAUWHUWLUWJUWNFGHIVSVTVMUWGUVQUWKUV
+      RUWOUUPUWGUVNRJZUVQUWKQUYAUWGUBWAZVEUAUVNUVEUWKRUVFUVAUVNQZUVCUWIUVDUWJUY
+      CUVBUWHGUKUYCUVAUVNLUYCWFZWBZWCUYCUVAUVNOUYDWBZWDUVFWEZUWIUWJWGWHSUWGUVOR
+      JZUVRUWOQUYHUWGUCWAZVEUAUVOUVEUWORUVFUVAUVOQZUVCUWMUVDUWNUYJUVBUWLGUKUYJU
+      VAUVOLUYJWFZWBZWCUYJUVAUVOOUYKWBZWDUYGUWMUWNWGWHSVLWIWJWKWKSWLUUCUUJVHUBU
+      CUUDUUEUUGUUPUVFRRWMTUUTUVIUUOUVJUURUUTUVGUULUVHUUNUUTUVGUUDLMZGUKNZUUDOM
+      ZPZUULUUTUUDRJZUVGUYQQUYRUUTBDWGVEUAUUDUVEUYQRUVFUVAUUDQZUVCUYOUVDUYPUYSU
+      VBUYNGUKUYSUVAUUDLUYSWFZWBWCUYSUVAUUDOUYTWBWDUYGUYOUYPWGWHSUUTUYOUUKUYPDU
+      UTUYNBGUKUUTYPYRUYNBQUUTYSYPUUTUUCYSUWEYOYSUUBWNZSZYPYRVFZSZUUTYSYRVUBYPY
+      RVHZSZBDKYQWOTWCUUTYPYRUYPDQVUDVUFBDKYQWPTWDWQZUUTUVHUUELMZGUKNZUUEOMZPZU
+      UNUUTUUERJZUVHVUKQVULUUTCEWGVEUAUUEUVEVUKRUVFUVAUUEQZUVCVUIUVDVUJVUMUVBVU
+      HGUKVUMUVAUUELVUMWFZWBWCVUMUVAUUEOVUNWBWDUYGVUIVUJWGWHSUUTVUIUUMVUJEUUTVU
+      HCGUKUUTYTUUAVUHCQUUTUUBYTUUTUUCUUBUWEYOYSUUBWRZSZYTUUAVFZSZUUTUUBUUAVUPY
+      TUUAVHZSZCEKYQWOTWCUUTYTUUAVUJEQVURVUTCEKYQWPTWDWQZWSUUTUVGUULUVHUUNUUQVU
+      GVVAVLWTVMWJUUCUUSUUJUUCUUSUPZUULUARUVBGUFNZUVDPZULZMZUUNVVEMZQZVVFVVGUUH
+      USZUTZUUJVVBUVMUVLUVNUVOUUPUSZUVNVVEMZUVOVVEMZUUGUSZVCZUCVDZUBVDZUMUUSVVJ
+      VVBUVMUVLVVQUVMVVBUWDVEUVLVVBUWCVEVVBYOVVQVVBUUCYOUUCUUSVFZUWFSZYOVVPUBYO
+      VVOUCYOVVKVVNYOVVKUPZVVNUWHGUFNZUWJPZUWLGUFNZUWNPZUUGUSZVVTVWEVWAGUKNZUWJ
+      PZVWCGUKNZUWNPZUUPUSZVVTVWJVVKYOVVKVHZVVTVWGUVNVWIUVOUUPVVTVWGUWQUVNVVTVW
+      FUWHUWJVVTUWHXAJGXAJZVWFUWHQVVTUWHVVTUXBUXMVVTUXBUXDVVTFUEJZVVKUXEVVTYOVW
+      MYOVVKVFZAFGHIXBSZVWKFUVNUVOVITZVJZUXQSXCVVTGVVTYOYIVWNYHYIYNWNZSXCZUWHGX
+      JTXDVVTUXBUXCVWQUXISXEVVTVWIUWRUVOVVTVWHUWLUWNVVTUWLXAJVWLVWHUWLQVVTUWLVV
+      TUXDUXOVVTUXBUXDVWPVNZUXSSXCVWSUWLGXJTXDVVTUXDUXJVWTUXLSXEVLWIVVTYOVWAKJZ
+      UXNUPVWCKJZUXPUPVWEVWJVOVWNVVTVXAUXNVVTUWHGXFMZJZVXAVVTVXDXGUWJMZKJZVVTUW
+      HVXEPZVXCKUIZJVXDVXFUPVVTFUHZVXHVXGVVTYOVXIVXHXHVWNAFGHIXISVVTVXGVXIJZUVO
+      VXGFMZLMZLMUDUNUDUGVXKOMUKNZXGQVXLOMVXMUWJMXKULPQZVVTVVKVXJVXNUPZVWKVVTFR
+      JZUXBVVKVXOVOVVTVWMVXPVWOFUEXLSVWQFUDRUVNUVOXMTVMVJXNUWHVXEVXCKXOXPVJZGUW
+      HXQSVVTUXBUXNVWQUXRSVRVVTVXBUXPVVTUWLVXCJZVXBVVTVWMFXRVXHXSYBXGXSXTUIXHZU
+      PVXDUVNUVOQUVNUVOUUQUSUTZUPVXRVVTVWMVXSVWOVVTYOVXSVWNAFGHIYASVRVVTVXDVXTV
+      XQVVTVVKVXTVWKFUVNUVOYCSVRFVXCUVNUVOYDTGUWLXQSVVTUXDUXPVWTUXTSVRAVWAVWCUW
+      JUWNFGHIVSVTWIVVTVVLVWBVVMVWDUUGVVTUYAVVLVWBQUYAVVTUYBVEUAUVNVVDVWBRVVEUY
+      CVVCVWAUVDUWJUYCUVBUWHGUFUYEWCUYFWDVVEWEZVWAUWJWGWHSVVTUYHVVMVWDQUYHVVTUY
+      IVEUAUVOVVDVWDRVVEUYJVVCVWCUVDUWNUYJUVBUWLGUFUYLWCUYMWDVYAVWCUWNWGWHSVLWI
+      WJWKWKSWLUUCUUSVHUBUCUULUUNUUPUUGVVERRWMTVVBVVHUUFVVIUUIVVBVVFUUDVVGUUEVV
+      BVVFUULLMZGUFNZUULOMZPZUUDVVBUULRJZVVFVYEQVYFVVBUUKDWGVEUAUULVVDVYERVVEUV
+      AUULQZVVCVYCUVDVYDVYGUVBVYBGUFVYGUVAUULLVYGWFZWBWCVYGUVAUULOVYHWBWDVYAVYC
+      VYDWGWHSVVBVYCBVYDDVVBVYCUUKGUFNZBVVBVYBUUKGUFVVBUUKKJZYRVYBUUKQVVBBGVVBY
+      SYPVVBUUCYSVVRVUASZVUCSZVVBYOYIVVSVWRSZYEZVVBYSYRVYKVUESZUUKDKYQWOTWCVVBB
+      XAJVWLVYIBQVVBBVYLXCVVBGVYMXCZBGYFTWQVVBVYJYRVYDDQVYNVYOUUKDKYQWPTWDWQZVV
+      BVVGUUNLMZGUFNZUUNOMZPZUUEVVBUUNRJZVVGWUAQWUBVVBUUMEWGVEUAUUNVVDWUARVVEUV
+      AUUNQZVVCVYSUVDVYTWUCUVBVYRGUFWUCUVAUUNLWUCWFZWBWCWUCUVAUUNOWUDWBWDVYAVYS
+      VYTWGWHSVVBVYSCVYTEVVBVYSUUMGUFNZCVVBVYRUUMGUFVVBUUMKJZUUAVYRUUMQVVBCGVVB
+      UUBYTVVBUUCUUBVVRVUOSZVUQSZVYMYEZVVBUUBUUAWUGVUSSZUUMEKYQWOTWCVVBCXAJVWLW
+      UECQVVBCWUHXCVYPCGYFTWQVVBWUFUUAVYTEQWUIWUJUUMEKYQWPTWDWQZWSVVBVVFUUDVVGU
+      UEUUHVYQWUKVLWTVMWJYG $.
+  $}
+
+  ${
+    $d T i $.
+    $( Writing the scanned symbol and not moving leaves the tape unchanged.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmtapeid $p |- ( T e. ( NN0 ^m ZZ ) -> ( i e. ZZ |-> if ( ( i + 0 ) = 0
+        , ( T ` 0 ) , ( T ` ( i + 0 ) ) ) ) = T ) $=
+      ( cn0 cz cmap co wcel cv cc0 caddc wceq cfv cif cmpt wa simpr addridd a1i
+      zcnd fveq2d eqeq1d eqid ifbieq12d eqcomd ifeq1da ifid 3eqtrd mpteq2dva wf
+      id elmapi syl feqmptd eqtr4d ) ACDEFGZBDBHZIJFZIKZIALZUQALZMZNBDUPALZNAUO
+      BDVAVBUOUPDGZOZVAUPIKZUSVBMVEVBVBMZVBVDURVEUSUTUSVBVDUQUPIVDUPVDUPUOVCPSQ
+      ZUAUSUSKVDUSUBRVDUQUPAVGTUCVDVEUSVBVBVDVEOZVBUSVHUPIAVDVEPTUDUEVFVBKVDVEV
+      BUFRUGUHUOBDCAUOUODCAUIUOUJACDUKULUMUN $.
+  $}
+
+  ${
+    $( The union of two machines with disjoint domains is a machine.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmun $p |- ( ( D e. TM /\ E e. TM /\ ( dom D i^i dom E ) = (/) ) -> ( D
+        u. E ) e. TM ) $=
+      ( ctm wcel cdm cun cn0 cxp c1 cc0 cfn cvv wa wf wss xpex syl syl2anc eltm
+      nn0ex cin c0 wceq w3a cneg ctp cpm co tpex pm3.2i a1i simp1 tmf simp2 jca
+      simp3 fun2 tmdmss unssd elpm2r simprbi unfi sylanbrc ) ACDZBCDZAEZBEZUAUB
+      UCZUDZABFZGGHZIUEZJIUFZHZVKUGUHZDZVJKDZVJCDVIVNLDZVKLDZMZVFVGFZVNVJNZWAVK
+      OZMVPVTVIVRVSVKVMGGTTPZVLJIUIPWDUJUKVIWBWCVIVFVNANZVGVNBNZMVHWBVIWEWFVIVD
+      WEVDVEVHULZAUMQVIVEWFVDVEVHUNZBUMQUOVDVEVHUPVFVGVNABUQRVIVFVGVKVIVDVFVKOW
+      GAURQVIVEVGVKOWHBURQUSUOVNVKWAVJLLUTRVIAKDZBKDZVQVIVDWIWGVDAVODWIASVAQVIV
+      EWJWHVEBVODWJBSVAQABVBRVJSVC $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $( The transitions added to a machine ` D ` to complete it form a
+       machine.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmx $p |- ( H e. NN0 -> ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom
+        D ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) e. TM ) $=
+      ( cn0 wcel cc0 cfzo co cxp cop c1 cfn cvv wa wss nn0ex a1i syl syl2anc cv
+      cdm cdif c2nd cfv cmpt cneg ctp cpm ctm wf xpex pm3.2i simpl simpr eldifi
+      tpex xp2nd elfzonn0 opelxpi c0ex tpid2 eqid fmptd difss 0nn0 xpss12 sstrd
+      fzossnn0 jca elpm2r fzofi xpfi diffi mptfi eltm sylanbrc ) DEFZAGDHIZGBHI
+      ZJZCUBZUCZDAUAZUDUEZKZGKZUFZEEJZLUGZGLUHZJZWIUIIFZWHMFZWHUJFVRWLNFZWINFZO
+      ZWCWLWHUKZWCWIPZOWMWQVRWOWPWIWKEEQQULZWJGLUQULWTUMRVRWRWSVRAWCWGWLWHVRWDW
+      CFZOZWFWIFZGWKFZWGWLFXBVRWEEFZXCVRXAUNXBWEVTFZXEXBWDWAFZXFXBXAXGVRXAUOWDW
+      AWBUPSWDVSVTURSWEBUSSDWEEEUTTXDXBWJGLVAVBRWFGWIWKUTTWHVCVDVRWCWAWIWCWAPVR
+      WAWBVERVRVSEPZVTEPZWAWIPVRGEFZXHXJVRVFRZGDVISVRXJXIXKGBVISVSEVTEVGTVHVJWL
+      WIWCWHNNVKTVRWCMFZWNVRWAMFZXLVRVSMFZVTMFZXMXNVRGDVLRXOVRGBVLRVSVTVMTWAWBV
+      NSAWCWGVOSWHVPVQ $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  Then ` F ` is a machine.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcm $p |- ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H ) X.
+        NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 }
+        ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |->
+        <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) -> F e. TM ) $=
+      ( ctm wcel wa cdm cc0 cfzo co cn0 cxp wss c1 cop wceq cin syl cn crn cneg
+      ctp cdif cv c2nd cfv cmpt cun w3a simp1 simpl simpr nnnn0 tmcmx wral opex
+      cvv rgenw dmmptg ax-mp ineq2i disjdif eqtri a1i tmun syl3anc simp3 eleq1d
+      c0 mpbird ) CFGZEUAGZHZCIZJEKLZMNOCUBVQJBKLNZPUCJPUDNOHZDCAVRVPUEZEAUFUGU
+      HQZJQZUIZUJZRZUKZDFGWDFGZWFVMWCFGZVPWCIZSZVKRZWGWFVOVMVOVSWEULZVMVNUMTWFE
+      MGZWHWFVNWMWFVOVNWLVMVNUNTEUOTABCEUPTWKWFWJVPVTSVKWIVTVPWBUSGZAVTUQWIVTRW
+      NAVTWAJURUTAVTWBUSVAVBVCVPVRVDVEVFCWCVGVHWFDWDFVOVSWEVIVJVL $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  The domain of ` F ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmdm $p |- ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H ) X.
+        NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 }
+        ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |->
+        <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) -> dom F = ( dom D u. ( ( 0 ..^ H
+        ) X. ( 0 ..^ B ) ) ) ) $=
+      ( ctm wcel cn wa cdm cc0 cfzo co cxp wss c1 cop cun wceq cvv cn0 crn cneg
+      ctp cdif c2nd cfv cmpt w3a simp3 dmeqd dmun wral opex rgenw dmmptg uneq2i
+      cv ax-mp undif2 3eqtri eqtrdi ) CFGEHGIZCJZKELMZUANOCUBVEKBLMNZPUCKPUDNOI
+      ZDCAVFVDUEZEAURUFUGQZKQZUHZRZSZUIZDJVLJZVDVFRZVNDVLVCVGVMUJUKVOVDVKJZRVDV
+      HRVPCVKULVQVHVDVJTGZAVHUMVQVHSVRAVHVIKUNUOAVHVJTUPUSUQVDVFUTVAVB $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  The states in the domain of ` F ` are below ` H ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmdmss $p |- ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H )
+        X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1
+        } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) -> dom F C_ ( ( 0 ..^ H ) X.
+        NN0 ) ) $=
+      ( ctm wcel wa cdm cc0 cfzo co cn0 cxp wss c1 cop cun wceq syl cn crn cneg
+      ctp cdif cv c2nd cfv cmpt id tmcmdm simp2 simpl 0nn0 fzossnn0 xpss2 unssd
+      w3a a1i eqsstrd ) CFGEUAGHZCIZJEKLZMNZOZCUBVCJBKLZNZPUCJPUDNOZHZDCAVGVBUE
+      EAUFUGUHQJQUIRSZURZDIZVBVGRZVDVKVKVLVMSVKUJABCDEUKTVKVBVGVDVKVIVEVAVIVJUL
+      VEVHUMTVKVFMOZVGVDOVKJMGZVNVOVKUNUSJBUOTVFMVCUPTUQUT $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $d Q z $.
+    $d S z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  The transition of ` F ` where ` D ` halts.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmcmfv $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H )
+        X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1
+        } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ ( Q e. ( 0 ..^ H ) /\ S e.
+        ( 0 ..^ B ) /\ -. <. Q , S >. e. dom D ) ) -> ( F ` <. Q , S >. ) = <.
+        <. H , S >. , 0 >. ) $=
+      ( wcel wa cc0 cfzo co cxp wss c2nd cfv cop wceq syl a1i ctm cn cdm cn0 c1
+      crn cneg ctp cdif cv cmpt cun w3a wn simpl simp3 fveq1d wfn c0 wfun simp1
+      cin tmfun funfn sylib opex eqid disjdif simpr simp2 opelxpi syl2anc eldif
+      fnmpti sylanbrc jca fvun2 syl3anc cvv fveq2d opeq2d opeq1d fvmptd3 op2ndg
+      id eqtrd 3eqtrd ) CUAHZGUBHZIZCUCZJGKLZUDMNCUFWLJBKLZMZUEUGJUEUHMNIZFCAWN
+      WKUIZGAUJZOPZQZJQZUKZULZRZUMZDWLHZEWMHZDEQZWKHUNZUMZIZXGFPXGXBPZXGXAPZGEQ
+      ZJQZXJXGFXBXJXDXCXDXIUOZWJWOXCUPSUQXJCWKURZXAWPURZWKWPVBUSRZXGWPHZIXKXLRX
+      JCUTZXPXJWHXTXJWJWHXJXDWJXOWJWOXCVASWHWIUOSCVCSCVDVEXQXJAWPWTXAWSJVFXAVGZ
+      VNTXJXRXSXRXJWKWNVHTXJXGWNHZXHXSXJXEXFYBXJXIXEXDXIVIZXEXFXHVASZXJXIXFYCXE
+      XFXHVJSZDEWLWMVKVLXJXIXHYCXEXFXHUPSXGWNWKVMVOZVPWKWPCXAXGVQVRXJXLGXGOPZQZ
+      JQZXNXJAXGWTYIWPXAVSYAWQXGRZWSYHJYJWRYGGYJWQXGOYJWEVTWAWBYFYIVSHXJYHJVFTW
+      CXJYHXMJXJYGEGXJXEXFYGERYDYEDEWLWMWDVLWAWBWFWG $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  A configuration with state below ` H ` and symbols below ` B `
+       is never halted for ` F ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmdmin $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H )
+        X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1
+        } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ X e. ( ( 0 ..^ H ) X. ( (
+        0 ..^ B ) ^m ZZ ) ) ) -> X e. dom ( TMStep ` F ) ) $=
+      ( ctm wcel wa cdm cc0 co cn0 cxp wss cfv cop cz syl cvv cfzo crn cneg ctp
+      cn c1 cdif cv c2nd cmpt cun wceq cmap c1st ctmstep simpr 1st2nd2 xp1st wf
+      w3a xp2nd elmapi 0z ffvelcdmd opelxpi syl2anc elun2 simpl tmcmdm eleqtrrd
+      wb tmcm elex elfzonn0 nn0ex 0nn0 fzossnn0 mapss sseldd tmstepdmel syl3anc
+      a1i mpbird eqeltrd ) CGHEUEHICJZKEUALZMNOCUBWFKBUALZNZUFUCKUFUDNOIDCAWHWE
+      UGEAUHUIPQKQUJUKULUTZFWFWGRUMLZNHZIZFFUNPZFUIPZQZDUOPJZWLWKFWOULWIWKUPZFW
+      FWJUQSWLWOWPHZWMKWNPZQZDJZHZWLWTWEWHUKZXAWLWTWHHZWTXCHWLWMWFHZWSWGHXDWLWK
+      XEWQFWFWJURSZWLRWGKWNWLWNWJHZRWGWNUSWLWKXGWQFWFWJVASZWNWGRVBSKRHWLVCWBVDW
+      MWSWFWGVEVFWTWHWEVGSWLWIXAXCULWIWKVHZABCDEVISVJWLDTHZWMMHZWNMRUMLZHWRXBVK
+      WLDGHZXJWLWIXMXIABCDEVLSDGVMSWLXEXKXFWMEVNSWLWJXLWNWLMTHZWGMOZWJXLOXNWLVO
+      WBWLKMHZXOXPWLVPWBKBVQSWGMRTVRVFXHVSDWMWNTVTWAWCWD $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  A configuration with state ` H ` is halted for ` F ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmhdm $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H )
+        X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1
+        } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ U e. ( NN0 ^m ZZ ) ) -> -.
+        <. H , U >. e. dom ( TMStep ` F ) ) $=
+      ( ctm wcel wa cdm cc0 cfzo co cn0 cxp wss c1 cfv cop syl cn crn cneg cdif
+      ctp cv c2nd cmpt cun wceq w3a cz cmap ctmstep fzonel intnanr opelxp mtbir
+      wn a1i simpl tmcmdmss sseld mtod cvv wb tmcm simp1 simpr nnnn0 tmstepdmel
+      elex syl3anc mtbird ) CGHZFUAHZIZCJZKFLMZNOZPCUBVSKBLMOZQUCKQUEOPIZECAWAV
+      RUDFAUFUGRSKSUHUIUJZUKZDNULUMMHZIZFDSEUNRJHZFKDRZSZEJZHZWFWKWIVTHZWLUSWFW
+      LFVSHZWHNHZIWMWNKFUOUPFWHVSNUQURUTWFWJVTWIWFWDWJVTPWDWEVAZABCEFVBTVCVDWFE
+      VEHZFNHZWEWGWKVFWFEGHZWPWFWDWRWOABCEFVGTEGVLTWFVPWQWFVQVPWFWDVQWOVQWBWCVH
+      TVOVPVITFVJTWDWEVIEFDVEVKVMVN $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d F i $.
+    $d H i $.
+    $d H z $.
+    $d X i $.
+    $d X z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  Where ` D ` halts, ` F ` steps to the state ` H ` with the same
+       tape.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmstep $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H )
+        X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1
+        } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ ( X e. ( ( 0 ..^ H ) X. (
+        ( 0 ..^ B ) ^m ZZ ) ) /\ -. X e. dom ( TMStep ` D ) ) ) -> X ( TMStep `
+        F ) <. H , ( 2nd ` X ) >. ) $=
+      ( vi ctm wcel wa cc0 co cn0 cxp cfv cop wceq cz cvv syl cn cdm wss crn c1
+      cfzo cneg ctp cdif cv c2nd cmpt cun w3a cmap ctmstep wbr c1st caddc simpl
+      wn cif tmcm elex simpr xp1st elfzonn0 nn0ex a1i 0nn0 fzossnn0 mapss xp2nd
+      syl2anc sseldd simp1 nnnn0 wf elmapi 0z ffvelcdmd opelxpi tmcmdm eleqtrrd
+      3jca elun2 1st2nd2 eleq1d mtbid wb tmstepdmel syl3anc tmcmfv jca tmstepbr
+      tmtapeid opeq2d breq2d mpbid breq1d mpbird ) CHIZEUAIZJZCUBZKEUFLZMNUCCUD
+      XFKBUFLZNZUEUGKUEUHNUCJZDCAXHXEUIEAUJUKOPKPULUMQZUNZFXFXGRUOLZNIZFCUPOUBZ
+      IZVAZJZJZFEFUKOZPZDUPOZUQFUROZXSPZXTYAUQZXRYCEGRGUJKUSLZKQKXSOZYEXSOVBULZ
+      PZYAUQZYDXRDSIZYBMIZXSMRUOLZIZUNEMIZYFMIZKRIZUNYBYFPZDUBZIZYQDOEYFPKPQZJY
+      IXRYJYKYMXRDHIZYJXRXKUUAXKXQUTZABCDEVCTDHVDTXRYBXFIZYKXRXMUUCXRXQXMXKXQVE
+      ZXMXPUTTZFXFXLVFTZYBEVGTZXRXLYLXSXRMSIZXGMUCZXLYLUCUUHXRVHVIXRKMIZUUIUUJX
+      RVJVIKBVKTXGMRSVLVNXRXMXSXLIZUUEFXFXLVMTZVOZWEXRYNYOYPXRXCYNXRXDXCXRXKXDU
+      UBXDXIXJVPTZXBXCVETEVQTXRYFXGIZYOXRRXGKXSXRUUKRXGXSVRUULXSXGRVSTYPXRVTVIZ
+      WAZYFBVGTUUPWEXRYSYTXRYQXEXHUMZYRXRYQXHIZYQUURIXRUUCUUOUUSUUFUUQYBYFXFXGW
+      BVNYQXHXEWFTXRXKYRUURQUUBABCDEWCTWDXRXKUUCUUOYQXEIZVAZUNYTUUBXRUUCUUOUVAU
+      UFUUQXRYCXNIZUUTXRXOUVBXRXQXPUUDXMXPVETXRFYCXNXRXMFYCQUUEFXFXLWGTZWHWIXRC
+      SIZYKYMUVBUUTWJXRXBUVDXRXDXBUUNXBXCUTTCHVDTUUGUUMCYBXSSWKWLWIWEABCYBYFDEW
+      MVNWNDYBEYFXSGKSWOWLXRYHXTYCYAXRYGXSEXRYMYGXSQUUMXSGWPTWQWRWSXRFYCXTYAUVC
+      WTXA $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $d X z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  A step of ` F ` from a configuration with state below ` H ` and
+       symbols below ` B ` is a step of ` D ` to such a configuration, or the
+       step to the state ` H ` where ` D ` halts.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmcmstep2 $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H
+        ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 ,
+        1 } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ ( X e. ( ( 0 ..^ H ) X. (
+        ( 0 ..^ B ) ^m ZZ ) ) /\ X ( TMStep ` F ) W ) ) -> ( ( X ( TMStep ` D )
+        W /\ W e. ( ( 0 ..^ H ) X. ( ( 0 ..^ B ) ^m ZZ ) ) ) \/ ( -. X e. dom (
+        TMStep ` D ) /\ W = <. H , ( 2nd ` X ) >. ) ) ) $=
+      ( wcel wa cc0 cn0 cxp wss cfv wceq simpl syl jca simpr syl2anc ctm cn cdm
+      cfzo co crn c1 cneg ctp cdif cv c2nd cop cmpt cun w3a cz cmap ctmstep wbr
+      wn wo tmcm ssun1 simp3 sseqtrrd tmstepssbr c1st simp1 simp2 0nn0 fzossnn0
+      a1i xpss1 sstrd 3jca sseldd tmstepsym 1st2nd2 crtcl xpss2 xp1st tmreachst
+      tmreach1 xp2nd opelxpi eqeltrd orcd wfun wi tmstepfun mpd tmcmstep eqtr3d
+      funbrfv olcd exmid mpjaodan ) CUAHZEUBHZIZCUCZJEUDUEZKLZMZCUFZXCJBUDUEZLZ
+      UGUHJUGUIZLZMZIZDCAXHXBUJEAUKULNUMJUMUNZUOZOZUPZGXCXGUQURUEZLZHZGFDUSNZUT
+      ZIZIZGCUSNZUCHZGFYDUTZFXRHZIZYEVAZFEGULNUMZOZIZVBYIYCYEIZYHYLYMYFYGYMDUAH
+      ZCDMZIYEYAIYFYMYNYOYMXPYNYMYCXPYCYEPZXPYBPZQZABCDEVCQYMCXNDCXNMYMCXMVDVMY
+      MXPXOYRXAXLXOVEQVFRYMYEYAYCYESYMYBYAYMYCYBYPXPYBSZQZXSYASZQRCDGFVGTZYMFFV
+      HNZFULNZUMZXRYMFKXQLZHZFUUEOYMWSXFKXGLZXILZMZXGKMZUPGUUFHZYFIUUGYMWSUUJUU
+      KYMXAWSYMXPXAYRXAXLXOVIQWSWTPQZYMXFXJUUIYMXLXKYMXPXLYRXAXLXOVJQXEXKSQZYMX
+      HUUHMZXJUUIMYMXCKMZUUOYMJKHZUUPUUQYMVKVMZJEVLQZXCKXGVNQXHUUHXIVNQVOYMUUQU
+      UKUURJBVLQZVPYMUULYFYMXRUUFGYMUUPXRUUFMUUSXCKXQVNQYMYBXSYTXSYAPZQZVQUUBRX
+      GCGFVRTZFKXQVSQYMUUCXCHZUUDXQHZUUEXRHYMWSXFXDXILZMZIGVHNXCHZGFOGFYDVTNUTV
+      BZIUVDYMWSUVGUUMYMXFXJUVFUUNYMXHXDMZXJUVFMYMUUKUVJUUTXGKXCWAQXHXDXIVNQVOR
+      YMUVHUVIYMXSUVHUVBGXCXQWBQYMYFUVIUUBCGFWDQRCXCGFWCTYMUUGUVEUVCFKXQWEQUUCU
+      UDXCXQWFTWGRWHYCYIIZYLYHUVKYIYKYCYISZUVKGXTNZFYJUVKYAUVMFOZUVKYBYAUVKYCYB
+      YCYIPZYSQZUUAQUVKXTWIZYAUVNWJUVQUVKDWKVMZGFXTWOQWLUVKGYJXTUTZUVMYJOZUVKXP
+      XSYIIUVSUVKYCXPUVOYQQUVKXSYIUVKYBXSUVPUVAQUVLRABCDEGWMTUVKUVQUVSUVTWJUVRG
+      YJXTWOQWLWNRWPYEYIVBYCYEWQVMWR $.
+  $}
+
+  ${
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  A run of ` D ` from a configuration with state below ` H ` and
+       symbols below ` B ` stays in such configurations.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmcmreach $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H
+        ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 ,
+        1 } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ ( X e. ( ( 0 ..^ H ) X. (
+        ( 0 ..^ B ) ^m ZZ ) ) /\ ( X = Y \/ X ( t* ` ( TMStep ` D ) ) Y ) ) )
+        -> Y e. ( ( 0 ..^ H ) X. ( ( 0 ..^ B ) ^m ZZ ) ) ) $=
+      ( wcel wa cc0 co cn0 cxp wss cfv cop wceq simpl syl xpss1 ctm cn cdm cfzo
+      crn c1 cneg ctp cdif cv c2nd cmpt cun w3a cz cmap ctmstep crtcl wbr simp1
+      wo c1st simp2 simpr 0nn0 a1i fzossnn0 sstrd sseldd jca tmreachsym syl2anc
+      3jca 1st2nd2 xpss2 xp1st tmreachst xp2nd opelxpi eqeltrd ) CUAHZEUBHZIZCU
+      CZJEUDKZLMZNZCUEZWEJBUDKZMZUFUGJUFUHZMZNZIZDCAWJWDUIEAUJUKOPJPULUMQZUNZFW
+      EWIUOUPKZMZHZFGQFGCUQOUROUSVAZIZIZGGVBOZGUKOZPZWRXBGLWQMZHZGXEQXBWAWHLWIM
+      ZWKMZNZWILNZUNFXFHZWTIXGXBWAXJXKXBWCWAXBWPWCWPXARZWCWNWOUTSWAWBRSZXBWHWLX
+      IXBWNWMXBWPWNXMWCWNWOVCSWGWMVDSZXBWJXHNZWLXINXBWELNZXPXBJLHZXQXRXBVEVFZJE
+      VGSZWELWITSWJXHWKTSVHXBXRXKXSJBVGSZVMXBXLWTXBWRXFFXBXQWRXFNXTWELWQTSXBXAW
+      SWPXAVDZWSWTRSZVIXBXAWTYBWSWTVDSZVJWICFGVKVLZGLWQVNSXBXCWEHZXDWQHZXEWRHXB
+      WAWHWFWKMZNZIFVBOWEHZWTIYFXBWAYIXNXBWHWLYHXOXBWJWFNZWLYHNXBXKYKYAWILWEVOS
+      WJWFWKTSVHVJXBYJWTXBWSYJYCFWEWQVPSYDVJCWEFGVQVLXBXGYGYEGLWQVRSXCXDWEWQVSV
+      LVT $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d H z $.
+    $d Y z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  If ` D ` started at state 0 on a tape with symbols below ` B `
+       halts in ` Y ` , then ` F ` reaches the state ` H ` with the same tape
+       and halts there.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmhalt $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H )
+        X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1
+        } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ ( T e. ( ( 0 ..^ B ) ^m ZZ
+        ) /\ ( <. 0 , T >. = Y \/ <. 0 , T >. ( t* ` ( TMStep ` D ) ) Y ) /\ -.
+        Y e. dom ( TMStep ` D ) ) ) -> ( ( <. 0 , T >. = <. H , ( 2nd ` Y ) >.
+        \/ <. 0 , T >. ( t* ` ( TMStep ` F ) ) <. H , ( 2nd ` Y ) >. ) /\ -. <.
+        H , ( 2nd ` Y ) >. e. dom ( TMStep ` F ) ) ) $=
+      ( wcel wa cc0 co cn0 cxp wss cfv cop wbr syl jca syl2anc ctm cdm cfzo crn
+      cn c1 cneg ctp cdif cv c2nd cmpt cun wceq w3a cz cmap ctmstep crtcl wo wn
+      simpl tmcm ssun1 simp3 sseqtrrd simpr simp2 tmreachss simp1 lbfzo0 sylibr
+      a1i opelxpi tmcmreach tmcmstep tmreachstep cvv nn0ex fzossnn0 mapss xp2nd
+      0nn0 sseldd tmcmhdm ) CUAHZFUEHZIZCUBZJFUCKZLMNCUDWJJBUCKZMZUFUGJUFUHMNIZ
+      ECAWLWIUIFAUJUKOPJPULZUMZUNZUOZDWKUPUQKZHZJDPZGUNZWTGCUROZUSOQUTZGXBUBHVA
+      ZUOZIZWTFGUKOZPZUNWTXHEUROZUSOZQUTZXHXIUBHVAZXFXAWTGXJQUTZGXHXIQZXKXFEUAH
+      ZCENZIXCXMXFXOXPXFWQXOWQXEVBZABCEFVCRXFCWOECWONXFCWNVDVMXFWQWPXQWHWMWPVER
+      VFSXFXEXCWQXEVGZWSXCXDVHRZCEWTGVITXFWQGWJWRMZHZXDIXNXQXFYAXDXFWQWTXTHZXCI
+      YAXQXFYBXCXFJWJHZWSYBXFWGYCXFWHWGXFWQWHXQWHWMWPVJRWFWGVGRFVKVLXFXEWSXRWSX
+      CXDVJRJDWJWRVNTXSSABCEFWTGVOTZXFXEXDXRWSXCXDVERSABCEFGVPTEWTGXHVQTXFWQXGL
+      UPUQKZHXLXQXFWRYEXGXFLVRHZWKLNZWRYENYFXFVSVMXFJLHZYGYHXFWCVMJBVTRWKLUPVRW
+      ATXFYAXGWRHYDGWJWRWBRWDABCXGEFWETS $.
+  $}
+
+  ${
+    $d B a b c y $.
+    $d B z a b y $.
+    $d D a b c y $.
+    $d D z a b y $.
+    $d F a b y $.
+    $d H a b c y $.
+    $d H z a b y $.
+    $d T a b c y $.
+    $d Z a b c y $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  If ` F ` started at state 0 on a tape with symbols below ` B `
+       halts in ` Z ` , then ` Z ` has the state ` H ` and the tape of a
+       configuration ` y ` where ` D ` halts.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmcmhalt2 $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H
+        ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 ,
+        1 } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ ( T e. ( ( 0 ..^ B ) ^m ZZ
+        ) /\ ( <. 0 , T >. = Z \/ <. 0 , T >. ( t* ` ( TMStep ` F ) ) Z ) /\ -.
+        Z e. dom ( TMStep ` F ) ) ) -> E. y ( ( ( <. 0 , T >. = y \/ <. 0 , T
+        >. ( t* ` ( TMStep ` D ) ) y ) /\ -. y e. dom ( TMStep ` D ) ) /\ Z =
+        <. H , ( 2nd ` y ) >. ) ) $=
+      ( wcel wa cc0 cn0 wceq wbr wo simpl syl simpr syl2anc orbi12d vc va vb cn
+      ctm cdm cfzo co cxp wss crn c1 cneg ctp cdif cv c2nd cfv cop cmpt cun w3a
+      cz cmap ctmstep crtcl wn wex tmcmdmin simp3 pm2.21dd cab wi wal simp1 jca
+      wral tmreachstep vex id eleq1d eqeq2d breq2d anbi12d eqeq1d anbi2d exbidv
+      orcd elab sylibr notbid fveq2d spcev olcd tmcmstep2 mpjaodan 0nn0 a1i cvv
+      opeq2d nn0ex fzossnn0 mapss sseldd opelxpi tmreachcl syl3anc xp2nd mtbird
+      tmcmhdm wrel tmsteprelv simprd releldm mtod exlimdv mpd alrimiv ralrimiva
+      ex sylib lbfzo0 tmreachrefl opex elabg mpbird simp2 tmreachinv tmcm mpbid
+      wb elex ) DUEIZGUDIZJZDUFZKGUGUHZLUIUJDUKYQKCUGUHZUIZULUMKULUNUIUJJZFDBYS
+      YPUOGBUPUQURUSKUSUTVAMZVBZEYRVCVDUHZIZKEUSZHMZUUEHFVEURZVFURNOZHUUGUFZIZV
+      GZVBZJZHYQUUCUIZIZUUFUUEHDVEURZVFURZNZOZJZUUEAUPZMZUUEUVAUUQNZOZUVAUUPUFZ
+      IZVGZJZHGUVAUQURZUSZMZJZAVHZUVMUUMUUTJZUUJUVMUVNUUBUUOUUJUVNUUMUUBUUMUUTP
+      ZUUBUULPZQUVNUUTUUOUUMUUTRUUOUUSPQBCDFGHVISUVNUULUUKUVNUUMUULUVOUUBUULRZQ
+      UUDUUHUUKVJQVKUUMUVMRUUMHUAUPZUUNIZUUEUVRMZUUEUVRUUQNZOZJZUVHUVRUVJMZJZAV
+      HZOZUAVLZIZUUTUVMOZUUMUBUPZUCUPZUUGNZUWLUWHIZVMZUCVNZUBUWHVQZUUEUWHIZUUHU
+      WIUUMUUBUUDJZUWQUUMUUBUUDUVPUUMUULUUDUVQUUDUUHUUKVOQZVPUWSUWPUBUWHUWSUWKU
+      WHIZJZUWOUCUXBUWMUWNUXBUWMJZUWKUUNIZUUEUWKMZUUEUWKUUQNZOZJZUWNUVHUWKUVJMZ
+      JZAVHZUXCUXHJZUWKUWLUUPNZUWLUUNIZJZUWNUWKUVEIZVGZUWLGUWKUQURZUSZMZJZUXLUX
+      OJZUXNUUEUWLMZUUEUWLUUQNZOZJZUVHUWLUVJMZJZAVHZOZUWNUYBUYFUYIUYBUXNUYEUYBU
+      XOUXNUXLUXORZUXMUXNRQUYBUXGUXMUYEUYBUXHUXGUYBUXLUXHUXLUXOPUXCUXHRZQUXDUXG
+      RZQUYBUXOUXMUYKUXMUXNPQDUUEUWKUWLVRSVPWHUWGUYJUAUWLUCVSUVRUWLMZUWCUYFUWFU
+      YIUYNUVSUXNUWBUYEUYNUVRUWLUUNUYNVTZWAUYNUVTUYCUWAUYDUYNUVRUWLUUEUYOWBUYNU
+      VRUWLUUEUUQUYOWCTWDUYNUWEUYHAUYNUWDUYGUVHUYNUVRUWLUVJUYOWEWFWGTWIZWJUXLUY
+      AJZUYJUWNUYQUYIUYFUYQUXGUXQJZUXTJZUYIUYQUYRUXTUYQUXGUXQUYQUXHUXGUYQUXLUXH
+      UXLUYAPUYLQUYMQUYQUYAUXQUXLUYARZUXQUXTPQVPUYQUYAUXTUYTUXQUXTRQVPUYHUYSAUW
+      KUBVSZUVAUWKMZUVHUYRUYGUXTVUBUVDUXGUVGUXQVUBUVBUXEUVCUXFVUBUVAUWKUUEVUBVT
+      ZWBVUBUVAUWKUUEUUQVUCWCTVUBUVFUXPVUBUVAUWKUVEVUCWAWKWDVUBUVJUXSUWLVUBUVIU
+      XRGVUBUVAUWKUQVUCWLWTWBWDWMQWNUYPWJUXLUUBUXDUWMJUXOUYAOUXLUWSUUBUXLUXBUWS
+      UXLUXCUXBUXCUXHPZUXBUWMPZQUWSUXAPZQUUBUUDPZQUXLUXDUWMUXLUXHUXDUYLUXDUXGPQ
+      UXLUXCUWMVUDUXBUWMRZQVPBCDFGUWLUWKWOSWPUXCUXKJZUWMUWNVUIUXCUWMUXCUXKPZVUH
+      QVUIUXKUWMVGZUXCUXKRVUIUWSUXKVUKVMVUIUXBUWSVUIUXCUXBVUJVUEQVUFQUWSUXJVUKA
+      UWSUXJVUKUWSUXJJZUWMUWKUUIIZVULVUMUVJUUIIZVULUUBUVILVCVDUHZIZVUNVGVULUWSU
+      UBUWSUXJPZVUGQZVULUVALVUOUIZIZVUPVULYMUUEVUSIZUVDVUTVULYOYMVULUUBYOVURYOY
+      TUUAVOZQYMYNPQVULKLIZEVUOIZVVAVVCVULWQWRZVULUUCVUOEVULLWSIZYRLUJZUUCVUOUJ
+      ZVVFVULXAWRVULVVCVVGVVEKCXBZQYRLVCWSXCZSVULUWSUUDVUQUUBUUDRQXDKELVUOXEZSV
+      ULUVHUVDVULUXJUVHUWSUXJRZUVHUXIPQUVDUVGPQDUUEUVAXFXGUVALVUOXHQBCDUVIFGXJS
+      VULUWKUVJUUIVULUXJUXIVVLUVHUXIRQWAXIVULUWMVUMVULUWMJZUUGXKZUWMVUMVVMUUGWS
+      IZVVNVVOVVNJVVMFXLWRXMVULUWMRUWKUWLUUGXNSXTXOXTXPQXQVKUXCUXAUXHUXKOZUXCUX
+      BUXAVUEUWSUXARQUWGVVPUAUWKVUAUVRUWKMZUWCUXHUWFUXKVVQUVSUXDUWBUXGVVQUVRUWK
+      UUNVVQVTZWAVVQUVTUXEUWAUXFVVQUVRUWKUUEVVRWBVVQUVRUWKUUEUUQVVRWCTWDVVQUWEU
+      XJAVVQUWDUXIUVHVVQUVRUWKUVJVVRWEWFWGTWIYAWPXTXRXSQUUMUWRUUEUUNIZUUEUUEMZU
+      UEUUEUUQNZOZJZUVHUUEUVJMZJZAVHZOZUUMVWCVWFUUMVVSVWBUUMKYQIZUUDVVSUUMYNVWH
+      UUMYOYNUUMUUBYOUVPVVBQYMYNRQGYBWJUWTKEYQUUCXESVWBUUMDUUEYCWRVPWHUUMUUEWSI
+      ZUWRVWGYKVWIUUMKEYDWRUWGVWGUAUUEWSUVRUUEMZUWCVWCUWFVWFVWJUVSVVSUWBVWBVWJU
+      VRUUEUUNVWJVTZWAVWJUVTVVTUWAVWAVWJUVRUUEUUEVWKWBVWJUVRUUEUUEUUQVWKWCTWDVW
+      JUWEVWEAVWJUWDVWDUVHVWJUVRUUEUVJVWKWEWFWGTYEQYFUUMUULUUHUVQUUDUUHUUKYGQZU
+      BUCFUWHUUEHYHXGUUMHWSIZUWIUWJYKUUMHVUSIZVWMUUMFUEIZVVAUUHVWNUUMUUBVWOUVPB
+      CDFGYIQUUMVVCVVDVVAVVCUUMWQWRZUUMUUCVUOEUUMVVFVVGVVHVVFUUMXAWRUUMVVCVVGVW
+      PVVIQVVJSUWTXDVVKSVWLFUUEHXFXGHVUSYLQUWGUWJUAHWSUVRHMZUWCUUTUWFUVMVWQUVSU
+      UOUWBUUSVWQUVRHUUNVWQVTZWAVWQUVTUUFUWAUURVWQUVRHUUEVWRWBVWQUVRHUUEUUQVWRW
+      CTWDVWQUWEUVLAVWQUWDUVKUVHVWQUVRHUVJVWRWEWFWGTYEQYJWP $.
+  $}
+
+  ${
+    $d D e $.
+    $d X e $.
+    $( A configuration is in the domain of the step function of a machine if
+       and only if its state and scanned symbol have a transition, see ~
+       tmstepdmel .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmstepdmv $p |- ( ( D e. V /\ X e. ( NN0 X. ( NN0 ^m ZZ ) ) ) -> ( X e.
+        dom ( TMStep ` D ) <-> <. ( 1st ` X ) , ( ( 2nd ` X ) ` 0 ) >. e. dom D
+        ) ) $=
+      ( ve wcel cn0 cz cmap co cxp wa cfv cdm c1st cc0 c2nd cop wceq syl fveq2d
+      ctmstep cv simpl tmstepdm eleq2d wb simpr id fveq1d opeq12d eleq1d elrab3
+      crab bitrd ) ABEZCFFGHIJZEZKZCAUALMZECDUBZNLZOUTPLZLZQZAMZEZDUPUMZEZCNLZO
+      CPLZLZQZVEEZURUSVGCURUOUSVGRUOUQUCADBUDSUEURUQVHVMUFUOUQUGVFVMDCUPUTCRZVD
+      VLVEVNVAVIVCVKVNUTCNVNUHZTVNOVBVJVNUTCPVOTUIUJUKULSUN $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d G p q $.
+    $d H p q $.
+    $d H z $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  Let ` E ` be the machine ` G ` with all states increased by ` H
+       ` , and let ` ( F u. E ) ` be the sequential composition of ` D ` and `
+       G ` .  Then ` ( F u. E ) ` is a machine.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmseq $p |- ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H ) X.
+        NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 , 1 }
+        ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D ) |->
+        <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ G e. TM /\ E = ( q e. { p e. (
+        NN0 X. NN0 ) | <. ( ( 1st ` p ) - H ) , ( 2nd ` p ) >. e. dom G } |->
+        <. <. ( ( 1st ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q ) >. )
+        ) ) + H ) , ( 2nd ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q )
+        >. ) ) ) >. , ( 2nd ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q ) >. ) )
+        >. ) ) -> ( F u. E ) e. TM ) $=
+      ( ctm wcel cc0 co cn0 cxp wss c2nd cfv cop syl cn wa cdm cfzo crn c1 cneg
+      ctp cdif cv cmpt cun wceq w3a c1st cmin crab caddc simp1 tmcm simp2 simpr
+      cin nnnn0 simp3 3jca tmshtm cuz tmcmdmss tmshdmss ss2in syl2anc fzouzdisj
+      c0 xpdisj1 ax-mp a1i sseq0 tmun syl3anc ) CJKZGUAKZUBZCUCZLGUDMZNOZPCUEWE
+      LBUDMOZUFUGLUFUHOPUBZECAWGWDUIGAUJQRSLSUKULUMZUNZFJKZDHIUJZUORGUPMWLQRSFU
+      CKINNOUQHUJZUORGUPMWMQRSFRZUORZUORGURMWOQRSWNQRSUKUMZUNZEJKZDJKZEUCZDUCZV
+      CZVNUMZEDULJKWQWJWRWJWKWPUSZABCEGUTTWQWKGNKZWPUNZWSWQWKXEWPWJWKWPVAWQWBXE
+      WQWCWBWQWJWCXDWCWHWIUSTWAWBVBTGVDTWJWKWPVEVFZFDGHIVGTWQXBWFGVHRZNOZVCZPZX
+      JVNUMZXCWQWTWFPZXAXIPZXKWQWJXMXDABCEGVITWQXFXNXGFDGHIVJTWTWFXAXIVKVLXLWQW
+      EXHVCVNUMXLLGVMWEXHNNVOVPVQXBXJVRVLEDVSVT $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d G p q $.
+    $d H p q $.
+    $d H z $.
+    $d Q p $.
+    $d T p $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  Let ` E ` be the machine ` G ` with all states increased by ` H
+       ` , and let ` ( F u. E ) ` be the sequential composition of ` D ` and `
+       G ` .  A configuration of ` ( F u. E ) ` with state at least ` H ` is
+       halted if and only if the corresponding configuration of ` G ` is
+       halted.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmseqhdm $p |- ( ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^ H
+        ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0 ,
+        1 } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D )
+        |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ G e. TM /\ E = ( q e. { p
+        e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - H ) , ( 2nd ` p ) >. e. dom G }
+        |-> <. <. ( ( 1st ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q )
+        >. ) ) ) + H ) , ( 2nd ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd `
+        q ) >. ) ) ) >. , ( 2nd ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q ) >.
+        ) ) >. ) ) /\ ( Q e. NN0 /\ T e. ( NN0 ^m ZZ ) ) ) -> ( <. ( Q + H ) ,
+        T >. e. dom ( TMStep ` ( F u. E ) ) <-> <. Q , T >. e. dom ( TMStep ` G
+        ) ) ) $=
+      ( wcel wa cdm cc0 co cn0 cfv cop syl ctm cn cfzo cxp wss crn c1 cneg cdif
+      ctp cv c2nd cmpt cun wceq w3a c1st cmin crab caddc cz cmap ctmstep wo cvv
+      wb simpl tmseq elex simpr simp1 nnnn0 nn0addcld tmstepdmel syl3anc eleq2i
+      dmun elun bitri bitrdi wn cuz cin incom fzouzdisj eqtri a1i nn0zd nn0pzuz
+      c0 syl2anc disjel intnanrd opelxp mtbird tmcmdmss sseld mtod biorf bitr4d
+      simp2 simp3 3jca wf elmapi 0z ffvelcdmd jca tmshdmel2 bitrd ) CUALZIUBLZM
+      ZCNZOIUCPZQUDZUECUFXOOBUCPUDZUGUHOUGUJUDUEMZGCAXQXNUIIAUKULRSOSUMUNUOZUPZ
+      HUALZFJKUKZUQRIURPYBULRSHNZLKQQUDUSJUKZUQRIURPYDULRSHRZUQRZUQRIUTPYFULRSY
+      EULRSUMUOZUPZDQLZEQVAVBPLZMZMZDIUTPZESGFUNZVCRNLZDOERZSYCLZDESHVCRNLZYLYO
+      YMYPSZFNZLZYQYLYOYSGNZLZUUAVDZUUAYLYOYSYNNZLZUUDYLYNVELZYMQLYJYOUUFVFYLYN
+      UALZUUGYLYHUUHYHYKVGZABCFGHIJKVHTYNUAVITYLDIYLYKYIYHYKVJZYIYJVGTZYLXLIQLZ
+      YLXMXLYLXTXMYLYHXTUUIXTYAYGVKTZXMXRXSVKTXKXLVJTIVLTZVMYLYKYJUUJYIYJVJTZYN
+      YMEVEVNVOUUFYSUUBYTUNZLUUDUUEUUPYSGFVQVPYSUUBYTVRVSVTYLUUCWAUUAUUDVFYLUUC
+      YSXPLZYLUUQYMXOLZYPQLZMZYLUURUUSYLIWBRZXOWCZWJUOZYMUVALZUURWAUVCYLUVBXOUV
+      AWCWJUVAXOWDOIWEWFWGYLYIIVALUVDUUKYLIUUNWHDIWIWKUVAXOYMWLWKWMUUQUUTVFYLYM
+      YPXOQWNWGWOYLUUBXPYSYLXTUUBXPUEUUMABCGIWPTWQWRUUCUUAWSTWTYLYAUULYGUPYIUUS
+      MUUAYQVFYLYAUULYGYLYHYAUUIXTYAYGXATZUUNYLYHYGUUIXTYAYGXBTXCYLYIUUSUUKYLVA
+      QOEYLYJVAQEXDUUOEQVAXETOVALYLXFWGXGXHHDYPFIJKXIWKXJYLHVELZYIYJYRYQVFYLYAU
+      VFUVEHUAVITUUKUUOHDEVEVNVOWT $.
+  $}
+
+  ${
+    $d B z $.
+    $d D z $.
+    $d G p q $.
+    $d H p q $.
+    $d H z $.
+    $d Y z $.
+    $d Z p $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  Let ` E ` be the machine ` G ` with all states increased by ` H
+       ` , and let ` ( F u. E ) ` be the sequential composition of ` D ` and `
+       G ` .  If ` D ` started at state 0 on a tape with symbols below ` B `
+       halts in ` Y ` , and ` G ` started at state 0 on the tape of ` Y ` halts
+       in ` Z ` , then the composition reaches the configuration ` Z ` with the
+       state increased by ` H ` and halts there.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmseqhalt $p |- ( ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^
+        H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0
+        , 1 } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D
+        ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ G e. TM /\ E = ( q e. {
+        p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - H ) , ( 2nd ` p ) >. e. dom G
+        } |-> <. <. ( ( 1st ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q
+        ) >. ) ) ) + H ) , ( 2nd ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd
+        ` q ) >. ) ) ) >. , ( 2nd ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q )
+        >. ) ) >. ) ) /\ ( T e. ( ( 0 ..^ B ) ^m ZZ ) /\ ( ( <. 0 , T >. = Y \/
+        <. 0 , T >. ( t* ` ( TMStep ` D ) ) Y ) /\ -. Y e. dom ( TMStep ` D ) )
+        /\ ( ( <. 0 , ( 2nd ` Y ) >. = Z \/ <. 0 , ( 2nd ` Y ) >. ( t* ` (
+        TMStep ` G ) ) Z ) /\ -. Z e. dom ( TMStep ` G ) ) ) ) -> ( ( <. 0 , T
+        >. = <. ( ( 1st ` Z ) + H ) , ( 2nd ` Z ) >. \/ <. 0 , T >. ( t* ` (
+        TMStep ` ( F u. E ) ) ) <. ( ( 1st ` Z ) + H ) , ( 2nd ` Z ) >. ) /\ -.
+        <. ( ( 1st ` Z ) + H ) , ( 2nd ` Z ) >. e. dom ( TMStep ` ( F u. E ) )
+        ) ) $=
+      ( wcel wa cc0 cn0 cfv cop wceq syl ctm cn cdm cfzo co cxp wss crn c1 cneg
+      ctp cdif cv c2nd cmpt cun w3a c1st cmin crab caddc cmap ctmstep crtcl wbr
+      cz wo wn simpl tmseq ssun1 a1i jca simp1 simpr simp2 3jca tmcmhalt simpld
+      syl2anc tmreachss ssun2 simp3 0nn0 nn0ex fzossnn0 mapss opelxpi tmreachcl
+      cvv sseldd syl3anc xp2nd 1st2nd2 eqeq2d breq2d orbi12d mpbid wb tmshreach
+      nnnn0 xp1st nn0cnd addlidd opeq1d eqeq1d breq1d tmreachtr eleq1d tmseqhdm
+      mtbid mtbird ) CUAMZHUBMZNZCUCZOHUDUEZPUFUGCUHXQOBUDUEZUFZUIUJOUIUKUFUGNZ
+      FCAXSXPULHAUMUNQRORUOUPSZUQZGUAMZEKLUMZURQHUSUEYDUNQRGUCMLPPUFUTKUMZURQHU
+      SUEYEUNQRGQZURQZURQHVAUEYGUNQRYFUNQRUOSZUQZDXRVFVBUEZMZODRZISYLICVCQZVDQV
+      EVGZIYMUCMVHZNZOIUNQZRZJSZYRJGVCQZVDQZVEZVGZJYTUCZMZVHZNZUQZNZYLJURQZHVAU
+      EJUNQZRZSYLUULFEUPZVCQZVDQZVEVGZUULUUNUCMZVHUUIYLHYQRZSZYLUURUUOVEVGZUURU
+      ULSZUURUULUUOVEVGZUUPUUIUUMUAMZFUUMUGZNUUSYLUURFVCQZVDQVEVGZUUTUUIUVCUVDU
+      UIYIUVCYIUUHVIZABCEFGHKLVJTZUVDUUIFEVKVLVMUUIUVFUURUVEUCMVHZUUIYBYKYNYOUQ
+      UVFUVINUUIYIYBUVGYBYCYHVNTZUUIYKYNYOUUIUUHYKYIUUHVOZYKYPUUGVNTZUUIYPYNUUI
+      UUHYPUVKYKYPUUGVPTZYNYOVITZUUIYPYOUVMYNYOVOTVQABCDFHIVRVTVSFUUMYLUURWAVTU
+      UIUVCEUUMUGZNUVAUURUULEVCQVDQZVEZVGZUVBUUIUVCUVOUVHUVOUUIEFWBVLVMUUIOHVAU
+      EZYQRZUULSZUVTUULUVPVEZVGZUVRUUIYRUUJUUKRZSZYRUWDUUAVEZVGZUWCUUIUUCUWGUUI
+      UUGUUCUUIUUHUUGUVKYKYPUUGWCTZUUCUUFVITZUUIYSUWEUUBUWFUUIJUWDYRUUIJPPVFVBU
+      EZUFZMZJUWDSUUIYCYRUWKMZUUCUWLUUIYIYCUVGYBYCYHVPTZUUIOPMZYQUWJMZUWMUWOUUI
+      WDVLZUUIIUWKMZUWPUUIXMYLUWKMZYNUWRUUIXOXMUUIYBXOUVJXOXTYAVNTZXMXNVITUUIUW
+      ODUWJMUWSUWQUUIYJUWJDUUIPWJMZXRPUGZYJUWJUGUXAUUIWEVLUUIUWOUXBUWQOBWFTXRPV
+      FWJWGVTUVLWKODPUWJWHVTUVNCYLIWIWLIPUWJWMTZOYQPUWJWHVTUWIGYRJWIWLZJPUWJWNT
+      ZWOUUIJUWDYRUUAUXEWPWQWRUUIYCHPMZYHUQUWOUWPNUUJPMZUUKUWJMZNZUWGUWCWSUUIYC
+      UXFYHUWNUUIXNUXFUUIXOXNUWTXMXNVOTHXATZUUIYIYHUVGYBYCYHWCTVQUUIUWOUWPUWQUX
+      CVMUUIUXGUXHUUIUWLUXGUXDJPUWJXBTUUIUWLUXHUXDJPUWJWMTVMZGOUUJYQUUKEHKLWTWL
+      WRUUIUWAUVAUWBUVQUUIUVTUURUULUUIUVSHYQUUIHUUIHUXJXCXDXEZXFUUIUVTUURUULUVP
+      UXLXGWQWREUUMUURUULWAVTUUMYLUURUULXHVTUUIUUQUWDUUDMZUUIUUEUXMUUIUUGUUFUWH
+      UUCUUFVOTUUIJUWDUUDUXEXIXKUUIYIUXIUUQUXMWSUVGUXKABCUUJUUKEFGHKLXJVTXLVM
+      $.
+  $}
+
+  ${
+    $d B a b c v $.
+    $d B z a b v $.
+    $d D a b c v y $.
+    $d D w v y $.
+    $d D z a b v $.
+    $d E a b c v y $.
+    $d E i a $.
+    $d F a b v $.
+    $d F i a $.
+    $d G a b p q v $.
+    $d G w v y $.
+    $d H a b c v y $.
+    $d H p a b q v $.
+    $d H w v y $.
+    $d H z a b v $.
+    $d T a b c v y $.
+    $d T w v y $.
+    $d Z a b c v y $.
+    $d Z p a b v $.
+    $d Z w v y $.
+    $( Let ` D ` be a machine whose states are below ` H ` and whose written
+       symbols are below ` B ` , and let ` F ` be ` D ` completed by a
+       transition to the state ` H ` , writing the scanned symbol and not
+       moving, at every state below ` H ` and symbol below ` B ` where ` D `
+       halts.  Let ` E ` be the machine ` G ` with all states increased by ` H
+       ` , and let ` ( F u. E ) ` be the sequential composition of ` D ` and `
+       G ` .  If the composition started at state 0 on a tape with symbols
+       below ` B ` halts in ` Z ` , then ` D ` started there halts in some ` y
+       ` , ` G ` started at state 0 on the tape of ` y ` halts in some ` w ` ,
+       and ` Z ` is ` w ` with the state increased by ` H ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmseqhalt2 $p |- ( ( ( ( ( D e. TM /\ H e. NN ) /\ ( dom D C_ ( ( 0 ..^
+        H ) X. NN0 ) /\ ran D C_ ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) X. { -u 1 , 0
+        , 1 } ) ) /\ F = ( D u. ( z e. ( ( ( 0 ..^ H ) X. ( 0 ..^ B ) ) \ dom D
+        ) |-> <. <. H , ( 2nd ` z ) >. , 0 >. ) ) ) /\ G e. TM /\ E = ( q e. {
+        p e. ( NN0 X. NN0 ) | <. ( ( 1st ` p ) - H ) , ( 2nd ` p ) >. e. dom G
+        } |-> <. <. ( ( 1st ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q
+        ) >. ) ) ) + H ) , ( 2nd ` ( 1st ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd
+        ` q ) >. ) ) ) >. , ( 2nd ` ( G ` <. ( ( 1st ` q ) - H ) , ( 2nd ` q )
+        >. ) ) >. ) ) /\ ( T e. ( ( 0 ..^ B ) ^m ZZ ) /\ ( <. 0 , T >. = Z \/
+        <. 0 , T >. ( t* ` ( TMStep ` ( F u. E ) ) ) Z ) /\ -. Z e. dom (
+        TMStep ` ( F u. E ) ) ) ) -> E. y E. w ( ( ( ( <. 0 , T >. = y \/ <. 0
+        , T >. ( t* ` ( TMStep ` D ) ) y ) /\ -. y e. dom ( TMStep ` D ) ) /\ (
+        ( <. 0 , ( 2nd ` y ) >. = w \/ <. 0 , ( 2nd ` y ) >. ( t* ` ( TMStep `
+        G ) ) w ) /\ -. w e. dom ( TMStep ` G ) ) ) /\ Z = <. ( ( 1st ` w ) + H
+        ) , ( 2nd ` w ) >. ) ) $=
+      ( wcel wa cfv wceq wo syl syl2anc vv vc va vb vi ctm cdm cc0 cfzo cn0 cxp
+      cn co wss crn c1 cneg ctp cdif c2nd cop cmpt cun w3a c1st cmin caddc cmap
+      cv cz ctmstep crtcl wbr wn wex simpl simp1 simpr tmcmdmin sseldd simp3 id
+      a1i eqeq2d breq2d orbi12d eleq1d notbid fveq2d opeq2d eqeq1d breq1d sylib
+      anbi12d cbvexvw nn0cnd opeq1d cc 0nn0 cvv nn0ex opelxpi tmreachcl syl3anc
+      simp2 eqtr4d mpbird 3jca xp2nd jca op1stg eqeltrd tmreachst mtbird oveq1d
+      nn0zd opeq12d opex anbi2d spcev vex anbi1d exbidv exlimdv mpd tmreachstep
+      wb ex wi orcd elab sylibr olcd tmstepssbr mpjaodan elex mpbid cin elabg
+      c0 tmseq ssun1 tmstepss pm2.21dd nnnn0 addlidd fzossnn0 mapss xp1st npcan
+      crab dmss 1st2nd2 eqeq12d breq12d tmshtm tmshrnss uzid uznn0sub tmshreach
+      cuz tmseqhdm mtbid eqtrd op2ndg cab wral eqcomd tmcmstep2 ssun2 tmstepbrv
+      wal cif simpld dmun eleq2i elun bitri incom fzouzdisj eqtri disjel opelxp
+      intnanrd tmcmdmss sseld mtod orel1 tmstepdmv ralrimiva lbfzo0 tmreachrefl
+      alrimiv tmreachinv ) EUFNZJULNZOZEUGZUHJUIUMZUJUKZUNEUOUWSUHDUIUMZUKZUPUQ
+      UHUPURZUKUNOZHEBUXBUWRUSJBVIUTPVAUHVAVBVCQZVDZIUFNZGLMVIZVEPJVFUMUXHUTPVA
+      IUGNMUJUJUKUUKLVIZVEPJVFUMUXIUTPVAIPZVEPZVEPJVGUMUXKUTPVAUXJUTPVAVBQZVDZF
+      UXAVJVHUMZNZUHFVAZKQZUXPKHGVCZVKPZVLPVMRZKUXSUGZNZVNZVDZOZKUWSUXNUKZNZUXQ
+      UXPKEVKPZVLPZVMZRZOZUXPAVIZQZUXPUYMUYIVMZRZUYMUYHUGZNZVNZOZUHUYMUTPZVAZCV
+      IZQZVUBVUCIVKPZVLPZVMZRZVUCVUEUGZNZVNZOZOZKVUCVEPZJVGUMZVUCUTPZVAZQZOZCVO
+      ZAVOZUYTJVUAVAZKQZVVBKGVKPZVLPZVMZRZOZAVOZUYEUYLOZUYBVVAVVJHVKPZUGZUYAKVV
+      JVVKUXSUNZVVLUYAUNVVJUXRUFNZHUXRUNZVVMVVJUYEVVNUYEUYLVPZUYEUXMVVNUXMUYDVP
+      ZBDEGHIJLMUUAZSZSVVJUYEVVOVVPVVOUYEHGUUBZWCSHUXRUUCTVVKUXSUULSVVJUXFUYGKV
+      VLNVVJUXMUXFVVJUYEUXMVVPVVQSUXFUXGUXLVQZSVVJUYLUYGUYEUYLVRUYGUYKVPSBDEHJK
+      VSTVTVVJUYDUYCVVJUYEUYDVVPUXMUYDVRZSUXOUXTUYCWAZSUUDUYEVVIOZUXPUAVIZQZUXP
+      VWEUYIVMZRZVWEUYQNZVNZOZJVWEUTPZVAZKQZVWMKVVEVMZRZOZUAVOZVVAVWDVVIVWRUYEV
+      VIVRVVHVWQAUAUYMVWEQZUYTVWKVVGVWPVWSUYPVWHUYSVWJVWSUYNVWFUYOVWGVWSUYMVWEU
+      XPVWSWBZWDVWSUYMVWEUXPUYIVWTWEWFVWSUYRVWIVWSUYMVWEUYQVWTWGWHWNZVWSVVCVWNV
+      VFVWOVWSVVBVWMKVWSVUAVWLJVWSUYMVWEUTVWTWIZWJZWKVWSVVBVWMKVVEVXCWLWFWNWOWM
+      VWDVWQVVAUAVWDVWQVVAVWDVWQOZVWKUHVWLVAZVUCQZVXEVUCVUFVMZRZVUKOZOZVUROZCVO
+      ZVVAVXDVWKVXEKVEPZJVFUMZKUTPZVAZQZVXEVXPVUFVMZRZVXPVUINZVNZOZOZKVXPVEPZJV
+      GUMZVXPUTPZVAZQZOZVXLVXDVYCVYHVXDVWKVYBVXDVWQVWKVWDVWQVRZVWKVWPVPSZVXDVXS
+      VYAVXDVXSUHJVGUMZVWLVAZVXNJVGUMZVXOVAZQZVYMVYOVVEVMZRZVXDVYRVWPVXDVWQVWPV
+      YJVWKVWPVRSZVXDVYPVWNVYQVWOVXDVYMVWMVYOKVXDVYLJVWLVXDJVXDJVXDUWPJUJNZVXDU
+      WQUWPVXDUXFUWQVXDUXMUXFVXDUYEUXMVXDVWDUYEVWDVWQVPUYEVVIVPSZVVQSZVWASUWQUX
+      DUXEVQZSZUWOUWPVRZSJUUEZSZWPZUUFWQZVXDVYOVXMVXOVAZKVXDVYNVXMVXOVXDVXMWRNJ
+      WRNVYNVXMQVXDVXMVXDKUJUJVJVHUMZUKZNZVXMUJNVXDUYEWUMWUAUYEVVNUXPWULNZUXTWU
+      MVVSUYEUHUJNZFWUKNZWUNWUOUYEWSWCZUYEUXNWUKFUYEUJWTNZUXAUJUNZUXNWUKUNZWURU
+      YEXAWCUYEWUOWUSWUQUHDUUGZSUXAUJVJWTUUHZTUYEUYDUXOVWBUXOUXTUYCVQZSZVTUHFUJ
+      WUKXBZTUYEUYDUXTVWBUXOUXTUYCXESZUXRUXPKXCXDZSZKUJWUKUUISWPWUHVXMJUUJTZWQV
+      XDWUMKWUJQWVHKUJWUKUUMSZXFZUUNVXDVYMVWMVYOKVVEWUIWVKUUOWFXGVXDUXGVYTUXLVD
+      ZWUOVWLWUKNZOVXNUJNZVXOWUKNZOZVXSVYRYGVXDUYEWVLWUAUYEUXGVYTUXLUYEUXMUXGVV
+      QUXFUXGUXLXEZSUYEUWPVYTUYEUWQUWPUYEUXFUWQUYEUXMUXFVVQVWASWUCSWUESZWUFSUYE
+      UXMUXLVVQUXFUXGUXLWAZSXHSZVXDWUOWVMWUOVXDWSWCZVXDVWEWULNZWVMVXDUWOWUNVWHW
+      WBVXDUWQUWOWUDUWOUWPVPZSVXDWUOWUPWUNWWAVXDUXNWUKFVXDWURWUSWUTWURVXDXAWCVX
+      DWUOWUSWWAWVASWVBTVXDUYDUXOVXDUYEUYDWUAVWBSZWVCSVTWVETVXDVWKVWHVYKVWHVWJV
+      PZSEUXPVWEXCZXDVWEUJWUKXIZSZXJVXDWVNWVOVXDVXMJUVAPZNZWVNVXDGUFNZGUOWWIUJU
+      KUXCUKUNZOZVWMVEPZWWINZVWPOWWJVXDWWKWWLVXDWVLWWKWVTIGJLMUUPZSVXDWVLWWLWVT
+      IGJLMUUQZSXJVXDWWOVWPVXDWWNJWWIVXDVYTWVMWWNJQZWUGWWHJVWLUJWUKXKZTVXDJVJNZ
+      JWWINZVXDJWUGXPJUURZSXLVYSXJGWWIVWMKXMTJVXMUUSSZVXDWUMWVOWVHKUJWUKXISZXJZ
+      IUHVXNVWLVXOGJLMUUTXDXGVXDVYOUYANZVXTVXDWXFUYBVXDUYDUYCWWDVWCSVXDVYOKUYAW
+      VKWGXNVXDUXMWVPWXFVXTYGWUBWXEBDEVXNVXOGHIJLMUVBTUVCXJXJVXDKWUJVYGWVJVXDVY
+      EVXMVYFVXOVXDVYEVYNVXMVXDVYDVXNJVGVXDWVNWVOVYDVXNQWXCWXDVXNVXOUJWUKXKTXOW
+      VIUVDVXDWVNWVOVYFVXOQWXCWXDVXNVXOUJWUKUVETXQXFXJVXKVYICVXPVXNVXOXRVUCVXPQ
+      ZVXJVYCVURVYHWXGVXIVYBVWKWXGVXHVXSVUKVYAWXGVXFVXQVXGVXRWXGVUCVXPVXEWXGWBZ
+      WDWXGVUCVXPVXEVUFWXHWEWFWXGVUJVXTWXGVUCVXPVUIWXHWGWHWNXSWXGVUQVYGKWXGVUOV
+      YEVUPVYFWXGVUNVYDJVGWXGVUCVXPVEWXHWIXOWXGVUCVXPUTWXHWIXQWDWNXTSVUTVXLAVWE
+      UAYAZVWSVUSVXKCVWSVUMVXJVURVWSUYTVWKVULVXIVXAVWSVUHVXHVUKVWSVUDVXFVUGVXGV
+      WSVUBVXEVUCVWSVUAVWLUHVXBWJZWKVWSVUBVXEVUCVUFWXJWLWFYBWNYBYCXTSYHYDYEUYEK
+      UBVIZUYFNZUXPWXKQZUXPWXKUYIVMZRZOZUYTVVBWXKQZVVBWXKVVEVMZRZOZAVOZRZUBUVFZ
+      NZUYLVVIRZUYEUCVIZUDVIZUXSVMZWYGWYCNZYIZUDUVLZUCWYCUVGZUXPWYCNZUXTWYDUYEU
+      XMUXOOZWYLUYEUXMUXOVVQWVDXJWYNWYKUCWYCWYNWYFWYCNZOZWYJUDWYPWYHWYIWYPWYHOZ
+      WYFUYFNZUXPWYFQZUXPWYFUYIVMZRZOZWYIUYTVVBWYFQZVVBWYFVVEVMZRZOZAVOZWYQXUBO
+      ZWYFWYGUYHVMZWYGUYFNZOZWYIWYFUYQNZVNZWYGJWYFUTPZVAZQZOZXUHXUKOZXUJUXPWYGQ
+      ZUXPWYGUYIVMZRZOZUYTVVBWYGQZVVBWYGVVEVMZRZOZAVOZRZWYIXURXVBXVGXURXUJXVAXU
+      RXUKXUJXUHXUKVRZXUIXUJVRSXURXUAXUIXVAXURXUBXUAXURXUHXUBXUHXUKVPWYQXUBVRZS
+      WYRXUAVRZSXURXUKXUIXVIXUIXUJVPSEUXPWYFWYGYFTXJYJWYBXVHUBWYGUDYAWXKWYGQZWX
+      PXVBWYAXVGXVLWXLXUJWXOXVAXVLWXKWYGUYFXVLWBZWGXVLWXMXUSWXNXUTXVLWXKWYGUXPX
+      VMWDXVLWXKWYGUXPUYIXVMWEWFWNXVLWXTXVFAXVLWXSXVEUYTXVLWXQXVCWXRXVDXVLWXKWY
+      GVVBXVMWDXVLWXKWYGVVBVVEXVMWEWFXSYCWFYKZYLXUHXUQOZXVHWYIXVOXVGXVBXVOXUAXU
+      MOZXUOWYGQZXUOWYGVVEVMZRZOZXVGXVOXVPXVSXVOXUAXUMXVOXUBXUAXVOXUHXUBXUHXUQV
+      PXVJSXVKSXVOXUQXUMXUHXUQVRZXUMXUPVPSXJXVOXVQXVRXVOWYGXUOXVOXUQXUPXWAXUMXU
+      PVRSUVHYJXJXVFXVTAWYFUCYAZUYMWYFQZUYTXVPXVEXVSXWCUYPXUAUYSXUMXWCUYNWYSUYO
+      WYTXWCUYMWYFUXPXWCWBZWDXWCUYMWYFUXPUYIXWDWEWFXWCUYRXULXWCUYMWYFUYQXWDWGWH
+      WNXWCXVCXVQXVDXVRXWCVVBXUOWYGXWCVUAXUNJXWCUYMWYFUTXWDWIWJZWKXWCVVBXUOWYGV
+      VEXWEWLWFWNXTSYMXVNYLXUHUXFWYRWYFWYGVVKVMZOXUKXUQRXUHUXMUXFXUHWYNUXMXUHWY
+      PWYNXUHWYQWYPWYQXUBVPZWYPWYHVPZSWYNWYOVPZSUXMUXOVPZSVWASZXUHWYRXWFXUHXUBW
+      YRXVJWYRXUAVPSZXUHVVNVVOOZWYFVVLNZWYHOXWFXUHWYQXWMXWGWYQVVNVVOWYQUXMVVNWY
+      QWYNUXMWYQWYPWYNXWHXWISXWJSZVVRSZVVOWYQVVTWCXJSXUHXWNWYHXUHUXFWYRXWNXWKXW
+      LBDEHJWYFVSTXUHWYQWYHXWGWYPWYHVRZSXJHUXRWYFWYGYNTXJBDEHJWYGWYFUVITYOWYQXU
+      GOZVWKVWMWYFQZVWMWYFVVEVMZRZOZUAVOZWYIXWRXUGXXCWYQXUGVRXUFXXBAUAVWSUYTVWK
+      XUEXXAVXAVWSXUCXWSXUDXWTVWSVVBVWMWYFVXCWKVWSVVBVWMWYFVVEVXCWLWFWNWOWMXWRX
+      XBWYIUAXWRXXBWYIXWRXXBOZXVHWYIXXDXVGXVBXXDVWKVWMWYGQZVWMWYGVVEVMZRZOZXVGX
+      XDVWKXXGXXDXXBVWKXWRXXBVRZVWKXXAVPSZXXDXXAWYFWYGVVDVMZXXGXXDXXBXXAXXIVWKX
+      XAVRSZXXDVVNGUXRUNZOZWYFVVDUGNZWYHOXXKXXDWYQXXNXXDXWRWYQXWRXXBVPWYQXUGVPS
+      ZWYQVVNXXMXWPXXMWYQGHUVJWCXJSXXDXXOWYHXXDXXOWYFVEPZUHXUNPZVAZGUGZNZXXDXXS
+      HUGZNZXYARZXYAXXDXXSUXRUGZNZXYDXXDXYFWYGXXSUXRPZVEPZVEPUEVJUEVIXYGUTPVGUM
+      ZUHQXYHUTPXYIXUNPUVMVBVAQZXXDWYHXYFXYJOZXXDWYQWYHXXPXWQSZXXDUXRWTNZWYFWUL
+      NZWYHXYKYGXXDVVNXYMXXDWYQVVNXXPXWPSUXRUFYPSXXDWWKVWMWULNZXXAXYNXXDWVLWWKX
+      XDWYQWVLXXPWYQUXGVYTUXLWYQUXMUXGXWOWVQSWYQUWPVYTWYQUWQUWPWYQUXFUWQWYQUXMU
+      XFXWOVWASWUCSWUESWUFSWYQUXMUXLXWOWVSSXHSZWWPSZXXDVYTWVMXYOXXDUWPVYTXXDUWQ
+      UWPXXDUXFUWQXXDUXMUXFXXDWYNUXMXXDWYPWYNXXDWYQWYPXXPXWHSXWISZXWJSVWASZWUCS
+      ZWUESWUFSZXXDWWBWVMXXDUWOWUNVWHWWBXXDUWQUWOXYTWWCSXXDWUOWUPWUNWUOXXDWSWCZ
+      XXDUXNWUKFXXDWURWUSWUTWURXXDXAWCXXDWUOWUSYUBWVASWVBTXXDWYNUXOXYRUXMUXOVRS
+      VTWVETXXDVWKVWHXXJWWESWWFXDWWGSZJVWLUJWUKXBTXXLGVWMWYFXCXDZUXRUEWTWYFWYGU
+      VKTYQUVNXYFXXSXYBXXTVCZNXYDXYEYUEXXSHGUVOUVPXXSXYBXXTUVQUVRWMXXDXYCVNXYDX
+      YAYIXXDXYCXXSUWTNZXXDYUFXXQUWSNZXXRUJNZOZXXDYUGYUHXXDWWIUWSYRZYTQZXXQWWIN
+      ZYUGVNYUKXXDYUJUWSWWIYRYTWWIUWSUVSUHJUVTUWAWCXXDWWMWWOXXAOYULXXDWWKWWLXYQ
+      XXDWVLWWLXYPWWQSXJXXDWWOXXAXXDWWNJWWIXXDVYTWVMWWRYUAYUCWWSTXXDWWTWXAXXDJY
+      UAXPWXBSXLXXLXJGWWIVWMWYFXMTWWIUWSXXQUWBTUWDYUFYUIYGXXDXXQXXRUWSUJUWCWCXN
+      XXDXYBUWTXXSXXDUXFXYBUWTUNXYSBDEHJUWESUWFUWGXYCXYAUWHSYEXXDGWTNZXYNXXOXYA
+      YGXXDWWKYUMXYQGUFYPSYUDGWTWYFUWITXGXYLXJGUXRWYFWYGYNTGVWMWYFWYGYFTXJXVFXX
+      HAVWEWXIVWSUYTVWKXVEXXGVXAVWSXVCXXEXVDXXFVWSVVBVWMWYGVXCWKVWSVVBVWMWYGVVE
+      VXCWLWFWNXTSYMXVNYLYHYDYEWYQWYOXUBXUGRZWYQWYPWYOXWHWYNWYOVRSWYBYUNUBWYFXW
+      BWXKWYFQZWXPXUBWYAXUGYUOWXLWYRWXOXUAYUOWXKWYFUYFYUOWBZWGYUOWXMWYSWXNWYTYU
+      OWXKWYFUXPYUPWDYUOWXKWYFUXPUYIYUPWEWFWNYUOWXTXUFAYUOWXSXUEUYTYUOWXQXUCWXR
+      XUDYUOWXKWYFVVBYUPWDYUOWXKWYFVVBVVEYUPWEWFXSYCWFYKWMYOYHUWMUWJSUYEWYMUXPU
+      YFNZUXPUXPQZUXPUXPUYIVMZRZOZUYTVVBUXPQZVVBUXPVVEVMZRZOZAVOZRZUYEYVAYVFUYE
+      YUQYUTUYEUHUWSNZUXOYUQUYEUWPYVHWVRJUWKYLWVDUHFUWSUXNXBTYUTUYEEUXPUWLWCXJY
+      JUYEUXPWTNZWYMYVGYGYVIUYEUHFXRWCWYBYVGUBUXPWTWXKUXPQZWXPYVAWYAYVFYVJWXLYU
+      QWXOYUTYVJWXKUXPUYFYVJWBZWGYVJWXMYURWXNYUSYVJWXKUXPUXPYVKWDYVJWXKUXPUXPUY
+      IYVKWEWFWNYVJWXTYVEAYVJWXSYVDUYTYVJWXQYVBWXRYVCYVJWXKUXPVVBYVKWDYVJWXKUXP
+      VVBVVEYVKWEWFXSYCWFYSSXGWVFUCUDUXRWYCUXPKUWNXDUYEKWTNZWYDWYEYGUYEWUMYVLWV
+      GKWULYPSWYBWYEUBKWTWXKKQZWXPUYLWYAVVIYVMWXLUYGWXOUYKYVMWXKKUYFYVMWBZWGYVM
+      WXMUXQWXNUYJYVMWXKKUXPYVNWDYVMWXKKUXPUYIYVNWEWFWNYVMWXTVVHAYVMWXSVVGUYTYV
+      MWXQVVCWXRVVFYVMWXKKVVBYVNWDYVMWXKKVVBVVEYVNWEWFXSYCWFYSSYQYO $.
+  $}
+
+  ${
+    $d D p $.
+    $d N p $.
+    $d P p $.
+    $( If the sum of the states and symbols of every transition of a machine
+       is below ` N ` , the states and symbols of a transition ` P ` are below
+       ` N ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmbndel $p |- ( ( ( D e. TM /\ N e. NN /\ A. p e. D ( ( ( 1st ` ( 1st `
+        p ) ) + ( 2nd ` ( 1st ` p ) ) ) + ( ( 1st ` ( 1st ` ( 2nd ` p ) ) ) + (
+        2nd ` ( 1st ` ( 2nd ` p ) ) ) ) ) < N ) /\ P e. D ) -> ( ( ( 1st ` (
+        1st ` P ) ) e. ( 0 ..^ N ) /\ ( 2nd ` ( 1st ` P ) ) e. ( 0 ..^ N ) ) /\
+        ( ( 1st ` ( 1st ` ( 2nd ` P ) ) ) e. ( 0 ..^ N ) /\ ( 2nd ` ( 1st ` (
+        2nd ` P ) ) ) e. ( 0 ..^ N ) ) ) ) $=
+      ( wcel c1st cfv caddc co clt wbr w3a cn0 syl nn0red cr cle syl2anc fveq2d
+      c2nd ctm cn cv wral wa cc0 cfzo cxp c1 cneg ctp cdm wss simpl simp1 fssxp
+      tmf tmdmss xpss1 sstrd simpr sseldd xp1st simp2 xp2nd nn0addcld nn0addge1
+      wf nnre letrd simp3 wi wceq id oveq12d breq1d rspcv lelttrd elfzo0 sylibr
+      mpd 3jca nn0addge2 jca ) AUAEZCUBEZDUCZFGZFGZWHTGZHIZWGTGZFGZFGZWMTGZHIZH
+      IZCJKZDAUDZLZBAEZUEZBFGZFGZUFCUGIZEZXCTGZXEEZUEBTGZFGZFGZXEEZXJTGZXEEZUEX
+      BXFXHXBXDMEZWFXDCJKZLXFXBXOWFXPXBXCMMUHZEZXOXBBXQXQUIUJUFUIUKZUHZUHZEZXRX
+      BAYABXBAAULZXTUHZYAXBYCXTAVHZAYDUMXBWEYEXBWTWEWTXAUNZWEWFWSUONZAUQNYCXTAU
+      PNXBYCXQUMZYDYAUMXBWEYHYGAURNYCXQXTUSNUTWTXAVAZVBZBXQXTVCNZXCMMVCNZXBWTWF
+      YFWEWFWSVDNZXBXDXDXGHIZXKXMHIZHIZCXBXDYLOZXBYPXBYNYOXBXDXGYLXBXRXGMEZYKXC
+      MMVENZVFZXBXKXMXBXJXQEZXKMEZXBXIXTEZUUAXBYBUUCYJBXQXTVENXIXQXSVCNZXJMMVCN
+      ZXBUUAXMMEZUUDXJMMVENZVFZVFOZXBWFCPEYMCVINZXBXDYNYPYQXBYNYTOZUUIXBXDPEYRX
+      DYNQKYQYSXDXGVGRXBYNPEYOMEYNYPQKUUKUUHYNYOVGRZVJXBWSYPCJKZXBWTWSYFWEWFWSV
+      KNXBXAWSUUMVLYIWRUUMDBAWGBVMZWQYPCJUUNWKYNWPYOHUUNWIXDWJXGHUUNWHXCFUUNWGB
+      FUUNVNZSZSUUNWHXCTUUPSVOUUNWNXKWOXMHUUNWMXJFUUNWLXIFUUNWGBTUUOSSZSUUNWMXJ
+      TUUQSVOVOVPVQNWAZVRWBXDCVSVTXBYRWFXGCJKZLXHXBYRWFUUSYSYMXBXGYPCXBXGYSOZUU
+      IUUJXBXGYNYPUUTUUKUUIXBXGPEXOXGYNQKUUTYLXGXDWCRUULVJUURVRWBXGCVSVTWDXBXLX
+      NXBUUBWFXKCJKZLXLXBUUBWFUVAUUEYMXBXKYPCXBXKUUEOZUUIUUJXBXKYOYPUVBXBYOUUHO
+      ZUUIXBXKPEUUFXKYOQKUVBUUGXKXMVGRXBYOPEYNMEYOYPQKUVCYTYOYNWCRZVJUURVRWBXKC
+      VSVTXBUUFWFXMCJKZLXNXBUUFWFUVEUUGYMXBXMYPCXBXMUUGOZUUIUUJXBXMYOYPUVFUVCUU
+      IXBXMPEUUBXMYOQKUVFUUEXMXKWCRUVDVJUURVRWBXMCVSVTWDWD $.
+  $}
+
+  ${
+    $d D n p x $.
+    $( The states and symbols of the transitions of a machine are bounded:
+       there is a positive integer above the sum of the states and symbols of
+       every transition.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmbnd1 $p |- ( D e. TM -> E. n e. NN A. p e. D ( ( ( 1st ` ( 1st ` p )
+        ) + ( 2nd ` ( 1st ` p ) ) ) + ( ( 1st ` ( 1st ` ( 2nd ` p ) ) ) + ( 2nd
+        ` ( 1st ` ( 2nd ` p ) ) ) ) ) < n ) $=
+      ( vx wcel cv c1st cfv co cr cn cn0 cxp syl wa simpl simpr xp1st nn0addcld
+      c2nd ctm caddc cle wbr wral wrex clt cfn id cneg cc0 ctp cpm eltm simprbi
+      c1 cdm wf fssxp tmdmss xpss1 sstrd sseldd xp2nd nn0red ralrimiva fimaxre3
+      wss tmf syl2anc arch wi jca nnre lelttrd ralimdva mpid reximdva rexlimdva
+      ex mpd ) AUAEZCFZGHZGHZWDTHZUBIZWCTHZGHZGHZWITHZUBIZUBIZDFZUCUDZCAUEZDJUF
+      ZWMBFZUGUDZCAUEZBKUFZWBAUHEZWMJEZCAUEWQWBWBXBWBUIWBALLMZUPUJUKUPULZMZXDUM
+      IEXBAUNUONWBXCCAWBWCAEZOZWMXHWGWLXHWEWFXHWDXDEZWELEZXHWCXDXFMZEZXIXHAXKWC
+      XHAAUQZXFMZXKXHXMXFAURZAXNVHZXHWBXOWBXGPZAVIZNXMXFAUSZNXHXMXDVHZXNXKVHZXH
+      WBXTXQAUTZNXMXDXFVAZNVBWBXGQVCZWCXDXFRZNZWDLLRZNXHXIWFLEZYFWDLLVDZNSXHWJW
+      KXHWIXDEZWJLEZXHWHXFEZYJXHXLYLYDWCXDXFVDZNWHXDXERZNZWILLRZNXHYJWKLEZYOWIL
+      LVDZNSSVEVFDCAWMVGVJWBWPXADJWBWNJEZOZWPXAYTWPOZWNWRUGUDZBKUFZXAUUAYSUUCUU
+      AYTYSYTWPPZWBYSQZNWNBVKNUUAUUBWTBKUUAWRKEZOZUUBWPWTUUGUUAWPUUAUUFPZYTWPQN
+      UUGYTUUFOZUUBWPWTVLZVLUUGYTUUFUUGUUAYTUUHUUDNUUAUUFQVMUUIUUBUUJUUIUUBOZWO
+      WSCAUUKXGOZWOWSUULWOOZWMWNWRUUMUULXCUULWOPZUULWMUULWGWLUULWEWFUULXIXJUULX
+      LXIUULAXKWCUULAXNXKUULXOXPUULWBXOUULYTWBUULUUIYTUULUUKUUIUUKXGPZUUIUUBPZN
+      YTUUFPZNWBYSPNZXRNXSNUULXTYAUULWBXTUURYBNYCNVBUUKXGQVCZYENZYGNUULXIYHUUTY
+      INSUULWJWKUULYJYKUULYLYJUULXLYLUUSYMNYNNZYPNUULYJYQUVAYRNSSVENUUMYTYSUUMU
+      UIYTUUMUUKUUIUUMUULUUKUUNUUONZUUPNZUUQNUUENUUMUUFWRJEUUMUUIUUFUVCYTUUFQNW
+      RVNNUULWOQUUMUUKUUBUVBUUIUUBQNVOVTVPVTNVQVRWAVTVSWA $.
+  $}
+
+  ${
+    $d D k n p v $.
+    $( The states and symbols of a machine are bounded:  there is a positive
+       integer ` n ` such that all states and symbols of the transitions are
+       below ` n ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmbnd $p |- ( D e. TM -> E. n e. NN ( dom D C_ ( ( 0 ..^ n ) X. NN0 )
+        /\ ran D C_ ( ( ( 0 ..^ n ) X. ( 0 ..^ n ) ) X. { -u 1 , 0 , 1 } ) ) )
+        $=
+      ( vp vk wcel cv c1st cfv c2nd co cn0 cxp wss syl wceq simpl simpr syl2anc
+      wa cop vv ctm caddc clt wbr wral cn wrex cdm cc0 cfzo crn cneg ctp tmbnd1
+      c1 id tmdmss sseldd 1st2nd2 vex fvex op1st fveq2i a1i w3a 3jca wfun tmfun
+      funfvop tmbndel eqeltrrd xp2nd opelxpi eqeltrd ex ssrdv elrn2 sylib op2nd
+      simpld wex wf tmf fssxp xpss1 sstrd xp1st simprd exlimdv mpd jca reximdva
+      ) AUBEZCFZGHZGHWPIHUCJWOIHGHZGHWQIHUCJUCJBFZUDUECAUFZBUGUHZAUIZUJWRUKJZKL
+      ZMZAULZXBXBLZUPUMUJUPUNZLZMZSZBUGUHWNWNWTWNUQABCUONWNWSXJBUGWNWRUGEZSZWSX
+      JXLWSSZXDXIXMDXAXCXMDFZXAEZXNXCEXMXOSZXNXNGHZXNIHZTZXCXPXNKKLZEZXNXSOXPXA
+      XTXNXPWNXAXTMZXPXLWNXPXMXLXMXOPZXLWSPZNZWNXKPZNZAURZNXMXOQZUSZXNKKUTNXPXQ
+      XBEXRKEZXSXCEXPXNXNAHZTZGHZGHZXQXBYOXQOXPYNXNGXNYLDVAZXNAVBVCVDVEXPYOXBEZ
+      YNIHXBEZXPYQYRSZYMIHGHZGHXBEYTIHXBESZXPWNXKWSVFZYMAEZYSUUASXPWNXKWSYGXPXL
+      XKYEWNXKQZNXPXMWSYCXLWSQZNVGXPAVHZXOUUCXPWNUUFYGAVINYIXNAVJRAYMWRCVKRWAWA
+      VLXPYAYKYJXNKKVMNXQXRXBKVNRVOVPVQXMUAXEXHXMUAFZXEEZUUGXHEZXMUUHSZXNUUGTZA
+      EZDWBZUUIUUJUUHUUMXMUUHQDUUGAUAVAZVRVSUUJUULUUIDUUJUULUUIUUJUULSZUUGUUGGH
+      ZUUGIHZTZXHUUOUUGXTXGLZEZUUGUUROUUOUUKIHZUUGUUSUVAUUGOUUOXNUUGYPUUNVTZVEU
+      UOUUKXTUUSLZEUVAUUSEUUOAUVCUUKUUOAXAUUSLZUVCUUOXAUUSAWCZAUVDMUUOWNUVEUUOX
+      LWNUUOXMXLUUOUUJXMUUJUULPXMUUHPNZYDNZYFNZAWDNXAUUSAWENUUOYBUVDUVCMUUOWNYB
+      UVHYHNXAXTUUSWFNWGUUJUULQZUSUUKXTUUSVMNVLZUUGXTXGUTNUUOUUPXFEUUQXGEZUURXH
+      EUUOUUPUUPGHZUUPIHZTZXFUUOUUPXTEZUUPUVNOUUOUUTUVOUVJUUGXTXGWHNUUPKKUTNUUO
+      UVLXBEUVMXBEUVNXFEUUOUVAGHZGHZUVLXBUVQUVLOUUOUVPUUPGUVAUUGGUVBVDZVDVEUUOU
+      VQXBEZUVPIHZXBEZUUOUUKGHZGHXBEUWBIHXBESZUVSUWASZUUOUUBUULUWCUWDSUUOWNXKWS
+      UVHUUOXLXKUVGUUDNUUOXMWSUVFUUENVGUVIAUUKWRCVKRWIZWAVLUUOUVTUVMXBUVTUVMOUU
+      OUVPUUPIUVRVDVEUUOUVSUWAUWEWIVLUVLUVMXBXBVNRVOUUOUUTUVKUVJUUGXTXGVMNUUPUU
+      QXFXGVNRVOVPWJWKVPVQWLVPWMWK $.
+  $}
+
+  ${
+    $d D k m n r t z $.
+    $d D s k m n t z $.
+    $d D u k m n t z $.
+    $d D w m n t u y $.
+    $d G k m n r t $.
+    $d G p m n q r t $.
+    $d G s k m n t $.
+    $d G u k m n t $.
+    $d G w m n t u y $.
+    $d p s G m n q t $.
+    $d p u G m n q t y $.
+    $( Sequential composition of machines:  for machines ` D ` and ` G `
+       there is an ` n ` such that for every ` k >_ n ` some machine ` m ` does
+       the following on every tape ` t ` with symbols below ` k ` :  if ` D `
+       started at state 0 halts in ` r ` and ` G ` started at state 0 on the
+       tape of ` r ` halts in ` s ` , then ` m ` reaches ` s ` with the state
+       increased by ` n ` and halts there, and every halting configuration ` u
+       ` reached by ` m ` arises this way.  See ~ tmseqhalt and ~ tmseqhalt2 .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmseqex $p |- ( ( D e. TM /\ G e. TM ) -> E. n e. NN A. k e. ( ZZ>= ` n
+        ) E. m e. TM A. t e. ( ( 0 ..^ k ) ^m ZZ ) ( A. r A. s ( ( ( ( <. 0 , t
+        >. = r \/ <. 0 , t >. ( t* ` ( TMStep ` D ) ) r ) /\ -. r e. dom (
+        TMStep ` D ) ) /\ ( ( <. 0 , ( 2nd ` r ) >. = s \/ <. 0 , ( 2nd ` r )
+        >. ( t* ` ( TMStep ` G ) ) s ) /\ -. s e. dom ( TMStep ` G ) ) ) -> ( (
+        <. 0 , t >. = <. ( ( 1st ` s ) + n ) , ( 2nd ` s ) >. \/ <. 0 , t >. (
+        t* ` ( TMStep ` m ) ) <. ( ( 1st ` s ) + n ) , ( 2nd ` s ) >. ) /\ -.
+        <. ( ( 1st ` s ) + n ) , ( 2nd ` s ) >. e. dom ( TMStep ` m ) ) ) /\ A.
+        u ( ( ( <. 0 , t >. = u \/ <. 0 , t >. ( t* ` ( TMStep ` m ) ) u ) /\
+        -. u e. dom ( TMStep ` m ) ) -> E. y E. w ( ( ( ( <. 0 , t >. = y \/ <.
+        0 , t >. ( t* ` ( TMStep ` D ) ) y ) /\ -. y e. dom ( TMStep ` D ) ) /\
+        ( ( <. 0 , ( 2nd ` y ) >. = w \/ <. 0 , ( 2nd ` y ) >. ( t* ` ( TMStep
+        ` G ) ) w ) /\ -. w e. dom ( TMStep ` G ) ) ) /\ u = <. ( ( 1st ` w ) +
+        n ) , ( 2nd ` w ) >. ) ) ) ) $=
+      ( wcel wa cv cop wceq cfv simpl syl simpr vz vq vp ctm cdm cc0 co cn0 cxp
+      cfzo wss crn c1 cneg ctp cn wrex ctmstep crtcl wbr wo c2nd c1st caddc wal
+      wn wi wex cz cmap wral cuz tmbnd cdif cmpt cun cmin crab w3a fzoss2 xpss2
+      jca xpss1 sstrd eqid 3jca tmseq tmseqhalt syl2anc ex tmseqhalt2 ralrimiva
+      a1i alrimiv fveq2d breqd orbi2d dmeqd eleq2d notbid anbi12d imbi2d albidv
+      id imbi1d ralbidv rspcev reximdva mpd ) EUDLZIUDLZMZEUEZUFHNZUJUGZUHUIUKZ
+      EULZXOXOUIZUMUNUFUMUOZUIZUKZMZHUPUQZUFDNZOZKNZPYEYFEURQZUSQZUTVAYFYGUEZLV
+      FMZUFYFVBQOZJNZPYKYLIURQZUSQZUTVAYLYMUEZLVFMZMZYEYLVCQXNVDUGYLVBQOZPZYEYR
+      GNZURQZUSQZUTZVAZYRUUAUEZLZVFZMZVGZJVEZKVEZYECNZPZYEUULUUBUTZVAZUULUUELZV
+      FZMZYEANZPYEUUSYHUTVAUUSYILVFMUFUUSVBQOZBNZPUUTUVAYNUTVAUVAYOLVFMMUULUVAV
+      CQXNVDUGUVAVBQOPMBVHAVHZVGZCVEZMZDUFFNZUJUGZVIVJUGZVKZGUDUQZFXNVLQZVKZHUP
+      UQXLXJYCXJXKRZEHVMSXLYBUVLHUPXLXNUPLZMZYBUVLUVOYBMZUVJFUVKUVPUVFUVKLZMZEU
+      AXOUVGUIZXMVNXNUANVBQOUFOVOVPZUBUCNZVCQXNVQUGUWAVBQOIUELUCUHUHUIVRUBNZVCQ
+      XNVQUGUWBVBQOIQZVCQZVCQXNVDUGUWDVBQOUWCVBQOVOZVPZUDLZYQYSYEYRUWFURQZUSQZU
+      TZVAZYRUWHUEZLZVFZMZVGZJVEZKVEZUUMYEUULUWIUTZVAZUULUWLLZVFZMZUVBVGZCVEZMZ
+      DUVHVKZUVJUVRXJUVNMZXPXQUVSXSUIZUKZMZUVTUVTPZVSZXKUWEUWEPZVSZUWGUVRUXMXKU
+      XNUVRUXHUXKUXLUVRXJUVNUVRXLXJUVRUVOXLUVRUVPUVOUVPUVQRZUVOYBRSZXLUVNRSZUVM
+      SUVRUVOUVNUXQXLUVNTSWBUVRXPUXJUVRYBXPUVRUVPYBUXPUVOYBTSZXPYARSUVRXQXTUXIU
+      VRYBYAUXSXPYATSUVRXRUVSUKZXTUXIUKUVRXOUVGUKZUXTUVRUVQUYAUVPUVQTXNUFUVFVTS
+      XOUVGXOWASXRUVSXSWCSWDWBUXLUVRUVTWEWMWFUVRXLXKUXRXJXKTSUXNUVRUWEWEWMWFZUA
+      UVFEUWEUVTIXNUBUCWGSUVRUXFDUVHUVRYDUVHLZMZUWRUXEUYDUWQKUYDUWPJUYDYQUWOUYD
+      YQMZUXOUYCYJYPVSUWOUYEUVRUXOUYEUYDUVRUYDYQRZUVRUYCRZSUYBSUYEUYCYJYPUYEUYD
+      UYCUYFUVRUYCTZSUYEYQYJUYDYQTZYJYPRSUYEYQYPUYIYJYPTSWFUAUVFEYDUWEUVTIXNYFY
+      LUBUCWHWIWJWNWNUYDUXDCUYDUXCUVBUYDUXCMZUXOUYCUWTUXBVSUVBUYJUVRUXOUYJUYDUV
+      RUYDUXCRZUYGSUYBSUYJUYCUWTUXBUYJUYDUYCUYKUYHSUYJUXCUWTUYDUXCTZUWTUXBRSUYJ
+      UXCUXBUYLUWTUXBTSWFAUABUVFEYDUWEUVTIXNUULUBUCWKWIWJWNWBWLUVIUXGGUWFUDYTUW
+      FPZUVEUXFDUVHUYMUUKUWRUVDUXEUYMUUJUWQKUYMUUIUWPJUYMUUHUWOYQUYMUUDUWKUUGUW
+      NUYMUUCUWJYSUYMUUBUWIYEYRUYMUUAUWHUSUYMYTUWFURUYMXDWOZWOZWPWQUYMUUFUWMUYM
+      UUEUWLYRUYMUUAUWHUYNWRZWSWTXAXBXCXCUYMUVCUXDCUYMUURUXCUVBUYMUUOUWTUUQUXBU
+      YMUUNUWSUUMUYMUUBUWIYEUULUYOWPWQUYMUUPUXAUYMUUEUWLUULUYPWSWTXAXEXCXAXFXGW
+      IWLWJXHXI $.
+  $}
+
 
 $(
 ###############################################################################

@@ -167574,6 +167574,86 @@ $)
       GUBUCUDUE $.
   $}
 
+  ${
+    $( The size of a finite set of sequential integers without its lower
+       endpoint, for arbitrary integer endpoints.  Compare ~ hashfzp1 and ~
+       hashfzif .  Ported from theorem "Int.card__Ioc" in Lean's Mathlib
+       (Mathlib.Data.Int.Interval).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashfzp1if $p |- ( ( M e. ZZ /\ N e. ZZ ) -> ( # ` ( ( M + 1 ) ... N )
+        ) = if ( M <_ N , ( N - M ) , 0 ) ) $=
+      ( cz wcel wa cle wbr c1 chash cfv cc0 wceq simpll simplr simpr eqtr4d clt
+      co c0 zred caddc cfz cmin cif cuz eluz2 syl3anbrc hashfzp1 syl iftrued wn
+      peano2zd ltnled mpbird ltp1d lttrd wb syl2anc mpbid fveq2d hash0 iffalsed
+      fzn eqtrdi pm2.61dan ) ACDZBCDZEZABFGZAHUARZBUBRZIJZVIBAUCRZKUDZLVHVIEZVL
+      VMVNVOBAUEJDZVLVMLVOVFVGVIVPVFVGVIMVFVGVINVHVIOZABUFUGABUHUIVOVIVMKVQUJPV
+      HVIUKZEZVLKVNVSVLSIJKVSVKSIVSBVJQGZVKSLZVSBAVJVSBVFVGVRNZTZVSAVFVGVRMZTZV
+      SVJVSAWDULZTVSBAQGVRVHVROZVSBAWCWEUMUNVSAWEUOUPVSVJCDVGVTWAUQWFWBVJBVCURU
+      SUTVAVDVSVIVMKWGVBPVE $.
+  $}
+
+  ${
+    $( The size of the integers strictly between two arbitrary integers.
+       Compare ~ hashfzop1 and ~ hashfzoif .  Ported from theorem
+       "Int.card__Ioo" in Lean's Mathlib (Mathlib.Data.Int.Interval).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    hashfzop1if $p |- ( ( M e. ZZ /\ N e. ZZ ) -> ( # ` ( ( M + 1 ) ..^ N )
+        ) = if ( M < N , ( ( N - M ) - 1 ) , 0 ) ) $=
+      ( cz wcel wa wbr c1 co chash cfv cmin cc0 wceq simpll simplr simpr eqtr4d
+      c0 cle zred clt caddc cfzo cif hashfzop1 syl3anc iftrued wn lenltd mpbird
+      peano2zd lep1d letrd wb fzon mpbid fveq2d hash0 eqtrdi iffalsed pm2.61dan
+      syl2anc ) ACDZBCDZEZABUAFZAGUBHZBUCHZIJZVFBAKHGKHZLUDZMVEVFEZVIVJVKVLVCVD
+      VFVIVJMVCVDVFNVCVDVFOVEVFPZABUEUFVLVFVJLVMUGQVEVFUHZEZVILVKVOVIRIJLVOVHRI
+      VOBVGSFZVHRMZVOBAVGVOBVCVDVNOZTZVOAVCVDVNNZTZVOVGVOAVTUKZTVOBASFVNVEVNPZV
+      OBAVSWAUIUJVOAWAULUMVOVGCDVDVPVQUNWBVRVGBUOVBUPUQURUSVOVFVJLWCUTQVA $.
+  $}
+
+  ${
+    $( The integers strictly between two integers are one fewer than the
+       half-open range with the same endpoints.  Compare ~ hashfzofz .  Ported
+       from theorem "Finset.card__Ioo__eq__card__Ico__sub__one" in Lean's
+       Mathlib (Mathlib.Order.Interval.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashfzop1fzo $p |- ( ( M e. ZZ /\ N e. ZZ /\ M < N ) -> ( # ` ( ( M + 1
+        ) ..^ N ) ) = ( ( # ` ( M ..^ N ) ) - 1 ) ) $=
+      ( cz wcel clt wbr w3a c1 caddc cfzo chash cfv cmin hashfzop1 cuz wceq cle
+      co simp1 zred simp2 simp3 ltled eluz2 syl3anbrc hashfzo syl oveq1d eqtr4d
+      ) ACDZBCDZABEFZGZAHIRBJRKLBAMRZHMRABJRKLZHMRABNUMUOUNHMUMBAOLDZUOUNPUMUJU
+      KABQFUPUJUKULSZUJUKULUAZUMABUMAUQTUMBURTUJUKULUBUCABUDUEABUFUGUHUI $.
+  $}
+
+  ${
+    $( The integers strictly between two integers are two fewer than the
+       finite set of sequential integers with the same endpoints.  Compare ~
+       hashfzop1fzo and ~ hashfzofz .  Ported from theorem
+       "Finset.card__Ioo__eq__card__Icc__sub__two" in Lean's Mathlib
+       (Mathlib.Order.Interval.Finset.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    hashfzop1fz $p |- ( ( M e. ZZ /\ N e. ZZ /\ M < N ) -> ( # ` ( ( M + 1
+        ) ..^ N ) ) = ( ( # ` ( M ... N ) ) - 2 ) ) $=
+      ( cz wcel clt wbr w3a c1 caddc co cfzo chash cfv cfz cmin c2 wceq zred cc
+      ax-1cn hashfzop1fzo cuz simp1 simp2 simp3 ltled eluz2 syl3anbrc hashfzofz
+      cle syl oveq1d eqtrd cfn cn0 fzfi hashcl ax-mp nn0cni subsub4 mp3an 1p1e2
+      oveq2i eqtri eqtrdi ) ACDZBCDZABEFZGZAHIJBKJLMZABNJZLMZHOJZHOJZVLPOJZVIVJ
+      ABKJLMZHOJVNABUAVIVPVMHOVIBAUBMDZVPVMQVIVFVGABUJFVQVFVGVHUCZVFVGVHUDZVIAB
+      VIAVRRVIBVSRVFVGVHUEUFABUGUHABUIUKULUMVNVLHHIJZOJZVOVLSDHSDZWBVNWAQVLVKUN
+      DVLUODABUPVKUQURUSTTVLHHUTVAVTPVLOVBVCVDVE $.
+  $}
+
   $( The size of the Cartesian product of two finite sets is the product of
      their sizes.  (Contributed by Paul Chapman, 30-Nov-2012.) $)
   hashxp $p |- ( ( A e. Fin /\ B e. Fin ) ->

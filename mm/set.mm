@@ -594803,6 +594803,1065 @@ $)
               ( ( h ` ( NC1st ` q ) ) LApp ( h ` ( NC2nd ` q ) ) ) ) ) ) ) ) $.
   $}
 
+  ${
+    $d r x y z w A $.
+    $d r x y z w B $.
+    $( Two terms are related by parallel beta reduction exactly when every
+       relation that satisfies the closure condition of ~ df-lpar relates them.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    brlpar $p |- ( A LPar B <-> A. r ( A. x e. NN0 A. y e. NN0 ( ( LVar ` x
+        ) r ( LVar ` x ) /\ ( x r y -> ( LAbs ` x ) r ( LAbs ` y ) ) /\ A. z e.
+        NN0 A. w e. NN0 ( ( x r y /\ z r w ) -> ( ( x LApp z ) r ( y LApp w )
+        /\ ( ( LAbs ` x ) LApp z ) r ( 0 ( LSub ` y ) w ) ) ) ) -> A r B ) ) $=
+      ( clpar wbr cv cfv clabs wi wa clapp co cn0 wral wcel wal clvar cc0 clsub
+      w3a cop cint df-br df-lpar eleq2i bitri opex elintab imbi2i albii bitr4i
+      cab ) EFHIZAJZUAKZUSGJZIURBJZUTIZURLKZVALKUTIMVBCJZDJZUTINURVDOPVAVEOPUTI
+      VCVDOPUBVEVAUCKPUTINMDQRCQRUDBQRAQRZEFUEZUTSZMZGTZVFEFUTIZMZGTUQVGVFGUPUF
+      ZSZVJUQVGHSVNEFHUGHVMVGABCDGUHUIUJVFGVGEFUKULUJVLVIGVKVHVFEFUTUGUMUNUO $.
+  $}
+
+  ${
+    $d r x y z w R $.
+    $d r x y z w V $.
+    $( Parallel beta reduction is the smallest relation that satisfies the
+       closure condition of ~ df-lpar :  it is contained in every set relation
+       ` R ` with the closure properties.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparmin $p |- ( ( R e. V /\ A. x e. NN0 A. y e. NN0 ( ( LVar ` x ) R (
+        LVar ` x ) /\ ( x R y -> ( LAbs ` x ) R ( LAbs ` y ) ) /\ A. z e. NN0
+        A. w e. NN0 ( ( x R y /\ z R w ) -> ( ( x LApp z ) R ( y LApp w ) /\ (
+        ( LAbs ` x ) LApp z ) R ( 0 ( LSub ` y ) w ) ) ) ) ) -> LPar C_ R ) $=
+      ( vr wcel cv cfv wbr clabs wi wa clapp co cn0 wral breqd ralbidv cc0 cint
+      clvar clsub w3a cab clpar wceq id imbi12d anbi12d 3anbi123d elabg biimpar
+      wss intss1 syl df-lpar sseq1i sylibr ) EFHZAIZUCJZVCEKZVBBIZEKZVBLJZVELJZ
+      EKZMZVFCIZDIZEKZNZVBVKOPZVEVLOPZEKZVGVKOPZUAVLVEUDJPZEKZNZMZDQRZCQRZUEZBQ
+      RZAQRZNZVCVCGIZKZVBVEWIKZVGVHWIKZMZWKVKVLWIKZNZVOVPWIKZVRVSWIKZNZMZDQRZCQ
+      RZUEZBQRZAQRZGUFZUBZEUOZUGEUOWHEXEHZXGVAXHWGXDWGGEFWIEUHZXCWFAQXIXBWEBQXI
+      WJVDWMVJXAWDXIWIEVCVCXIUIZSXIWKVFWLVIXIWIEVBVEXJSZXIWIEVGVHXJSUJXIWTWCCQX
+      IWSWBDQXIWOVNWRWAXIWKVFWNVMXKXIWIEVKVLXJSUKXIWPVQWQVTXIWIEVOVPXJSXIWIEVRV
+      SXJSUKUJTTULTTUMUNEXEUPUQUGXFEABCDGURUSUT $.
+  $}
+
+  ${
+    $d r x y z w N $.
+    $( Parallel beta reduction relates every variable to itself.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lparvar $p |- ( N e. NN0 -> ( LVar ` N ) LPar ( LVar ` N ) ) $=
+      ( vx vr vy vz vw cn0 cv cfv wbr clabs wi clapp wral fveq2d breq1d imbi12d
+      wa co ralbidv wcel clvar cc0 clsub w3a wal clpar id breq12d anbi1d oveq1d
+      wceq anbi12d 3anbi123d biidd breq2d oveqd simpr rspc2dv simp1d ex alrimiv
+      simpl brlpar sylibr ) AGUAZBHZUBIZVHCHZJZVGDHZVIJZVGKIZVKKIZVIJZLZVLEHZFH
+      ZVIJZRZVGVQMSZVKVRMSZVIJZVMVQMSZUCVRVKUDIZSZVIJZRZLZFGNZEGNZUEZDGNBGNZAUB
+      IZWNVIJZLZCUFWNWNUGJVFWPCVFWMWOVFWMRZWOAAVIJZAKIZWSVIJZLZWRVSRZAVQMSZAVRM
+      SZVIJZWSVQMSZUCVRAUDIZSZVIJZRZLZFGNZEGNZWQWLWOXAXMUEWOAVKVIJZWSVNVIJZLZXN
+      VSRZXCWBVIJZXFWFVIJZRZLZFGNZEGNZUEBDAAGGVGAULZVJWOVPXPWKYCYDVHWNVHWNVIYDV
+      GAUBYDUHZOZYFUIYDVLXNVOXOYDVGAVKVIYEPZYDVMWSVNVIYDVGAKYEOZPQYDWJYBEGYDWIY
+      AFGYDVTXQWHXTYDVLXNVSYGUJYDWCXRWGXSYDWAXCWBVIYDVGAVQMYEUKPYDWDXFWFVIYDVMW
+      SVQMYHUKPUMQTTUNVKAULZWOWOXPXAYCXMYIWOUOYIXNWRXOWTYIVKAAVIYIUHZUPZYIVNWSW
+      SVIYIVKAKYJOUPQYIYBXLEGYIYAXKFGYIXQXBXTXJYIXNWRVSYKUJYIXRXEXSXIYIWBXDXCVI
+      YIVKAVRMYJUKUPYIWFXHXFVIYIWEXGUCVRYIVKAUDYJOUQUPUMQTTUNVFWMURVFWMVCZYLUSU
+      TVAVBBDEFWNWNCVDVE $.
+  $}
+
+  ${
+    $d r x y z w A $.
+    $d r x y z w B $.
+    $( Parallel beta reduction is closed under abstraction.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lparabs $p |- ( ( A e. NN0 /\ B e. NN0 /\ A LPar B ) -> ( LAbs ` A )
+        LPar ( LAbs ` B ) ) $=
+      ( vx vr vy vz vw cn0 wbr w3a cv cfv clabs wi wa clapp co wral syl fveq2d
+      wcel clpar clvar cc0 clsub wal simpr simpl simp3 brlpar sylib sp mpd wceq
+      breq12d breq1d imbi12d anbi1d oveq1d anbi12d 3anbi123d biidd breq2d oveqd
+      id ralbidv simp1 simp2 rspc2dv simp2d ex alrimiv sylibr ) AHUAZBHUAZABUBI
+      ZJZCKZUCLZVSDKZIZVREKZVTIZVRMLZWBMLZVTIZNZWCFKZGKZVTIZOZVRWHPQZWBWIPQZVTI
+      ZWDWHPQZUDWIWBUELZQZVTIZOZNZGHRZFHRZJZEHRCHRZAMLZBMLZVTIZNZDUFXEXFUBIVQXH
+      DVQXDXGVQXDOZABVTIZXGXIXDXJVQXDUGZXIXDXJNZDUFZXLXIVPXMXIVQVPVQXDUHZVNVOVP
+      UISCEFGABDUJUKXLDULSUMXIAUCLZXOVTIZXJXGNZXJWJOZAWHPQZBWIPQZVTIZXEWHPQZUDW
+      IBUELZQZVTIZOZNZGHRZFHRZXIXCXPXQYIJXPAWBVTIZXEWEVTIZNZYJWJOZXSWMVTIZYBWQV
+      TIZOZNZGHRZFHRZJCEABHHVRAUNZWAXPWGYLXBYSYTVSXOVSXOVTYTVRAUCYTVEZTZUUBUOYT
+      WCYJWFYKYTVRAWBVTUUAUPZYTWDXEWEVTYTVRAMUUATZUPUQYTXAYRFHYTWTYQGHYTWKYMWSY
+      PYTWCYJWJUUCURYTWNYNWRYOYTWLXSWMVTYTVRAWHPUUAUSUPYTWOYBWQVTYTWDXEWHPUUDUS
+      UPUTUQVFVFVAWBBUNZXPXPYLXQYSYIUUEXPVBUUEYJXJYKXGUUEWBBAVTUUEVEZVCZUUEWEXF
+      XEVTUUEWBBMUUFTVCUQUUEYRYHFHUUEYQYGGHUUEYMXRYPYFUUEYJXJWJUUGURUUEYNYAYOYE
+      UUEWMXTXSVTUUEWBBWIPUUFUSVCUUEWQYDYBVTUUEWPYCUDWIUUEWBBUEUUFTVDVCUTUQVFVF
+      VAXKXIVQVNXNVNVOVPVGSXIVQVOXNVNVOVPVHSVIVJUMVKVLCEFGXEXFDUJVM $.
+  $}
+
+  ${
+    $d r x y z w A $.
+    $d r x y z w B $.
+    $d r x y z w C $.
+    $d r x y z w D $.
+    $( Parallel beta reduction is closed under application:  both parts of
+       an application may be reduced at once.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparapp $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ A LPar B ) /\ ( C e. NN0 /\
+        D e. NN0 /\ C LPar D ) ) -> ( A LApp C ) LPar ( B LApp D ) ) $=
+      ( vx vr vy vz vw cn0 wbr wa cfv wi clapp co wral syl breq1d breq2d w3a cv
+      clpar clvar clabs cc0 clsub wal simpr simpl simp3 brlpar sylib sp mpd jca
+      wcel wceq id anbi2d oveq2d anbi12d imbi12d fveq2d anbi1d oveq1d 3anbi123d
+      breq12d ralbidv biidd oveqd simp1 rspc2dv simp3d simpld ex alrimiv sylibr
+      simp2 ) AJUQZBJUQZABUCKZUAZCJUQZDJUQZCDUCKZUAZLZEUBZUDMZWJFUBZKZWIGUBZWKK
+      ZWIUEMZWMUEMZWKKZNZWNHUBZIUBZWKKZLZWIWSOPZWMWTOPZWKKZWOWSOPZUFWTWMUGMZPZW
+      KKZLZNZIJQZHJQZUAZGJQEJQZACOPZBDOPZWKKZNZFUHXPXQUCKWHXSFWHXOXRWHXOLZXRAUE
+      MZCOPZUFDBUGMZPZWKKZXTABWKKZCDWKKZLZXRYELZXTYFYGXTXOYFWHXOUIZXTXOYFNZFUHZ
+      YKXTWBYLXTWCWBXTWHWCWHXOUJZWCWGUJRZVTWAWBUKREGHIABFULUMYKFUNRUOXTXOYGYJXT
+      XOYGNZFUHZYOXTWFYPXTWGWFXTWHWGYMWCWGUIRZWDWEWFUKREGHICDFULUMYOFUNRUOUPXTY
+      FXALZAWSOPZBWTOPZWKKZYAWSOPZUFWTYCPZWKKZLZNZYHYINYFCWTWKKZLZXPYTWKKZYBUUC
+      WKKZLZNHICDJJWSCURZYRUUHUUEUUKUULXAUUGYFUULWSCWTWKUULUSZSUTUULUUAUUIUUDUU
+      JUULYSXPYTWKUULWSCAOUUMVASUULUUBYBUUCWKUULWSCYAOUUMVASVBVCWTDURZUUHYHUUKY
+      IUUNUUGYGYFUUNWTDCWKUUNUSZTUTUUNUUIXRUUJYEUUNYTXQXPWKUUNWTDBOUUOVATUUNUUC
+      YDYBWKUUNWTDUFYCUUOVATVBVCXTAUDMZUUPWKKZYFYABUEMZWKKZNZUUFIJQZHJQZXTXNUUQ
+      UUTUVBUAUUQAWMWKKZYAWPWKKZNZUVCXALZYSXDWKKZUUBXHWKKZLZNZIJQZHJQZUAEGABJJW
+      IAURZWLUUQWRUVEXMUVLUVMWJUUPWJUUPWKUVMWIAUDUVMUSZVDZUVOVHUVMWNUVCWQUVDUVM
+      WIAWMWKUVNSZUVMWOYAWPWKUVMWIAUEUVNVDZSVCUVMXLUVKHJUVMXKUVJIJUVMXBUVFXJUVI
+      UVMWNUVCXAUVPVEUVMXEUVGXIUVHUVMXCYSXDWKUVMWIAWSOUVNVFSUVMXFUUBXHWKUVMWOYA
+      WSOUVQVFSVBVCVIVIVGWMBURZUUQUUQUVEUUTUVLUVBUVRUUQVJUVRUVCYFUVDUUSUVRWMBAW
+      KUVRUSZTZUVRWPUURYAWKUVRWMBUEUVSVDTVCUVRUVKUVAHJUVRUVJUUFIJUVRUVFYRUVIUUE
+      UVRUVCYFXAUVTVEUVRUVGUUAUVHUUDUVRXDYTYSWKUVRWMBWTOUVSVFTUVRXHUUCUUBWKUVRX
+      GYCUFWTUVRWMBUGUVSVDVKTVBVCVIVIVGYJXTWCVTYNVTWAWBVLRXTWCWAYNVTWAWBVSRVMVN
+      XTWGWDYQWDWEWFVLRXTWGWEYQWDWEWFVSRVMUOVOVPVQEGHIXPXQFULVR $.
+  $}
+
+  ${
+    $d r x y z w A $.
+    $d r x y z w B $.
+    $d r x y z w C $.
+    $d r x y z w D $.
+    $( Beta rule of parallel reduction:  an applied abstraction reduces to
+       the reduct of the body with the reduct of the argument substituted for
+       index zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparbeta $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ A LPar B ) /\ ( C e. NN0
+        /\ D e. NN0 /\ C LPar D ) ) -> ( ( LAbs ` A ) LApp C ) LPar ( 0 ( LSub
+        ` B ) D ) ) $=
+      ( vx vr vy vz vw cn0 wbr wa cfv wi clapp co wral syl breq1d breq2d w3a cv
+      clpar clvar clabs cc0 clsub wal simpr simpl simp3 brlpar sylib sp mpd jca
+      wcel wceq id anbi2d oveq2d anbi12d imbi12d fveq2d anbi1d oveq1d 3anbi123d
+      breq12d ralbidv biidd oveqd simp1 rspc2dv simp3d simprd ex alrimiv sylibr
+      simp2 ) AJUQZBJUQZABUCKZUAZCJUQZDJUQZCDUCKZUAZLZEUBZUDMZWJFUBZKZWIGUBZWKK
+      ZWIUEMZWMUEMZWKKZNZWNHUBZIUBZWKKZLZWIWSOPZWMWTOPZWKKZWOWSOPZUFWTWMUGMZPZW
+      KKZLZNZIJQZHJQZUAZGJQEJQZAUEMZCOPZUFDBUGMZPZWKKZNZFUHXQXSUCKWHYAFWHXOXTWH
+      XOLZACOPZBDOPZWKKZXTYBABWKKZCDWKKZLZYEXTLZYBYFYGYBXOYFWHXOUIZYBXOYFNZFUHZ
+      YKYBWBYLYBWCWBYBWHWCWHXOUJZWCWGUJRZVTWAWBUKREGHIABFULUMYKFUNRUOYBXOYGYJYB
+      XOYGNZFUHZYOYBWFYPYBWGWFYBWHWGYMWCWGUIRZWDWEWFUKREGHICDFULUMYOFUNRUOUPYBY
+      FXALZAWSOPZBWTOPZWKKZXPWSOPZUFWTXRPZWKKZLZNZYHYINYFCWTWKKZLZYCYTWKKZXQUUC
+      WKKZLZNHICDJJWSCURZYRUUHUUEUUKUULXAUUGYFUULWSCWTWKUULUSZSUTUULUUAUUIUUDUU
+      JUULYSYCYTWKUULWSCAOUUMVASUULUUBXQUUCWKUULWSCXPOUUMVASVBVCWTDURZUUHYHUUKY
+      IUUNUUGYGYFUUNWTDCWKUUNUSZTUTUUNUUIYEUUJXTUUNYTYDYCWKUUNWTDBOUUOVATUUNUUC
+      XSXQWKUUNWTDUFXRUUOVATVBVCYBAUDMZUUPWKKZYFXPBUEMZWKKZNZUUFIJQZHJQZYBXNUUQ
+      UUTUVBUAUUQAWMWKKZXPWPWKKZNZUVCXALZYSXDWKKZUUBXHWKKZLZNZIJQZHJQZUAEGABJJW
+      IAURZWLUUQWRUVEXMUVLUVMWJUUPWJUUPWKUVMWIAUDUVMUSZVDZUVOVHUVMWNUVCWQUVDUVM
+      WIAWMWKUVNSZUVMWOXPWPWKUVMWIAUEUVNVDZSVCUVMXLUVKHJUVMXKUVJIJUVMXBUVFXJUVI
+      UVMWNUVCXAUVPVEUVMXEUVGXIUVHUVMXCYSXDWKUVMWIAWSOUVNVFSUVMXFUUBXHWKUVMWOXP
+      WSOUVQVFSVBVCVIVIVGWMBURZUUQUUQUVEUUTUVLUVBUVRUUQVJUVRUVCYFUVDUUSUVRWMBAW
+      KUVRUSZTZUVRWPUURXPWKUVRWMBUEUVSVDTVCUVRUVKUVAHJUVRUVJUUFIJUVRUVFYRUVIUUE
+      UVRUVCYFXAUVTVEUVRUVGUUAUVHUUDUVRXDYTYSWKUVRWMBWTOUVSVFTUVRXHUUCUUBWKUVRX
+      GXRUFWTUVRWMBUGUVSVDVKTVBVCVIVIVGYJYBWCVTYNVTWAWBVLRYBWCWAYNVTWAWBVSRVMVN
+      YBWGWDYQWDWEWFVLRYBWGWEYQWDWEWFVSRVMUOVOVPVQEGHIXQXSFULVR $.
+  $}
+
+  ${
+    $d r x y z w $.
+    $( Parallel beta reduction relates terms only:  the relation ` ( NN0 X.
+       NN0 ) ` satisfies the closure condition of ~ df-lpar , so it contains `
+       LPar ` .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparss $p |- LPar C_ ( NN0 X. NN0 ) $=
+      ( vx vr vy vz vw cv cfv wbr wi wa cn0 wral wcel syl jca brxp sylibr breqd
+      co ralbidv clpar clvar clabs clapp cc0 clsub w3a cab cint cxp df-lpar wss
+      simpl lvarcl labscl simpr a1d lappcl2 syl2anc 0nn0 a1i syl3anc ralrimivva
+      lsubcl 3jca rgen2 nn0ex xpex wceq id imbi12d anbi12d 3anbi123d elab mpbir
+      intss1 ax-mp eqsstri ) UAAFZUBGZVTBFZHZVSCFZWAHZVSUCGZWCUCGZWAHZIZWDDFZEF
+      ZWAHZJZVSWIUDSZWCWJUDSZWAHZWEWIUDSZUEWJWCUFGSZWAHZJZIZEKLZDKLZUGZCKLZAKLZ
+      BUHZUIZKKUJZACDEBUKXHXFMZXGXHULXIVTVTXHHZVSWCXHHZWEWFXHHZIZXKWIWJXHHZJZWM
+      WNXHHZWPWQXHHZJZIZEKLZDKLZUGZCKLZAKLZYBACKKVSKMZWCKMZJZXJXMYAYGVTKMZYHJXJ
+      YGYHYHYGYEYHYEYFUMZVSUNNZYJOVTVTKKPQYGXLXKYGWEKMZWFKMZJXLYGYKYLYGYEYKYIVS
+      UOZNYGYFYLYEYFUPZWCUONOWEWFKKPQUQYGXSDEKKYGWIKMZWJKMZJZJZXRXOYRXPXQYRWMKM
+      ZWNKMZJXPYRYSYTYRYEYOYSYRYGYEYGYQUMZYINZYRYQYOYGYQUPZYOYPUMNZVSWIURUSYRYF
+      YPYTYRYGYFUUAYNNZYRYQYPUUCYOYPUPNZWCWJURUSOWMWNKKPQYRWPKMZWQKMZJXQYRUUGUU
+      HYRYKYOUUGYRYEYKUUBYMNUUDWEWIURUSYRYFUEKMZYPUUHUUEUUIYRUTVAUUFWCWJUEVDVBO
+      WPWQKKPQOUQVCVEVFXEYDBXHKKVGVGVHWAXHVIZXDYCAKUUJXCYBCKUUJWBXJWHXMXBYAUUJW
+      AXHVTVTUUJVJZRUUJWDXKWGXLUUJWAXHVSWCUUKRZUUJWAXHWEWFUUKRVKUUJXAXTDKUUJWTX
+      SEKUUJWLXOWSXRUUJWDXKWKXNUULUUJWAXHWIWJUUKRVLUUJWOXPWRXQUUJWAXHWMWNUUKRUU
+      JWAXHWPWQUUKRVLVKTTVMTTVNVOXHXFVPVQVR $.
+  $}
+
+  ${
+    $( Parallel beta reduction is a relation.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparrel $p |- Rel LPar $=
+      ( clpar cn0 cxp wss wrel lparss relxp relss mp2 ) ABBCZDJEAEFBBGAJHI $.
+  $}
+
+  ${
+    $( Parallel beta reduction is a set.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparex $p |- LPar e. _V $=
+      ( clpar cn0 cxp nn0ex xpex lparss ssexi ) ABBCBBDDEFG $.
+  $}
+
+  ${
+    $( The left side of a parallel beta reduction is a term.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lparcl1 $p |- ( A LPar B -> A e. NN0 ) $=
+      ( clpar wbr cn0 wcel cxp wa lparss ssbri brxp sylib simpld ) ABCDZAEFZBEF
+      ZNABEEGZDOPHCQABIJABEEKLM $.
+  $}
+
+  ${
+    $( The right side of a parallel beta reduction is a term.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lparcl2 $p |- ( A LPar B -> B e. NN0 ) $=
+      ( clpar wbr cn0 wcel cxp wa lparss ssbri brxp sylib simprd ) ABCDZAEFZBEF
+      ZNABEEGZDOPHCQABIJABEEKLM $.
+  $}
+
+  ${
+    $( Parallel beta reduction is closed under abstraction.  Version of ~
+       lparabs without the redundant antecedents.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lparabs2 $p |- ( A LPar B -> ( LAbs ` A ) LPar ( LAbs ` B ) ) $=
+      ( clpar wbr cn0 wcel clabs cfv id lparcl1 syl lparcl2 lparabs syl3anc ) A
+      BCDZAEFZBEFZOAGHBGHCDOOPOIZABJKOOQRABLKRABMN $.
+  $}
+
+  ${
+    $( Parallel beta reduction is closed under application.  Version of ~
+       lparapp without the redundant antecedents.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lparapp2 $p |- ( ( A LPar B /\ C LPar D ) -> ( A LApp C ) LPar ( B LApp
+        D ) ) $=
+      ( clpar wbr wa cn0 wcel w3a clapp co simpl lparcl1 syl lparcl2 3jca simpr
+      jca lparapp ) ABEFZCDEFZGZAHIZBHIZUAJZCHIZDHIZUBJZGACKLBDKLEFUCUFUIUCUDUE
+      UAUCUAUDUAUBMZABNOUCUAUEUJABPOUJQUCUGUHUBUCUBUGUAUBRZCDNOUCUBUHUKCDPOUKQS
+      ABCDTO $.
+  $}
+
+  ${
+    $( Beta rule of parallel reduction.  Version of ~ lparbeta without the
+       redundant antecedents.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparbeta2 $p |- ( ( A LPar B /\ C LPar D ) -> ( ( LAbs ` A ) LApp C )
+        LPar ( 0 ( LSub ` B ) D ) ) $=
+      ( clpar wbr wa cn0 wcel w3a clabs cfv clapp cc0 clsub lparcl1 syl lparcl2
+      co 3jca simpl simpr jca lparbeta ) ABEFZCDEFZGZAHIZBHIZUEJZCHIZDHIZUFJZGA
+      KLCMSNDBOLSEFUGUJUMUGUHUIUEUGUEUHUEUFUAZABPQUGUEUIUNABRQUNTUGUKULUFUGUFUK
+      UEUFUBZCDPQUGUFULUOCDRQUOTUCABCDUDQ $.
+  $}
+
+  ${
+    $d x y a b c d $.
+    $d a b c d ph $.
+    $d x y A $.
+    $d x y B $.
+    $d x y ps $.
+    $d x y ch $.
+    $d x y th $.
+    $d x y ta $.
+    $d x y et $.
+    $d x y ze $.
+    $d x y si $.
+    lparind.1 $e |- ( ( x = ( LVar ` a ) /\ y = ( LVar ` a ) ) -> ( ph <-> ps )
+      ) $.
+    lparind.2 $e |- ( ( x = a /\ y = b ) -> ( ph <-> ch ) ) $.
+    lparind.3 $e |- ( ( x = c /\ y = d ) -> ( ph <-> th ) ) $.
+    lparind.4 $e |- ( ( x = ( LAbs ` a ) /\ y = ( LAbs ` b ) ) -> ( ph <-> ta )
+      ) $.
+    lparind.5 $e |- ( ( x = ( a LApp c ) /\ y = ( b LApp d ) ) -> ( ph <-> et )
+      ) $.
+    lparind.6 $e |- ( ( x = ( ( LAbs ` a ) LApp c ) /\ y = ( 0 ( LSub ` b ) d )
+      ) -> ( ph <-> ze ) ) $.
+    lparind.7 $e |- ( ( x = A /\ y = B ) -> ( ph <-> si ) ) $.
+    lparind.8 $e |- ( a e. NN0 -> ps ) $.
+    lparind.9 $e |- ( ( ( a e. NN0 /\ b e. NN0 ) /\ ( a LPar b /\ ch ) ) -> ta
+      ) $.
+    lparind.10 $e |- ( ( ( ( a e. NN0 /\ b e. NN0 ) /\ ( c e. NN0 /\ d e. NN0 )
+      ) /\ ( ( a LPar b /\ ch ) /\ ( c LPar d /\ th ) ) ) -> et ) $.
+    lparind.11 $e |- ( ( ( ( a e. NN0 /\ b e. NN0 ) /\ ( c e. NN0 /\ d e. NN0 )
+      ) /\ ( ( a LPar b /\ ch ) /\ ( c LPar d /\ th ) ) ) -> ze ) $.
+    $( Rule induction for parallel beta reduction:  a property ` ph ` of
+       pairs that holds for each variable and itself, and that is preserved by
+       the abstraction, application and beta rules of ~ df-lpar , holds for all
+       pairs related by ` LPar ` .  The premises of each rule are available
+       both as reductions and with the property.  Proved with ~ lparmin applied
+       to the intersection of ` LPar ` with the class of pairs that have the
+       property.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparind $p |- ( A LPar B -> si ) $=
+      ( clpar wbr copab cin wa cvv cv clvar cfv clabs wi clapp co cc0 clsub cn0
+      wcel wral w3a wss lparex inex1 id lparvar wb lvarcl brabga syl2anc mpbird
+      syl eqid jca brin sylibr adantr simpl simpr simpld lparabs syl3anc simprd
+      sylib mpbid labscl ex 3jca lparapp lappcl2 lparbeta a1i lsubcl ralrimivva
+      0nn0 rgen2 lparmin mp2an ssbri lparcl1 lparcl2 ) KLUHUIZKLAIJUJZUIZHXGXGX
+      IXGKLUHXHUKZUIXGXIULUHXJKLXJUMVDMUNZUOUPZXLXJUIZXKNUNZXJUIZXKUQUPZXNUQUPZ
+      XJUIZURZXOOUNZPUNZXJUIZULZXKXTUSUTZXNYAUSUTZXJUIZXPXTUSUTZVAYAXNVBUPUTZXJ
+      UIZULZURZPVCVEOVCVEZVFZNVCVEMVCVEUHXJVGUHXHVHVIYMMNVCVCXKVCVDZXNVCVDZULZX
+      MXSYLYNXMYOYNXLXLUHUIZXLXLXHUIZULXMYNYQYRYNYNYQYNVJZXKVKVQYNYRBUDYNXLVCVD
+      ZYTYRBVLYNYNYTYSXKVMVQZUUAABIJXLXLXHVCVCQXHVRZVNVOVPVSXLXLUHXHVTWAWBYPXOX
+      RYPXOULZXPXQUHUIZXPXQXHUIZULXRUUCUUDUUEUUCYNYOXKXNUHUIZUUDUUCYPYNYPXOWCZY
+      NYOWCZVQZUUCYPYOUUGYNYOWDZVQZUUCUUFXKXNXHUIZUUCXOUUFUULULZYPXOWDXKXNUHXHV
+      TZWIZWEZXKXNWFWGUUCUUEEUUCYPUUFCULZULEUUCYPUUQUUGUUCUUFCUUPUUCUULCUUCUUFU
+      ULUUOWHUUCYNYOUULCVLZUUIUUKACIJXKXNXHVCVCRUUBVNZVOWJVSVSUEVQUUCXPVCVDZXQV
+      CVDZUUEEVLUUCYNUUTUUIXKWKZVQUUCYOUVAUUKXNWKVQAEIJXPXQXHVCVCTUUBVNVOVPVSXP
+      XQUHXHVTWAWLYPYKOPVCVCYPXTVCVDZYAVCVDZULZULZYCYJUVFYCULZYFYIUVGYDYEUHUIZY
+      DYEXHUIZULYFUVGUVHUVIUVGYNYOUUFVFZUVCUVDXTYAUHUIZVFZULZUVHUVGUVJUVLUVGYNY
+      OUUFUVGYPYNUVGUVFYPUVFYCWCZYPUVEWCVQZUUHVQZUVGYPYOUVOUUJVQZUVGUUFUULUVGXO
+      UUMUVGYCXOUVFYCWDZXOYBWCVQUUNWIZWEZWMUVGUVCUVDUVKUVGUVEUVCUVGUVFUVEUVNYPU
+      VEWDVQZUVCUVDWCVQZUVGUVEUVDUWAUVCUVDWDVQZUVGUVKXTYAXHUIZUVGYBUVKUWDULUVGY
+      CYBUVRXOYBWDVQXTYAUHXHVTWIZWEZWMVSZXKXNXTYAWNVQUVGUVIFUVGUVFUUQUVKDULZULZ
+      ULZFUVGUVFUWIUVNUVGUUQUWHUVGUUFCUVTUVGUULCUVGUUFUULUVSWHUVGYNYOUURUVPUVQU
+      USVOWJVSUVGUVKDUWFUVGUWDDUVGUVKUWDUWEWHUVGUVCUVDUWDDVLUWBUWCADIJXTYAXHVCV
+      CSUUBVNVOWJVSVSVSZUFVQUVGYDVCVDZYEVCVDZUVIFVLUVGYNUVCUWLUVPUWBXKXTWOVOUVG
+      YOUVDUWMUVQUWCXNYAWOVOAFIJYDYEXHVCVCUAUUBVNVOVPVSYDYEUHXHVTWAUVGYGYHUHUIZ
+      YGYHXHUIZULYIUVGUWNUWOUVGUVMUWNUWGXKXNXTYAWPVQUVGUWOGUVGUWJGUWKUGVQUVGYGV
+      CVDZYHVCVDZUWOGVLUVGUUTUVCUWPUVGYNUUTUVPUVBVQUWBXPXTWOVOUVGYOVAVCVDZUVDUW
+      QUVQUWRUVGWTWQUWCXNYAVAWRWGAGIJYGYHXHVCVCUBUUBVNVOVPVSYGYHUHXHVTWAVSWLWSW
+      MXAMNOPXJUMXBXCXDKLUHXHVTWIWHXGKVCVDZLVCVDZXIHVLXGXGUWSXGVJZKLXEVQXGXGUWT
+      UXAKLXFVQAHIJKLXHVCVCUCUUBVNVOWJ $.
+  $}
+
+  ${
+    $d a b n x A $.
+    $( Parallel beta reduction is reflexive on terms.  This is the theorem
+       par__beta__refl of Nipkow's Isabelle theory ParRed.  Proved by induction
+       with ~ ltermind .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparrefl $p |- ( A e. NN0 -> A LPar A ) $=
+      ( vx vn va vb cv clpar wbr clvar cfv clapp co wceq id breq12d wa cn0 wcel
+      wi a1i clabs lparvar lparapp2 lparabs2 ltermind ) BFZUFGHCFZIJZUHGHDFZUIG
+      HZEFZUKGHZUIUKKLZUMGHZUIUAJZUOGHZAAGHBACDEUFUHMZUFUHUFUHGUQNZUROUFUIMZUFU
+      IUFUIGUSNZUTOUFUKMZUFUKUFUKGVANZVBOUFUMMZUFUMUFUMGVCNZVDOUFUOMZUFUOUFUOGV
+      ENZVFOUFAMZUFAUFAGVGNZVHOUGUBUJULPUNSUIQRZUKQRPUIUIUKUKUCTUJUPSVIUIUIUDTU
+      E $.
+  $}
+
+  ${
+    $d x y a b c d $.
+    $d a b c d N $.
+    $d x y B N $.
+    $( A variable reduces in parallel only to itself.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lparvarinv $p |- ( ( N e. NN0 /\ ( LVar ` N ) LPar B ) -> B = ( LVar `
+        N ) ) $=
+      ( cn0 wcel cfv clpar wbr wa wceq simpl wi simpr cv clapp co eqeq1d anbi2d
+      eqeq12d imbi12d syl vx vy va vb vc vd clvar eqidd jca clabs cc0 clsub a1d
+      eqcomd wne lvarneabs syl2anc neneqd pm2.21dd ex lvarneapp syl3anc lparind
+      labscl mpd ) BCDZBUGEZAFGZHZVFVGVGIZHZAVGIZVIVFVJVFVHJVIVGUHUIVIVHVKVLKZV
+      FVHLVFUAMZVGIZHZUBMZVNIZKVFUCMZUGEZVGIZHZVTVTIZKVFVSVGIZHZUDMZVSIZKZVFUEM
+      ZVGIZHZUFMZWIIZKZVFVSUJEZVGIZHZWFUJEZWOIZKVFVSWINOZVGIZHZWFWLNOZWTIZKVFWO
+      WINOZVGIZHZUKWLWFULEOZXEIZKVMUAUBVGAUCUDUEUFVNVTIZVQVTIZHZVPWBVRWCXLVOWAV
+      FXLVNVTVGXJXKJZPQXLVQVTVNVTXJXKLXMRSVNVSIZVQWFIZHZVPWEVRWGXPVOWDVFXPVNVSV
+      GXNXOJZPQXPVQWFVNVSXNXOLXQRSVNWIIZVQWLIZHZVPWKVRWMXTVOWJVFXTVNWIVGXRXSJZP
+      QXTVQWLVNWIXRXSLYARSVNWOIZVQWRIZHZVPWQVRWSYDVOWPVFYDVNWOVGYBYCJZPQYDVQWRV
+      NWOYBYCLYERSVNWTIZVQXCIZHZVPXBVRXDYHVOXAVFYHVNWTVGYFYGJZPQYHVQXCVNWTYFYGL
+      YIRSVNXEIZVQXHIZHZVPXGVRXIYLVOXFVFYLVNXEVGYJYKJZPQYLVQXHVNXEYJYKLYMRSVOVQ
+      AIZHZVPVKVRVLYOVOVJVFYOVNVGVGVOYNJZPQYOVQAVNVGVOYNLYPRSVSCDZWCWBYQVTUHUMY
+      QWFCDZHZVSWFFGWHHZHZWQWSUUAWQHZVGWOIWSUUBWOVGUUBWQWPUUAWQLZVFWPLTUNUUBVGW
+      OUUBVFYQVGWOUOUUBWQVFUUCVFWPJTUUBYSYQUUBUUAYSUUAWQJYSYTJTYQYRJZTVSBUPUQUR
+      USUTYSWICDZWLCDZHZHZYTWIWLFGWNHHZHZXBXDUUJXBHZVGWTIXDUUKWTVGUUKXBXAUUJXBL
+      ZVFXALTUNUUKVGWTUUKVFYQUUEVGWTUOUUKXBVFUULVFXAJTUUKYSYQUUKUUHYSUUKUUJUUHU
+      UJXBJUUHUUIJZTZYSUUGJZTUUDTUUKUUGUUEUUKUUHUUGUUNYSUUGLZTUUEUUFJZTVSWIBVAV
+      BURUSUTUUJXGXIUUJXGHZVGXEIXIUURXEVGUURXGXFUUJXGLZVFXFLTUNUURVGXEUURVFWOCD
+      ZUUEVGXEUOUURXGVFUUSVFXFJTUURYQUUTUURYSYQUURUUHYSUURUUJUUHUUJXGJUUMTZUUOT
+      UUDTVSVDTUURUUGUUEUURUUHUUGUVAUUPTUUQTWOWIBVAVBURUSUTVCTVE $.
+  $}
+
+  ${
+    $d b i j k l x y $.
+    $d b i j k l A $.
+    $d b x y B $.
+    $d x y A $.
+    $( An abstraction reduces in parallel only to an abstraction of a reduct
+       of its body.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparabsinv $p |- ( ( A e. NN0 /\ ( LAbs ` A ) LPar B ) -> E. b e. NN0 (
+        A LPar b /\ B = ( LAbs ` b ) ) ) $=
+      ( cn0 wcel clabs cfv clpar wa wceq cv wrex simpl wi eqeq1d anbi2d rexbidv
+      simpr imbi12d syl vx vy vi vj vk vl wbr eqidd clvar clapp clsub lvarneabs
+      jca co cc0 wne syl2anc neneqd pm2.21dd ex breq2d fveq2d eqeq2d anbi12d wb
+      labs11 mpbid breq1d rspcedvd lappneabs syl3anc labscl lparind mpd ) ADEZA
+      FGZBHUGZIZVOVPVPJZIZACKZHUGZBWAFGZJZIZCDLZVRVOVSVOVQMVRVPUHUMVRVQVTWFNZVO
+      VQRVOUAKZVPJZIZWBUBKZWCJZIZCDLZNVOUCKZUIGZVPJZIZWBWPWCJZIZCDLZNVOWOVPJZIZ
+      WBUDKZWCJZIZCDLZNZVOUEKZVPJZIZWBUFKZWCJZIZCDLZNZVOWOFGZVPJZIZWBXDFGZWCJZI
+      ZCDLZNZVOWOXIUJUNZVPJZIZWBXDXLUJUNZWCJZIZCDLZNVOXQXIUJUNZVPJZIZWBUOXLXDUK
+      GUNZWCJZIZCDLZNWGUAUBVPBUCUDUEUFWHWPJZWKWPJZIZWJWRWNXAUUAWIWQVOUUAWHWPVPY
+      SYTMOPUUAWMWTCDUUAWLWSWBUUAWKWPWCYSYTROPQSWHWOJZWKXDJZIZWJXCWNXGUUDWIXBVO
+      UUDWHWOVPUUBUUCMOPUUDWMXFCDUUDWLXEWBUUDWKXDWCUUBUUCROPQSWHXIJZWKXLJZIZWJX
+      KWNXOUUGWIXJVOUUGWHXIVPUUEUUFMOPUUGWMXNCDUUGWLXMWBUUGWKXLWCUUEUUFROPQSWHX
+      QJZWKXTJZIZWJXSWNYCUUJWIXRVOUUJWHXQVPUUHUUIMOPUUJWMYBCDUUJWLYAWBUUJWKXTWC
+      UUHUUIROPQSWHYEJZWKYHJZIZWJYGWNYKUUMWIYFVOUUMWHYEVPUUKUULMOPUUMWMYJCDUUMW
+      LYIWBUUMWKYHWCUUKUULROPQSWHYLJZWKYOJZIZWJYNWNYRUUPWIYMVOUUPWHYLVPUUNUUOMO
+      PUUPWMYQCDUUPWLYPWBUUPWKYOWCUUNUUOROPQSWIWKBJZIZWJVTWNWFUURWIVSVOUURWHVPV
+      PWIUUQMOPUURWMWECDUURWLWDWBUURWKBWCWIUUQROPQSWODEZWRXAUUSWRIZWQXAUUTWRWQU
+      USWRRZVOWQRTUUTWPVPUUTUUSVOWPVPUPUUSWRMUUTWRVOUVAVOWQMTAWOULUQURUSUTUUSXD
+      DEZIZWOXDHUGZXHIZIZUVCUVDIZYDUVFUVCUVDUVCUVEMUVFUVEUVDUVCUVERUVDXHMTUMUVG
+      XSYCUVGXSIZYBAXDHUGZXTXTJZICXDDUVHUVCUVBUVHUVGUVCUVGXSMZUVCUVDMTZUUSUVBRT
+      UVHWAXDJZIZWBUVIYAUVJUVNWAXDAHUVHUVMRZVAUVNWCXTXTUVNWAXDFUVOVBVCVDUVHUVIU
+      VJUVHUVDUVIUVHUVGUVDUVKUVCUVDRTUVHWOAXDHUVHXRWOAJZUVHXSXRUVGXSRZVOXRRTUVH
+      UUSVOXRUVPVEUVHUVCUUSUVLUUSUVBMZTUVHXSVOUVQVOXRMTWOAVFUQVGVHVGUVHXTUHUMVI
+      UTTUVCXIDEZXLDEZIZIZUVEXIXLHUGXPIIZIZYGYKUWDYGIZYFYKUWEYGYFUWDYGRZVOYFRTU
+      WEYEVPUWEUUSUVSVOYEVPUPUWEUVCUUSUWEUWBUVCUWEUWDUWBUWDYGMUWBUWCMZTZUVCUWAM
+      ZTUVRTUWEUWAUVSUWEUWBUWAUWHUVCUWARZTUVSUVTMZTUWEYGVOUWFVOYFMTWOXIAVJVKURU
+      SUTUWDYNYRUWDYNIZYMYRUWLYNYMUWDYNRZVOYMRTUWLYLVPUWLXQDEZUVSVOYLVPUPUWLUUS
+      UWNUWLUVCUUSUWLUWBUVCUWLUWDUWBUWDYNMUWGTZUWITUVRTWOVLTUWLUWAUVSUWLUWBUWAU
+      WOUWJTUWKTUWLYNVOUWMVOYMMTXQXIAVJVKURUSUTVMTVN $.
+  $}
+
+  ${
+    $d v A $.
+    $d v B $.
+    $( If two abstractions reduce in parallel, so do their bodies.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lparabsr $p |- ( ( A e. NN0 /\ B e. NN0 /\ ( LAbs ` A ) LPar ( LAbs ` B
+        ) ) -> A LPar B ) $=
+      ( vv cn0 wcel clabs cfv clpar wbr w3a cv wceq wa wrex simp1 simp3 syl2anc
+      simpr simpl syl lparabsinv simp2 labs11 mpbid breq2d mpbird rexlimdva mpd
+      wb ex ) ADEZBDEZAFGBFGZHIZJZACKZHIZUMUPFGLZMZCDNZABHIZUOUKUNUTUKULUNOUKUL
+      UNPAUMCUAQUOUSVACDUOUPDEZMZUSVAVCUSMZVAUQVDUSUQVCUSRZUQURSTVDBUPAHVDURBUP
+      LZVDUSURVEUQURRTVDULVBURVFUIVDUOULVDVCUOVCUSSZUOVBSTUKULUNUBTVDVCVBVGUOVB
+      RTBUPUCQUDUEUFUJUGUH $.
+  $}
+
+  ${
+    $d a b d i j k l x y $.
+    $d a b d i j k l A $.
+    $d a b d i j k l C $.
+    $d a b d x y E $.
+    $d x y A C $.
+    $( An application reduces in parallel either to an application of
+       reducts of its parts or, when its function part is an abstraction, to
+       the substitution of the reducts.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparappinv $p |- ( ( ( A e. NN0 /\ C e. NN0 ) /\ ( A LApp C ) LPar E )
+        -> ( E. b e. NN0 E. d e. NN0 ( ( A LPar b /\ C LPar d ) /\ E = ( b LApp
+        d ) ) \/ E. a e. NN0 E. b e. NN0 E. d e. NN0 ( A = ( LAbs ` a ) /\ ( a
+        LPar b /\ C LPar d ) /\ E = ( 0 ( LSub ` b ) d ) ) ) ) $=
+      ( cn0 clpar wceq wrex w3a simpl jca simpr eqeq1d anbi2d rexbidv biidd syl
+      wa vx vy vi vj vk vl wcel clapp co wbr cv clabs cfv cc0 clsub wo eqidd wi
+      3anbi123d orbi12d imbi12d wne lvarneapp syl3anc neneqd pm2.21dd ex eqcomd
+      clvar lappneabs breq2d anbi1d oveq1d eqeq2d oveq2d wb lapp11 mpbid simpld
+      anbi12d breq1d simprd rspcedvd orcd fveq2d oveqd labscl 3jca olcd lparind
+      mpd ) AGUGZBGUGZTZABUHUIZCHUJZTZWNWOWOIZTZAEUKZHUJZBFUKZHUJZTZCWTXBUHUIZI
+      ZTZFGJZEGJZADUKZULUMZIZXJWTHUJZXCTZCUNXBWTUOUMZUIZIZKZFGJZEGJZDGJZUPZWQWN
+      WRWNWPLWQWOUQMWQWPWSYBURZWNWPNWNUAUKZWOIZTZXDUBUKZXEIZTZFGJZEGJZXLXNYGXPI
+      ZKZFGJZEGJZDGJZUPZURWNUCUKZVIUMZWOIZTZXDYSXEIZTZFGJZEGJZXLXNYSXPIZKZFGJZE
+      GJZDGJZUPZURWNYRWOIZTZXDUDUKZXEIZTZFGJZEGJZXLXNUUNXPIZKZFGJZEGJZDGJZUPZUR
+      ZWNUEUKZWOIZTZXDUFUKZXEIZTZFGJZEGJZXLXNUVIXPIZKZFGJZEGJZDGJZUPZURZWNYRULU
+      MZWOIZTZXDUUNULUMZXEIZTZFGJZEGJZXLXNUWDXPIZKZFGJZEGJZDGJZUPZURWNYRUVFUHUI
+      ZWOIZTZXDUUNUVIUHUIZXEIZTZFGJZEGJZXLXNUWRXPIZKZFGJZEGJZDGJZUPZURZWNUWAUVF
+      UHUIZWOIZTZXDUNUVIUUNUOUMZUIZXEIZTZFGJZEGJZXLXNUXNXPIZKZFGJZEGJZDGJZUPZUR
+      ZYCUAUBWOCUCUDUEUFYDYSIZYGYSIZTZYFUUAYQUUKUYHYEYTWNUYHYDYSWOUYFUYGLOPUYHY
+      KUUEYPUUJUYHYJUUDEGUYHYIUUCFGUYHYHUUBXDUYHYGYSXEUYFUYGNZOPQQUYHYOUUIDGUYH
+      YNUUHEGUYHYMUUGFGUYHXLXLXNXNYLUUFUYHXLRUYHXNRUYHYGYSXPUYIOUSQQQUTVAYDYRIZ
+      YGUUNIZTZYFUUMYQUVDUYLYEUULWNUYLYDYRWOUYJUYKLOPUYLYKUURYPUVCUYLYJUUQEGUYL
+      YIUUPFGUYLYHUUOXDUYLYGUUNXEUYJUYKNZOPQQUYLYOUVBDGUYLYNUVAEGUYLYMUUTFGUYLX
+      LXLXNXNYLUUSUYLXLRUYLXNRUYLYGUUNXPUYMOUSQQQUTVAYDUVFIZYGUVIIZTZYFUVHYQUVS
+      UYPYEUVGWNUYPYDUVFWOUYNUYOLOPUYPYKUVMYPUVRUYPYJUVLEGUYPYIUVKFGUYPYHUVJXDU
+      YPYGUVIXEUYNUYONZOPQQUYPYOUVQDGUYPYNUVPEGUYPYMUVOFGUYPXLXLXNXNYLUVNUYPXLR
+      UYPXNRUYPYGUVIXPUYQOUSQQQUTVAYDUWAIZYGUWDIZTZYFUWCYQUWNUYTYEUWBWNUYTYDUWA
+      WOUYRUYSLOPUYTYKUWHYPUWMUYTYJUWGEGUYTYIUWFFGUYTYHUWEXDUYTYGUWDXEUYRUYSNZO
+      PQQUYTYOUWLDGUYTYNUWKEGUYTYMUWJFGUYTXLXLXNXNYLUWIUYTXLRUYTXNRUYTYGUWDXPVU
+      AOUSQQQUTVAYDUWOIZYGUWRIZTZYFUWQYQUXHVUDYEUWPWNVUDYDUWOWOVUBVUCLOPVUDYKUX
+      BYPUXGVUDYJUXAEGVUDYIUWTFGVUDYHUWSXDVUDYGUWRXEVUBVUCNZOPQQVUDYOUXFDGVUDYN
+      UXEEGVUDYMUXDFGVUDXLXLXNXNYLUXCVUDXLRVUDXNRVUDYGUWRXPVUEOUSQQQUTVAYDUXJIZ
+      YGUXNIZTZYFUXLYQUYDVUHYEUXKWNVUHYDUXJWOVUFVUGLOPVUHYKUXRYPUYCVUHYJUXQEGVU
+      HYIUXPFGVUHYHUXOXDVUHYGUXNXEVUFVUGNZOPQQVUHYOUYBDGVUHYNUYAEGVUHYMUXTFGVUH
+      XLXLXNXNYLUXSVUHXLRVUHXNRVUHYGUXNXPVUIOUSQQQUTVAYEYGCIZTZYFWSYQYBVUKYEWRW
+      NVUKYDWOWOYEVUJLOPVUKYKXIYPYAVUKYJXHEGVUKYIXGFGVUKYHXFXDVUKYGCXEYEVUJNZOP
+      QQVUKYOXTDGVUKYNXSEGVUKYMXRFGVUKXLXLXNXNYLXQVUKXLRVUKXNRVUKYGCXPVULOUSQQQ
+      UTVAYRGUGZUUAUUKVUMUUATZYTUUKVUNUUAYTVUMUUANZWNYTNSVUNYSWOVUNVUMWLWMYSWOV
+      BVUMUUALVUNWNWLVUNUUAWNVUOWNYTLSZWLWMLZSVUNWNWMVUPWLWMNZSABYRVCVDVEVFVGVU
+      MUUNGUGZTZYRUUNHUJZUVETZTZUWCUWNVVCUWCTZWOUWAIUWNVVDUWAWOVVDUWCUWBVVCUWCN
+      ZWNUWBNSVHVVDWOUWAVVDWLWMVUMWOUWAVBVVDWNWLVVDUWCWNVVEWNUWBLSZVUQSVVDWNWMV
+      VFVURSVVDVUTVUMVVDVVCVUTVVCUWCLVUTVVBLSVUMVUSLZSABYRVJVDVEVFVGVUTUVFGUGZU
+      VIGUGZTZTZVVBUVFUVIHUJZUVTTZTZTZVVKVVAVVLTZTZUXIVVOVVKVVPVVKVVNLVVOVVAVVL
+      VVOVVBVVAVVOVVNVVBVVKVVNNZVVBVVMLSVVAUVELSVVOVVMVVLVVOVVNVVMVVRVVBVVMNSVV
+      LUVTLSMMZVVQUWQUXHVVQUWQTZUXBUXGVVTUXAAUUNHUJZXCTZUWRUUNXBUHUIZIZTZFGJEUU
+      NGVVTVUTVUSVVTVVKVUTVVTVVQVVKVVQUWQLZVVKVVPLZSZVUTVVJLZSZVUMVUSNZSVVTWTUU
+      NIZTZUWTVWEFGVWMXDVWBUWSVWDVWMXAVWAXCVWMWTUUNAHVVTVWLNZVKVLVWMXEVWCUWRVWM
+      WTUUNXBUHVWNVMVNVTQVVTVWEVWABUVIHUJZTZUWRUWRIZTFUVIGVVTVVJVVIVVTVVKVVJVWH
+      VUTVVJNZSZVVHVVINZSVVTXBUVIIZTZVWBVWPVWDVWQVXBXCVWOVWAVXBXBUVIBHVVTVXANZV
+      KPVXBVWCUWRUWRVXBXBUVIUUNUHVXCVOVNVTVVTVWPVWQVVTVWAVWOVVTVVAVWAVVTVVPVVAV
+      VTVVQVVPVWFVVKVVPNZSZVVAVVLLZSVVTYRAUUNHVVTYRAIZUVFBIZVVTUWPVXGVXHTZVVTUW
+      QUWPVVQUWQNZWNUWPNSVVTVUMVVHTZWNTUWPVXIVPVVTVXKWNVVTVUMVVHVVTVUTVUMVWJVVG
+      SVVTVVJVVHVWSVVHVVILZSMVVTWLWMVVTWNWLVVTUWQWNVXJWNUWPLSZVUQSVVTWNWMVXMVUR
+      SMMYRUVFABVQSVRZVSWAVRVVTVVLVWOVVTVVPVVLVXEVVAVVLNZSVVTUVFBUVIHVVTVXGVXHV
+      XNWBWAVRMVVTUWRUQMWCWCWDVGSVVOVVQUYEVVSVVQUXLUYDVVQUXLTZUYCUXRVXPUYBAUWAI
+      ZYRWTHUJZXCTZUXSKZFGJZEGJDYRGVXPVUTVUMVXPVVKVUTVXPVVQVVKVVQUXLLZVWGSZVWIS
+      ZVVGSZVXPXJYRIZTZUYAVYAEGVYGUXTVXTFGVYGXLVXQXNVXSUXSUXSVYGXKUWAAVYGXJYRUL
+      VXPVYFNZWEVNVYGXMVXRXCVYGXJYRWTHVYHWAVLVYGUXSRUSQQVXPVYAVXQVVAXCTZUXNUNXB
+      UXMUIZIZKZFGJEUUNGVXPVUTVUSVYDVWKSVXPVWLTZVXTVYLFGVYMVXQVXQVXSVYIUXSVYKVY
+      MVXQRVYMVXRVVAXCVYMWTUUNYRHVXPVWLNZVKVLVYMXPVYJUXNVYMXOUXMUNXBVYMWTUUNUOV
+      YNWEWFVNUSQVXPVYLVXQVVAVWOTZUXNUXNIZKFUVIGVXPVVJVVIVXPVVKVVJVYCVWRSZVWTSV
+      XPVXATZVXQVXQVYIVYOVYKVYPVYRVXQRVYRXCVWOVVAVYRXBUVIBHVXPVXANZVKPVYRVYJUXN
+      UXNVYRXBUVIUNUXMVYSVOVNUSVXPVXQVYOVYPVXPUWAAVXPUWAAIZVXHVXPUXKVYTVXHTZVXP
+      UXLUXKVVQUXLNZWNUXKNSVXPUWAGUGZVVHTZWNTUXKWUAVPVXPWUDWNVXPWUCVVHVXPVUMWUC
+      VYEYRWGSVXPVVJVVHVYQVXLSMVXPWLWMVXPWNWLVXPUXLWNWUBWNUXKLSZVUQSVXPWNWMWUEV
+      URSMMUWAUVFABVQSVRZVSVHVXPVVAVWOVXPVVPVVAVXPVVQVVPVYBVXDSZVXFSVXPVVLVWOVX
+      PVVPVVLWUGVXOSVXPUVFBUVIHVXPVYTVXHWUFWBWAVRMVXPUXNUQWHWCWCWCWIVGSWJSWK $.
+  $}
+
+  ${
+    $d a b c d m n x y $.
+    $d n x y A $.
+    $d n x y B $.
+    $d n N $.
+    $( Lifting preserves parallel beta reduction.  This is the theorem
+       par__beta__lift of Nipkow's Isabelle theory ParRed.  Proved by rule
+       induction with ~ lparind .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparlift $p |- ( ( A LPar B /\ N e. NN0 ) -> ( ( LLift ` A ) ` N ) LPar
+        ( ( LLift ` B ) ` N ) ) $=
+      ( vn vm clpar wbr cn0 wcel wa cllift cfv wceq fveq2d breq12d simpl fveq1d
+      wral simpr syl vx vy va vb vc vd cv id clvar clabs clapp co clsub ralbidv
+      cc0 lvarcl lliftcl syl2anc lparrefl ralrimiva cbvralvw sylib c1 caddc a1i
+      1nn0 nn0addcld rspcdva lparabs2 lliftabs mpbird lparapp2 lliftapp syl3anc
+      lparbeta2 labscl oveq1d eqtrd cle jca 0nn0 nn0ge0d lliftsub lparind ) ABF
+      GZCHIZJZDUGZAKLZLZWHBKLZLZFGZCWILZCWKLZFGDHCWHCMZWJWNWLWOFWPWHCWIWPUHZNWP
+      WHCWKWQNOWGWEWMDHRZWEWFPWHUAUGZKLZLZWHUBUGZKLZLZFGZDHRWHUCUGZUILZKLZLZXIF
+      GZDHRZWHXFKLZLZWHUDUGZKLZLZFGZDHRZWHUEUGZKLZLZWHUFUGZKLZLZFGZDHRZWHXFUJLZ
+      KLZLZWHXNUJLZKLZLZFGZDHRZWHXFXSUKULZKLZLZWHXNYBUKULZKLZLZFGZDHRZWHYGXSUKU
+      LZKLZLZWHUOYBXNUMLULZKLZLZFGZDHRZWRUAUBABUCUDUEUFWSXGMZXBXGMZJZXEXJDHUUMX
+      AXIXDXIFUUMWHWTXHUUMWSXGKUUKUULPNQUUMWHXCXHUUMXBXGKUUKUULSNQOUNWSXFMZXBXN
+      MZJZXEXQDHUUPXAXMXDXPFUUPWHWTXLUUPWSXFKUUNUUOPNQUUPWHXCXOUUPXBXNKUUNUUOSN
+      QOUNWSXSMZXBYBMZJZXEYEDHUUSXAYAXDYDFUUSWHWTXTUUSWSXSKUUQUURPNQUUSWHXCYCUU
+      SXBYBKUUQUURSNQOUNWSYGMZXBYJMZJZXEYMDHUVBXAYIXDYLFUVBWHWTYHUVBWSYGKUUTUVA
+      PNQUVBWHXCYKUVBXBYJKUUTUVASNQOUNWSYOMZXBYRMZJZXEUUADHUVEXAYQXDYTFUVEWHWTY
+      PUVEWSYOKUVCUVDPNQUVEWHXCYSUVEXBYRKUVCUVDSNQOUNWSUUCMZXBUUFMZJZXEUUIDHUVH
+      XAUUEXDUUHFUVHWHWTUUDUVHWSUUCKUVFUVGPNQUVHWHXCUUGUVHXBUUFKUVFUVGSNQOUNWSA
+      MZXBBMZJZXEWMDHUVKXAWJXDWLFUVKWHWTWIUVKWSAKUVIUVJPNQUVKWHXCWKUVKXBBKUVIUV
+      JSNQOUNXFHIZEUGZXHLZUVNFGZEHRXKUVLUVOEHUVLUVMHIZJZUVNHIZUVOUVQXGHIZUVPUVR
+      UVQUVLUVSUVLUVPPXFUPTUVLUVPSUVMXGUQURUVNUSTUTUVOXJEDHUVMWHMZUVNXIUVNXIFUV
+      TUVMWHXHUVTUHZNZUWBOVAVBUVLXNHIZJZXFXNFGZXRJZJZUVMYHLZUVMYKLZFGZEHRYNUWGU
+      WJEHUWGUVPJZUWJUVMVCVDULZXLLZUJLZUWLXOLZUJLZFGZUWKUWMUWOFGZUWQUWKXQUWRDHU
+      WLWHUWLMZXMUWMXPUWOFUWSWHUWLXLUWSUHZNUWSWHUWLXOUWTNOZUWKUWFXRUWKUWGUWFUWG
+      UVPPZUWDUWFSTUWEXRSZTUWKUVMVCUWGUVPSZVCHIZUWKVFVEVGVHUWMUWOVITUWKUWHUWNUW
+      IUWPFUWKUVLUVPUWHUWNMZUWKUWDUVLUWKUWGUWDUXBUWDUWFPTZUVLUWCPZTUXDXFUVMVJZU
+      RUWKUWCUVPUWIUWPMUWKUWDUWCUXGUVLUWCSZTUXDXNUVMVJUROVKUTUWJYMEDHUVTUWHYIUW
+      IYLFUVTUVMWHYHUWANUVTUVMWHYKUWANOVAVBUWDXSHIZYBHIZJZJZUWFXSYBFGZYFJZJZJZU
+      VMYPLZUVMYSLZFGZEHRUUBUXRUYAEHUXRUVPJZUYAUVMXLLZUVMXTLZUKULZUVMXOLZUVMYCL
+      ZUKULZFGZUYBUYCUYFFGZUYDUYGFGZUYIUYBXQUYJDHUVMWHUVMMZXMUYCXPUYFFUYLWHUVMX
+      LUYLUHZNUYLWHUVMXOUYMNOUYBUWFXRUYBUXQUWFUYBUXRUXQUXRUVPPZUXNUXQSTZUWFUXPP
+      TUXCTZUXRUVPSZVHUYBYEUYKDHUVMUYLYAUYDYDUYGFUYLWHUVMXTUYMNUYLWHUVMYCUYMNOU
+      YBUXPYFUYBUXQUXPUYOUWFUXPSTUXOYFSTUYQVHZUYCUYFUYDUYGVLURUYBUXSUYEUXTUYHFU
+      YBUVLUXKUVPUXSUYEMUYBUWDUVLUYBUXNUWDUYBUXRUXNUYNUXNUXQPTZUWDUXMPTZUXHTZUY
+      BUXMUXKUYBUXNUXMUYSUWDUXMSTZUXKUXLPTZUYQXFXSUVMVMVNUYBUWCUXLUVPUXTUYHMUYB
+      UWDUWCUYTUXJTZUYBUXMUXLVUBUXKUXLSTZUYQXNYBUVMVMVNOVKUTUYAUUAEDHUVTUXSYQUX
+      TYTFUVTUVMWHYPUWANUVTUVMWHYSUWANOVAVBUXRUVMUUDLZUVMUUGLZFGZEHRUUJUXRVUHEH
+      UYBVUHUWNUYDUKULZUOUYGUWOUMLULZFGZUYBUWRUYKVUKUYBXQUWRDHUWLUXAUYPUYBUVMVC
+      UYQUXEUYBVFVEVGVHUYRUWMUWOUYDUYGVOURUYBVUFVUIVUGVUJFUYBVUFUWHUYDUKULZVUIU
+      YBYGHIZUXKUVPVUFVULMUYBUVLVUMVUAXFVPTVUCUYQYGXSUVMVMVNUYBUWHUWNUYDUKUYBUV
+      LUVPUXFVUAUYQUXIURVQVRUYBUWCUXLJZUVPUOHIZJZJZUOUVMVSGZJVUGVUJMUYBVUQVURUY
+      BVUNVUPUYBUWCUXLVUDVUEVTUYBUVPVUOUYQVUOUYBWAVEVTVTUYBUVMUYQWBVTYBXNUVMUOW
+      CTOVKUTVUHUUIEDHUVTVUFUUEVUGUUHFUVTUVMWHUUDUWANUVTUVMWHUUGUWANOVAVBWDTWEW
+      FSVH $.
+  $}
+
+  ${
+    $d a b c d m n p q s t x y $.
+    $d n s t x y A $.
+    $d n s t x y B $.
+    $d n s t N $.
+    $d n s t S $.
+    $d n s t T $.
+    $( Substitution preserves parallel beta reduction in both the term and
+       the substituted term.  This is the theorem par__beta__subst of Nipkow's
+       Isabelle theory ParRed.  Proved by rule induction with ~ lparind , using
+       ~ lparlift and the substitution lemma ~ lsubsub .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lparsub $p |- ( ( ( S LPar T /\ A LPar B ) /\ N e. NN0 ) -> ( N ( LSub
+        ` A ) S ) LPar ( N ( LSub ` B ) T ) ) $=
+      ( vn vt clpar wbr wa cn0 clsub co simpl syl wi wceq wral ralbidv simpr vs
+      vx vy va vb vc vd vp vq vm wcel cv id oveq1d breq12d imbi2d breq2d oveq2d
+      cfv imbi12d breq1d clvar clabs clapp cc0 fveq2d oveqd clt lparvar w3a jca
+      3jca lsubvarlt mpbird wn lsubvareq syl2anc eqtrd c1 cmin 0nn0 a1i nn0ge0d
+      cn nn0red cle wne nltled neqned ltlend lelttrd elnnnn0b nnm1nn0 lsubvargt
+      sylibr pm2.61dan ex ralrimiva cbvralvw ralbii bitri sylib cllift lparlift
+      caddc lliftcl rspcdva 1nn0 nn0addcld mpd lparabs2 lsubabs syl3anc lsubapp
+      lparapp2 lparbeta2 labscl lsubsub eqcomd lparind lparcl1 lparcl2 ) CDHIZA
+      BHIZJZEKUKZJZYCECALUSZMZEDBLUSZMZHIZYGYEYCYEYFNZYCYDNOZYGYCFULZCYHMZYODYJ
+      MZHIZPZYCYLPFKEYOEQZYRYLYCYTYPYIYQYKHYTYOECYHYTUMZUNYTYOEDYJUUAUNUOUPYGCG
+      ULZHIZYPYOUUBYJMZHIZPZFKRZYSFKRGKDUUBDQZUUFYSFKUUHUUCYCUUEYRUUHUUBDCHUUHU
+      MZUQUUHUUDYQYPHUUHUUBDYOYJUUIURUQUTSYGUAULZUUBHIZYOUUJYHMZUUDHIZPZFKRZGKR
+      ZUUGGKRUAKCUUJCQZUUOUUGGKUUQUUNUUFFKUUQUUKUUCUUMUUEUUQUUJCUUBHUUQUMZVAUUQ
+      UULYPUUDHUUQUUJCYOYHUURURVAUTSSYGYDUUPUAKRZYGYEYDYMYCYDTOUUKYOUUJUBULZLUS
+      ZMZYOUUBUCULZLUSZMZHIZPZFKRZGKRZUAKRUUKYOUUJUDULZVBUSZLUSZMZYOUUBUVLMZHIZ
+      PZFKRZGKRZUAKRZUUKYOUUJUVJLUSZMZYOUUBUEULZLUSZMZHIZPZFKRZGKRZUAKRZUUKYOUU
+      JUFULZLUSZMZYOUUBUGULZLUSZMZHIZPZFKRZGKRZUAKRZUUKYOUUJUVJVCUSZLUSZMZYOUUB
+      UWBVCUSZLUSZMZHIZPZFKRZGKRZUAKRZUUKYOUUJUVJUWJVDMZLUSZMZYOUUBUWBUWMVDMZLU
+      SZMZHIZPZFKRZGKRZUAKRZUUKYOUUJUXAUWJVDMZLUSZMZYOUUBVEUWMUWCMZLUSZMZHIZPZF
+      KRZGKRZUAKRZUUSUBUCABUDUEUFUGUUTUVKQZUVCUVKQZJZUVIUVRUAKUYPUVHUVQGKUYPUVG
+      UVPFKUYPUVFUVOUUKUYPUVBUVMUVEUVNHUYPUVAUVLYOUUJUYPUUTUVKLUYNUYONVFVGUYPUV
+      DUVLYOUUBUYPUVCUVKLUYNUYOTVFVGUOUPSSSUUTUVJQZUVCUWBQZJZUVIUWHUAKUYSUVHUWG
+      GKUYSUVGUWFFKUYSUVFUWEUUKUYSUVBUWAUVEUWDHUYSUVAUVTYOUUJUYSUUTUVJLUYQUYRNV
+      FVGUYSUVDUWCYOUUBUYSUVCUWBLUYQUYRTVFVGUOUPSSSUUTUWJQZUVCUWMQZJZUVIUWSUAKV
+      UBUVHUWRGKVUBUVGUWQFKVUBUVFUWPUUKVUBUVBUWLUVEUWOHVUBUVAUWKYOUUJVUBUUTUWJL
+      UYTVUANVFVGVUBUVDUWNYOUUBVUBUVCUWMLUYTVUATVFVGUOUPSSSUUTUXAQZUVCUXDQZJZUV
+      IUXJUAKVUEUVHUXIGKVUEUVGUXHFKVUEUVFUXGUUKVUEUVBUXCUVEUXFHVUEUVAUXBYOUUJVU
+      EUUTUXALVUCVUDNVFVGVUEUVDUXEYOUUBVUEUVCUXDLVUCVUDTVFVGUOUPSSSUUTUXLQZUVCU
+      XOQZJZUVIUYAUAKVUHUVHUXTGKVUHUVGUXSFKVUHUVFUXRUUKVUHUVBUXNUVEUXQHVUHUVAUX
+      MYOUUJVUHUUTUXLLVUFVUGNVFVGVUHUVDUXPYOUUBVUHUVCUXOLVUFVUGTVFVGUOUPSSSUUTU
+      YCQZUVCUYFQZJZUVIUYLUAKVUKUVHUYKGKVUKUVGUYJFKVUKUVFUYIUUKVUKUVBUYEUVEUYHH
+      VUKUVAUYDYOUUJVUKUUTUYCLVUIVUJNVFVGVUKUVDUYGYOUUBVUKUVCUYFLVUIVUJTVFVGUOU
+      PSSSUUTAQZUVCBQZJZUVIUUPUAKVUNUVHUUOGKVUNUVGUUNFKVUNUVFUUMUUKVUNUVBUULUVE
+      UUDHVUNUVAYHYOUUJVUNUUTALVULVUMNVFVGVUNUVDYJYOUUBVUNUVCBLVULVUMTVFVGUOUPS
+      SSUVJKUKZUHULZUIULZHIZUJULZVUPUVLMZVUSVUQUVLMZHIZPZUJKRZUIKRZUHKRZUVSVUOV
+      VEUHKVUOVUPKUKZJZVVDUIKVVHVUQKUKZJZVVCUJKVVJVUSKUKZJZVURVVBVVLVURJZUVJVUS
+      VHIZVVBVVMVVNJZVVBUVKUVKHIZVVOVUOVVPVVOVVHVUOVVOVVJVVHVVOVVLVVJVVOVVMVVLV
+      VMVVNNVVLVURNZOZVVJVVKNZOZVVHVVINZOZVUOVVGNZOZUVJVIOVVOVUTUVKVVAUVKHVVOVU
+      OVVKVVGVJZVVNJVUTUVKQVVOVWEVVNVVOVUOVVKVVGVWDVVOVVLVVKVVRVVJVVKTZOZVVOVVH
+      VVGVWBVUOVVGTZOVLVVMVVNTZVKVUPVUSUVJVMOVVOVUOVVKVVIVJZVVNJVVAUVKQVVOVWJVV
+      NVVOVUOVVKVVIVWDVWGVVOVVJVVIVVTVVHVVITZOVLVWIVKVUQVUSUVJVMOUOVNVVMVVNVOZJ
+      ZUVJVUSQZVVBVWMVWNJZVVBVURVWOVVMVURVWOVWMVVMVWMVWNNVVMVWLNZOZVVLVURTOVWOV
+      UTVUPVVAVUQHVWOVUTVUSVUPVUSVBUSZLUSZMZVUPVWOUVLVWSVUSVUPVWOUVKVWRLVWOUVJV
+      USVBVWMVWNTVFVFZVGVWOVVKVVGVWTVUPQVWOVVLVVKVWOVVMVVLVWQVVQOZVWFOZVWOVVHVV
+      GVWOVVJVVHVWOVVLVVJVXBVVSOZVWAOVWHOVUPVUSVPVQVRVWOVVAVUSVUQVWSMZVUQVWOUVL
+      VWSVUSVUQVXAVGVWOVVKVVIVXEVUQQVXCVWOVVJVVIVXDVWKOVUQVUSVPVQVRUOVNVWMVWNVO
+      ZJZVVBUVJVSVTMZVBUSZVXIHIZVXGVXHKUKZVXJVXGUVJWDUKZVXKVXGVUOVEUVJVHIZJVXLV
+      XGVUOVXMVXGVVHVUOVXGVVJVVHVXGVVLVVJVXGVVMVVLVXGVWMVVMVWMVXFNZVWPOVVQOZVVS
+      OZVWAOZVWCOZVXGVEVUSUVJVXGVEVEKUKZVXGWAWBWEVXGVUSVXGVVLVVKVXOVWFOZWEZVXGU
+      VJVXRWEZVXGVUSVXTWCVXGVUSUVJVHIZVUSUVJWFIZUVJVUSWGZJVXGVYDVYEVXGVUSUVJVYA
+      VYBVXGVWMVWLVXNVVMVWLTOWHVXGUVJVUSVWMVXFTWIVKVXGVUSUVJVYAVYBWJVNZWKVKUVJW
+      LWOUVJWMOVXHVIOVXGVUTVXIVVAVXIHVXGVWEVYCJVUTVXIQVXGVWEVYCVXGVUOVVKVVGVXRV
+      XTVXGVVHVVGVXQVWHOVLVYFVKVUPVUSUVJWNOVXGVWJVYCJVVAVXIQVXGVWJVYCVXGVUOVVKV
+      VIVXRVXTVXGVVJVVIVXPVWKOVLVYFVKVUQVUSUVJWNOUOVNWPWPWQWRWRWRVVFVUPUUBHIZYO
+      VUPUVLMZUVNHIZPZFKRZGKRZUHKRUVSVVEVYLUHKVVEVURVYHYOVUQUVLMZHIZPZFKRZUIKRV
+      YLVVDVYPUIKVVCVYOUJFKVUSYOQZVVBVYNVURVYQVUTVYHVVAVYMHVYQVUSYOVUPUVLVYQUMZ
+      UNVYQVUSYOVUQUVLVYRUNUOUPWSWTVYPVYKUIGKVUQUUBQZVYOVYJFKVYSVURVYGVYNVYIVYS
+      VUQUUBVUPHVYSUMZUQZVYSVYMUVNVYHHVYSVUQUUBYOUVLVYTURUQUTSWSXAWTVYLUVRUHUAK
+      VUPUUJQZVYKUVQGKWUBVYJUVPFKWUBVYGUUKVYIUVOWUBVUPUUJUUBHWUBUMZVAZWUBVYHUVM
+      UVNHWUBVUPUUJYOUVLWUCURVAUTSSWSXAXBVUOUWBKUKZJZUVJUWBHIZUWIJZJZVURVUSVUPU
+      XBMZVUSVUQUXEMZHIZPZUJKRZUIKRZUHKRZUXKWUIWUOUHKWUIVVGJZWUNUIKWUQVVIJZWUMU
+      JKWURVVKJZVURWULWUSVURJZWULVUSVSXEMZVEVUPXCUSUSZUVTMZVCUSZWVAVEVUQXCUSUSZ
+      UWCMZVCUSZHIZWUTWVCWVFHIZWVHWUTWVBWVEHIZWVIWUTVURVXSWVJWUSVURTVXSWUTWAWBZ
+      VUPVUQVEXDZVQWUTWVJYOWVBUVTMZYOWVEUWCMZHIZPZWVJWVIPZFKWVAYOWVAQZWVOWVIWVJ
+      WVRWVMWVCWVNWVFHWVRYOWVAWVBUVTWVRUMZUNWVRYOWVAWVEUWCWVSUNUOUPZWUTWVBUUBHI
+      ZWVMUWDHIZPZFKRZWVPFKRZGKWVEUUBWVEQZWWCWVPFKWWFWWAWVJWWBWVOWWFUUBWVEWVBHW
+      WFUMZUQWWFUWDWVNWVMHWWFUUBWVEYOUWCWWGURUQUTSZWUTUWHWWDGKRZUAKWVBUUJWVBQZU
+      WGWWDGKWWJUWFWWCFKWWJUUKWWAUWEWWBWWJUUJWVBUUBHWWJUMZVAWWJUWAWVMUWDHWWJUUJ
+      WVBYOUVTWWKURVAUTSSZWUTWUHUWIWUTWUIWUHWUTWUQWUIWUTWURWUQWUTWUSWURWUSVURNZ
+      WURVVKNOZWUQVVINOZWUIVVGNOZWUFWUHTOWUGUWITZOWUTVVGVXSWVBKUKZWUTWUQVVGWWOW
+      UIVVGTOZWVKVEVUPXFZVQXGWUTVVIVXSWVEKUKZWUTWURVVIWWNWUQVVITOZWVKVEVUQXFZVQ
+      XGWUTVUSVSWUTWUSVVKWWMWURVVKTOZVSKUKZWUTXHWBXIXGXJWVCWVFXKOWUTWUJWVDWUKWV
+      GHWUTVUOVVKVVGWUJWVDQZWUTWUFVUOWUTWUIWUFWWPWUFWUHNOZVUOWUENZOWXDWWSUVJVUP
+      VUSXLZXMWUTWUEVVKVVIWUKWVGQWUTWUFWUEWXGVUOWUETZOWXDWXBUWBVUQVUSXLXMUOVNWQ
+      WRWRWRWUPVYGYOVUPUXBMZUXFHIZPZFKRZGKRZUHKRUXKWUOWXOUHKWUOVURWXKYOVUQUXEMZ
+      HIZPZFKRZUIKRWXOWUNWXSUIKWUMWXRUJFKVYQWULWXQVURVYQWUJWXKWUKWXPHVYQVUSYOVU
+      PUXBVYRUNVYQVUSYOVUQUXEVYRUNUOUPWSWTWXSWXNUIGKVYSWXRWXMFKVYSVURVYGWXQWXLW
+      UAVYSWXPUXFWXKHVYSVUQUUBYOUXEVYTURUQUTSWSXAWTWXOUXJUHUAKWUBWXNUXIGKWUBWXM
+      UXHFKWUBVYGUUKWXLUXGWUDWUBWXKUXCUXFHWUBVUPUUJYOUXBWUCURVAUTSSWSXAXBWUFUWJ
+      KUKZUWMKUKZJZJZWUHUWJUWMHIZUWTJZJZJZVURVUSVUPUXMMZVUSVUQUXPMZHIZPZUJKRZUI
+      KRZUHKRZUYBWYGWYMUHKWYGVVGJZWYLUIKWYOVVIJZWYKUJKWYPVVKJZVURWYJWYQVURJZWYJ
+      VUSVUPUVTMZVUSVUPUWKMZVDMZVUSVUQUWCMZVUSVUQUWNMZVDMZHIZWYRWYSXUBHIZWYTXUC
+      HIZXUEWYRVURXUFWYQVURTZWYRVURYOVUPUVTMZYOVUQUWCMZHIZPZVURXUFPFKVUSYOVUSQZ
+      XUKXUFVURXUMXUIWYSXUJXUBHXUMYOVUSVUPUVTXUMUMZUNXUMYOVUSVUQUWCXUNUNUOUPWYR
+      VYGXUIUWDHIZPZFKRZXULFKRGKVUQUUBVUQQZXUPXULFKXURVYGVURXUOXUKXURUUBVUQVUPH
+      XURUMZUQZXURUWDXUJXUIHXURUUBVUQYOUWCXUSURUQUTSWYRUWHXUQGKRUAKVUPUUJVUPQZU
+      WGXUQGKXVAUWFXUPFKXVAUUKVYGUWEXUOXVAUUJVUPUUBHXVAUMZVAZXVAUWAXUIUWDHXVAUU
+      JVUPYOUVTXVBURVAUTSSWYRWUHUWIWYRWYFWUHWYRWYGWYFWYRWYOWYGWYRWYPWYOWYRWYQWY
+      PWYQVURNZWYPVVKNOZWYOVVINOZWYGVVGNOZWYCWYFTOZWUHWYENOWWQOZWYRWYOVVGXVFWYG
+      VVGTOZXGWYRWYPVVIXVEWYOVVITOZXGWYRWYQVVKXVDWYPVVKTOZXGXJWYRVURXUGXUHWYRVU
+      RYOVUPUWKMZYOVUQUWNMZHIZPZVURXUGPFKVUSXUMXVOXUGVURXUMXVMWYTXVNXUCHXUMYOVU
+      SVUPUWKXUNUNXUMYOVUSVUQUWNXUNUNUOUPWYRVYGXVMUWOHIZPZFKRZXVPFKRGKVUQXURXVR
+      XVPFKXURVYGVURXVQXVOXUTXURUWOXVNXVMHXURUUBVUQYOUWNXUSURUQUTSWYRUWSXVSGKRU
+      AKVUPXVAUWRXVSGKXVAUWQXVRFKXVAUUKVYGUWPXVQXVCXVAUWLXVMUWOHXVAUUJVUPYOUWKX
+      VBURVAUTSSWYRWYEUWTWYRWYFWYEXVHWUHWYETOWYDUWTTOXVJXGXVKXGXVLXGXJZWYSXUBWY
+      TXUCXOVQWYRWYHXUAWYIXUDHWYRVUOWXTJZVVKVVGJZJWYHXUAQWYRXWAXWBWYRVUOWXTWYRW
+      UFVUOWYRWYCWUFWYRWYGWYCXVGWYCWYFNOZWUFWYBNOZWXHOZWYRWYBWXTWYRWYCWYBXWCWUF
+      WYBTOZWXTWYANOZVKWYRVVKVVGXVLXVJVKZVKUVJUWJVUPVUSXNOWYRWUEWYAJZVVKVVIJZJW
+      YIXUDQWYRXWIXWJWYRWUEWYAWYRWUFWUEXWDWXJOZWYRWYBWYAXWFWXTWYATOZVKWYRVVKVVI
+      XVLXVKVKVKUWBUWMVUQVUSXNOUOVNWQWRWRWRWYNVYGYOVUPUXMMZUXQHIZPZFKRZGKRZUHKR
+      UYBWYMXWQUHKWYMVURXWMYOVUQUXPMZHIZPZFKRZUIKRXWQWYLXXAUIKWYKXWTUJFKVYQWYJX
+      WSVURVYQWYHXWMWYIXWRHVYQVUSYOVUPUXMVYRUNVYQVUSYOVUQUXPVYRUNUOUPWSWTXXAXWP
+      UIGKVYSXWTXWOFKVYSVURVYGXWSXWNWUAVYSXWRUXQXWMHVYSVUQUUBYOUXPVYTURUQUTSWSX
+      AWTXWQUYAUHUAKWUBXWPUXTGKWUBXWOUXSFKWUBVYGUUKXWNUXRWUDWUBXWMUXNUXQHWUBVUP
+      UUJYOUXMWUCURVAUTSSWSXAXBWYGVURVUSVUPUYDMZVUSVUQUYGMZHIZPZUJKRZUIKRZUHKRZ
+      UYMWYGXXGUHKWYOXXFUIKWYPXXEUJKWYQVURXXDWYRXXDWVDWYTVDMZVEXUCWVFLUSMZHIZWY
+      RWVIXUGXXKWYRWVJWVIWYRVURVXSWVJXUHVXSWYRWAWBZWVLVQWYRWVPWVQFKWVAWVTWYRWWD
+      WWEGKWVEWWHWYRUWHWWIUAKWVBWWLXVIWYRVVGVXSWWRXVJXXLWWTVQXGWYRVVIVXSWXAXVKX
+      XLWXCVQXGWYRVUSVSXVLWXEWYRXHWBXIXGXJXVTWVCWVFWYTXUCXPVQWYRXXBXXIXXCXXJHWY
+      RXXBWUJWYTVDMZXXIWYRUXAKUKZWXTJZXWBJXXBXXMQWYRXXOXWBWYRXXNWXTWYRVUOXXNXWE
+      UVJXQOXWGVKXWHVKUXAUWJVUPVUSXNOWYRWUJWVDWYTVDWYRVUOVVKVVGWXFXWEXVLXVJWXIX
+      MUNVRWYRXXJXXCWYRWUEWYAVVIVJZVXSVVKJZJZVEVUSWFIZJXXJXXCQWYRXXRXXSWYRXXPXX
+      QWYRWUEWYAVVIXWKXWLXVKVLWYRVXSVVKXXLXVLVKVKWYRVUSXVLWCVKUWBUWMVEVUSVUQXRO
+      XSUOVNWQWRWRWRXXHVYGYOVUPUYDMZUYHHIZPZFKRZGKRZUHKRUYMXXGXYDUHKXXGVURXXTYO
+      VUQUYGMZHIZPZFKRZUIKRXYDXXFXYHUIKXXEXYGUJFKVYQXXDXYFVURVYQXXBXXTXXCXYEHVY
+      QVUSYOVUPUYDVYRUNVYQVUSYOVUQUYGVYRUNUOUPWSWTXYHXYCUIGKVYSXYGXYBFKVYSVURVY
+      GXYFXYAWUAVYSXYEUYHXXTHVYSVUQUUBYOUYGVYTURUQUTSWSXAWTXYDUYLUHUAKWUBXYCUYK
+      GKWUBXYBUYJFKWUBVYGUUKXYAUYIWUDWUBXXTUYEUYHHWUBVUPUUJYOUYDWUCURVAUTSSWSXA
+      XBXTOYGYCCKUKYNCDYAOXGYGYCDKUKYNCDYBOXGYEYFTXGXJ $.
+  $}
+
+  ${
+    $d h q t $.
+    $( The complete development ` LCd ` of ~ df-lcd is defined on all codes
+       of terms.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcdfn $p |- LCd Fn NN0 $=
+      ( vt vh vq clcdev cvv cv c3 cdiv co cfl cfv cmo cc0 wceq c2 cnc1st cnc2nd
+      clabs clsub cif clapp csb cmpo df-lcd nn0frecs1 ) DABEECAFZGHIJKUFGLIZMNU
+      FUGONCFZBFZKRKUHPKZGLIONMUHQKUIKZUJGHIJKUIKSKIUJUIKUKUAITTTUBUCABCUDUE $.
+  $}
+
+  ${
+    $d h q t T $.
+    $( The value of the complete development at a term ` T ` , unfolded from
+       its definition ~ df-lcd with ~ nn0frecsval .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lcdeval $p |- ( T e. NN0 -> ( LCd ` T ) = if ( ( T mod 3 ) = 0 , T , if
+        ( ( T mod 3 ) = 2 , ( LAbs ` ( ( LCd |` ( 0 ..^ T ) ) ` ( |_ ` ( T / 3
+        ) ) ) ) , if ( ( ( NC1st ` ( |_ ` ( T / 3 ) ) ) mod 3 ) = 2 , ( 0 (
+        LSub ` ( ( LCd |` ( 0 ..^ T ) ) ` ( |_ ` ( ( NC1st ` ( |_ ` ( T / 3 ) )
+        ) / 3 ) ) ) ) ( ( LCd |` ( 0 ..^ T ) ) ` ( NC2nd ` ( |_ ` ( T / 3 ) ) )
+        ) ) , ( ( ( LCd |` ( 0 ..^ T ) ) ` ( NC1st ` ( |_ ` ( T / 3 ) ) ) )
+        LApp ( ( LCd |` ( 0 ..^ T ) ) ` ( NC2nd ` ( |_ ` ( T / 3 ) ) ) ) ) ) )
+        ) ) $=
+      ( vt vq vh c3 cmo co cc0 wceq c2 cdiv cfl cfv clabs cif cvv oveq1d fveq2d
+      clapp fveq12d wcel clcdev cfzo cres cnc1st cnc2nd clsub elexd fvexd ovexd
+      cn0 id ifexd cv df-lcd wa simpll eqeq1d simplr simpr eqtrd eqidd oveq123d
+      csb oveq12d ifbieq12d csbied nn0frecsval syl2anc ) AUKUAZVJAEFGZHIZAVKJIZ
+      AEKGZLMZUBHAUCGUDZMZNMZVOUEMZEFGZJIZHVOUFMZVPMZVSEKGZLMZVPMZUGMZGZVSVPMZW
+      CSGZOZOZOZPUAAUBMWMIVJULZVJVLAWLPPVJAUKWNUHVJVMVRWKPPVJVQNUIVJWAWHWJPPVJH
+      WCWGUJVJWIWCSUJUMUMUMBCBUNZEKGZLMZWOEFGZHIZWOWRJIZCUNZDUNZMZNMZXAUEMZEFGZ
+      JIZHXAUFMZXBMZXEEKGZLMZXBMZUGMZGZXEXBMZXISGZOZOZOZVDWMDUBAPBDCUOWOAIZXBVP
+      IZUPZCWQXSWMPYBWPLUIYBXAWQIZUPZWSVLWOXRAWLYDWRVKHYDWOAEFXTYAYCUQZQZURYEYD
+      WTVMXDXQVRWKYDWRVKJYFURYDXCVQNYDXAVOXBVPXTYAYCUSZYDXAWQVOYBYCUTYDWPVNLYDW
+      OAEKYEQRVAZTRYDXGWAXNXPWHWJYDXFVTJYDXEVSEFYDXAVOUEYHRZQURYDHHXIWCXMWGYDXL
+      WFUGYDXKWEXBVPYGYDXJWDLYDXEVSEKYIQRTRYDHVBYDXHWBXBVPYGYDXAVOUFYHRTZVCYDXO
+      WIXIWCSYDXEVSXBVPYGYITYJVEVFVFVFVGVHVI $.
+  $}
+
+  ${
+    $( The complete development of a variable is the variable.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lcdvar $p |- ( N e. NN0 -> ( LCd ` ( LVar ` N ) ) = ( LVar ` N ) ) $=
+      ( cn0 wcel clvar cfv clcdev c3 cmo co cc0 wceq c2 cdiv cfl cfzo clabs cif
+      cres syl eqtrd cnc1st cnc2nd clsub clapp id lvarcl lcdeval lvarval oveq1d
+      cmul nn0mod3a iftrued ) ABCZADEZFEZUNGHIZJKZUNUPLKUNGMINEZFJUNOIRZEPEURUA
+      EZGHILKJURUBEUSEZUTGMINEUSEUCEIUTUSEVAUDIQQZQZUNUMUNBCZUOVCKUMUMVDUMUEZAU
+      FSUNUGSUMUQUNVBUMUPGAUJIZGHIZJUMUNVFGHUMUMUNVFKVEAUHSUIUMUMVGJKVEAUKSTULT
+      $.
+  $}
+
+  ${
+    $( The complete development of an abstraction is the abstraction of the
+       complete development of the body.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcdabs $p |- ( A e. NN0 -> ( LCd ` ( LAbs ` A ) ) = ( LAbs ` ( LCd ` A
+        ) ) ) $=
+      ( cn0 wcel clabs cfv clcdev c3 cdiv co cfl cc0 cfzo cmo c2 cif syl oveq1d
+      wceq eqtrd fveq2d cres cnc1st cnc2nd clsub id labscl lcdeval cmul labsval
+      clapp caddc nn0mod3c wne 2ne0 a1i eqnetrd neneqd iffalsed iftrued nn0fl3c
+      clt wbr labsgt nn0frecsres syl3anc ) ABCZADEZFEZVGGHIZJEZFKVGLIUAZEZDEZAF
+      EZDEZVFVHVGGMIZNRZVMVJUBEZGMINRKVJUCEVKEZVRGHIJEVKEUDEIVRVKEVSUJIOZOZVMVF
+      VHVPKRZVGWAOZWAVFVGBCZVHWCRVFVFWDVFUEZAUFPZVGUGPVFWBVGWAVFVPKVFVPNKVFVPGA
+      UHINUKIZGMIZNVFVGWGGMVFVFVGWGRWEAUIPZQVFVFWHNRWEAULPSZNKUMVFUNUOUPUQURSVF
+      VQVMVTWJUSSVFVMAVKEZDEVOVFVLWKDVFVJAVKVFVJWGGHIZJEZAVFVIWLJVFVGWGGHWIQTVF
+      VFWMARWEAUTPSTTVFWKVNDVFWDVFAVGVAVBZWKVNRWFWEVFVFWNWEAVCPFAVGVDVETSS $.
+  $}
+
+  ${
+    $( The complete development of an application, before the case
+       distinction on the function part.  Lemma for ~ lcdbeta and ~ lcdapp .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    lcdapplem $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( LCd ` ( A LApp B ) ) =
+        if ( ( A mod 3 ) = 2 , ( 0 ( LSub ` ( ( LCd |` ( 0 ..^ ( A LApp B ) ) )
+        ` ( |_ ` ( A / 3 ) ) ) ) ( LCd ` B ) ) , ( ( LCd ` A ) LApp ( LCd ` B )
+        ) ) ) $=
+      ( clapp co clcdev cfv c3 cdiv cfl cmo c2 wceq cc0 clsub syl2anc c1 oveq1d
+      cif eqtrd fveq2d cn0 wcel wa cnc1st cnc2nd cfzo clabs simpl simpr lappcl2
+      cres lcdeval syl cncpair cmul caddc lappval ncpaircl nn0mod3b wne ax-1ne0
+      a1i eqnetrd neneqd iffalsed 1ne2 nn0fl3b eqidd oveq123d oveq12d ifbieq12d
+      eqeq1d nc1stpair nc2ndpair clt lapplt2 nn0frecsres syl3anc oveq2d lapplt1
+      wbr ifeq12d ) AUAUBZBUAUBZUCZABCDZEFZWFGHDZIFZUDFZGJDZKLZMWIUEFZEMWFUFDUK
+      ZFZWJGHDZIFZWNFZNFZDZWJWNFZWOCDZRZAGJDZKLZMBEFZAGHDZIFZWNFZNFZDZAEFZXFCDZ
+      RZWEWGWFGJDZKLZWIWNFUGFZXCRZXCWEWGXOMLZWFXRRZXRWEWFUAUBZWGXTLWEWCWDYAWCWD
+      UHZWCWDUIZABUJOZWFULUMWEXSWFXRWEXOMWEXOPMWEXOGABUNDZUODPUPDZGJDZPWEWFYFGJ
+      WEWCWDWFYFLYBYCABUQOZQWEYEUAUBZYGPLWEWCWDYIYBYCABUROZYEUSUMSZPMUTWEVAVBVC
+      VDVESWEXPXQXCWEXOKWEXOPKYKPKUTWEVFVBVCVDVESWEXCXEMBWNFZXJDZAWNFZYLCDZRZXN
+      WEXCYEUDFZGJDZKLZMYEUEFZWNFZYQGHDZIFZWNFZNFZDZYQWNFZUUACDZRYPWEWLYSWTXBUU
+      FUUHWEWKYRKWEWJYQGJWEWIYEUDWEWIYFGHDZIFZYEWEWHUUIIWEWFYFGHYHQTWEYIUUJYELY
+      JYEVGUMSZTZQVLWEMMWOUUAWSUUEWEWRUUDNWEWQUUCWNWEWPUUBIWEWJYQGHUULQTTTWEMVH
+      ZWEWMYTWNWEWIYEUEUUKTTZVIWEXAUUGWOUUACWEWJYQWNUULTUUNVJVKWEYSXEUUFUUHYMYO
+      WEYRXDKWEYQAGJWEWCWDYQALYBYCABVMOZQVLWEMMUUAYLUUEXJWEUUDXINWEUUCXHWNWEUUB
+      XGIWEYQAGHUUOQTTTUUMWEYTBWNWEWCWDYTBLYBYCABVNOTZVIWEUUGYNUUAYLCWEYQAWNUUO
+      TUUPVJVKSWEXEYMXKYOXMWEYLXFMXJWEYAWDBWFVOWAZYLXFLYDYCWEWCWDUUQYBYCABVPOEB
+      WFVQVRZVSWEYNXLYLXFCWEYAWCAWFVOWAZYNXLLYDYBWEWCWDUUSYBYCABVTOEAWFVQVRUURV
+      JWBSS $.
+  $}
+
+  ${
+    $( The complete development of an applied abstraction substitutes the
+       developed argument into the developed body.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    lcdbeta $p |- ( ( A e. NN0 /\ B e. NN0 ) -> ( LCd ` ( ( LAbs ` A ) LApp
+        B ) ) = ( 0 ( LSub ` ( LCd ` A ) ) ( LCd ` B ) ) ) $=
+      ( cn0 wcel cfv co clcdev cc0 c3 cdiv cfl clsub cmo wceq syl syl2anc eqtrd
+      c2 fveq2d clt clabs clapp cfzo cres cif simpl labscl simpr lcdapplem cmul
+      wa caddc labsval oveq1d nn0mod3c iftrued nn0fl3c oveqd wbr lappcl2 nn0red
+      labsgt lapplt1 lttrd nn0frecsres syl3anc ) ACDZBCDZUKZAUAEZBUBFZGEZHBGEZV
+      JIJFZKEZGHVKUCFUDZEZLEZFZHVMAGEZLEZFZVIVLVJIMFZRNZVSVJGEVMUBFZUEZVSVIVJCD
+      ZVHVLWFNVIVGWGVGVHUFZAUGOZVGVHUHZVJBUIPVIWDVSWEVIWCIAUJFRULFZIMFZRVIVJWKI
+      MVIVGVJWKNWHAUMOZUNVIVGWLRNWHAUOOQUPQVIVSHVMAVPEZLEZFWBVIVRWOHVMVIVQWNLVI
+      VOAVPVIVOWKIJFZKEZAVIVNWPKVIVJWKIJWMUNSVIVGWQANWHAUQOQSSURVIWOWAHVMVIWNVT
+      LVIVKCDZVGAVKTUSWNVTNVIWGVHWRWIWJVJBUTPZWHVIAVJVKVIAWHVAVIVJWIVAVIVKWSVAV
+      IVGAVJTUSWHAVBOVIWGVHVJVKTUSWIWJVJBVCPVDGAVKVEVFSURQQ $.
+  $}
+
+  ${
+    $( A term whose remainder modulo 3 is 2 is an abstraction, of the
+       integer third of the term.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    labsmod3 $p |- ( ( A e. NN0 /\ ( A mod 3 ) = 2 ) -> A = ( LAbs ` ( |_ `
+        ( A / 3 ) ) ) ) $=
+      ( cn0 wcel c3 cmo co c2 wceq wa cdiv cfl cfv cmul caddc clabs crp a1i syl
+      cr eqtrd simpl nn0red 3rp flpmodeq syl2anc oveq2d nn0fl3cl nn0cnd mulcomd
+      simpr cc 3cn oveq1d labsval eqcomd eqtr3d ) ABCZADEFZGHZIZADJFKLZDMFZURNF
+      ZAVAOLZUTASCDPCZVCAHUTAUQUSUAZUBVEUTUCQADUDUEUTVCDVAMFZGNFZVDUTVCVBGNFVHU
+      TURGVBNUQUSUJUFUTVBVGGNUTVADUTVAUTUQVABCZVFAUGRZUHDUKCUTULQUIUMTUTVDVHUTV
+      IVDVHHVJVAUNRUOTUP $.
+  $}
+
+  ${
+    $d a A $.
+    $d a B $.
+    $( The complete development of an application whose function part is not
+       an abstraction develops both parts.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcdapp $p |- ( ( ( A e. NN0 /\ B e. NN0 ) /\ -. E. a e. NN0 A = ( LAbs
+        ` a ) ) -> ( LCd ` ( A LApp B ) ) = ( ( LCd ` A ) LApp ( LCd ` B ) ) )
+        $=
+      ( cn0 wcel wa cv clabs cfv wceq wrex clapp co clcdev c3 cc0 simpl syl2anc
+      syl simpr wn cmo c2 cdiv cfl cfzo cres clsub lcdapplem wi nn0fl3cl fveq2d
+      cif eqeq2d labsmod3 rspcedvd ex mtod iffalsed eqtrd ) ADEZBDEZFZACGZHIZJZ
+      CDKZUAZFZABLMZNIZAOUBMUCJZPBNIZAOUDMUEIZNPVJUFMUGIUHIMZANIVMLMZUMZVPVIVAV
+      BVKVQJVIVCVAVCVHQZVAVBQZSVIVCVBVRVAVBTSABUIRVIVLVOVPVIVLVGVCVHTVIVCVLVGUJ
+      VRVCVLVGVCVLFZVFAVNHIZJZCVNDVTVAVNDEVTVCVAVCVLQVSSZAUKSVTVDVNJZFZVEWAAWEV
+      DVNHVTWDTULUNVTVAVLWBWCVCVLTAUORUPUQSURUSUT $.
+  $}
+
+  ${
+    $d a b n u v w x $.
+    $d a b n u v w x A $.
+    $( The complete development of a term is a term.  Proved by induction
+       with ~ ltermind , carrying the statement for the body of an abstraction
+       along.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lcdcl $p |- ( A e. NN0 -> ( LCd ` A ) e. NN0 ) $=
+      ( vv vw cn0 wcel clcdev cfv cv clabs wceq wi wral wa fveq2d eleq1d eqeq1d
+      id syl simpl simpr vx vn va vb clvar imbi1d ralbidv anbi12d lvarcl lcdvar
+      vu clapp co mpbird wne lvarneabs syl2anc neneqd pm2.21d ralrimiva jca cc0
+      wrex clsub eqeq2d imbi12d rspcdva mpd lsubcl syl3anc oveq1d lcdbeta eqtrd
+      a1i ex rexlimdva imp wn lappcl2 lcdapp pm2.61dan lappneabs cbvralvw sylib
+      0nn0 labscl lcdabs wb labs11 mpbid ltermind simpld ) ADEAFGZDEZABHZIGZJZW
+      OFGZDEZKZBDLZUAHZFGZDEZXBWPJZWSKZBDLZMUBHZUEGZFGZDEZXIWPJZWSKZBDLZMUCHZFG
+      ZDEZXOWPJZWSKZBDLZMZUDHZFGZDEZYBWPJZWSKZBDLZMZXOYBULUMZFGZDEZYIWPJZWSKZBD
+      LZMZXOIGZFGZDEZYPWPJZWSKZBDLZMZWNXAMUAAUBUCUDXBXIJZXDXKXGXNUUCXCXJDUUCXBX
+      IFUUCQZNOUUCXFXMBDUUCXEXLWSUUCXBXIWPUUDPUFUGUHXBXOJZXDXQXGXTUUEXCXPDUUEXB
+      XOFUUEQZNOUUEXFXSBDUUEXEXRWSUUEXBXOWPUUFPUFUGUHXBYBJZXDYDXGYGUUGXCYCDUUGX
+      BYBFUUGQZNOUUGXFYFBDUUGXEYEWSUUGXBYBWPUUHPUFUGUHXBYIJZXDYKXGYNUUIXCYJDUUI
+      XBYIFUUIQZNOUUIXFYMBDUUIXEYLWSUUIXBYIWPUUJPUFUGUHXBYPJZXDYRXGUUAUUKXCYQDU
+      UKXBYPFUUKQZNOUUKXFYTBDUUKXEYSWSUUKXBYPWPUULPUFUGUHXBAJZXDWNXGXAUUMXCWMDU
+      UMXBAFUUMQZNOUUMXFWTBDUUMXEWQWSUUMXBAWPUUNPUFUGUHXHDEZXKXNUUOXKXIDEZUUOUU
+      OUUPUUOQZXHUIRUUOXJXIDUUOUUOXJXIJUUQXHUJROUNUUOXMBDUUOWODEZMZXLWSUUSXIWPU
+      USUUOUURXIWPUOUUOUURSUUOUURTWOXHUPUQURUSUTVAXODEZYBDEZMZYAYHMZYOUVBUVCMZY
+      KYNUVDXOUKHZIGZJZUKDVCZYKUVDUVHYKUVDUVGYKUKDUVDUVEDEZMZUVGYKUVJUVGMZYKVBY
+      CUVEFGZVDGUMZDEZUVKUVLDEZVBDEZYDUVNUVKUVGUVOUVJUVGTZUVKXSUVGUVOKBDUVEWOUV
+      EJZXRUVGWSUVOUVRWPUVFXOUVRWOUVEIUVRQZNVEUVRWRUVLDUVRWOUVEFUVSNOVFUVKYAXTU
+      VKUVCYAUVKUVDUVCUVKUVJUVDUVJUVGSZUVDUVISRZUVBUVCTZRZYAYHSZRXQXTTRUVKUVJUV
+      IUVTUVDUVITRZVGVHUVPUVKWEVNUVKYHYDUVKUVCYHUWCYAYHTZRYDYGSZRUVLYCVBVIVJUVK
+      YJUVMDUVKYJUVFYBULUMZFGZUVMUVKYIUWHFUVKXOUVFYBULUVQVKNUVKUVIUVAUWIUVMJUWE
+      UVKUVBUVAUVKUVDUVBUWAUVBUVCSZRUUTUVATZRUVEYBVLUQVMOUNVOVPVQUVDUVHVRZMZYKX
+      PYCULUMZDEZUWMXQYDUWOUWMYAXQUWMUVCYAUWMUVDUVCUVDUWLSZUWBRZUWDRXQXTSZRUWMY
+      HYDUWMUVCYHUWQUWFRUWGRXPYCVSUQUWMYJUWNDUWMUVBUWLMYJUWNJUWMUVBUWLUWMUUTUVA
+      UWMUVBUUTUWMUVDUVBUWPUWJRZUUTUVASZRUWMUVBUVAUWSUWKRVAUVDUWLTVAXOYBUKVTROU
+      NWAUVDYICHZIGZJZUXAFGZDEZKZCDLYNUVDUXFCDUVDUXADEZMZUXCUXEUXHYIUXBUXHUUTUV
+      AUXGYIUXBUOUXHUVBUUTUXHUVDUVBUVDUXGSUWJRZUWTRUXHUVBUVAUXIUWKRUVDUXGTXOYBU
+      XAWBVJURUSUTUXFYMCBDUXAWOJZUXCYLUXEWSUXJUXBWPYIUXJUXAWOIUXJQZNZVEUXJUXDWR
+      DUXJUXAWOFUXKNOZVFWCWDVAVOUUTYAUUBUUTYAMZYRUUAUXNYRXPIGZDEZUXNXQUXPUXNYAX
+      QUUTYATZUWRRXPWFRUXNYQUXODUXNUUTYQUXOJUUTYASZXOWGROUNUXNYPUXBJZUXEKZCDLUU
+      AUXNUXTCDUXNUXGMZUXSUXEUYAUXSMZXQUXEUYBYAXQUYBUXNYAUYBUYAUXNUYAUXSSZUXNUX
+      GSRZUXQRUWRRUYBXPUXDDUYBXOUXAFUYBUXSXOUXAJZUYAUXSTUYBUUTUXGUXSUYEWHUYBUXN
+      UUTUYDUXRRUYBUYAUXGUYCUXNUXGTRXOUXAWIUQWJNOWJVOUTUXTYTCBDUXJUXSYSUXEWSUXJ
+      UXBWPYPUXLVEUXMVFWCWDVAVOWKWL $.
+  $}
+
+  ${
+    $d a b c d u v x y $.
+    $d x y A $.
+    $d x y B $.
+    $( Every parallel reduct of a term reduces in parallel to the complete
+       development of the term.  This is the theorem par__beta__cd of Nipkow's
+       Isabelle theory ParRed, due to Takahashi.  Proved by rule induction with
+       ~ lparind .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lparcd $p |- ( A LPar B -> B LPar ( LCd ` A ) ) $=
+      ( cv clcdev cfv clpar wbr clabs clapp co cc0 wceq wa simpr fveq2d breq12d
+      simpl cn0 wcel syl vy vx va vb vd vc vu clvar clsub lparvar lcdvar breq2d
+      vv id mpbird lparabs2 lcdabs wrex mpbid lparabsinv syl2anc lcdcl lparabsr
+      breq1d eqtrd syl3anc lparbeta2 oveq1d lcdbeta ex rexlimdva mpd imp wn jca
+      lparapp2 lcdapp pm2.61dan 0nn0 a1i lparsub lparind ) UACZUBCZDEZFGUCCZUHE
+      ZWGDEZFGZUDCZWFDEZFGZUECZUFCZDEZFGZWJHEZWFHEZDEZFGZWJWMIJZWFWNIJZDEZFGZKW
+      MWJUIEJZWRWNIJZDEZFGZBADEZFGUBUAABUCUDUFUEWDWGLZWCWGLZMZWCWGWEWHFXJXKNXLW
+      DWGDXJXKQOPWDWFLZWCWJLZMZWCWJWEWKFXMXNNXOWDWFDXMXNQOPWDWNLZWCWMLZMZWCWMWE
+      WOFXPXQNXRWDWNDXPXQQOPWDWRLZWCWQLZMZWCWQWEWSFXSXTNYAWDWRDXSXTQOPWDXBLZWCX
+      ALZMZWCXAWEXCFYBYCNYDWDXBDYBYCQOPWDXFLZWCXELZMZWCXEWEXGFYEYFNYGWDXFDYEYFQ
+      OPWDALZWCBLZMZWCBWEXIFYHYINYJWDADYHYIQOPWFRSZWIWGWGFGZYKYKYLYKUNZWFUJTYKW
+      HWGWGFYKYKWHWGLYMWFUKTULUOYKWJRSZMZWFWJFGZWLMZMZWTWQWKHEZFGZYRWLYTYRYQWLY
+      OYQNYPWLNZTWJWKUPTYRWSYSWQFYRYKWSYSLYRYOYKYOYQQYKYNQZTWFUQTULUOYOWNRSZWMR
+      SZMZMZYQWNWMFGZWPMZMZMZWFUGCZHEZLZUGRURZXDUUJUUNXDUUJUUMXDUGRUUJUUKRSZMZU
+      UMXDUUPUUMMZUUKUMCZFGZWJUURHEZLZMZUMRURZXDUUQUUOUULWJFGZUVCUUQUUPUUOUUPUU
+      MQZUUJUUONZTUUQYPUVDUUQYQYPUUQUUIYQUUQUUJUUIUUQUUPUUJUVEUUJUUOQZTUUFUUINZ
+      TYQUUHQZTYPWLQTUUQWFUULWJFUUPUUMNZVDUSUUKWJUMUTVAUUQUVBXDUMRUUQUURRSZMZUV
+      BXDUVLUVBMZXDUUTWMIJZKWOUUKDEZUIEJZFGZUVMUURUVOFGZWPUVQUVMUVKUVORSZUUTUVO
+      HEZFGZUVRUVMUVLUVKUVLUVBQZUUQUVKNTUVMUUOUVSUVMUUPUUOUVMUUQUUPUVMUVLUUQUWB
+      UUQUVKQTZUVETZUVFTZUUKVBTUVMWLUWAUVMYQWLUVMUUIYQUVMUUJUUIUVMUUPUUJUWDUVGT
+      ZUVHTZUVITUUATUVMWJUUTWKUVTFUVMUVBUVAUVLUVBNUUSUVANTZUVMWKUULDEZUVTUVMWFU
+      ULDUVMUUQUUMUWCUVJTZOUVMUUOUWIUVTLUWEUUKUQTVEPUSUURUVOVCVFUVMUUHWPUVMUUIU
+      UHUWGYQUUHNZTUUGWPNZTUURUVOWMWOVGVAUVMXAUVNXCUVPFUVMWJUUTWMIUWHVHUVMXCUUL
+      WNIJZDEZUVPUVMXBUWMDUVMWFUULWNIUWJVHOUVMUUOUUCUWNUVPLUWEUVMUUEUUCUVMUUFUU
+      EUVMUUJUUFUWFUUFUUIQZTYOUUENZTUUCUUDQZTUUKWNVIVAVEPUOVJVKVLVJVKVMUUJUUNVN
+      ZMZXDXAWKWOIJZFGZUWSWLWPUXAUWSYQWLUWSUUIYQUWSUUJUUIUUJUWRQZUVHTZUVITUUATU
+      WSUUHWPUWSUUIUUHUXCUWKTUWLTWJWKWMWOVPVAUWSXCUWTXAFUWSYKUUCMZUWRMXCUWTLUWS
+      UXDUWRUWSYKUUCUWSYOYKUWSUUFYOUWSUUJUUFUXBUWOTZYOUUEQZTUUBTUWSUUEUUCUWSUUF
+      UUEUXEUWPTUWQTVOUUJUWRNVOWFWNUGVQTULUOVRUUJXHXEKWOWKUIEJZFGZUUJWPWLMZKRSZ
+      MUXHUUJUXIUXJUUJWPWLUUJUUHWPUUJUUIUUHUVHUWKTUWLTUUJYQWLUUJUUIYQUVHUVITUUA
+      TVOUXJUUJVSVTVOWJWKWMWOKWATUUJXGUXGXEFUUJYKUUCXGUXGLUUJYOYKUUJUUFYOUWOUXF
+      TUUBTUUJUUEUUCUUJUUFUUEUWOUWPTUWQTWFWNVIVAULUOWB $.
+  $}
+
+  ${
+    $d d A $.
+    $d d B $.
+    $d d C $.
+    $( Parallel beta reduction has the diamond property:  two parallel
+       reducts of a term have a common parallel reduct, namely the complete
+       development of the term.  This is the theorem diamond__par__beta of
+       Nipkow's Isabelle theory ParRed.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    lpardiamond $p |- ( ( A LPar B /\ A LPar C ) -> E. d e. NN0 ( B LPar d
+        /\ C LPar d ) ) $=
+      ( clpar wbr wa cv clcdev cfv cn0 wcel simpl lparcl1 syl lcdcl wceq breq2d
+      simpr lparcd anbi12d jca rspcedvd ) ABEFZACEFZGZBDHZEFZCUGEFZGBAIJZEFZCUJ
+      EFZGDUJKUFAKLZUJKLUFUDUMUDUEMZABNOAPOUFUGUJQZGZUHUKUIULUPUGUJBEUFUOSZRUPU
+      GUJCEUQRUAUFUKULUFUDUKUNABTOUFUEULUDUESACTOUBUC $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

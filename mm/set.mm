@@ -100510,6 +100510,33 @@ $)
   $}
 
   ${
+    $d u v y A $.
+    $d u v y X $.
+    $d u v y V $.
+    $d u v y $.
+    $( A set containing ` X ` dominates two if and only if it has an element
+       different from ` X ` .  Compare ~ 1sdom and ~ 2dom .  Ported from
+       theorem "Cardinal.two__le__iff'" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    2domne $p |- ( ( A e. V /\ X e. A ) -> ( 2o ~<_ A <-> E. y e. A y =/= X
+        ) ) $=
+      ( vu vv wcel wa c2o cdom wbr cv wne wrex wceq wn simplr neeq1 rspcev ex
+      2dom simplrr adantr nesym sylibr simpr neeq2d mpbid syl2anc simplrl sylan
+      pm2.61dne rexlimdvva syl5 cpr wss simpll simprl prssd simprr df-ne enpr2d
+      cen sylib ensymd endom syl domssr syl3anc rexlimdvaa impbid ) BCGZDBGZHZI
+      BJKZALZDMZABNZVOELZFLZOPZFBNEBNVNVREFBUAVNWAVREFBBVNVSBGZVTBGZHHZWAVRWDWA
+      HZVRVSDWEVSDOZVRWEWFHZWCVTDMZVRWEWCWFVNWBWCWAUBUCWGVTVSMZWHWGWAWIWDWAWFQV
+      TVSUDUEWGVSDVTWEWFUFUGUHVQWHAVTBVPVTDRSUITWEVSDMZVRWEWBWJVRVNWBWCWAUJVQWJ
+      AVSBVPVSDRSUKTULTUMUNVNVQVOABVNVPBGZVQHZHZVLVPDUOZBUPIWNJKZVOVLVMWLUQWMVP
+      DBVNWKVQURZVLVMWLQZUSWMIWNVCKWOWMWNIWMVPDBBWPWQWMVQVPDOPVNWKVQUTVPDVAVDVB
+      VEIWNVFVGIWNBCVHVIVJVK $.
+  $}
+
+  ${
     $d F w z $.  $d a b m n s t w x z $.
     unxpdomlem1.1 $e |- F = ( x e. ( a u. b ) |-> G ) $.
     unxpdomlem1.2 $e |- G = if ( x e. a , <. x , if ( x = m , t , s ) >. ,

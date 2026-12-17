@@ -411401,6 +411401,358 @@ $)
       HNEVLVMVNVOVPABWIXBOGWEUSVSVQVTWAWQWPWB $.
   $}
 
+  ${
+    $d c x A $.
+    $d c x B $.
+    $d c x D $.
+    $d c x F $.
+    $d c x U $.
+    $d c x ph $.
+    ivthico.1 $e |- ( ph -> A e. RR ) $.
+    ivthico.2 $e |- ( ph -> B e. RR ) $.
+    ivthico.3 $e |- ( ph -> U e. RR ) $.
+    ivthico.4 $e |- ( ph -> A <_ B ) $.
+    ivthico.5 $e |- ( ph -> ( A [,] B ) C_ D ) $.
+    ivthico.7 $e |- ( ph -> F e. ( D -cn-> CC ) ) $.
+    ivthico.8 $e |- ( ( ph /\ x e. ( A [,] B ) ) -> ( F ` x ) e. RR ) $.
+    ivthico.9 $e |- ( ph -> ( ( F ` A ) <_ U /\ U < ( F ` B ) ) ) $.
+    $( Intermediate value theorem on a half-open interval: a continuous real
+       function on ` ( A [,] B ) ` takes every value of ` ( ( F `` A ) [,) ( F
+       `` B ) ) ` on ` ( A [,) B ) ` .  Compare ~ ivth and ~ ivthle .  Ported
+       from theorem "intermediate__value__Ico" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ivthico $p |- ( ph -> E. c e. ( A [,) B ) ( F ` c ) = U ) $=
+      ( wbr cr wcel adantr cfv clt cv wceq cico co wrex wa cioo wne cicc eleq1d
+      fveq2 ralrimiva cxr cle rexrd lbicc2 syl3anc rspcdva ubicc2 simpld simprd
+      lelttrd ltned necomd necon3i syl leneltd wss ccncf adantlr simpr jca ivth
+      cc wi ioossico a1i ssrexv mpd ex lbico1 eqeq1d rspcev sylan leloed mpjaod
+      wo mpbid ) ACGUAZFUBQZHUCZGUAZFUDZHCDUEUFZUGZWKFUDZAWLWQAWLUHZWOHCDUIUFZU
+      GZWQWSBCDEFGHACRSWLITADRSWLJTAFRSWLKTACDUBQZWLACDIJLADGUAZWKUJDCUJAWKXCAW
+      KXCABUCZGUAZRSZWKRSBCDUKUFZCXDCUDXEWKRXDCGUMULAXFBXGOUNZACUOSZDUOSZCDUPQZ
+      CXGSACIUQZADJUQZLCDURUSUTZAWKFXCXNKAXFXCRSBXGDXDDUDXEXCRXDDGUMULXHAXIXJXK
+      DXGSXLXMLCDVAUSUTAWKFUPQZFXCUBQZPVBZAXOXPPVCZVDVEVFDCXCWKDCGUMVGVHVIZTAXG
+      EVJWLMTAGEVPVKUFSWLNTAXDXGSXFWLOVLWSWLXPAWLVMAXPWLXRTVNVOAXAWQVQZWLAWTWPV
+      JZXTYAACDVRVSWOHWTWPVTVHTWAWBAWRWQACWPSZWRWQAXIXJXBYBXLXMXSCDWCUSWOWRHCWP
+      WMCUDWNWKFWMCGUMWDWEWFWBAXOWLWRWIXQAWKFXNKWGWJWH $.
+  $}
+
+  ${
+    $d c x A $.
+    $d c x B $.
+    $d c x D $.
+    $d c x F $.
+    $d c x U $.
+    $d c x ph $.
+    ivthico2.1 $e |- ( ph -> A e. RR ) $.
+    ivthico2.2 $e |- ( ph -> B e. RR ) $.
+    ivthico2.3 $e |- ( ph -> U e. RR ) $.
+    ivthico2.4 $e |- ( ph -> A <_ B ) $.
+    ivthico2.5 $e |- ( ph -> ( A [,] B ) C_ D ) $.
+    ivthico2.7 $e |- ( ph -> F e. ( D -cn-> CC ) ) $.
+    ivthico2.8 $e |- ( ( ph /\ x e. ( A [,] B ) ) -> ( F ` x ) e. RR ) $.
+    ivthico2.9 $e |- ( ph -> ( ( F ` B ) < U /\ U <_ ( F ` A ) ) ) $.
+    $( Intermediate value theorem on a half-open interval, decreasing case:
+       every value of ` ( ( F `` B ) (,] ( F `` A ) ) ` is taken on ` ( A [,) B
+       ) ` .  Compare ~ ivth2 .  Ported from theorem
+       "intermediate__value__Ico'" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ivthico2 $p |- ( ph -> E. c e. ( A [,) B ) ( F ` c ) = U ) $=
+      ( wceq cr wcel adantr cfv clt wbr cv cico co wrex wa cioo wne cicc eleq1d
+      fveq2 ralrimiva cxr cle rexrd ubicc2 syl3anc rspcdva lbicc2 simpld simprd
+      ltletrd ltned necon3i syl leneltd wss cc ccncf adantlr simpr jca ivth2 wi
+      ioossico a1i ssrexv ex eqcom lbico1 eqeq1d rspcev sylan biimtrid wo mpbid
+      mpd leloed mpjaod ) AFCGUAZUBUCZHUDZGUAZFQZHCDUEUFZUGZFWLQZAWMWRAWMUHZWPH
+      CDUIUFZUGZWRWTBCDEFGHACRSWMITADRSWMJTAFRSWMKTACDUBUCZWMACDIJLADGUAZWLUJDC
+      UJAXDWLABUDZGUAZRSZXDRSBCDUKUFZDXEDQXFXDRXEDGUMULAXGBXHOUNZACUOSZDUOSZCDU
+      PUCZDXHSACIUQZADJUQZLCDURUSUTZAXDFWLXOKAXGWLRSBXHCXECQXFWLRXECGUMULXIAXJX
+      KXLCXHSXMXNLCDVAUSUTZAXDFUBUCZFWLUPUCZPVBZAXQXRPVCZVDVEDCXDWLDCGUMVFVGVHZ
+      TAXHEVIWMMTAGEVJVKUFSWMNTAXEXHSXGWMOVLWTXQWMAXQWMXSTAWMVMVNVOAXBWRVPZWMAX
+      AWQVIZYBYCACDVQVRWPHXAWQVSVGTWIVTWSWLFQZAWRFWLWAAYDWRACWQSZYDWRAXJXKXCYEX
+      MXNYACDWBUSWPYDHCWQWNCQWOWLFWNCGUMWCWDWEVTWFAXRWMWSWGXTAFWLKXPWJWHWK $.
+  $}
+
+  ${
+    $d c x A $.
+    $d c x B $.
+    $d c x D $.
+    $d c x F $.
+    $d c x U $.
+    $d c x ph $.
+    ivthioc.1 $e |- ( ph -> A e. RR ) $.
+    ivthioc.2 $e |- ( ph -> B e. RR ) $.
+    ivthioc.3 $e |- ( ph -> U e. RR ) $.
+    ivthioc.4 $e |- ( ph -> A <_ B ) $.
+    ivthioc.5 $e |- ( ph -> ( A [,] B ) C_ D ) $.
+    ivthioc.7 $e |- ( ph -> F e. ( D -cn-> CC ) ) $.
+    ivthioc.8 $e |- ( ( ph /\ x e. ( A [,] B ) ) -> ( F ` x ) e. RR ) $.
+    ivthioc.9 $e |- ( ph -> ( ( F ` A ) < U /\ U <_ ( F ` B ) ) ) $.
+    $( Intermediate value theorem on a half-open interval: every value of `
+       ( ( F `` A ) (,] ( F `` B ) ) ` is taken on ` ( A (,] B ) ` .  Compare ~
+       ivth .  Ported from theorem "intermediate__value__Ioc" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ivthioc $p |- ( ph -> E. c e. ( A (,] B ) ( F ` c ) = U ) $=
+      ( wceq cr wcel adantr cfv clt wbr cv cioc co wrex wa cioo wne cicc eleq1d
+      fveq2 ralrimiva cxr cle rexrd lbicc2 syl3anc rspcdva ubicc2 simpld simprd
+      ltletrd ltned necomd necon3i syl leneltd wss ccncf adantlr simpr jca ivth
+      cc wi csn cun ssun1 ioounsn sseqtrid ssrexv ex eqcom ubioc1 eqeq1d rspcev
+      mpd sylan biimtrid wo leloed mpbid mpjaod ) AFDGUAZUBUCZHUDZGUAZFQZHCDUEU
+      FZUGZFWPQZAWQXBAWQUHZWTHCDUIUFZUGZXBXDBCDEFGHACRSWQITADRSWQJTAFRSWQKTACDU
+      BUCZWQACDIJLAWPCGUAZUJDCUJAXHWPAXHWPABUDZGUAZRSZXHRSBCDUKUFZCXICQXJXHRXIC
+      GUMULAXKBXLOUNZACUOSZDUOSZCDUPUCZCXLSACIUQZADJUQZLCDURUSUTZAXHFWPXSKAXKWP
+      RSBXLDXIDQXJWPRXIDGUMULXMAXNXOXPDXLSXQXRLCDVAUSUTZAXHFUBUCZFWPUPUCZPVBZAY
+      AYBPVCZVDVEVFDCWPXHDCGUMVGVHVIZTAXLEVJWQMTAGEVPVKUFSWQNTAXIXLSXKWQOVLXDYA
+      WQAYAWQYCTAWQVMVNVOAXFXBVQZWQAXEXAVJYFAXEDVRZVSZXEXAXEYGVTAXNXOXGYHXAQXQX
+      RYECDWAUSWBWTHXEXAWCVHTWIWDXCWPFQZAXBFWPWEAYIXBADXASZYIXBAXNXOXGYJXQXRYEC
+      DWFUSWTYIHDXAWRDQWSWPFWRDGUMWGWHWJWDWKAYBWQXCWLYDAFWPKXTWMWNWO $.
+  $}
+
+  ${
+    $d c x A $.
+    $d c x B $.
+    $d c x D $.
+    $d c x F $.
+    $d c x U $.
+    $d c x ph $.
+    ivthioc2.1 $e |- ( ph -> A e. RR ) $.
+    ivthioc2.2 $e |- ( ph -> B e. RR ) $.
+    ivthioc2.3 $e |- ( ph -> U e. RR ) $.
+    ivthioc2.4 $e |- ( ph -> A <_ B ) $.
+    ivthioc2.5 $e |- ( ph -> ( A [,] B ) C_ D ) $.
+    ivthioc2.7 $e |- ( ph -> F e. ( D -cn-> CC ) ) $.
+    ivthioc2.8 $e |- ( ( ph /\ x e. ( A [,] B ) ) -> ( F ` x ) e. RR ) $.
+    ivthioc2.9 $e |- ( ph -> ( ( F ` B ) <_ U /\ U < ( F ` A ) ) ) $.
+    $( Intermediate value theorem on a half-open interval, decreasing case:
+       every value of ` ( ( F `` B ) [,) ( F `` A ) ) ` is taken on ` ( A (,] B
+       ) ` .  Compare ~ ivth2 .  Ported from theorem
+       "intermediate__value__Ioc'" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ivthioc2 $p |- ( ph -> E. c e. ( A (,] B ) ( F ` c ) = U ) $=
+      ( wceq cr wcel adantr cfv clt wbr cv cioc co wrex wa cioo wne cicc eleq1d
+      fveq2 ralrimiva cxr cle rexrd ubicc2 syl3anc rspcdva lbicc2 simpld simprd
+      lelttrd ltned necon3i syl leneltd wss cc ccncf adantlr simpr jca ivth2 wi
+      csn ssun1 ioounsn sseqtrid ssrexv ex ubioc1 eqeq1d rspcev sylan wo leloed
+      cun mpd mpbid mpjaod ) ADGUAZFUBUCZHUDZGUAZFQZHCDUEUFZUGZWMFQZAWNWSAWNUHZ
+      WQHCDUIUFZUGZWSXABCDEFGHACRSWNITADRSWNJTAFRSWNKTACDUBUCZWNACDIJLAWMCGUAZU
+      JDCUJAWMXEABUDZGUAZRSZWMRSBCDUKUFZDXFDQXGWMRXFDGUMULAXHBXIOUNZACUOSZDUOSZ
+      CDUPUCZDXISACIUQZADJUQZLCDURUSUTZAWMFXEXPKAXHXERSBXICXFCQXGXERXFCGUMULXJA
+      XKXLXMCXISXNXOLCDVAUSUTAWMFUPUCZFXEUBUCZPVBZAXQXRPVCZVDVEDCWMXEDCGUMVFVGV
+      HZTAXIEVIWNMTAGEVJVKUFSWNNTAXFXISXHWNOVLXAWNXRAWNVMAXRWNXTTVNVOAXCWSVPZWN
+      AXBWRVIYBAXBDVQZWIZXBWRXBYCVRAXKXLXDYDWRQXNXOYACDVSUSVTWQHXBWRWAVGTWJWBAW
+      TWSADWRSZWTWSAXKXLXDYEXNXOYACDWCUSWQWTHDWRWODQWPWMFWODGUMWDWEWFWBAXQWNWTW
+      GXSAWMFXPKWHWKWL $.
+  $}
+
+  ${
+    $d c x y A $.
+    $d c x y B $.
+    $d c x y F $.
+    $d c x y ph $.
+    ivthiccfp.1 $e |- ( ph -> A e. RR ) $.
+    ivthiccfp.2 $e |- ( ph -> B e. RR ) $.
+    ivthiccfp.3 $e |- ( ph -> A <_ B ) $.
+    ivthiccfp.4 $e |- ( ph -> F e. ( ( A [,] B ) -cn-> RR ) ) $.
+    ivthiccfp.5 $e |- ( ph -> A <_ ( F ` A ) ) $.
+    ivthiccfp.6 $e |- ( ph -> ( F ` B ) <_ B ) $.
+    $( A continuous real function ` F ` on ` ( A [,] B ) ` with ` A <_ ( F
+       `` A ) ` and ` ( F `` B ) <_ B ` has a fixed point.  The proof applies ~
+       ivthicc to ` ( y e. ( A [,] B ) |-> ( y - ( F `` y ) ) ) ` .  Ported
+       from theorem "exists__mem__Icc__isFixedPt" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ivthiccfp $p |- ( ph -> E. c e. ( A [,] B ) ( F ` c ) = c ) $=
+      ( vy co cfv cmin cc0 wcel cle cc cr vx cv cicc cmpt wceq wrex crn cxr wbr
+      rexrd lbicc2 syl3anc ubicc2 ssidd wss iccssre syl2anc ax-resscn cncfmptid
+      ccncf sstrdi wf cncff syl feqmptd cncfss mp2an sselid eqeltrrd subcncf wa
+      ssid sselda ffvelcdmda eqid fmptd ivthicc 0red eqidd simpr fveq2d oveq12d
+      resubcld ffvelcdmd fvmptd suble0d mpbird eqbrtrd subge0d breqtrrd eqeltrd
+      w3a wb elicc2 mpbir3and sseldd wfn ffnd mpbid eqeq1d recnd subeq0ad bitrd
+      fvelrnb eqcom bitrdi biimpd reximdva mpd ) AEUBZLBCUCMZLUBZXLDNZOMZUDZNZP
+      UEZEXKUFZXJDNZXJUEZEXKUFAPXOUGZQZXRABXONZCXONZUCMZYAPAUABCXKXOBCFGABUHQZC
+      UHQZBCRUIZBXKQABFUJZACGUJZHBCUKULZAYFYGYHCXKQYIYJHBCUMULZAXKUNALXLXMXKAXK
+      SUOSSUOZLXKXLUDXKSUTMZQAXKTSABTQCTQXKTUOFGBCUPUQZURVAASUNLXKSUSUQADLXKXMU
+      DYNALXKTDADXKTUTMZQXKTDVBIXKTDVCVDZVEAYPYNDTSUOYMYPYNUOURSVLXKTSVFVGIVHVI
+      VJAXKTUAUBXOALXKXNTXOAXLXKQVKXLXMAXKTXLYOVMAXKTXLDYQVNWCXOVOVPZVNVQAPYEQZ
+      PTQZYCPRUIZPYDRUIZAVRAYCBBDNZOMZPRALBXNUUDXKXOTAXOVSZAXLBUEZVKZXLBXMUUCOA
+      UUFVTZUUGXLBDUUHWAWBYKABUUCFAXKTBDYQYKWDZWCZWEZAUUDPRUIBUUCRUIJABUUCFUUIW
+      FWGWHAPCCDNZOMZYDRAPUUMRUIUULCRUIKACUULGAXKTCDYQYLWDZWIWGALCXNUUMXKXOTUUE
+      AXLCUEZVKZXLCXMUULOAUUOVTZUUPXLCDUUQWAWBYLACUULGUUNWCZWEZWJAYCTQYDTQYSYTU
+      UAUUBWLWMAYCUUDTUUKUUJWKAYDUUMTUUSUURWKYCYDPWNUQWOWPAXOXKWQYBXRWMAXKTXOYR
+      WREXKPXOXDVDWSAXQXTEXKAXJXKQZVKZXQXTUVAXQXJXSUEZXTUVAXQXJXSOMZPUEUVBUVAXP
+      UVCPUVALXJXNUVCXKXOTUVAXOVSUVAXLXJUEZVKZXLXJXMXSOUVAUVDVTZUVEXLXJDUVFWAWB
+      AUUTVTUVAXJXSAXKTXJYOVMZAXKTXJDYQVNZWCWEWTUVAXJXSUVAXJUVGXAUVAXSUVHXAXBXC
+      XJXSXEXFXGXHXI $.
+  $}
+
+  ${
+    $d c A $.
+    $d c B $.
+    $d c F $.
+    $d c ph $.
+    ivthiccfp2.1 $e |- ( ph -> A e. RR ) $.
+    ivthiccfp2.2 $e |- ( ph -> B e. RR ) $.
+    ivthiccfp2.3 $e |- ( ph -> A <_ B ) $.
+    ivthiccfp2.4 $e |- ( ph -> F e. ( ( A [,] B ) -cn-> ( A [,] B ) ) ) $.
+    $( A continuous function from ` ( A [,] B ) ` to itself has a fixed
+       point.  Compare ~ ivthiccfp .  Ported from theorem
+       "exists__mem__Icc__isFixedPt__of__mapsTo" in Lean's Mathlib
+       (Mathlib.Topology.Order.IntermediateValue).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ivthiccfp2 $p |- ( ph -> E. c e. ( A [,] B ) ( F ` c ) = c ) $=
+      ( co ccncf cr wss wcel syl2anc cfv cle wbr w3a cxr cicc iccssre ax-resscn
+      cc a1i cncfss sseldd wf cncff syl rexrd lbicc2 syl3anc ffvelcdmd wb mpbid
+      elicc2 simp2d ubicc2 simp3d ivthiccfp ) ABCDEFGHABCUAJZVBKJZVBLKJZDAVBLMZ
+      LUDMZVCVDMABLNZCLNZVEFGBCUBOVFAUCUEVBVBLUFOIUGABDPZLNZBVIQRZVICQRZAVIVBNZ
+      VJVKVLSZAVBVBBDADVCNVBVBDUHIVBVBDUIUJZABTNZCTNZBCQRZBVBNABFUKZACGUKZHBCUL
+      UMUNAVGVHVMVNUOFGBCVIUQOUPURACDPZLNZBWAQRZWACQRZAWAVBNZWBWCWDSZAVBVBCDVOA
+      VPVQVRCVBNVSVTHBCUSUMUNAVGVHWEWFUOFGBCWAUQOUPUTVA $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    maxcncf.a $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    maxcncf.b $e |- ( ph -> ( x e. X |-> B ) e. ( X -cn-> RR ) ) $.
+    $( The maximum of two continuous real functions is continuous.  The
+       proof uses ~ absmax .  Ported from theorem "Continuous.max" in Lean's
+       Mathlib (Mathlib.Topology.Order.OrderClosed).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    maxcncf $p |- ( ph -> ( x e. X |-> if ( A <_ B , B , A ) ) e. ( X -cn->
+        RR ) ) $=
+      ( cmpt cr ccncf co wcel wf syl cc wss ax-resscn a1i cabs c2 cle wbr cv wa
+      cif cncff fvmptelcdm ifcld eqid fmptd wb caddc cmin cfv cdiv wceq syl2anc
+      absmax mpteq2dva cncfss mp2an sselid addcncf abscncf sselii cncfmpt1f cc0
+      ssid subcncf csn cdif wne 2cn 2ne0 eldifsn mpbir2an cncfrss difss syl3anc
+      cncfmptc divcncf eqeltrd cncfcdm mpbird ) ABECDUAUBZDCUEZHZEIJKZLZEIWGMZA
+      BEWFIWGABUCELUDZWEDCIABEDIABEDHZWHLEIWLMGEIWLUFNUGZABECIABECHZWHLZEIWNMFE
+      IWNUFNUGZUHWGUIUJAIOPZWGEOJKZLWIWJUKWQAQRAWGBECDULKZCDUMKZSUNZULKZTUOKZHW
+      RABEWFXCWKCILDILWFXCUPWPWMCDURUQUSABXBTEABWSXAEABCDEAWHWRWNWQOOPZWHWRPQOV
+      HZEIOUTVAZFVBZAWHWRWLXFGVBZVCABWTSESOOJKZLAOIJKZXISWQXDXJXIPQXEOIOUTVAVDV
+      ERABCDEXGXHVIVFVCATOVGVJZVKZLZEOPZXLOPZBETHEXLJKLXMAXMTOLTVGVLVMVNTOVGVOV
+      PRAWOXNFEIWNVQNXOAOXKVRRBTEXLVTVSWAWBEOIWGWCUQWD $.
+  $}
+
+  ${
+    $d x X $.
+    $d x ph $.
+    mincncf.a $e |- ( ph -> ( x e. X |-> A ) e. ( X -cn-> RR ) ) $.
+    mincncf.b $e |- ( ph -> ( x e. X |-> B ) e. ( X -cn-> RR ) ) $.
+    $( The minimum of two continuous real functions is continuous, the order
+       dual of Continuous.max in Lean's Mathlib.  Compare ~ maxcncf .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    mincncf $p |- ( ph -> ( x e. X |-> if ( A <_ B , A , B ) ) e. ( X -cn->
+        RR ) ) $=
+      ( cif cmpt cr ccncf co wcel wf cncff syl cc wss recnd sselid cle cv ifcld
+      wbr wa fvmptelcdm eqid fmptd wb ax-resscn a1i cmin wceq minaddmaxd addcld
+      caddc subadd2d mpbird eqcomd mpteq2dva ssid mp2an addcncf maxcncf subcncf
+      cncfss eqeltrd cncfcdm syl2anc ) ABECDUAUDZCDHZIZEJKLZMZEJVLNZABEVKJVLABU
+      BEMUEZVJCDJABECJABECIZVMMEJVQNFEJVQOPUFZABEDJABEDIZVMMEJVSNGEJVSOPUFZUCZV
+      LUGUHAJQRZVLEQKLZMVNVOUIWBAUJUKAVLBECDUPLZVJDCHZULLZIWCABEVKWFVPWFVKVPWFV
+      KUMVKWEUPLWDUMVPCDVRVTUNVPWDWEVKVPCDVPCVRSVPDVTSUOVPWEVPVJDCJVTVRUCSVPVKW
+      ASUQURUSUTABWDWEEABCDEAVMWCVQWBQQRVMWCRUJQVAEJQVFVBZFTAVMWCVSWGGTVCAVMWCB
+      EWEIWGABCDEFGVDTVEVGEQJVLVHVIUR $.
+  $}
+
+  ${
+    $d x y z w B $.
+    $( The empty function is continuous on the empty set.  Ported from
+       theorem "continuousOn__empty" in Lean's Mathlib
+       (Mathlib.Topology.ContinuousOn).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cncf0 $p |- ( B C_ CC -> (/) e. ( (/) -cn-> B ) ) $=
+      ( vx vw vz vy cc wss c0 ccncf co wcel cmin cabs cfv clt wbr wral crp a1i
+      cv wf wi wrex wa f0 ral0 jca wb 0ss id elcncf syl2anc mpbird ) AFGZHHAIJK
+      ZHAHUAZBTZCTZLJMNDTOPUQHNURHNLJMNETOPUBCHQDRUCERQZBHQZUDZUNUPUTUPUNAUESUT
+      UNUSBUFSUGUNHFGZUNUOVAUHVBUNFUISUNUJBEDCHAHUKULUM $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x G $.
+    $d x ph $.
+    cncfreseq.1 $e |- ( ph -> F e. ( A -cn-> B ) ) $.
+    cncfreseq.2 $e |- ( ph -> G Fn C ) $.
+    cncfreseq.3 $e |- ( ph -> A C_ C ) $.
+    cncfreseq.4 $e |- ( ( ph /\ x e. A ) -> ( G ` x ) = ( F ` x ) ) $.
+    $( A function that agrees on ` A ` with a continuous function ` F ` is
+       continuous on ` A ` .  Ported from theorem "ContinuousOn.congr" in
+       Lean's Mathlib (Mathlib.Topology.ContinuousOn).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    cncfreseq $p |- ( ph -> ( G |` A ) e. ( A -cn-> B ) ) $=
+      ( cres ccncf co fnssresd wcel wf cncff syl cfv ffnd cv fvres adantl eqtrd
+      wa wceq eqfnfvd eqeltrd ) AGCLZFCDMNZABCUJFAECGIJOACDFAFUKPCDFQHCDFRSUAAB
+      UBZCPZUFULUJTZULGTZULFTUMUNUOUGAULCGUCUDKUEUHHUI $.
+  $}
+
+  ${
+    $d x y z A $.
+    $d x y z B $.
+    $d x y z F $.
+    $( A continuous real function on a closed interval is bounded below.
+       Compare ~ cniccbdd and ~ bndth .  Ported from theorem
+       "IsCompact.bddBelow__image" in Lean's Mathlib
+       (Mathlib.Topology.Order.Compact).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cncficcbdlb $p |- ( ( A e. RR /\ B e. RR /\ F e. ( ( A [,] B ) -cn-> RR
+        ) ) -> E. x e. RR A. y e. ( A [,] B ) x <_ ( F ` y ) ) $=
+      ( vz cr wcel co ccncf cv cfv cle wbr wral wrex cc wss wa syl simp1 cncfss
+      cicc w3a cabs simp2 ax-resscn ssid mp2an simp3 sselid cniccbdd cneg simpr
+      syl3anc renegcl adantr cncff ffvelcdmda adantlr simplr absled biimpd syl6
+      wf simpl ralimdva imp wceq breq1 ralbidv rspcev syl2anc ex rexlimdva mpd
+      ) CGHZDGHZECDUCIZGJIZHZUDZBKZELZUELFKZMNZBVSOZFGPZAKZWDMNZBVSOZAGPZWBVQVR
+      EVSQJIZHWHVQVRWAUAVQVRWAUFWBVTWMEGQRQQRVTWMRUGQUHVSGQUBUIVQVRWAUJZUKFBCDE
+      ULUOWBWGWLFGWBWEGHZSZWGWLWPWGSWEUMZGHZWQWDMNZBVSOZWLWPWRWGWPWOWRWBWOUNWEU
+      PTUQWPWGWTWPWFWSBVSWPWCVSHZSZWFWSWDWEMNZSZWSXBWFXDXBWDWEWBXAWDGHWOWBVSGWC
+      EWBWAVSGEVEWNVSGEURTUSUTWBWOXAVAVBVCWSXCVFVDVGVHWKWTAWQGWIWQVIWJWSBVSWIWQ
+      WDMVJVKVLVMVNVOVP $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

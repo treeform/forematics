@@ -625663,6 +625663,55 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Definable sets in a structure
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c Delta0Setn $.
+
+  $( Extend class notation with the constant ` Delta0Setn ` . $)
+  cdelta0setn $a class Delta0Setn $.
+
+  ${
+    $d b n p s w $.
+    $( Define the sets definable in a structure by bounded formulas: ` ( W
+       Delta0Setn N ) ` is the class of sets of assignments (functions from
+       the indices to the base of ` W ` ) that satisfy some bounded formula
+       with unbound indices below ` N ` and no free variables.  Membership
+       of an assignment depends only on its first ` N ` values.  A relation
+       between ` N ` elements of the structure is definable when the set of
+       assignments whose first values are so related is in this class.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 17-Dec-2026.) $)
+    df-delta0setn $a |- Delta0Setn = ( w e. _V , n e. NN0 |-> { s | E. p
+      ( ( n Delta0n p /\ ( FSh ` p ) = p ) /\ s = { b e. ( ( Base ` w )
+      ^m NN0 ) | b ( ( Satn ` w ) ` p ) ( NN0 X. { ( 0g ` w ) } ) } ) } )
+      $.
+  $}
+
+  $c Sigma1Setn $.
+
+  $( Extend class notation with the constant ` Sigma1Setn ` . $)
+  csigma1setn $a class Sigma1Setn $.
+
+  ${
+    $d b n p s w $.
+    $( Define the sets definable in a structure by Sigma-1 formulas, see ~
+       df-delta0setn .  The induction axioms of I-Sigma-1 apply to these
+       sets.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-sigma1setn $a |- Sigma1Setn = ( w e. _V , n e. NN0 |-> { s | E. p
+      ( ( n Sigma1n p /\ ( FSh ` p ) = p ) /\ s = { b e. ( ( Base ` w )
+      ^m NN0 ) | b ( ( Satn ` w ) ` p ) ( NN0 X. { ( 0g ` w ) } ) } ) } )
+      $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -756350,6 +756399,12 @@ htmldef "IndAxn" as 'IndAxn ';
 htmldef "ISigma1n" as 'ISigma1n ';
  althtmldef "ISigma1n" as 'I&Sigma;<sub>1n</sub> ';
  latexdef "ISigma1n" as "\mathsf{I\Sigma_1}";
+htmldef "Delta0Setn" as 'Delta0Setn ';
+ althtmldef "Delta0Setn" as '&Delta;<sub>0</sub>Set<sub>n</sub> ';
+ latexdef "Delta0Setn" as "\Delta_0\mathrm{Set}_n";
+htmldef "Sigma1Setn" as 'Sigma1Setn ';
+ althtmldef "Sigma1Setn" as '&Sigma;<sub>1</sub>Set<sub>n</sub> ';
+ latexdef "Sigma1Setn" as "\Sigma_1\mathrm{Set}_n";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

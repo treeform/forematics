@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-[Subsequent imports](#additional-proofs-after-the-foundation-split) are listed separately.
+The [first imports after the split](#additional-proofs-after-the-foundation-split) and [later public proofs](#further-proofs-from-public-metamath-databases) are listed separately.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -101,7 +101,7 @@ Historical comments about which axioms a construction needs describe the upstrea
 
 ## Additional proofs after the foundation split
 
-The first batch after [d7cb775](https://github.com/treeform/forematics/commit/d7cb775) adds 648 proved statements to the core. Of these, 647 are ports of public proofs and one is a new proof of an axiom used in the source. The core now has 60,773 proofs. It uses the same axioms, definitions, syntax and variables as before this batch.
+The first batch after [d7cb775](https://github.com/treeform/forematics/commit/d7cb775) adds 648 proved statements to the core. Of these, 647 are ports of public proofs and one is a new proof of an axiom used in the source. That batch brought the core to 60,773 proofs. It uses the same axioms, definitions, syntax and variables as before this batch.
 
 The links point to the exact CC0 snapshots used. Counts include supporting lemmas. The individual proofs retain the contributors’ names and revision credits. The two Metamath databases sometimes share results. For example, the graph edge identity appears here once as `edgaval`.
 
@@ -130,3 +130,62 @@ Forematics, Metamath and mmverify.py checked all 60,773 proofs. Metamath also ch
 The [proof index](TAOCP.md) maps 14 topics in Donald Knuth’s [The Art of Computer Programming](https://www-cs-faculty.stanford.edu/~knuth/taocp.html) to the new chapter in [set.mm](set.mm), from `knprmsq` through `knsatruref`. It gives the book references, related formalizations and the hypotheses and scope of each result. OpenAI Codex wrote 125 new Metamath proofs, including supporting lemmas.
 
 The shared prerequisites include Thierry Arnoux’s strong recursion and Fibonacci section, Zhi Wang’s finite product argument through `hashixp` and his exponential estimate `eftle`. Their existing statements and proofs are unchanged. Forematics, Metamath and mmverify.py checked the core with the chapter included. The new proofs use six of the seven permitted set-theory axioms and add no definitions or axioms.
+
+## Further proofs from public Metamath databases
+
+This batch adds 615 verified statements, including supporting lemmas, to the [core](set.mm). Each source link identifies the exact revision used. The proofs retain the original contribution dates and revision credits. No axioms, definitions, syntax or variables were added.
+
+### Intuitionistic Logic Explorer
+
+The 429 [iset.mm](https://us.metamath.org/ileuni/mmil.html) results retain their original conclusions, hypotheses and mandatory distinct-variable conditions. They are proved here in the classical database. For example, Thierry Arnoux’s proof of Bertrand’s ballot problem, revised by Jim Kingdon, gives another proof of #30 alongside `ballotth`. It does not change the number of problems covered.
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Finite sets, rational arithmetic, permutations of finite sums (`seq3f1o`), the ballot problem (`ballotfi`), dependent induction (`depind`) and the cardinality of the open unit interval (`iooreen`) | Jim Kingdon, Mario Carneiro, Thierry Arnoux, Norman Megill, Alexander van der Vekens, Matthew House, Scott Fenton, Stefan O’Rear and Paul Chapman | 405 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Scalar multiplication of multivariate polynomials (`mplvscafi`) | Jim Kingdon | 1 | [iset.mm · 023c668](https://github.com/metamath/set.mm/blob/023c6680fb2aa3243d465883912119bc434e372e/iset.mm) |
+| Finite support, finite bags and the unique highest power of two dividing a positive integer (`pw2dvdseu`) | Jim Kingdon, Alexander van der Vekens and Mario Carneiro | 10 | [iset.mm · a05108f](https://github.com/metamath/set.mm/blob/a05108f50fa1689a0792f9553bc9f6f66c186212/iset.mm) |
+| Constant sums and sums over singletons | Mario Carneiro and Thierry Arnoux | 3 | [iset.mm · dfdb8ad](https://github.com/metamath/set.mm/blob/dfdb8ad1a5f47f0325ea0c08c5d8f20ca2c927ff/iset.mm) |
+| A lemma on sums over integer intervals (`isummolemnm`) | Jim Kingdon | 1 | [iset.mm · 184808b](https://github.com/metamath/set.mm/blob/184808b68276601ef830d2ab4ceed426185c5845/iset.mm) |
+| Restricted specialization (`rspcda`) and square root construction | Thierry Arnoux and Jim Kingdon | 3 | [iset.mm · 3183320](https://github.com/metamath/set.mm/blob/318332026dda341eaa2b2be90b311b77fafae391/iset.mm) |
+| Finite recursion and ordered pairs of sets of fractions | Jim Kingdon | 4 | [iset.mm · def637c](https://github.com/metamath/set.mm/blob/def637c13acc876b7344636b40dcb2b224ff62eb/iset.mm) |
+| Existence of singletons and ordered pairs | Jim Kingdon | 2 | [iset.mm · 9f23d3c](https://github.com/metamath/set.mm/blob/9f23d3c6785de5e28c6fdf42e67d18a2044d6eb0/iset.mm) |
+
+The port expands the source abbreviations for decidability and stability inside proofs. Where a step uses apartness, the port uses a checked inequality argument in the core. It also uses existing proofs such as `lttri4`, `fzfi`, `infssuzcl`, `seq1` and `seqp1`. No general rule equating apartness with inequality is assumed. Nine labels use the `iset-` prefix to avoid name collisions.
+
+### Historical set.mm revisions
+
+The 154 historical proofs include results that appeared in several editions. For example, `sbeqalbi` appears here once, and `rspcda` is counted above under iset.mm.
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Ordinal arithmetic, group operations, filters and first-order inferences (`smoge`, `isgrpod`, `extbas2`, `bnj1504`) | Jonathan Ben-Naim, Jeff Madsen, Andrew Salmon, Jeff Hankins, Paul Chapman, Scott Fenton, Stefan O'Rear and Steve Rodriguez | 39 | [set.mm 7-May-2015 · 6d85533](https://github.com/metamath/set.mm/blob/6d85533fa9a7c129b44fc10b2e5c2f94bec9ef9f/set.mm) |
+| Existence and uniqueness in the orbit–stabilizer correspondence (`orbstaeu`) | Mario Carneiro | 1 | [set.mm 30-Jun-2016 · 2a77a92](https://github.com/metamath/set.mm/blob/2a77a92d476c647dd8e39c8bb2194f1fed46a84d/set.mm) |
+| Existential quantification over an absent variable (`19.8vK`) | Norman Megill | 1 | [set.mm 2-Jul-2017 · a8e9204](https://github.com/metamath/set.mm/blob/a8e9204723e548a8e1dbcc9ff8fdea117f32049a/set.mm) |
+| Equality of words and a congruence modulo a prime (`wrdeq0`, `modprm0g`) | Alexander van der Vekens | 2 | [set.mm 6-Aug-2018 · 185799b](https://github.com/metamath/set.mm/blob/185799bb944397b5d376ce3031c01bb62767e350/set.mm) |
+| The ring of integers and logical inferences (`zzsplusg`, `bj-andnotimi`) | Thierry Arnoux and Benoit Jubin | 9 | [set.mm 25-Nov-2018 · 9f23d3c](https://github.com/metamath/set.mm/blob/9f23d3c6785de5e28c6fdf42e67d18a2044d6eb0/set.mm) |
+| Membership in the identity relation (`bj-elid`) | Benoit Jubin | 1 | [set.mm 15-Oct-2019 · 3f3fc0f](https://github.com/metamath/set.mm/blob/3f3fc0fbb2a72dd6e5722681ce41728c6c1d9568/set.mm) |
+| Closure for magmas (`mgmimp`) | Alexander van der Vekens | 1 | [set.mm 23-Jan-2020 · 05aeedd](https://github.com/metamath/set.mm/blob/05aeeddc385e4fbe4700a9cd9c71d9fd727efa76/set.mm) |
+| Collinearity, equality and deduction (`coltr2`, `sbeqalbi`, `bj-dedthm`) | Thierry Arnoux, Andrew Salmon and Benoit Jubin | 3 | [set.mm 12-Apr-2020 · f37c4fd](https://github.com/metamath/set.mm/blob/f37c4fd16661d6f5a7e88a2cca8131f2c911ab14/set.mm) |
+| Edgeless graphs and endpoints of simple graph edges (`umgr0op`, `usgrrnedg`) | Mario Carneiro and Alexander van der Vekens | 2 | [set.mm 19-Oct-2020 · c60c6c8](https://github.com/metamath/set.mm/blob/c60c6c8ac8e42f9057fe8e275ac4c66e7f08ef59/set.mm) |
+| Upper and lower bounds for sets of surreal numbers (`nobndup`, `nobnddown`), graphs and order | Scott Fenton, Stefan O’Rear, Alexander van der Vekens, Wolf Lammen, Benoit Jubin and Glauco Siliprandi | 27 | [set.mm · 364198d](https://github.com/metamath/set.mm/blob/364198de946069de6ea044503129709d83f5e4ee/set.mm) |
+| Walks, word representations (`wlkwwlkbij`, `wlknwwlksnbij2`) and permutations | Alexander van der Vekens, Wolf Lammen, Norman Megill, Benoit Jubin and Peter Mazsa | 34 | [set.mm · 3183320](https://github.com/metamath/set.mm/blob/318332026dda341eaa2b2be90b311b77fafae391/set.mm) |
+| A closed walk lemma (`dlwwlknonclwlknonf1olem1`) | Alexander van der Vekens | 1 | [set.mm · eeb6fa0](https://github.com/metamath/set.mm/blob/eeb6fa026af8058175dd14bbd5589ab0b54abe7e/set.mm) |
+| Substitution, recursion, ordered pairs and vectors | Benoit Jubin, Wolf Lammen, Paul Chapman, Alexander van der Vekens, M L, Mario Carneiro and Peter Mazsa | 18 | [set.mm · 6e16c91](https://github.com/metamath/set.mm/blob/6e16c91b03d8f5f27ddeacd8ddce4eea313857dd/set.mm) |
+| Substitution for a variable that is not free (`ichnfimlem1`) | Wolf Lammen | 1 | [set.mm · 8871271](https://github.com/metamath/set.mm/blob/8871271beb125c0922640718dc40375eb92306f9/set.mm) |
+| Symmetric groups, permutations (`permsetex`) and substitution | Alexander van der Vekens and Wolf Lammen | 3 | [set.mm · 175494e](https://github.com/metamath/set.mm/blob/175494e181cc62553258046efde1b9c59d074304/set.mm) |
+| Graph isomorphisms, ring homomorphisms and left ideals | Alexander van der Vekens and Steven Nguyen | 3 | [set.mm · fbacef8](https://github.com/metamath/set.mm/blob/fbacef820f2b32c787040d278087dadcbf4e02dd/set.mm) |
+| Hereditarily finite sets (`r1omhf`) and number systems | BTernaryTau and Ender Ting | 8 | [set.mm · a05108f](https://github.com/metamath/set.mm/blob/a05108f50fa1689a0792f9553bc9f6f66c186212/set.mm) |
+
+### Contributor branches
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Real bounds and suprema, including conditional results under a hypothetical least positive real (`sn-nminposlem`) | Steven Nguyen | 15 | [icecream17/set.mm · 266f558](https://github.com/icecream17/set.mm/blob/266f5584af852e081beab87c2bce07af1d21aed2/set.mm) |
+| Restricted quantifiers (`rexexn0`) | Peter Mazsa | 5 | [mazsa/set.mm · 5c00594](https://github.com/mazsa/set.mm/blob/5c00594d2d8465251d24701d6bc41ad7cb610eea/set.mm) |
+| Cosets and relation composition (`brcoredund`) | Peter Mazsa | 9 | [mazsa/set.mm · cfb2b66](https://github.com/mazsa/set.mm/blob/cfb2b6678018d88aae11f62dbbd456d9546e11fa/set.mm) |
+| Cardinality of finite functions and their domains (`fnfidmeng`, `hashfnfi`) | BTernaryTau | 2 | [BTernaryTau/set.mm · e341bc0](https://github.com/BTernaryTau/set.mm/blob/e341bc04eb65aa59f3d8dcc15536b6365f485188/set.mm) |
+| Equality of restricted functions (`fveqresssdm`) | BTernaryTau | 1 | [BTernaryTau/set.mm · db240fa](https://github.com/BTernaryTau/set.mm/blob/db240fa0bc765a1b6fb30dd88be86ec714ff0964/set.mm) |
+
+To keep contributor mathboxes independent, some proofs expand steps by Alan Sare (`ad5ant12`), Norman Megill (`nf-syl6reqr`, `nf-syl5reqr`, `nf-syl6rbbr`), Richard Penner (`onnoxp`, `onnoxpg`) and Rohan Ridenour (`rr-elrnmpt3d`). Steven Nguyen’s least-positive-real hypothesis stays local to the results that use it.
+
+Forematics, Metamath and mmverify.py verified the resulting 61,560 proofs. Metamath also checked markup and mathbox independence. A separate comparison against the core, optional extensions and quarantine checked for repeated statements up to variable renaming.

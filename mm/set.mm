@@ -645625,6 +645625,4631 @@ $)
       OBVGVHWIUMLRVIR $.
   $}
 
+  ${
+    $d D i j $.
+    $d J i j $.
+    $d L i j $.
+    $d Q i j $.
+    $d R i j $.
+    $d S i j u v $.
+    $d T i j u v $.
+    tmopswwalkr.1 $e |- D e. TM $.
+    tmopswwalkr.2 $e |- Q e. NN0 $.
+    tmopswwalkr.3 $e |- S e. NN0 $.
+    tmopswwalkr.4 $e |- T e. NN0 $.
+    tmopswwalkr.5 $e |- <. Q , S >. e. dom D $.
+    tmopswwalkr.6 $e |- ( D ` <. Q , S >. ) = <. <. Q , T >. , 1 >. $.
+    $( A machine that in state ` Q ` writes ` T ` over the symbol ` S ` and
+       moves right walks over a run of ` J ` cells with the symbol ` S ` and
+       replaces them by ` T ` .  Compare ~ tmopwalkr .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmopswwalkr $p |- ( ( L e. NN0 /\ R e. NN0 /\ J e. NN0 ) -> ( <. Q , (
+        TMDec ` ( L NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( S NCPair u ) ) ,
+        ( NN0 X. { R } ) ) ` J ) ) ) >. = <. Q , ( TMDec ` ( ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( T NCPair u ) ) , ( NN0 X. { L } ) ) ` J ) NCPair R )
+        ) >. \/ <. Q , ( TMDec ` ( L NCPair ( seq 0 ( ( u e. _V , v e. _V |-> (
+        S NCPair u ) ) , ( NN0 X. { R } ) ) ` J ) ) ) >. ( t* ` ( TMStep ` D )
+        ) <. Q , ( TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V |-> ( T NCPair u ) )
+        , ( NN0 X. { L } ) ) ` J ) NCPair R ) ) >. ) ) $=
+      ( cncpair co cfv ctmdec fveq2d vi vj cn0 wcel w3a cvv cv cmpo csn cxp cc0
+      cseq cop wceq ctmstep crtcl wbr wo cmin simp3 nn0red leidd wi id c1 caddc
+      cle breq1d oveq2d oveq12d opeq2d eqeq2d orbi12d imbi12d tmreachrefl simp1
+      breq2d a1i elexd tmblkrep0 syl nn0cnd subid1d mpbird a1d simpl simpr 1nn0
+      wa nn0addcld lep1d letrd subsub4d eqcomd oveq1d subcld npcand eqtrd mpbid
+      mpd nn0sub syl2anc tmblkrepsuc ctm cdm tmblkrepcl syl3anc simp2 tmopstepr
+      wb jca 3jca tmreachstep ex nn0indd subidd ) IUCUDZEUCUDZHUCUDZUEZDIHBAUFU
+      FFBUGZPQUHUCEUIUJUKULZRZPQZSRZUMZDHBAUFUFGYAPQUHUCIUIUJUKULZRZUKYBRZPQZSR
+      ZUMZUNZYFYLCUORZUPRZUQZURZYFDYHEPQZSRZUMZUNZYFYTYOUQZURXTYFDYHHHUSQZYBRZP
+      QZSRZUMZUNZYFUUGYOUQZURZYQXTHHVGUQZUUJXTHXTHXQXRXSUTZVAVBXTXTXSUUKUUJVCZX
+      TVDUULXTUAUGZHVGUQZYFDUUNYGRZHUUNUSQZYBRZPQZSRZUMZUNZYFUVAYOUQZURZVCUKHVG
+      UQZYFDUKYGRZHUKUSQZYBRZPQZSRZUMZUNZYFUVKYOUQZURZVCUBUGZHVGUQZYFDUVOYGRZHU
+      VOUSQZYBRZPQZSRZUMZUNZYFUWBYOUQZURZVCZUVOVEVFQZHVGUQZYFDUWGYGRZHUWGUSQZYB
+      RZPQZSRZUMZUNZYFUWNYOUQZURZVCUUMUAUBHUUNUKUNZUUOUVEUVDUVNUWRUUNUKHVGUWRVD
+      ZVHUWRUVBUVLUVCUVMUWRUVAUVKYFUWRUUTUVJDUWRUUSUVISUWRUUPUVFUURUVHPUWRUUNUK
+      YGUWSTUWRUUQUVGYBUWRUUNUKHUSUWSVITVJTVKZVLUWRUVAUVKYFYOUWTVQVMVNUUNUVOUNZ
+      UUOUVPUVDUWEUXAUUNUVOHVGUXAVDZVHUXAUVBUWCUVCUWDUXAUVAUWBYFUXAUUTUWADUXAUU
+      SUVTSUXAUUPUVQUURUVSPUXAUUNUVOYGUXBTUXAUUQUVRYBUXAUUNUVOHUSUXBVITVJTVKZVL
+      UXAUVAUWBYFYOUXCVQVMVNUUNUWGUNZUUOUWHUVDUWQUXDUUNUWGHVGUXDVDZVHUXDUVBUWOU
+      VCUWPUXDUVAUWNYFUXDUUTUWMDUXDUUSUWLSUXDUUPUWIUURUWKPUXDUUNUWGYGUXETUXDUUQ
+      UWJYBUXDUUNUWGHUSUXEVITVJTVKZVLUXDUVAUWNYFYOUXFVQVMVNUUNHUNZUUOUUKUVDUUJU
+      XGUUNHHVGUXGVDZVHUXGUVBUUHUVCUUIUXGUVAUUGYFUXGUUTUUFDUXGUUSUUESUXGUUPYHUU
+      RUUDPUXGUUNHYGUXHTUXGUUQUUCYBUXGUUNHHUSUXHVITVJTVKZVLUXGUVAUUGYFYOUXIVQVM
+      VNXTUVNUVEXTUVNYFYFUNZYFYFYOUQZURZUXLXTCYFVOVRXTUVLUXJUVMUXKXTUVKYFYFXTUV
+      JYEDXTUVIYDSXTUVFIUVHYCPXTIUFUDUVFIUNXTIUCXQXRXSVPZVSABGUFIVTWAXTUVGHYBXT
+      HXTHUULWBZWCTVJTVKZVLXTUVKYFYFYOUXOVQVMWDWEXTUVOUCUDZWIZUWFWIZUWHUWQUXRUW
+      HWIZUWQYFDGUVQPQZUWKPQZSRZUMZUNZYFUYCYOUQZURZUXSYFDUVQFUWKPQZPQZSRZUMZUNZ
+      YFUYJYOUQZURZUYJUYCYNUQZUYFUXSYFDUVQUWJVEVFQZYBRZPQZSRZUMZUNZYFUYSYOUQZUR
+      ZUYMUXSUWEVUBUXSUVPUWEUXSUVOUWGHUXSUVOUXSUXQUXPUXSUXRUXQUXRUWHWFZUXQUWFWF
+      WAZXTUXPWGWAZVAZUXSUWGUXSUVOVEVUEVEUCUDUXSWHVRZWJZVAUXSHUXSXTXSUXSUXQXTVU
+      DXTUXPWFWAZUULWAZVAUXSUVOVUFWKUXRUWHWGZWLUXSUXRUWFVUCUXQUWFWGWAWTUXSUWCUY
+      TUWDVUAUXSUWBUYSYFUXSUWAUYRDUXSUVTUYQSUXSUVSUYPUVQPUXSUVRUYOYBUXSUYOUVRUX
+      SUYOUVRVEUSQZVEVFQUVRUXSUWJVULVEVFUXSVULUWJUXSHUVOVEUXSHVUJWBZUXSUVOVUEWB
+      ZUXSVEVUGWBZWMWNWOUXSUVRVEUXSHUVOVUMVUNWPVUOWQWRWNTVITVKZVLUXSUWBUYSYFYOV
+      UPVQVMWSUXSUYTUYKVUAUYLUXSUYSUYJYFUXSUYRUYIDUXSUYQUYHSUXSUYPUYGUVQPUXSUWJ
+      UCUDZUYPUYGUNUXSUWHVUQVUKUXSUWGUCUDXSUWHVUQXJVUHVUJUWGHXAXBWSZABFUWJEXCWA
+      VITVKZVLUXSUYSUYJYFYOVUSVQVMWSUXSCXDUDZDUCUDZWIZUVQUCUDZFUCUDZUWKUCUDZUEZ
+      DFUMZCXEUDZVVGCRDGUMVEUMUNZWIZUEUYNUXSVVBVVFVVJUXSVUTVVAVUTUXSJVRVVAUXSKV
+      RXKUXSVVCVVDVVEUXSGUCUDZXQUXPVVCVVKUXSMVRUXSXTXQVUIUXMWAVUEABGUVOIXFXGVVD
+      UXSLVRZUXSVVDXRVUQVVEVVLUXSXTXRVUIXQXRXSXHZWAVURABFUWJEXFXGXLUXSVVHVVIVVH
+      UXSNVRVVIUXSOVRXKXLFCDDUWKGUVQXIWACYFUYJUYCXMXBUXSUWOUYDUWPUYEUXSUWNUYCYF
+      UXSUWMUYBDUXSUWLUYASUXSUWIUXTUWKPUXSUXPUWIUXTUNVUEABGUVOIXCWAWOTVKZVLUXSU
+      WNUYCYFYOVVNVQVMWDXNXOXBWTXTUUHYMUUIYPXTUUGYLYFXTUUFYKDXTUUEYJSXTUUDYIYHP
+      XTUUCUKYBXTHUXNXPTVITVKZVLXTUUGYLYFYOVVOVQVMWSXTYMUUAYPUUBXTYLYTYFXTYKYSD
+      XTYJYRSXTYIEYHPXTEUFUDYIEUNXTEUCVVMVSABFUFEVTWAVITVKZVLXTYLYTYFYOVVPVQVMW
+      S $.
+  $}
+
+  ${
+    $d J i $.
+    $d K i j $.
+    $d S i j u v $.
+    $d X i j $.
+    $( A run of ` J ` cells with the symbol ` S ` in front of a run of ` K `
+       such cells is a run of ` J + K ` such cells.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmopswrepadd $p |- ( ( ( S e. NN0 /\ X e. NN0 /\ K e. NN0 ) /\ J e. NN0
+        ) -> ( seq 0 ( ( u e. _V , v e. _V |-> ( S NCPair u ) ) , ( NN0 X. { (
+        seq 0 ( ( u e. _V , v e. _V |-> ( S NCPair u ) ) , ( NN0 X. { X } ) ) `
+        K ) } ) ) ` J ) = ( seq 0 ( ( u e. _V , v e. _V |-> ( S NCPair u ) ) ,
+        ( NN0 X. { X } ) ) ` ( J + K ) ) ) $=
+      ( cn0 wcel cvv cncpair co cc0 cfv caddc wceq c1 id fveq2d oveq1d syl cmpo
+      vi vj w3a csn cxp cseq eqeq12d simp1 simp2 simp3 tmblkrepcl syl3anc elexd
+      cv tmblkrep0 nn0cnd addlidd eqtr4d wa simpl simpr tmblkrepsuc oveq2d 1nn0
+      eqtrd a1i add32d nn0addcld nn0indd ) CGHZFGHZEGHZUDZUBUOZBAIICBUOJKUAZGEV
+      PGFUEUFLUGZMZUEUFLUGZMZVOENKZVQMZOLVSMZLENKZVQMZOUCUOZVSMZWFENKZVQMZOZWFP
+      NKZVSMZWKENKZVQMZODVSMZDENKZVQMZOUBUCDVOLOZVTWCWBWEWRVOLVSWRQZRWRWAWDVQWR
+      VOLENWSSRUHVOWFOZVTWGWBWIWTVOWFVSWTQZRWTWAWHVQWTVOWFENXASRUHVOWKOZVTWLWBW
+      NXBVOWKVSXBQZRXBWAWMVQXBVOWKENXCSRUHVODOZVTWOWBWQXDVODVSXDQZRXDWAWPVQXDVO
+      DENXESRUHVNWCVRWEVNVRIHWCVROVNVRGVNVKVLVMVRGHVKVLVMUIVKVLVMUJVKVLVMUKZABC
+      EFULUMUNABCIVRUPTVNWDEVQVNEVNEXFUQURRUSVNWFGHZUTZWJUTZWLCWIJKZWNXIWLCWGJK
+      ZXJXIXGWLXKOXIXHXGXHWJVAZVNXGVBTZABCWFVRVCTXIWGWICJXHWJVBVDVFXIWNWHPNKZVQ
+      MZXJXIWMXNVQXIWFPEXIWFXMUQXIPPGHXIVEVGUQXIEXIVNVMXIXHVNXLVNXGVATXFTZUQVHR
+      XIWHGHXOXJOXIWFEXMXPVIABCWHFVCTVFUSVJ $.
+  $}
+
+  ${
+    $d u v $.
+    tmopswstepl.tm $e |- D e. TM $.
+    tmopswstepl.q $e |- Q e. NN0 $.
+    tmopswstepl.d3 $e |- <. Q , 3 >. e. dom D $.
+    tmopswstepl.f3 $e |- ( D ` <. Q , 3 >. ) = <. <. P , 3 >. , -u 1 >. $.
+    tmopswstepl.d2 $e |- <. Q , 2 >. e. dom D $.
+    tmopswstepl.f2 $e |- ( D ` <. Q , 2 >. ) = <. <. P , 2 >. , -u 1 >. $.
+    tmopswstepl.d0 $e |- <. Q , 0 >. e. dom D $.
+    tmopswstepl.f0 $e |- ( D ` <. Q , 0 >. ) = <. <. P , 2 >. , -u 1 >. $.
+    $( A step to the left from a run of ` J ` cells with the symbol 3
+       followed by a 2 (which is read when ` J = 0 ` ), or from a blank cell,
+       where a 2 is written.  In both cases the cells right of the head
+       afterwards are the run and the 2.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswstepl $p |- ( ( ( L e. NN0 /\ J e. NN0 /\ R e. NN0 ) /\ ( V = (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2
+        NCPair R ) } ) ) ` J ) \/ ( V = 0 /\ J = 0 /\ R = 0 ) ) ) -> <. Q , (
+        TMDec ` ( L NCPair V ) ) >. ( TMStep ` D ) <. P , ( TMDec ` ( ( NC2nd `
+        L ) NCPair ( ( NC1st ` L ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 3
+        NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` J ) ) ) ) >. ) $=
+      ( cncpair cc0 syl cn0 wcel w3a cvv c3 cv co cmpo c2 csn cxp cseq cfv wceq
+      wo wa ctmdec cop cnc2nd cnc1st ctmstep wbr ctm cdm c1 a1i jca simpl simp1
+      cneg 2nn0 simp3 3jca tmopstepl simpr fveq2d syl2anc elexd tmblkrep0 eqtrd
+      ncpaircl oveq2d opeq2d breq12d mpbird wn cmin 3nn0 wne simp2 df-ne sylibr
+      cn elnnne0 nnm1nn0 tmblkrepcl syl3anc caddc nncnd cc ax-1cn npcand eqcomd
+      tmblkrepsuc pm2.61dan 0nn0 ncpair00 eqtr4d sneqd seqeq3d fveq12d mpjaodan
+      xpeq2d ) HUAUBZGUAUBZFUAUBZUCZIGBAUDUDUEBUFRUGUHZUAUIFRUGZUJZUKZSULZUMZUN
+      ZISUNZGSUNZFSUNZUCZUOZUPZYDEHIRUGZUQUMZURZDHUSUMZHUTUMZYCRUGZRUGZUQUMZURZ
+      CVAUMZVBZYHYJYDUPZYFUUAUUBYFUPZUUAEHXSRUGZUQUMZURZDYNYOXSRUGZRUGZUQUMZURZ
+      YTVBZUUCCVCUBZEUAUBZUPZXNUIUAUBZXPUCZEUIURZCVDZUBZUUQCUMDUIURVEVJZURZUNZU
+      PZUCUUKUUCUUNUUPUVCUUCUULUUMUULUUCJVFUUMUUCKVFVGUUCXNUUOXPUUCXQXNUUCYJXQU
+      UCUUBYJUUBYFVHZYJYDVHZTXQYIVHZTZXNXOXPVIZTUUOUUCVKVFZUUCXQXPUVGXNXOXPVLZT
+      ZVMUUCUUSUVBUUSUUCNVFUVBUUCOVFVGVMUICDEFUIHVNTUUCYMUUFYSUUJYTUUCYLUUEEUUC
+      YKUUDUQUUCIXSHRUUCIYCXSUUCUUBYDUVDYJYDVOZTUUCYCSYBUMZXSUUCGSYBUUBYFVOVPUU
+      CXSUDUBUVMXSUNUUCXSUAUUCUUOXPXSUAUBZUVIUVKUIFWAZVQVRABUEUDXSVSTVTZVTWBVPW
+      CUUCYRUUIDUUCYQUUHUQUUCYPUUGYNRUUCYCXSYORUVPWBWBVPWCWDWEUUBYFWFZUPZUUAEHU
+      EGVEWGUGZYBUMZRUGZRUGZUQUMZURZDYNYOUWARUGZRUGZUQUMZURZYTVBZUVRUUNXNUEUAUB
+      ZUVTUAUBZUCZEUEURZUURUBZUWMCUMDUEURUUTURUNZUPZUCUWIUVRUUNUWLUWPUVRUULUUMU
+      ULUVRJVFUUMUVRKVFVGUVRXNUWJUWKUVRXQXNUVRYJXQUVRUUBYJUUBUVQVHZUVETUVFTZUVH
+      TUWJUVRWHVFZUVRUWJUVNUVSUAUBZUWKUWSUVRUUOXPUVNUUOUVRVKVFUVRXQXPUWRUVJTUVO
+      VQUVRGWMUBZUWTUVRXOGSWIZUPUXAUVRXOUXBUVRXQXOUWRXNXOXPWJTUVRUVQUXBUUBUVQVO
+      GSWKWLVGGWNWLZGWOTZABUEUVSXSWPWQVMUVRUWNUWOUWNUVRLVFUWOUVRMVFVGVMUECDEUVT
+      UEHVNTUVRYMUWDYSUWHYTUVRYLUWCEUVRYKUWBUQUVRIUWAHRUVRIYCUWAUVRUUBYDUWQUVLT
+      UVRYCUVSVEWRUGZYBUMZUWAUVRGUXEYBUVRUXEGUVRGVEUVRGUXCWSVEWTUBUVRXAVFXBXCVP
+      UVRUWTUXFUWAUNUXDABUEUVSXSXDTVTZVTWBVPWCUVRYRUWGDUVRYQUWFUQUVRYPUWEYNRUVR
+      YCUWAYORUXGWBWBVPWCWDWEXEYJYHUPZUUAEHSSRUGZRUGZUQUMZURZDYNYOUISRUGZRUGZRU
+      GZUQUMZURZYTVBZUXHUUNXNSUAUBZUXSUCZESURZUURUBZUYACUMUVAUNZUPZUCUXRUXHUUNU
+      XTUYDUXHUULUUMUULUXHJVFUUMUXHKVFVGUXHXNUXSUXSUXHXQXNUXHYJXQYJYHVHUVFTUVHT
+      UXSUXHXFVFZUYEVMUXHUYBUYCUYBUXHPVFUYCUXHQVFVGVMSCDESUIHVNTUXHYMUXLYSUXQYT
+      UXHYLUXKEUXHYKUXJUQUXHIUXIHRUXHISUXIUXHYHYEYJYHVOZYEYFYGVITUXISUNUXHXGVFX
+      HWBVPWCUXHYRUXPDUXHYQUXOUQUXHYPUXNYNRUXHYCUXMYORUXHYCSXRUAUXMUJZUKZSULZUM
+      ZUXMUXHGSYBUYIUXHYAUYHXRSUXHXTUYGUAUXHXSUXMUXHFSUIRUXHYHYGUYFYEYFYGVLTWBX
+      IXMXJUXHYHYFUYFYEYFYGWJTXKUXHUXMUDUBUYJUXMUNUXHUXMUAUXHUUOUXSUXMUAUBUUOUX
+      HVKVFUYEUISWAVQVRABUEUDUXMVSTVTWBWBVPWCWDWEXQYIVOXL $.
+  $}
+
+  ${
+    tmopswblkst0.tm $e |- D e. TM $.
+    tmopswblkst0.q $e |- Q e. NN0 $.
+    tmopswblkst0.d1 $e |- <. Q , 1 >. e. dom D $.
+    tmopswblkst0.f1 $e |- ( D ` <. Q , 1 >. ) = <. <. P , 1 >. , 0 >. $.
+    tmopswblkst0.d2 $e |- <. Q , 2 >. e. dom D $.
+    tmopswblkst0.f2 $e |- ( D ` <. Q , 2 >. ) = <. <. P , 2 >. , 0 >. $.
+    $( A machine that in state ` Q ` keeps the symbols 1 and 2 and does not
+       move makes a step without moving on the first cell of a block.  Compare
+       ~ tmblkstepl .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswblkst0 $p |- ( ( L e. NN0 /\ A e. NN0 /\ R e. NN0 ) -> <. Q , (
+        TMDec ` ( L NCPair ( A TMBlk R ) ) ) >. ( TMStep ` D ) <. P , ( TMDec `
+        ( L NCPair ( A TMBlk R ) ) ) >. ) $=
+      ( cn0 wcel cc0 co cop a1i syl c1 w3a ctmblk cncpair ctmdec cfv ctmstep wa
+      wceq wbr ctm cdm jca simpl simp1 2nn0 simp3 tmopstep0 simpr oveq1d tmblk0
+      c2 3jca eqtrd oveq2d fveq2d opeq2d breq12d mpbird wn cmin wne simp2 df-ne
+      1nn0 cn sylibr elnnne0 nnm1nn0 tmblkcl syl2anc caddc ax-1cn npcand eqcomd
+      nncnd cc tmblksuc pm2.61dan ) FMNZAMNZEMNZUAZAOUHZDFAEUBPZUCPZUDUEZQZCWPQ
+      ZBUFUEZUIZWLWMUGZWTDFVAEUCPZUCPZUDUEZQZCXDQZWSUIZXABUJNZDMNZUGZWIVAMNZWKU
+      AZDVAQZBUKZNZXMBUECVAQOQUHZUGZUAXGXAXJXLXQXAXHXIXHXAGRXIXAHRULXAWIXKWKXAW
+      LWIWLWMUMZWIWJWKUNZSXKXAUORXAWLWKXRWIWJWKUPZSZVBXAXOXPXOXAKRXPXALRULVBVAB
+      CDEVAFUQSXAWQXEWRXFWSXAWPXDDXAWOXCUDXAWNXBFUCXAWNOEUBPZXBXAAOEUBWLWMURUSX
+      AWKYBXBUHYAEUTSVCVDVEZVFXAWPXDCYCVFVGVHWLWMVIZUGZWTDFTATVJPZEUBPZUCPZUCPZ
+      UDUEZQZCYJQZWSUIZYEXJWITMNZYGMNZUAZDTQZXNNZYQBUECTQOQUHZUGZUAYMYEXJYPYTYE
+      XHXIXHYEGRXIYEHRULYEWIYNYOYEWLWIWLYDUMZXSSYNYEVNRYEYFMNZWKYOYEAVONZUUBYEW
+      JAOVKZUGUUCYEWJUUDYEWLWJUUAWIWJWKVLSYEYDUUDWLYDURAOVMVPULAVQVPZAVRSZYEWLW
+      KUUAXTSZYFEVSVTVBYEYRYSYRYEIRYSYEJRULVBTBCDYGTFUQSYEWQYKWRYLWSYEWPYJDYEWO
+      YIUDYEWNYHFUCYEWNYFTWAPZEUBPZYHYEAUUHEUBYEUUHAYEATYEAUUEWETWFNYEWBRWCWDUS
+      YEUUBWKUUIYHUHUUFUUGYFEWGVTVCVDVEZVFYEWPYJCUUJVFVGVHWH $.
+  $}
+
+  ${
+    $d u v $.
+    tmopswlem1.tm $e |- D e. TM $.
+    tmopswlem1.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopswlem1.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopswlem1.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopswlem1.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopswlem1.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopswlem1.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopswlem1.d31 $e |- <. 3 , 1 >. e. dom D $.
+    tmopswlem1.f31 $e |- ( D ` <. 3 , 1 >. ) = <. <. 3 , 1 >. , 1 >. $.
+    tmopswlem1.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopswlem1.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopswlem1.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopswlem1.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem1.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopswlem1.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem1.d41 $e |- <. 4 , 1 >. e. dom D $.
+    tmopswlem1.f41 $e |- ( D ` <. 4 , 1 >. ) = <. <. 5 , 3 >. , -u 1 >. $.
+    tmopswlem1.d51 $e |- <. 5 , 1 >. e. dom D $.
+    tmopswlem1.f51 $e |- ( D ` <. 5 , 1 >. ) = <. <. 5 , 1 >. , -u 1 >. $.
+    tmopswlem1.d52 $e |- <. 5 , 2 >. e. dom D $.
+    tmopswlem1.f52 $e |- ( D ` <. 5 , 2 >. ) = <. <. 5 , 2 >. , -u 1 >. $.
+    tmopswlem1.d53 $e |- <. 5 , 3 >. e. dom D $.
+    tmopswlem1.f53 $e |- ( D ` <. 5 , 3 >. ) = <. <. 1 , 3 >. , 1 >. $.
+    $( Lemma for ~ tmopswap :  one round of the core of the machine.  It
+       marks the first unmarked 1 of the first block and the last unmarked 1 of
+       the second block, and returns to the next unmarked cell.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmopswlem1 $p |- ( ( ( L e. NN0 /\ R e. NN0 /\ J e. NN0 ) /\ ( A e. NN0
+        /\ B e. NN0 ) ) -> ( <. 1 , ( TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` J ) NCPair ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V ,
+        v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` J ) }
+        ) ) ` ( B + 1 ) ) ) } ) ) ` ( A + 1 ) ) ) ) >. = <. 1 , ( TMDec ` ( (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) `
+        ( J + 1 ) ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) ,
+        ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u )
+        ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , (
+        NN0 X. { ( 2 NCPair R ) } ) ) ` ( J + 1 ) ) } ) ) ` B ) ) } ) ) ` A ) )
+        ) >. \/ <. 1 , ( TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair
+        u ) ) , ( NN0 X. { L } ) ) ` J ) NCPair ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |->
+        ( 3 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` J ) } ) ) ` ( B +
+        1 ) ) ) } ) ) ` ( A + 1 ) ) ) ) >. ( t* ` ( TMStep ` D ) ) <. 1 , (
+        TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X.
+        { L } ) ) ` ( J + 1 ) ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |->
+        ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3
+        NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` ( J + 1 ) ) } ) ) ` B
+        ) ) } ) ) ` A ) ) ) >. ) ) $=
+      ( cn0 wcel w3a wa c1 cvv c3 cv cncpair co cmpo csn cxp cc0 cseq cfv caddc
+      c2 ctmdec cop wceq ctmstep crtcl wbr wo c5 cnc2nd cnc1st ctm cdm a1i 1nn0
+      jca 3nn0 simpl simp1 simp3 tmblkrepcl syl3anc 2nn0 simp2 ncpaircl syl2anc
+      c4 syl nn0addcld 3jca tmopstepr tmreach1 tmblkrepsuc oveq2d fveq2d opeq2d
+      simpr eqeq1d breq1d orbi12d mpbird tmopwalkr tmreachstep orcd tmopswstepl
+      tmreachtr eqidd oveq1d oveq12d eqeq2d mpbid nc2ndpair nc1stpair cneg 4nn0
+      breq2d tmopstepl 5nn0 tmopwalkl sneqd xpeq2d seqeq3d fveq1d ) HULUMZFULUM
+      ZGULUMZUNZCULUMZDULUMZUOZUOZUPGBAUQUQURBUSZUTVAVBZULHVCVDVEVFZVGZCUPVHVAB
+      AUQUQUPYTUTVAVBZULVIDUPVHVAZUUDULGUUAULVIFUTVAZVCVDVEVFZVGZVCVDVEVFVGZUTV
+      AZVCVDVEVFZVGZUTVAZVJVGZVKZUPGUPVHVAZUUBVGZCUUDULVIDUUDULUUPUUGVGZVCZVDZV
+      EVFZVGZUTVAZVCZVDZVEVFZVGZUTVAZVJVGZVKZVLZUUOUVJEVMVGZVNVGZVOZVPUUOUPURUU
+      CUTVAZCUUDULVIDUUDULURUUHUTVAZVCZVDZVEVFZVGZUTVAZVCZVDZVEVFZVGZUTVAZVJVGZ
+      VKZVLZUUOUWHUVMVOZVPZYSUUOVQUUCURUWEUTVAZUTVAZVJVGZVKZVLZUUOUWOUVMVOZVPZU
+      WOUWHUVLVOZUWKYSUUOVQUVOVRVGZUVOVSVGZUWEUTVAZUTVAZVJVGZVKZVLZUUOUXEUVMVOZ
+      VPZUWRYSUUOVQCUUDULUVOVCVDVEVFVGZVRVGUXIVSVGUWAUTVAUTVAVJVGVKZVLUUOUXJUVM
+      VOVPZUXJUXEVLUXJUXEUVMVOVPZUXHYSUUOVQUXIUWAUTVAZVJVGZVKZVLZUUOUXOUVMVOZVP
+      ZUXOUXJUVLVOZUXKYSUUOVQVIUXIUTVAZVRVGZUXTVSVGZUVTUTVAZUTVAZVJVGZVKZVLZUUO
+      UYFUVMVOZVPZUXRYSUUOVQDUUDULUXTVCVDVEVFZVGZVRVGUYKVSVGUVPUTVAUTVAVJVGVKZV
+      LUUOUYLUVMVOVPZUYLUYFVLUYLUYFUVMVOVPZUYIYSUUOWOUYKUPUUHUTVAZUTVAZVJVGZVKZ
+      VLZUUOUYRUVMVOZVPZUYRUYLUVLVOZUYMYSUUOWOUPUYKUTVAZVRVGZVUCVSVGZUUHUTVAZUT
+      VAZVJVGZVKZVLZUUOVUIUVMVOZVPZVUAYSUUOWOUUEUYJVGZVRVGZVUMVSVGZUUHUTVAZUTVA
+      ZVJVGZVKZVLZUUOVUSUVMVOZVPZVULYSUUOURVUMUUHUTVAVJVGVKZVLUUOVVCUVMVOVPZVVC
+      VUSUVLVOZVVBYSUUOURUXTUUIUTVAVJVGVKZVLUUOVVFUVMVOVPZVVFVVCVLVVFVVCUVMVOVP
+      ZVVDYSUUOVIUXIUUJUTVAVJVGVKZVLUUOVVIUVMVOVPZVVIVVFUVLVOZVVGYSUUOVIUVOCUUK
+      VGZUTVAVJVGVKZVLZUUOVVMUVMVOZVPZVVMVVIVLVVMVVIUVMVOVPZVVJYSVVPUPUUCUPVVLU
+      TVAZUTVAZVJVGZVKZVVMVLZVWAVVMUVMVOZVPZYSVWAVVMUVLVOZVWDYSEVTUMZUPULUMZUOZ
+      UUCULUMZVWGVVLULUMZUNZUPUPVKZEWAZUMZVWLEVGVIURVKUPVKVLZUOZUNVWEYSVWHVWKVW
+      PYSVWFVWGVWFYSIWBZVWGYSWCWBZWDYSVWIVWGVWJYSURULUMZYLYNVWIVWSYSWEWBZYSYOYL
+      YOYRWFZYLYMYNWGWPYSYOYNVXAYLYMYNWHWPZABURGHWIWJZVWRYSVWGUUJULUMZYPVWJVWRY
+      SVIULUMZUUIULUMZVXDVXEYSWKWBZYSVWGUUHULUMZUUEULUMZVXFVWRYSVWSUUFULUMZYNVX
+      HVWTYSVXEYMVXJVXGYSYOYMVXAYLYMYNWLWPZVIFWMWNVXBABURGUUFWIWJZYSDUPYSYRYQYO
+      YRXEZYPYQXEWPZVWRWQZABUPUUEUUHWIWJZVIUUIWMWNZYSYRYPVXMYPYQWFWPZABUPCUUJWI
+      WJWRYSVWNVWOVWNYSJWBVWOYSKWBWDWRUPEVIUPVVLURUUCWSWPEVWAVVMWTWPYSVVNVWBVVO
+      VWCYSUUOVWAVVMYSUUNVVTUPYSUUMVVSVJYSUULVVRUUCUTYSYPUULVVRVLVXRABUPCUUJXAW
+      PXBXCXDZXFYSUUOVWAVVMUVMVXSXGXHXIYSUVOULUMZVXDYPVVQYSVWSVWIVXTVWTVXCURUUC
+      WMWNZVXQVXRABEVIUUJUPCUVOIWKWCLMXJWJEUUOVVMVVIXNWNYSVWFVXEUOZUXIULUMZVXEV
+      XFUNZVIVIVKZVWMUMZVYEEVGURVIVKUPVKVLZUOZUNVVKYSVYBVYDVYHYSVWFVXEVWQVXGWDY
+      SVYCVXEVXFYSVWGVXTYPVYCVWRVYAVXRABUPCUVOWIWJZVXGVXPWRYSVYFVYGVYFYSNWBVYGY
+      SOWBWDWRVIEURVIUUIVIUXIWSWPEUUOVVIVVFXKWNYSUXTULUMZVXHVXIVVHYSVXEVYCVYJVX
+      GVYIVIUXIWMWNZVXLVXOABEURUUHUPUUEUXTIWEWCPQXJWJEUUOVVFVVCXNWNYSVUMULUMZYN
+      YMUNZUUHUUHVLZUUHVEVLGVEVLFVEVLUNZVPZUOVVEYSVYMVYPYSVYLYNYMYSVWGVYJVXIVYL
+      VWRVYKVXOABUPUUEUXTWIWJVXBVXKWRYSVYNVYOYSUUHXOXLWDABEWOURFGVUMUUHIWERSTUA
+      UBUCXMWPEUUOVVCVUSXKWNYSVUTVUJVVAVUKYSVUSVUIUUOYSVURVUHWOYSVUQVUGVJYSVUNV
+      UDVUPVUFUTYSVUMVUCVRYSYQVUMVUCVLVXNABUPDUXTXAWPZXCYSVUOVUEUUHUTYSVUMVUCVS
+      VYQXCXPXQXCXDZXRYSVUSVUIUUOUVMVYRYDXHXSYSVUJUYSVUKUYTYSVUIUYRUUOYSVUHUYQW
+      OYSVUGUYPVJYSVUDUYKVUFUYOUTYSVWGUYKULUMZVUDUYKVLVWRYSVWGVYJYQVYSVWRVYKVXN
+      ABUPDUXTWIWJZUPUYKXTWNYSVUEUPUUHUTYSVWGVYSVUEUPVLVWRVYTUPUYKYAWNXPXQXCXDZ
+      XRYSVUIUYRUUOUVMWUAYDXHXSYSVWFWOULUMZUOZVYSVWGVXHUNZWOUPVKZVWMUMZWUEEVGVQ
+      URVKZUPYBZVKVLZUOZUNVUBYSWUCWUDWUJYSVWFWUBVWQWUBYSYCWBWDYSVYSVWGVXHVYTVWR
+      VXLWRYSWUFWUIWUFYSUDWBWUIYSUEWBWDWRUPEVQWOUUHURUYKYEWPEUUOUYRUYLXKWNYSVYJ
+      UVPULUMZYQUYNVYKYSVWSVXHWUKVWTVXLURUUHWMWNZVXNABEVQUVPUPUPDUXTIYFWCWCUFUG
+      YGWJEUUOUYLUYFXNWNYSUYGUXPUYHUXQYSUYFUXOUUOYSUYEUXNVQYSUYDUXMVJYSUYAUXIUY
+      CUWAUTYSVXEVYCUYAUXIVLVXGVYIVIUXIXTWNYSUYBVIUVTUTYSVXEVYCUYBVIVLVXGVYIVIU
+      XIYAWNXPXQXCXDZXRYSUYFUXOUUOUVMWUMYDXHXSYSVWFVQULUMZUOZVYCVXEUVTULUMZUNZV
+      QVIVKZVWMUMZWUREVGWURWUHVKVLZUOZUNUXSYSWUOWUQWVAYSVWFWUNVWQWUNYSYFWBWDZYS
+      VYCVXEWUPVYIVXGYSVWGWUKYQWUPVWRWULVXNABUPDUVPWIWJZWRYSWUSWUTWUSYSUHWBWUTY
+      SUIWBWDWRVIEVQVQUVTVIUXIYEWPEUUOUXOUXJXKWNYSVXTUWAULUMZYPUXLVYAYSVXEWUPWV
+      DVXGWVCVIUVTWMWNZVXRABEVQUWAUPUPCUVOIYFWCWCUFUGYGWJEUUOUXJUXEXNWNYSUXFUWP
+      UXGUWQYSUXEUWOUUOYSUXDUWNVQYSUXCUWMVJYSUWTUUCUXBUWLUTYSVWSVWIUWTUUCVLVWTV
+      XCURUUCXTWNYSUXAURUWEUTYSVWSVWIUXAURVLVWTVXCURUUCYAWNXPXQXCXDZXRYSUXEUWOU
+      UOUVMWVFYDXHXSYSWUOVWIVWSUWEULUMZUNZWUGVWMUMZWUGEVGUPURVKUPVKVLZUOZUNUWSY
+      SWUOWVHWVKWVBYSVWIVWSWVGVXCVWTYSVWGWVDYPWVGVWRWVEVXRABUPCUWAWIWJWRYSWVIWV
+      JWVIYSUJWBWVJYSUKWBWDWRUREUPVQUWEURUUCWSWPEUUOUWOUWHXKWNYSUVKUWIUVNUWJYSU
+      VJUWHUUOYSUVIUWGUPYSUVHUWFVJYSUUQUVOUVGUWEUTYSYNUUQUVOVLVXBABURGHXAWPYSCU
+      VFUWDYSUVEUWCUUDVEYSUVDUWBULYSUVCUWAYSUVBUVTVIUTYSDUVAUVSYSUUTUVRUUDVEYSU
+      USUVQULYSUURUVPYSYNUURUVPVLVXBABURGUUFXAWPYHYIYJYKXBYHYIYJYKXQXCXDZXRYSUV
+      JUWHUUOUVMWVLYDXHXI $.
+  $}
+
+  ${
+    $d A i j $.
+    $d B i j $.
+    $d D i j $.
+    $d L i j $.
+    $d N i j $.
+    $d R i j $.
+    $d i u j v $.
+    tmopswlem2.tm $e |- D e. TM $.
+    tmopswlem2.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopswlem2.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopswlem2.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopswlem2.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopswlem2.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopswlem2.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopswlem2.d31 $e |- <. 3 , 1 >. e. dom D $.
+    tmopswlem2.f31 $e |- ( D ` <. 3 , 1 >. ) = <. <. 3 , 1 >. , 1 >. $.
+    tmopswlem2.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopswlem2.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopswlem2.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopswlem2.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem2.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopswlem2.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem2.d41 $e |- <. 4 , 1 >. e. dom D $.
+    tmopswlem2.f41 $e |- ( D ` <. 4 , 1 >. ) = <. <. 5 , 3 >. , -u 1 >. $.
+    tmopswlem2.d51 $e |- <. 5 , 1 >. e. dom D $.
+    tmopswlem2.f51 $e |- ( D ` <. 5 , 1 >. ) = <. <. 5 , 1 >. , -u 1 >. $.
+    tmopswlem2.d52 $e |- <. 5 , 2 >. e. dom D $.
+    tmopswlem2.f52 $e |- ( D ` <. 5 , 2 >. ) = <. <. 5 , 2 >. , -u 1 >. $.
+    tmopswlem2.d53 $e |- <. 5 , 3 >. e. dom D $.
+    tmopswlem2.f53 $e |- ( D ` <. 5 , 3 >. ) = <. <. 1 , 3 >. , 1 >. $.
+    $( Lemma for ~ tmopswap :  ` N ` rounds of the core with ~ tmopswlem1 .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswlem2 $p |- ( ( ( L e. NN0 /\ R e. NN0 /\ N e. NN0 ) /\ ( A e. NN0
+        /\ B e. NN0 ) ) -> ( <. 1 , ( TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` 0 ) NCPair ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V ,
+        v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` 0 ) }
+        ) ) ` ( N + B ) ) ) } ) ) ` ( N + A ) ) ) ) >. = <. 1 , ( TMDec ` ( (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) `
+        N ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0
+        X. { ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , (
+        NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X.
+        { ( 2 NCPair R ) } ) ) ` N ) } ) ) ` B ) ) } ) ) ` A ) ) ) >. \/ <. 1 ,
+        ( TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0
+        X. { L } ) ) ` 0 ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair
+        u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair
+        u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` 0 ) } ) ) ` ( N + B ) ) ) } )
+        ) ` ( N + A ) ) ) ) >. ( t* ` ( TMStep ` D ) ) <. 1 , ( TMDec ` ( ( seq
+        0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` N )
+        NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. {
+        ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0
+        X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { (
+        2 NCPair R ) } ) ) ` N ) } ) ) ` B ) ) } ) ) ` A ) ) ) >. ) ) $=
+      ( vi vj cn0 wcel w3a wa c1 cc0 cvv c3 cv cncpair co cmpo csn cxp cseq cfv
+      caddc c2 ctmdec cop wceq ctmstep crtcl wbr wo cmin cle simpl simp3 nn0red
+      syl leidd wi id breq1d fveq2d sneqd xpeq2d seqeq3d oveq2d fveq12d oveq12d
+      oveq1d opeq2d eqeq2d breq2d orbi12d imbi12d tmreachrefl a1i nn0cnd mpbird
+      subid1d a1d simpr nn0addcld lep1d letrd mpd subsub4d eqcomd subcld npcand
+      1nn0 eqtrd mpbid wb nn0sub syl2anc add32d simp1 simp2 3jca jca tmopswlem1
+      tmreachtr ex nn0indd subidd addlidd ) GUNUOZFUNUOZHUNUOZUPZCUNUOZDUNUOZUQ
+      ZUQZURUSBAUTUTVABVBZVCVDVEZUNGVFVGUSVHZVIZHCVJVDZBAUTUTURUUBVCVDVEZUNVKHD
+      VJVDZUUGUNUSUUCUNVKFVCVDVFVGUSVHZVIZVFZVGZUSVHZVIZVCVDZVFZVGZUSVHZVIZVCVD
+      ZVLVIZVMZURHUUDVIZUSCVJVDZUUGUNVKUSDVJVDZUUGUNHUUIVIZVFZVGZUSVHZVIZVCVDZV
+      FZVGZUSVHZVIZVCVDZVLVIZVMZVNZUVBUVREVOVIVPVIZVQZVRZUVBURUVCCUUGUNVKDUVIVI
+      ZVCVDZVFZVGZUSVHZVIZVCVDZVLVIZVMZVNZUVBUWKUVTVQZVRUUAUVBURUVCHHVSVDZCVJVD
+      ZUUGUNVKUWNDVJVDZUVIVIZVCVDZVFZVGZUSVHZVIZVCVDZVLVIZVMZVNZUVBUXEUVTVQZVRZ
+      UWBUUAHHVTVQZUXHUUAHUUAHUUAYQYPYQYTWAZYNYOYPWBZWDZWCWEUUAUUAYPUXIUXHWFZUU
+      AWGUXLUUAULVBZHVTVQZUVBURUXNUUDVIZHUXNVSVDZCVJVDZUUGUNVKUXQDVJVDZUUGUNUXN
+      UUIVIZVFZVGZUSVHZVIZVCVDZVFZVGZUSVHZVIZVCVDZVLVIZVMZVNZUVBUYLUVTVQZVRZWFU
+      SHVTVQZUVBURUUEHUSVSVDZCVJVDZUUGUNVKUYQDVJVDZUUMVIZVCVDZVFZVGZUSVHZVIZVCV
+      DZVLVIZVMZVNZUVBVUHUVTVQZVRZWFUMVBZHVTVQZUVBURVULUUDVIZHVULVSVDZCVJVDZUUG
+      UNVKVUODVJVDZUUGUNVULUUIVIZVFZVGZUSVHZVIZVCVDZVFZVGZUSVHZVIZVCVDZVLVIZVMZ
+      VNZUVBVVJUVTVQZVRZWFZVULURVJVDZHVTVQZUVBURVVOUUDVIZHVVOVSVDZCVJVDZUUGUNVK
+      VVRDVJVDZUUGUNVVOUUIVIZVFZVGZUSVHZVIZVCVDZVFZVGZUSVHZVIZVCVDZVLVIZVMZVNZU
+      VBVWMUVTVQZVRZWFUXMULUMHUXNUSVNZUXOUYPUYOVUKVWQUXNUSHVTVWQWGZWHVWQUYMVUIU
+      YNVUJVWQUYLVUHUVBVWQUYKVUGURVWQUYJVUFVLVWQUXPUUEUYIVUEVCVWQUXNUSUUDVWRWIV
+      WQUXRUYRUYHVUDVWQUYGVUCUUGUSVWQUYFVUBUNVWQUYEVUAVWQUYDUYTVKVCVWQUXSUYSUYC
+      UUMVWQUYBUULUUGUSVWQUYAUUKUNVWQUXTUUJVWQUXNUSUUIVWRWIWJWKWLVWQUXQUYQDVJVW
+      QUXNUSHVSVWRWMZWPWNWMWJWKWLVWQUXQUYQCVJVWSWPWNWOWIWQZWRVWQUYLVUHUVBUVTVWT
+      WSWTXAUXNVULVNZUXOVUMUYOVVMVXAUXNVULHVTVXAWGZWHVXAUYMVVKUYNVVLVXAUYLVVJUV
+      BVXAUYKVVIURVXAUYJVVHVLVXAUXPVUNUYIVVGVCVXAUXNVULUUDVXBWIVXAUXRVUPUYHVVFV
+      XAUYGVVEUUGUSVXAUYFVVDUNVXAUYEVVCVXAUYDVVBVKVCVXAUXSVUQUYCVVAVXAUYBVUTUUG
+      USVXAUYAVUSUNVXAUXTVURVXAUXNVULUUIVXBWIWJWKWLVXAUXQVUODVJVXAUXNVULHVSVXBW
+      MZWPWNWMWJWKWLVXAUXQVUOCVJVXCWPWNWOWIWQZWRVXAUYLVVJUVBUVTVXDWSWTXAUXNVVOV
+      NZUXOVVPUYOVWPVXEUXNVVOHVTVXEWGZWHVXEUYMVWNUYNVWOVXEUYLVWMUVBVXEUYKVWLURV
+      XEUYJVWKVLVXEUXPVVQUYIVWJVCVXEUXNVVOUUDVXFWIVXEUXRVVSUYHVWIVXEUYGVWHUUGUS
+      VXEUYFVWGUNVXEUYEVWFVXEUYDVWEVKVCVXEUXSVVTUYCVWDVXEUYBVWCUUGUSVXEUYAVWBUN
+      VXEUXTVWAVXEUXNVVOUUIVXFWIWJWKWLVXEUXQVVRDVJVXEUXNVVOHVSVXFWMZWPWNWMWJWKW
+      LVXEUXQVVRCVJVXGWPWNWOWIWQZWRVXEUYLVWMUVBUVTVXHWSWTXAUXNHVNZUXOUXIUYOUXHV
+      XIUXNHHVTVXIWGZWHVXIUYMUXFUYNUXGVXIUYLUXEUVBVXIUYKUXDURVXIUYJUXCVLVXIUXPU
+      VCUYIUXBVCVXIUXNHUUDVXJWIVXIUXRUWOUYHUXAVXIUYGUWTUUGUSVXIUYFUWSUNVXIUYEUW
+      RVXIUYDUWQVKVCVXIUXSUWPUYCUVIVXIUYBUVHUUGUSVXIUYAUVGUNVXIUXTUVFVXIUXNHUUI
+      VXJWIWJWKWLVXIUXQUWNDVJVXIUXNHHVSVXJWMZWPWNWMWJWKWLVXIUXQUWNCVJVXKWPWNWOW
+      IWQZWRVXIUYLUXEUVBUVTVXLWSWTXAUUAVUKUYPUUAVUKUVBUVBVNZUVBUVBUVTVQZVRZVXOU
+      UAEUVBXBXCUUAVUIVXMVUJVXNUUAVUHUVBUVBUUAVUGUVAURUUAVUFUUTVLUUAVUEUUSUUEVC
+      UUAUYRUUFVUDUURUUAVUCUUQUUGUSUUAVUBUUPUNUUAVUAUUOUUAUYTUUNVKVCUUAUYSUUHUU
+      MUUAUYQHDVJUUAHUUAHUXLXDZXFZWPWIWMWJWKWLUUAUYQHCVJVXQWPWNWMWIWQZWRUUAVUHU
+      VBUVBUVTVXRWSWTXEXGUUAVULUNUOZUQZVVNUQZVVPVWPVYAVVPUQZUVBURVUNVVSURVJVDZU
+      UGUNVKVVTURVJVDZVVAVIZVCVDZVFZVGZUSVHZVIZVCVDZVLVIZVMZVNZUVBVYMUVTVQZVRZV
+      YMVWMVNVYMVWMUVTVQVRZVWPVYBUVBURVUNVVRURVJVDZCVJVDZUUGUNVKVYRDVJVDZVVAVIZ
+      VCVDZVFZVGZUSVHZVIZVCVDZVLVIZVMZVNZUVBWUIUVTVQZVRZVYPVYBVVMWULVYBVUMVVMVY
+      BVULVVOHVYBVULVYBVXTVXSVYBVYAVXTVYAVVPWAZVXTVVNWAWDZUUAVXSXHWDZWCZVYBVVOV
+      YBVULURWUOURUNUOVYBXQXCZXIZWCVYBHVYBYQYPVYBUUAYQVYBVXTUUAWUNUUAVXSWAWDZUX
+      JWDZUXKWDZWCVYBVULWUPXJVYAVVPXHZXKVYBVYAVVNWUMVXTVVNXHWDXLVYBVVKWUJVVLWUK
+      VYBVVJWUIUVBVYBVVIWUHURVYBVVHWUGVLVYBVVGWUFVUNVCVYBVUPVYSVVFWUEVYBVVEWUDU
+      UGUSVYBVVDWUCUNVYBVVCWUBVYBVVBWUAVKVCVYBVUQVYTVVAVYBVUOVYRDVJVYBVYRVUOVYB
+      VYRVUOURVSVDZURVJVDVUOVYBVVRWVCURVJVYBWVCVVRVYBHVULURVYBHWVAXDZVYBVULWUOX
+      DZVYBURWUQXDZXMXNWPVYBVUOURVYBHVULWVDWVEXOWVFXPXRXNZWPWIWMWJWKWLVYBVUOVYR
+      CVJWVGWPWNWMWIWQZWRVYBVVJWUIUVBUVTWVHWSWTXSVYBWUJVYNWUKVYOVYBWUIVYMUVBVYB
+      WUHVYLURVYBWUGVYKVLVYBWUFVYJVUNVCVYBVYSVYCWUEVYIVYBWUDVYHUUGUSVYBWUCVYGUN
+      VYBWUBVYFVYBWUAVYEVKVCVYBVYTVYDVVAVYBVVRURDVYBVVRVYBVVPVVRUNUOZWVBVYBVVOU
+      NUOYPVVPWVIXTWURWVAVVOHYAYBXSZXDZWVFVYBDVYBYTYSVYBUUAYTWUSYQYTXHZWDZYRYSX
+      HZWDZXDYCWIWMWJWKWLVYBVVRURCWVKWVFVYBCVYBYTYRWVMYRYSWAZWDZXDYCWNWMWIWQZWR
+      VYBWUIVYMUVBUVTWVRWSWTXSVYBYNYOVXSUPZVVSUNUOZVVTUNUOZUQZUQVYQVYBWVSWWBVYB
+      YNYOVXSVYBYQYNWUTYNYOYPYDWDVYBYQYOWUTYNYOYPYEWDWUOYFVYBWVTWWAVYBVVRCWVJWV
+      QXIVYBVVRDWVJWVOXIYGYGABVVSVVTEFVULGIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIUJUKYHW
+      DEUVBVYMVWMYIYBYJYKYBXLUUAUXFUVSUXGUWAUUAUXEUVRUVBUUAUXDUVQURUUAUXCUVPVLU
+      UAUXBUVOUVCVCUUAUWOUVDUXAUVNUUAUWTUVMUUGUSUUAUWSUVLUNUUAUWRUVKUUAUWQUVJVK
+      VCUUAUWPUVEUVIUUAUWNUSDVJUUAHVXPYLZWPWIWMWJWKWLUUAUWNUSCVJWWCWPWNWMWIWQZW
+      RUUAUXEUVRUVBUVTWWDWSWTXSUUAUVSUWLUWAUWMUUAUVRUWKUVBUUAUVQUWJURUUAUVPUWIV
+      LUUAUVOUWHUVCVCUUAUVDCUVNUWGUUAUVMUWFUUGUSUUAUVLUWEUNUUAUVKUWDUUAUVJUWCVK
+      VCUUAUVEDUVIUUADUUADUUAYTYSWVLWVNWDXDYMWIWMWJWKWLUUACUUACUUAYTYRWVLWVPWDX
+      DYMWNWMWIWQZWRUUAUVRUWKUVBUVTWWEWSWTXS $.
+  $}
+
+  ${
+    $d u v $.
+    tmopswlem3.tm $e |- D e. TM $.
+    tmopswlem3.d12 $e |- <. 1 , 2 >. e. dom D $.
+    tmopswlem3.f12 $e |- ( D ` <. 1 , 2 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswlem3.d61 $e |- <. 6 , 1 >. e. dom D $.
+    tmopswlem3.f61 $e |- ( D ` <. 6 , 1 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswlem3.d63 $e |- <. 6 , 3 >. e. dom D $.
+    tmopswlem3.f63 $e |- ( D ` <. 6 , 3 >. ) = <. <. 7 , 3 >. , -u 1 >. $.
+    tmopswlem3.d62 $e |- <. 6 , 2 >. e. dom D $.
+    tmopswlem3.f62 $e |- ( D ` <. 6 , 2 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswlem3.d60 $e |- <. 6 , 0 >. e. dom D $.
+    tmopswlem3.f60 $e |- ( D ` <. 6 , 0 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswlem3.d71 $e |- <. 7 , 1 >. e. dom D $.
+    tmopswlem3.f71 $e |- ( D ` <. 7 , 1 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    $( Lemma for ~ tmopswap :  the core when the first block has no unmarked
+       ones left.  The 2 between the blocks becomes a 1, and the last unmarked
+       1 of the second block becomes the new 2 between the blocks.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswlem3 $p |- ( ( ( L e. NN0 /\ R e. NN0 /\ N e. NN0 ) /\ ( B e. NN0
+        /\ V e. NN0 ) /\ ( V = ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u )
+        ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` N ) \/ ( V = 0 /\ N = 0 /\ R = 0
+        ) ) ) -> ( <. 1 , ( TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V |-> ( 3
+        NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) NCPair ( 2 NCPair ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { V } ) ) ` B ) ) ) )
+        >. = <. 9 , ( TMDec ` ( ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> (
+        1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3
+        NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) } ) ) ` B ) ) NCPair ( seq 0 (
+        ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` N
+        ) } ) ) ` 0 ) ) ) >. \/ <. 1 , ( TMDec ` ( ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) NCPair ( 2 NCPair (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { V } ) ) `
+        B ) ) ) ) >. ( t* ` ( TMStep ` D ) ) <. 9 , ( TMDec ` ( ( 2 NCPair (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 (
+        ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) } )
+        ) ` B ) ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , (
+        NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X.
+        { ( 2 NCPair R ) } ) ) ` N ) } ) ) ` 0 ) ) ) >. ) ) $=
+      ( cn0 wcel w3a wa cvv c3 cv cncpair co cmpo c2 csn cxp cc0 cseq cfv wo c1
+      wceq ctmdec cop c9 ctmstep crtcl wbr c7 cnc2nd cnc1st c6 ctm cdm a1i 1nn0
+      jca 3nn0 simp1 syl simp3 tmblkrepcl 2nn0 simp2 simpr simpl 3jca tmopstepr
+      syl3anc tmreach1 syl2anc 6nn0 tmopwalkr tmreachtr tmopswstepl tmreachstep
+      ncpaircl tmblkrepcom fveq2d oveq1d oveq12d opeq2d eqeq2d breq2d nc2ndpair
+      orbi12d mpbid nc1stpair 7nn0 elexd tmblkrep0 oveq2d mpbird ) FUBUCZEUBUCZ
+      GUBUCZUDZCUBUCZHUBUCZUEZHGBAUFUFUGBUHZUIUJUKZUBULEUIUJZUMUNUOUPUQZUTHUOUT
+      GUOUTEUOUTUDURZUDZUSGXTUBFUMUNUOUPUQZULCBAUFUFUSXSUIUJUKZUBHUMUNUOUPUQZUI
+      UJUIUJVAUQVBZVCULCYFUBYEUMUNUOUPUQZUIUJZUOYFUBYBUMUNUOUPUQZUIUJZVAUQZVBZU
+      TZYHYNDVDUQZVEUQZVFZURYHVCYJYBUIUJZVAUQZVBZUTZYHUUAYQVFZURZYDYHVGYIUSYBUI
+      UJZUIUJZVAUQZVBZUTZYHUUHYQVFZURZUUHUUAYPVFZUUDYDYHVGUSYIUIUJZVHUQZUUMVIUQ
+      ZYBUIUJZUIUJZVAUQZVBZUTZYHUUSYQVFZURZUUKYDYHVGCYFUBUSYEUIUJZUMUNUOUPUQZVH
+      UQZUVDVIUQZYBUIUJZUIUJZVAUQZVBZUTZYHUVJYQVFZURZUVBYDYHVJUVDHUIUJVAUQVBZUT
+      YHUVNYQVFURZUVNUVJYPVFZUVMYDYHVJUVCYGUIUJVAUQVBZUTYHUVQYQVFURZUVQUVNUTUVQ
+      UVNYQVFURZUVOYDYHUVQYPVFZUVRYDDVKUCZUSUBUCZUEZYEUBUCZULUBUCZYGUBUCZUDZUSU
+      LVBZDVLZUCZUWHDUQVJUSVBUSVBUTZUEZUDUVTYDUWCUWGUWLYDUWAUWBUWAYDIVMZUWBYDVN
+      VMZVOYDUWDUWEUWFYDUGUBUCZXLXNUWDUWOYDVPVMZYDXOXLXOXRYCVQZXLXMXNVQVRYDXOXN
+      UWQXLXMXNVSVRZABUGGFVTWGZUWEYDWAVMZYDUWBXQXPUWFUWNYDXRXQXOXRYCWBZXPXQWCVR
+      ZYDXRXPUXAXPXQWDVRZABUSCHVTWGWEYDUWJUWKUWJYDJVMUWKYDKVMVOWEULDVJUSYGUSYEW
+      FVRDYHUVQWHVRYDUVCUBUCZXQXPUVSYDUWBUWDUXDUWNUWSUSYEWOWIZUXBUXCABDVJHUSCUV
+      CIWJVNLMWKWGDYHUVQUVNWLWIYDUVDUBUCZXNXMUDZYCUEUVPYDUXGYCYDUXFXNXMYDUWBUXD
+      XPUXFUWNUXEUXCABUSCUVCVTWGUWRYDXOXMUWQXLXMXNWBVRZWEXOXRYCVSVOABDVGVJEGUVD
+      HIWJNOPQRSWMVRDYHUVNUVJWNWIYDUVKUUTUVLUVAYDUVJUUSYHYDUVIUURVGYDUVHUUQVAYD
+      UVEUUNUVGUUPUIYDUVDUUMVHYDUWBUWDXPUVDUUMUTUWNUWSUXCABUSCYEWPWGZWQYDUVFUUO
+      YBUIYDUVDUUMVIUXIWQWRWSWQWTZXAYDUVJUUSYHYQUXJXBXDXEYDUUTUUIUVAUUJYDUUSUUH
+      YHYDUURUUGVGYDUUQUUFVAYDUUNYIUUPUUEUIYDUWBYIUBUCZUUNYIUTUWNYDUWBUWDXPUXKU
+      WNUWSUXCABUSCYEVTWGZUSYIXCWIYDUUOUSYBUIYDUWBUXKUUOUSUTUWNUXLUSYIXFWIWRWSW
+      QWTZXAYDUUSUUHYHYQUXMXBXDXEYDUWAVGUBUCZUEZUXKUWBYBUBUCZUDZVGUSVBZUWIUCZUX
+      RDUQVCULVBUSVBUTZUEZUDUULYDUXOUXQUYAYDUWAUXNUWMUXNYDXGVMVOYDUXKUWBUXPUXLU
+      WNYDUWOYAUBUCZXNUXPUWPYDUWEXMUYBUWTUXHULEWOWIUWRABUGGYAVTWGZWEYDUXSUXTUXS
+      YDTVMUXTYDUAVMVOWEUSDVCVGYBULYIWFVRDYHUUHUUAWNWIYDYOUUBYRUUCYDYNUUAYHYDYM
+      YTVCYDYLYSVAYDYKYBYJUIYDYBUFUCYKYBUTYDYBUBUYCXHABUSUFYBXIVRXJWQWTZXAYDYNU
+      UAYHYQUYDXBXDXK $.
+  $}
+
+  ${
+    $d u v $.
+    tmopswlem4.tm $e |- D e. TM $.
+    tmopswlem4.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopswlem4.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopswlem4.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopswlem4.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopswlem4.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopswlem4.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopswlem4.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopswlem4.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopswlem4.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopswlem4.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem4.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopswlem4.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem4.d42 $e |- <. 4 , 2 >. e. dom D $.
+    tmopswlem4.f42 $e |- ( D ` <. 4 , 2 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswlem4.d81 $e |- <. 8 , 1 >. e. dom D $.
+    tmopswlem4.f81 $e |- ( D ` <. 8 , 1 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswlem4.d83 $e |- <. 8 , 3 >. e. dom D $.
+    tmopswlem4.f83 $e |- ( D ` <. 8 , 3 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    $( Lemma for ~ tmopswap :  the core when the second block has no
+       unmarked ones left.  The 2 between the blocks becomes a 1, and the last
+       marked cell of the first block becomes the new 2 between the blocks.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswlem4 $p |- ( ( ( L e. NN0 /\ R e. NN0 /\ N e. NN0 ) /\ ( A e. NN0
+        /\ V e. NN0 ) /\ ( V = ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u )
+        ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` N ) \/ ( V = 0 /\ N = 0 /\ R = 0
+        ) ) ) -> ( <. 1 , ( TMDec ` ( ( seq 0 ( ( u e. _V , v e. _V |-> ( 3
+        NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) NCPair ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { V } ) ) ` 0 ) ) } ) ) ` ( A
+        + 1 ) ) ) ) >. = <. 9 , ( TMDec ` ( ( 2 NCPair ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) } ) ) ` 0 ) ) NCPair (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 (
+        ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) }
+        ) ) ` N ) } ) ) ` ( A + 1 ) ) ) ) >. \/ <. 1 , ( TMDec ` ( ( seq 0 ( (
+        u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` N )
+        NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. {
+        ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0
+        X. { V } ) ) ` 0 ) ) } ) ) ` ( A + 1 ) ) ) ) >. ( t* ` ( TMStep ` D ) )
+        <. 9 , ( TMDec ` ( ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair
+        u ) ) , ( NN0 X. { L } ) ) ` N ) } ) ) ` 0 ) ) NCPair ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` N ) } )
+        ) ` ( A + 1 ) ) ) ) >. ) ) $=
+      ( cn0 wcel w3a wa cvv c3 cv cncpair co cmpo c2 csn cxp cc0 cseq cfv wo c1
+      wceq caddc ctmdec cop c9 ctmstep crtcl wbr cnc2nd cnc1st ctm cdm a1i 1nn0
+      c8 c4 jca 3nn0 simp1 simp3 tmblkrepcl syl3anc 2nn0 simp2 ncpaircl syl2anc
+      syl simpr 3jca tmopstepr tmreach1 tmblkrepsuc oveq2d fveq2d opeq2d eqeq1d
+      simpl breq1d mpbird tmopwalkr tmreachtr tmreachstep tmopswstepl nc2ndpair
+      orbi12d nc1stpair oveq1d eqeq2d breq2d cneg 4nn0 tmopstepl 8nn0 tmopwalkl
+      oveq12d mpbid elexd tmblkrep0 sneqd xpeq2d seqeq3d fveq1d eqeq12d breq12d
+      tmblkrepcom eqtr4d ) FUHUIZEUHUIZGUHUIZUJZCUHUIZHUHUIZUKZHGBAULULUMBUNZUO
+      UPUQZUHUREUOUPZUSUTVAVBVCZVFHVAVFGVAVFEVAVFUJVDZUJZVEGYTUHFUSUTVAVBVCZCVE
+      VGUPZBAULULVEYSUOUPUQZUHURVAUUGUHHUSUTVAVBVCZUOUPZUSZUTZVAVBZVCZUOUPZVHVC
+      ZVIZVJURVAUUGUHUUEUSUTVAVBVCZUOUPZUUFUUGUHUUBUSUTVAVBZVCZUOUPZVHVCZVIZVFZ
+      UUPUVCDVKVCZVLVCZVMZVDVEUUEUUFUUGUHURHUOUPZUSZUTZVAVBZVCZUOUPZVHVCZVIZVJU
+      RUUEUOUPZCUUGUHVEUUBUOUPZUSUTVAVBVCZUOUPZVHVCZVIZVFZUVOUWAUVFVMZVDZUUDUVO
+      VTUUEUMUVRUOUPZUOUPZVHVCZVIZVFZUVOUWHUVFVMZVDZUWHUWAUVEVMZUWDUUDUVOVTUMUU
+      EUOUPZVNVCZUWMVOVCZUVRUOUPZUOUPZVHVCZVIZVFZUVOUWSUVFVMZVDZUWKUUDUVOVTCUUG
+      UHUWMUSUTVAVBVCZVNVCUXCVOVCUVQUOUPUOUPVHVCVIZVFUVOUXDUVFVMVDZUXDUWSVFUXDU
+      WSUVFVMVDZUXBUUDUVOWAUXCURUUBUOUPZUOUPZVHVCZVIZVFZUVOUXJUVFVMZVDZUXJUXDUV
+      EVMZUXEUUDUVOWAURUXCUOUPZVNVCZUXOVOVCZUUBUOUPZUOUPZVHVCZVIZVFZUVOUYAUVFVM
+      ZVDZUXMUUDUVOUMUXOHUOUPVHVCVIZVFUVOUYEUVFVMVDZUYEUYAUVEVMZUYDUUDUVOURUXCU
+      VHUOUPVHVCVIZVFUVOUYHUVFVMVDZUYHUYEUVEVMZUYFUUDUVOURUWMCUVKVCZUOUPVHVCVIZ
+      VFZUVOUYLUVFVMZVDZUYLUYHVFUYLUYHUVFVMVDZUYIUUDUYOVEUUEVEUYKUOUPZUOUPZVHVC
+      ZVIZUYLVFZUYTUYLUVFVMZVDZUUDUYTUYLUVEVMZVUCUUDDVPUIZVEUHUIZUKZUUEUHUIZVUF
+      UYKUHUIZUJZVEVEVIZDVQZUIZVUKDVCURUMVIVEVIVFZUKZUJVUDUUDVUGVUJVUOUUDVUEVUF
+      VUEUUDIVRZVUFUUDVSVRZWBUUDVUHVUFVUIUUDUMUHUIZYLYNVUHVURUUDWCVRZUUDYOYLYOY
+      RUUCWDZYLYMYNWDWLUUDYOYNVUTYLYMYNWEWLZABUMGFWFWGZVUQUUDVUFUVHUHUIZYPVUIVU
+      QUUDURUHUIZYQVVCVVDUUDWHVRZUUDYRYQYOYRUUCWIZYPYQWMWLZURHWJWKZUUDYRYPVVFYP
+      YQXBWLZABVECUVHWFWGWNUUDVUMVUNVUMUUDJVRVUNUUDKVRWBWNVEDURVEUYKUMUUEWOWLDU
+      YTUYLWPWLUUDUYMVUAUYNVUBUUDUVOUYTUYLUUDUVNUYSVEUUDUVMUYRVHUUDUVLUYQUUEUOU
+      UDYPUVLUYQVFVVIABVECUVHWQWLWRWSWTZXAUUDUVOUYTUYLUVFVVJXCXJXDUUDUWMUHUIZVV
+      CYPUYPUUDVURVUHVVKVUSVVBUMUUEWJWKZVVHVVIABDURUVHVECUWMIWHVSLMXEWGDUVOUYLU
+      YHXFWKUUDVUEVVDUKZUXCUHUIZVVDYQUJZURURVIZVULUIZVVPDVCUMURVIVEVIVFZUKZUJUY
+      JUUDVVMVVOVVSUUDVUEVVDVUPVVEWBUUDVVNVVDYQUUDVUFVVKYPVVNVUQVVLVVIABVECUWMW
+      FWGZVVEVVGWNUUDVVQVVRVVQUUDNVRVVRUUDOVRWBWNURDUMURHURUXCWOWLDUVOUYHUYEXGW
+      KUUDUXOUHUIZYNYMUJZUUCUKUYGUUDVWBUUCUUDVWAYNYMUUDVVDVVNVWAVVEVVTURUXCWJWK
+      VVAUUDYOYMVUTYLYMYNWIWLZWNYOYRUUCWEWBABDWAUMEGUXOHIWCPQRSTUAXHWLDUVOUYEUY
+      AXGWKUUDUYBUXKUYCUXLUUDUYAUXJUVOUUDUXTUXIWAUUDUXSUXHVHUUDUXPUXCUXRUXGUOUU
+      DVVDVVNUXPUXCVFVVEVVTURUXCXIWKUUDUXQURUUBUOUUDVVDVVNUXQURVFVVEVVTURUXCXKW
+      KXLXTWSWTZXMUUDUYAUXJUVOUVFVWDXNXJYAUUDVUEWAUHUIZUKZVVNVVDUUBUHUIZUJZWAUR
+      VIZVULUIZVWIDVCVTVEVIVEXOVIVFZUKZUJUXNUUDVWFVWHVWLUUDVUEVWEVUPVWEUUDXPVRW
+      BUUDVVNVVDVWGVVTVVEUUDVURUUAUHUIZYNVWGVUSUUDVVDYMVWMVVEVWCUREWJWKVVAABUMG
+      UUAWFWGZWNUUDVWJVWKVWJUUDUBVRVWKUUDUCVRWBWNURDVTWAUUBVEUXCXQWLDUVOUXJUXDX
+      GWKUUDVVKUVQUHUIZYPUXFVVLUUDVUFVWGVWOVUQVWNVEUUBWJWKZVVIABDVTUVQVEVECUWMI
+      XRVSVSUDUEXSWGDUVOUXDUWSXFWKUUDUWTUWIUXAUWJUUDUWSUWHUVOUUDUWRUWGVTUUDUWQU
+      WFVHUUDUWNUUEUWPUWEUOUUDVURVUHUWNUUEVFVUSVVBUMUUEXIWKUUDUWOUMUVRUOUUDVURV
+      UHUWOUMVFVUSVVBUMUUEXKWKXLXTWSWTZXMUUDUWSUWHUVOUVFVWQXNXJYAUUDVUEVTUHUIZU
+      KZVUHVURUVRUHUIZUJZVTUMVIZVULUIZVXBDVCVJURVIVEVIVFZUKZUJUWLUUDVWSVXAVXEUU
+      DVUEVWRVUPVWRUUDXRVRWBUUDVUHVURVWTVVBVUSUUDVUFVWOYPVWTVUQVWPVVIABVECUVQWF
+      WGWNUUDVXCVXDVXCUUDUFVRVXDUUDUGVRWBWNUMDVJVTUVRURUUEWOWLDUVOUWHUWAXGWKUUD
+      UVDUWBUVGUWCUUDUUPUVOUVCUWAUUDUUOUVNVEUUDUUNUVMVHUUDUUMUVLUUEUOUUDUUFUULU
+      VKUUDUUKUVJUUGVAUUDUUJUVIUHUUDUUIUVHUUDUUHHURUOUUDHULUIUUHHVFUUDHUHVVGYBA
+      BVEULHYCWLWRYDYEYFYGWRWSWTZUUDUVBUVTVJUUDUVAUVSVHUUDUURUVPUUTUVRUOUUDUUQU
+      UEURUOUUDUUEULUIUUQUUEVFUUDUUEUHVVBYBABVEULUUEYCWLWRUUDUUTVECUUSVCUOUPZUV
+      RUUDYPUUTVXGVFVVIABVECUUBWQWLUUDVUFVWGYPUVRVXGVFVUQVWNVVIABVECUUBYJWGYKXT
+      WSWTZYHUUDUUPUVOUVCUWAUVFVXFVXHYIXJXD $.
+  $}
+
+  ${
+    $d u v $.
+    tmopswlem5.tm $e |- D e. TM $.
+    tmopswlem5.d91 $e |- <. 9 , 1 >. e. dom D $.
+    tmopswlem5.f91 $e |- ( D ` <. 9 , 1 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswlem5.d93 $e |- <. 9 , 3 >. e. dom D $.
+    tmopswlem5.f93 $e |- ( D ` <. 9 , 3 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswlem5.d92 $e |- <. 9 , 2 >. e. dom D $.
+    tmopswlem5.f92 $e |- ( D ` <. 9 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1 >. $.
+    tmopswlem5.d101 $e |- <. ; 1 0 , 1 >. e. dom D $.
+    tmopswlem5.f101 $e |- ( D ` <. ; 1 0 , 1 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopswlem5.d102 $e |- <. ; 1 0 , 2 >. e. dom D $.
+    tmopswlem5.f102 $e |- ( D ` <. ; 1 0 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1
+      >. $.
+    tmopswlem5.d103 $e |- <. ; 1 0 , 3 >. e. dom D $.
+    tmopswlem5.f103 $e |- ( D ` <. ; 1 0 , 3 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    $( Lemma for ~ tmopswap :  the end of the core.  The machine walks right
+       to the 2 that ends the second block, unmarking the cells, and walks left
+       to the cells ` L ` , unmarking the cells of the first block.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswlem5 $p |- ( ( ( L e. NN0 /\ R e. NN0 /\ N e. NN0 ) /\ ( B e. NN0
+        /\ C e. NN0 ) ) -> ( <. 9 , ( TMDec ` ( ( 2 NCPair ( seq 0 ( ( u e. _V
+        , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e.
+        _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) } ) ) ` B ) ) NCPair
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0
+        ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R )
+        } ) ) ` N ) } ) ) ` C ) ) ) >. = <. ; 1 0 , ( TMDec ` ( ( NC2nd ` L )
+        NCPair ( ( NC1st ` L ) NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair
+        u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair
+        u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` N ) } ) ) ` C ) ) } ) ) ` B )
+        } ) ) ` N ) ) ) ) >. \/ <. 9 , ( TMDec ` ( ( 2 NCPair ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { L } ) ) ` N ) } ) ) ` B ) )
+        NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. {
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( 3 NCPair u ) ) , ( NN0 X. { ( 2
+        NCPair R ) } ) ) ` N ) } ) ) ` C ) ) ) >. ( t* ` ( TMStep ` D ) ) <. ;
+        1 0 , ( TMDec ` ( ( NC2nd ` L ) NCPair ( ( NC1st ` L ) NCPair ( seq 0 (
+        ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u
+        e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( seq 0 ( ( u e. _V ,
+        v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R ) } ) ) ` N ) }
+        ) ) ` C ) ) } ) ) ` B ) } ) ) ` N ) ) ) ) >. ) ) $=
+      ( cn0 wcel w3a wa c9 c2 cvv c1 cv cncpair co cmpo c3 csn cxp cc0 cseq cfv
+      ctmdec cop cdc cnc2nd cnc1st wceq ctmstep crtcl wbr wo 2nn0 a1i 1nn0 3nn0
+      simpl simp1 syl simp3 tmblkrepcl syl3anc simpr ncpaircl syl2anc tmopwalkr
+      simp2 9nn0 tmopswwalkr tmreachtr ctm cdm cneg tmopstepl tmreachstep 10nn0
+      jca 3jca tmopwalkl nc2ndpair nc1stpair oveq1d fveq2d opeq2d eqeq2d breq2d
+      oveq12d orbi12d mpbid ) GUBUCZFUBUCZHUBUCZUDZCUBUCZDUBUCZUEZUEZUFUGCBAUHU
+      HUIBUJZUKULUMZUBHBAUHUHUNXOUKULUMZUBGUOUPUQURUSZUOUPUQURUSZUKULZDXPUBHXQU
+      BUGFUKULZUOUPZUQURUSZUOUPUQURUSUKULUTUSVAZUIUQVBZXRVCUSXRVDUSCXPUBUGDXPUB
+      HXPYBUQURUSZUOUPUQURUSZUKULZUOUPUQURUSZUKULUKULUTUSVAZVEYDYJEVFUSZVGUSZVH
+      VIZYJYEGVCUSGVDUSHXPUBYIUOUPUQURUSUKULUKULUTUSVAZVEYJYNYLVHVIZYDYNVEYDYNY
+      LVHVIXNYDYEXSVCUSXSVDUSYHUKULUKULUTUSVAZVEYDYPYLVHVIZYPYJVEYPYJYLVHVIZYMX
+      NYDYEXSYHUKULZUTUSZVAZVEZYDUUAYLVHZVIZUUAYPYKVHZYQXNYDYEXTVCUSZXTVDUSZYGU
+      KULZUKULZUTUSZVAZVEZYDUUKYLVHZVIZUUDXNYDYEDXPUBXTUOUPUQURUSZVCUSUUOVDUSYF
+      UKULUKULUTUSVAZVEYDUUPYLVHVIZUUPUUKVEUUPUUKYLVHVIZUUNXNYDYEHXPUBUUOUOUPUQ
+      URUSZVCUSUUSVDUSYAUKULUKULUTUSVAZVEYDUUTYLVHVIZUUTUUPVEUUTUUPYLVHVIZUUQXN
+      YDUFUUSYAUKULUTUSVAZVEYDUVCYLVHVIZUVCUUTYKVHZUVAXNYDUFUUOYCUKULUTUSVAZVEY
+      DUVFYLVHVIZUVFUVCVEUVFUVCYLVHVIZUVDXNXTUBUCZYCUBUCZXLUVGXNUGUBUCZXSUBUCZU
+      VIUVKXNVJVKZXNUIUBUCZXRUBUCZXKUVLUVNXNVLVKZXNUNUBUCZXGXIUVOUVQXNVMVKZXNXJ
+      XGXJXMVNZXGXHXIVOVPZXNXJXIUVSXGXHXIVQVPZABUNHGVRVSZXNXMXKXJXMVTZXKXLVNVPZ
+      ABUICXRVRVSZUGXSWAWBZXNUVQYAUBUCZXIUVJUVRXNUVKXHUWGUVMXNXJXHUVSXGXHXIWDVP
+      ZUGFWAWBZUWAABUNHYAVRVSXNXMXLUWCXKXLVTVPZABEUFYCUIDXTIWEVLJKWCVSXNUUOUBUC
+      ZUWGXIUVHXNUVNUVIXLUWKUVPUWFUWJABUIDXTVRVSZUWIUWAABEUFYAUNUIHUUOIWEVMVLLM
+      WFVSEYDUVFUVCWGWBXNEWHUCZUFUBUCZUEZUUSUBUCZUVKXHUDZUFUGVAZEWIZUCZUWREUSYE
+      UGVAZUIWJVAZVEZUEZUDUVEXNUWOUWQUXDXNUWMUWNUWMXNIVKZUWNXNWEVKWNXNUWPUVKXHX
+      NUVNUWKXIUWPUVPUWLUWAABUIHUUOVRVSUVMUWHWOXNUWTUXCUWTXNNVKUXCXNOVKWNWOUGEY
+      EUFFUGUUSWKVPEYDUVCUUTWLWBXNUWKUWGXIUVBUWLUWIUWAABEYEYAUIUIHUUOIWMVLVLPQW
+      PVSEYDUUTUUPWGWBXNUVIYFUBUCZXLUURUWFXNUVNUWGXIUXFUVPUWIUWAABUIHYAVRVSZUWJ
+      ABEYEYFUIUIDXTIWMVLVLPQWPVSEYDUUPUUKWGWBXNUULUUBUUMUUCXNUUKUUAYDXNUUJYTYE
+      XNUUIYSUTXNUUFXSUUHYHUKXNUVKUVLUUFXSVEUVMUWEUGXSWQWBXNUUGUGYGUKXNUVKUVLUU
+      GUGVEUVMUWEUGXSWRWBWSXDWTXAZXBXNUUKUUAYDYLUXHXCXEXFXNUWMYEUBUCZUEZUVLUVKY
+      GUBUCZUDZUXAUWSUCZUXAEUSUXBVEZUEZUDUUEXNUXJUXLUXOXNUWMUXIUXEUXIXNWMVKWNXN
+      UVLUVKUXKUWEUVMXNUVNUXFXLUXKUVPUXGUWJABUIDYFVRVSZWOXNUXMUXNUXMXNRVKUXNXNS
+      VKWNWOUGEYEYEYGUGXSWKVPEYDUUAYPWLWBXNUVOYHUBUCZXKYRUWBXNUVKUXKUXQUVMUXPUG
+      YGWAWBZUWDABEYEYHUIUICXRIWMVLVLPQWPVSEYDYPYJWGWBXNXGYIUBUCZXIYOUVTXNUVNUX
+      QXKUXSUVPUXRUWDABUICYHVRVSUWAABEYEYIUNUIHGIWMVMVLTUAWPVSEYDYJYNWGWB $.
+  $}
+
+  ${
+    $d u v $.
+    tmopswlem6.tm $e |- D e. TM $.
+    tmopswlem6.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopswlem6.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopswlem6.d12 $e |- <. 1 , 2 >. e. dom D $.
+    tmopswlem6.f12 $e |- ( D ` <. 1 , 2 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswlem6.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopswlem6.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopswlem6.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopswlem6.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopswlem6.d31 $e |- <. 3 , 1 >. e. dom D $.
+    tmopswlem6.f31 $e |- ( D ` <. 3 , 1 >. ) = <. <. 3 , 1 >. , 1 >. $.
+    tmopswlem6.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopswlem6.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopswlem6.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopswlem6.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem6.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopswlem6.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswlem6.d41 $e |- <. 4 , 1 >. e. dom D $.
+    tmopswlem6.f41 $e |- ( D ` <. 4 , 1 >. ) = <. <. 5 , 3 >. , -u 1 >. $.
+    tmopswlem6.d42 $e |- <. 4 , 2 >. e. dom D $.
+    tmopswlem6.f42 $e |- ( D ` <. 4 , 2 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswlem6.d51 $e |- <. 5 , 1 >. e. dom D $.
+    tmopswlem6.f51 $e |- ( D ` <. 5 , 1 >. ) = <. <. 5 , 1 >. , -u 1 >. $.
+    tmopswlem6.d52 $e |- <. 5 , 2 >. e. dom D $.
+    tmopswlem6.f52 $e |- ( D ` <. 5 , 2 >. ) = <. <. 5 , 2 >. , -u 1 >. $.
+    tmopswlem6.d53 $e |- <. 5 , 3 >. e. dom D $.
+    tmopswlem6.f53 $e |- ( D ` <. 5 , 3 >. ) = <. <. 1 , 3 >. , 1 >. $.
+    tmopswlem6.d61 $e |- <. 6 , 1 >. e. dom D $.
+    tmopswlem6.f61 $e |- ( D ` <. 6 , 1 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswlem6.d63 $e |- <. 6 , 3 >. e. dom D $.
+    tmopswlem6.f63 $e |- ( D ` <. 6 , 3 >. ) = <. <. 7 , 3 >. , -u 1 >. $.
+    tmopswlem6.d62 $e |- <. 6 , 2 >. e. dom D $.
+    tmopswlem6.f62 $e |- ( D ` <. 6 , 2 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswlem6.d60 $e |- <. 6 , 0 >. e. dom D $.
+    tmopswlem6.f60 $e |- ( D ` <. 6 , 0 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswlem6.d71 $e |- <. 7 , 1 >. e. dom D $.
+    tmopswlem6.f71 $e |- ( D ` <. 7 , 1 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopswlem6.d81 $e |- <. 8 , 1 >. e. dom D $.
+    tmopswlem6.f81 $e |- ( D ` <. 8 , 1 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswlem6.d83 $e |- <. 8 , 3 >. e. dom D $.
+    tmopswlem6.f83 $e |- ( D ` <. 8 , 3 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopswlem6.d91 $e |- <. 9 , 1 >. e. dom D $.
+    tmopswlem6.f91 $e |- ( D ` <. 9 , 1 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswlem6.d93 $e |- <. 9 , 3 >. e. dom D $.
+    tmopswlem6.f93 $e |- ( D ` <. 9 , 3 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswlem6.d92 $e |- <. 9 , 2 >. e. dom D $.
+    tmopswlem6.f92 $e |- ( D ` <. 9 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1 >. $.
+    tmopswlem6.d101 $e |- <. ; 1 0 , 1 >. e. dom D $.
+    tmopswlem6.f101 $e |- ( D ` <. ; 1 0 , 1 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopswlem6.d102 $e |- <. ; 1 0 , 2 >. e. dom D $.
+    tmopswlem6.f102 $e |- ( D ` <. ; 1 0 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1
+      >. $.
+    tmopswlem6.d103 $e |- <. ; 1 0 , 3 >. e. dom D $.
+    tmopswlem6.f103 $e |- ( D ` <. ; 1 0 , 3 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    $( Lemma for ~ tmopswap :  the core of the machine exchanges the block
+       of ` A ` at the head and the next block, of ` B ` , which may also be
+       missing (a blank cell, when ` V = 0 ` ).  It pairs off the ones of the
+       two blocks from the outside in with ~ tmopswlem2 , moves the 2 between
+       the blocks with ~ tmopswlem3 or ~ tmopswlem4 , and ends on the cell left
+       of the blocks with ~ tmopswlem5 .  The cells ` L ` to the left are
+       arbitrary.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswlem6 $p |- ( ( ( L e. NN0 /\ R e. NN0 /\ V e. NN0 ) /\ ( A e. NN0
+        /\ B e. NN0 ) /\ ( V = ( 2 NCPair R ) \/ ( V = 0 /\ B = 0 /\ R = 0 ) )
+        ) -> ( <. 1 , ( TMDec ` ( L NCPair ( seq 0 ( ( u e. _V , v e. _V |-> (
+        1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V
+        |-> ( 1 NCPair u ) ) , ( NN0 X. { V } ) ) ` B ) ) } ) ) ` A ) ) ) >. =
+        <. ; 1 0 , ( TMDec ` ( ( NC2nd ` L ) NCPair ( ( NC1st ` L ) NCPair (
+        seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2
+        NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. {
+        ( 2 NCPair R ) } ) ) ` A ) ) } ) ) ` B ) ) ) ) >. \/ <. 1 , ( TMDec ` (
+        L NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X.
+        { ( 2 NCPair ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0
+        X. { V } ) ) ` B ) ) } ) ) ` A ) ) ) >. ( t* ` ( TMStep ` D ) ) <. ; 1
+        0 , ( TMDec ` ( ( NC2nd ` L ) NCPair ( ( NC1st ` L ) NCPair ( seq 0 ( (
+        u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair ( seq 0
+        ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { ( 2 NCPair R )
+        } ) ) ` A ) ) } ) ) ` B ) ) ) ) >. ) ) $=
+      ( cn0 wcel w3a wa c2 cncpair co wceq cc0 wo c1 cvv csn cxp cfv ctmdec cop
+      cseq wbr c3 caddc cmin c9 simpl syl simp1 3jca 0nn0 a1i simpr syl2anc jca
+      mpbid 2nn0 ncpaircl tmblkrepcl syl3anc elexd oveq2d fveq2d opeq2d orbi12d
+      tmblkrep0 eqidd tmreachtr tmopswlem5 xpeq2d seqeq3d fveq1d nn0cnd fveq12d
+      sneqd eqtrd oveq1d eqtr4d eqcomd eqeq12d breq12d mpbird cdc cnc2nd cnc1st
+      cv cmpo ctmstep crtcl cle simp2 nn0sub tmopswlem2 1nn0 3nn0 eqeq2d breq2d
+      wb tmopswlem3 pncan3d addridd tmopswrepadd wn clt nn0red ltnled nn0ltp1le
+      orcd nn0addcld tmopswlem4 subsub4d subcld addcomd pm2.61dan simp3 olcd cn
+      npcand wne df-ne sylibr elnnne0 nnm1nn0 nncnd cc ax-1cn mpjaodan ) GWBWCZ
+      FWBWCZHWBWCZWDZCWBWCZDWBWCZWEZHWFFWGWHZWIZHWJWIZDWJWIZFWJWIZWDZWKZWDZUWNW
+      LGCBAWMWMWLBUUDZWGWHUUEZWBWFDUXBWBHWNZWOZWJWSZWPZWGWHZWNZWOZWJWSZWPZWGWHZ
+      WQWPZWRZWLWJUUAZGUUBWPZGUUCWPZDUXBWBWFCUXBWBUWMWNZWOZWJWSZWPZWGWHZWNZWOZW
+      JWSZWPZWGWHZWGWHZWQWPZWRZWIZUXNUYJEUUFWPUUGWPZWTZWKZUWRUWTUWNWEZCDUUHWTZU
+      YNUYOUYPWEZUYNWLWJBAWMWMXAUXAWGWHUUEZWBGWNWOWJWSZWPZCWJXBWHZUXBWBWFCDCXCW
+      HZXBWHZUXBWBWJUYRUXSWJWSZWPZWNZWOZWJWSZWPZWGWHZWNZWOZWJWSZWPZWGWHZWQWPZWR
+      ZUXOUXPUXQCUXBWBVUBUXBWBWFWJUXBWBUYAWNWOWJWSWPZWGWHZWNZWOZWJWSZWPZWNZWOZW
+      JWSZWPZWGWHZWGWHZWQWPZWRZWIZVUQVVKUYLWTZWKZUYQVUQXDWFVUBUXBWBCUYSWPZWNWOW
+      JWSWPWGWHWJUXBWBCVUDWPZWNWOWJWSZWPWGWHWQWPWRZWIVUQVVRUYLWTWKZVVRVVKWIVVRV
+      VKUYLWTWKZVVNUYQVUQWLVVOWFVUBVVQWPZWGWHZWGWHZWQWPZWRZWIZVUQVWEUYLWTZWKZVW
+      EVVRWIVWEVVRUYLWTWKZVVSUYQVUQWLVVOWJUXBWBVWBWNWOWJWSWPZWGWHZWQWPZWRZWIZVU
+      QVWMUYLWTZWKZVWHUYQUWFUWGUWJWDZWJWBWCZVUBWBWCZWEZWEVWPUYQVWQVWTUYQUWFUWGU
+      WJUYQUWIUWFUYQUWTUWIUYQUYOUWTUYOUYPXEZUWTUWNXEZXFZUWIUWLUWSXGZXFZUWFUWGUW
+      HXGZXFZUYQUWIUWGVXEUWFUWGUWHUUIZXFZUYQUWLUWJUYQUWTUWLVXCUWIUWLUWSUUIZXFZU
+      WJUWKXEZXFZXHZUYQVWRVWSVWRUYQXIXJZUYQUYPVWSUYOUYPXKUYQUWJUWKUYPVWSUUPVXMU
+      YQUWLUWKVXKUWJUWKXKZXFZCDUUJXLXNZXMXMABWJVUBEFGCIJKNOPQRSTUAUBUCUDUEUFUGU
+      JUKULUMUNUOUUKXFUYQVWNVWFVWOVWGUYQVWMVWEVUQUYQVWLVWDWLUYQVWKVWCWQUYQVWJVW
+      BVVOWGUYQVWBWMWCVWJVWBWIUYQVWBWBUYQWFWBWCZVWAWBWCZVWBWBWCVXSUYQXOXJZUYQWL
+      WBWCZVVPWBWCZVWSVXTVYBUYQUULXJZUYQXAWBWCZUWMWBWCZUWJVYCVYEUYQUUMXJUYQVXSU
+      WGVYFVYAVXIWFFXPZXLZVXMABXACUWMXQXRZVXRABWLVUBVVPXQXRWFVWAXPXLXSABWLWMVWB
+      YDXFXTYAYBZUUNUYQVWMVWEVUQUYLVYJUUOYCXNUYQVWQVWSVYCWEZVVPVVPWIZVVPWJWICWJ
+      WIZUWQWDZWKZWDVWIUYQVWQVYKVYOVXNUYQVWSVYCVXRVYIXMUYQVYLVYNUYQVVPYEUVFXHAB
+      VUBEFGCVVPILMUPUQURUSUTVAVBVCVDVEUUQXFEVUQVWEVVRYFXLUYQVWQVWSVWRWEZWEVVTU
+      YQVWQVYPVXNUYQVWSVWRVXRVXOXMXMABVUBWJEFGCIVJVKVLVMVNVOVPVQVRVSVTWAYGXFEVU
+      QVVRVVKYFXLUYQUYKVVLUYMVVMUYQUXNVUQUYJVVKUYQUXMVUPWLUYQUXLVUOWQUYQUXLGCUX
+      BWBWFDUXTWPZWGWHZWNZWOZWJWSZWPZWGWHZVUOUYQUXKWUBGWGUYQCUXJWUAUYQUXIVYTUXB
+      WJUYQUXHVYSWBUYQUXGVYRUYQUXFVYQWFWGUYQDUXEUXTUYQUXDUXSUXBWJUYQUXCUXRWBUYQ
+      HUWMUYQUYOUWNVXAUWTUWNXKZXFYMYHYIYJXTYMYHYIYJXTUYQVUOUYTWUBWGWHZWUCUYQVUO
+      UYTCUXBWBWFDVUHWPZWGWHZWNZWOZWJWSZWPZWGWHZWUEUYQVUNWUKUYTWGUYQVUACVUMWUJU
+      YQVULWUIUXBWJUYQVUKWUHWBUYQVUJWUGUYQVUIWUFWFWGUYQVUCDVUHUYQCDUYQCVXMYKZUY
+      QDVXQYKUURZYAXTYMYHYIUYQCWUMUUSYLXTUYQWUKWUBUYTWGUYQCWUJWUAUYQWUIVYTUXBWJ
+      UYQWUHVYSWBUYQWUGVYRUYQWUFVYQWFWGUYQDVUHUXTUYQVUGUXSUXBWJUYQVUFUXRWBUYQVU
+      EUWMUYQUWMWMWCZVUEUWMWIZUYQUWMWBVYHXSABXAWMUWMYDZXFYMYHYIYJXTYMYHYIYJXTYN
+      UYQUYTGWUBWGUYQGWMWCZUYTGWIZUYQGWBVXGXSABXAWMGYDZXFYOYNYPYAYBZUYQUYIVVJUX
+      OUYQUYHVVIWQUYQVVIUYHUYQVVIUXPUXQVUCUYEWPZWGWHZWGWHZUYHUYQVVIUXPUXQCUXBWB
+      VUBUYEWPZWNZWOZWJWSZWPZWGWHZWGWHWVDUYQVVHWVJUXPWGUYQVVGWVIUXQWGUYQCVVFWVH
+      UYQVVEWVGUXBWJUYQVVDWVFWBUYQVVCWVEUYQVUBVVBUYEUYQVVAUYDUXBWJUYQVUTUYCWBUY
+      QVUSUYBUYQVURUYAWFWGUYQUYAWMWCVURUYAWIUYQUYAWBUYQVYBVYFUWJUYAWBWCZVYDVYHV
+      XMABWLCUWMXQXRZXSABWLWMUYAYDXFXTYMYHYIYJYMYHYIYJXTXTUYQWVJWVCUXPWGUYQWVIW
+      VBUXQWGUYQVYBUYBWBWCZVWSWDZUWJWEWVIWVBWIUYQWVNUWJUYQVYBWVMVWSVYDUYQVXSWVK
+      WVMVYAWVLWFUYAXPXLVXRXHVXMXMABWLCVUBUYBUUTXFXTXTYNUYQWVCUYGUXPWGUYQWVBUYF
+      UXQWGUYQVUCDUYEWUNYAXTXTYNYQYAYBZYRUYQUXNVUQUYJVVKUYLWVAWVOYSYCYTUYOUYPUV
+      AZWEZUYNWLUYTDCDWLXBWHZXCWHZWLXBWHZXBWHZUXBWBWFDWJXBWHZVUHWPZWGWHZWNZWOZW
+      JWSZWPZWGWHZWQWPZWRZUXOUXPUXQDUXBWBWJUXBWBWFWVTUXBWBVYQWNWOWJWSWPZWGWHZWN
+      ZWOZWJWSZWPZWNZWOZWJWSZWPZWGWHZWGWHZWQWPZWRZWIZWWKWXEUYLWTZWKZWVQWWKXDWFW
+      JUXBWBDUYSWPZWNWOWJWSWPWGWHWVTUXBWBDVUDWPZWNWOWJWSZWPWGWHWQWPWRZWIWWKWXLU
+      YLWTWKZWXLWXEWIWXLWXEUYLWTWKZWXHWVQWWKWLWXIWVTUXBWBWFWJWXKWPWGWHWNWOWJWSW
+      PWGWHWQWPWRZWIWWKWXOUYLWTWKZWXOWXLWIWXOWXLUYLWTWKZWXMWVQUWFUWGUWKWDZWVTWB
+      WCZVWRWEZWEWXPWVQWXRWXTWVQUWFUWGUWKWVQUWIUWFWVQUWTUWIWVQUYOUWTUYOWVPXEZVX
+      BXFZVXDXFZVXFXFZWVQUWIUWGWYCVXHXFZWVQUWLUWKWVQUWTUWLWYBVXJXFZVXPXFZXHZWVQ
+      WXSVWRWVQWVSWLWVQWVRCUUHWTZWVSWBWCZWVQDCUVBWTZWYIWVQWYKWVPUYOWVPXKWVQDCWV
+      QDWYGUVCWVQCWVQUWLUWJWYFVXLXFZUVCUVDYTWVQUWKUWJWYKWYIUUPWYGWYLDCUVEXLXNWV
+      QWVRWBWCUWJWYIWYJUUPWVQDWLWYGVYBWVQUULXJZUVGWYLWVRCUUJXLXNZWYMUVGZVWRWVQX
+      IXJZXMXMABWVTWJEFGDIJKNOPQRSTUAUBUCUDUEUFUGUJUKULUMUNUOUUKXFWVQWXRWYJWXJW
+      BWCZWEZWXJWXJWIZWXJWJWIUWPUWQWDZWKZWDWXQWVQWXRWYRXUAWYHWVQWYJWYQWYNWVQVYE
+      VYFUWKWYQVYEWVQUUMXJWVQVXSUWGVYFVXSWVQXOXJZWYEVYGXLZWYGABXADUWMXQXRXMWVQW
+      YSWYTWVQWXJYEUVFXHABWVSEFGDWXJIJKNOPQTUAUBUCUDUEUHUIVFVGVHVIUVHXFEWWKWXOW
+      XLYFXLWVQWXRVWRWXSWEZWEWXNWVQWXRXUDWYHWVQVWRWXSWYPWYOXMXMABWJWVTEFGDIVJVK
+      VLVMVNVOVPVQVRVSVTWAYGXFEWWKWXLWXEYFXLWVQUYKWXFUYMWXGWVQUXNWWKUYJWXEWVQUX
+      MWWJWLWVQUXLWWIWQWVQUXLWUCWWIWVQUXKWUBGWGWVQCUXJWUAWVQUXIVYTUXBWJWVQUXHVY
+      SWBWVQUXGVYRWVQUXFVYQWFWGWVQDUXEUXTWVQUXDUXSUXBWJWVQUXCUXRWBWVQHUWMWVQUYO
+      UWNWYAWUDXFYMYHYIYJXTYMYHYIYJXTWVQWWIWUEWUCWVQWWIWULWUEWVQWWHWUKUYTWGWVQW
+      WACWWGWUJWVQWWFWUIUXBWJWVQWWEWUHWBWVQWWDWUGWVQWWCWUFWFWGWVQWWBDVUHWVQDWVQ
+      DWYGYKZUUSYAXTYMYHYIWVQWWADCDXCWHZXBWHCWVQWVTXUFDXBWVQWVTXUFWLXCWHZWLXBWH
+      XUFWVQWVSXUGWLXBWVQXUGWVSWVQCDWLWVQCWYLYKZXUEWVQWLWYMYKZUVIYQYOWVQXUFWLWV
+      QCDXUHXUEUVJXUIUVPYNXTWVQDCXUEXUHUURYNZYLXTWVQWUKWUBUYTWGWVQCWUJWUAWVQWUI
+      VYTUXBWJWVQWUHVYSWBWVQWUGVYRWVQWUFVYQWFWGWVQDVUHUXTWVQVUGUXSUXBWJWVQVUFUX
+      RWBWVQVUEUWMWVQWUOWUPWVQUWMWBXUCXSWUQXFYMYHYIYJXTYMYHYIYJXTYNWVQUYTGWUBWG
+      WVQWURWUSWVQGWBWYDXSWUTXFYOYNYPYAYBZWVQUYIWXDUXOWVQUYHWXCWQWVQWXCUYHWVQWX
+      CUXPUXQDUXBWBWFWVTDXBWHZUXTWPZWGWHZWNZWOZWJWSZWPZWGWHZWGWHZUYHWVQWXCUXPUX
+      QDWWPWPZWGWHZWGWHXUTWVQWXBXVBUXPWGWVQWXAXVAUXQWGWVQDWWTWWPWVQWWSWWOUXBWJW
+      VQWWRWWNWBWVQWWQWWMWVQWWMWMWCWWQWWMWIWVQWWMWBWVQVXSWWLWBWCZWWMWBWCXUBWVQV
+      YBVYQWBWCZWXSXVCWYMWVQVYBVYFUWKXVDWYMXUCWYGABWLDUWMXQXRWYOABWLWVTVYQXQXRW
+      FWWLXPXLXSABWLWMWWMYDXFYMYHYIYJXTXTWVQXVBXUSUXPWGWVQXVAXURUXQWGWVQDWWPXUQ
+      WVQWWOXUPUXBWJWVQWWNXUOWBWVQWWMXUNWVQWWLXUMWFWGWVQVYBVYFUWKWDZWXSWEWWLXUM
+      WIWVQXVEWXSWVQVYBVYFUWKWYMXUCWYGXHWYOXMABWLWVTDUWMUUTXFXTYMYHYIYJXTXTYNWV
+      QXUSUYGUXPWGWVQXURUYFUXQWGWVQDXUQUYEWVQXUPUYDUXBWJWVQXUOUYCWBWVQXUNUYBWVQ
+      XUMUYAWFWGWVQXULCUXTWVQXULWWACWVQWVTDWVQWVTWYOYKXUEUVKXUJYNYAXTYMYHYIYJXT
+      XTYNYQYAYBZYRWVQUXNWWKUYJWXEUYLXUKXVFYSYCYTUVLUWTUWRWEZVYMUYNXVGVYMWEZUYN
+      WLUYTWFWJUXEWPZWGWHZWGWHZWQWPZWRZUXOUXPUXQWJUXBWBWJUXBWBWFWJUXBWBWJUXTWPZ
+      WNZWOZWJWSZWPZWGWHZWNZWOZWJWSZWPZWNZWOZWJWSZWPZWGWHZWGWHZWQWPZWRZWIZXVMXW
+      KUYLWTZWKZXVHXVMXDWFWJUXBWBUYTWNWOWJWSWPWGWHZWJVUHWPWGWHWQWPWRZWIXVMXWPUY
+      LWTWKZXWPXWKWIXWPXWKUYLWTWKZXWNXVHUWFUWGVWRWDZVWRUWHWEZHVUEWIZUWOWJWJWIZU
+      WQWDZWKZWDXWQXVHXWSXWTXXDXVHUWFUWGVWRXVHUWIUWFXVHUWTUWIXVHXVGUWTXVGVYMXEZ
+      UWTUWRXEZXFVXDXFZVXFXFZXVHUWIUWGXXGVXHXFZVWRXVHXIXJZXHZXVHVWRUWHXXJXVHUWI
+      UWHXXGUWFUWGUWHUVMZXFZXMXVHXXCXXAXVHUWOXXBUWQXVHUWRUWOXVHXVGUWRXXEUWTUWRX
+      KZXFZUWOUWPUWQXGZXFXVHWJYEXVHUWRUWQXXOUWOUWPUWQUVMZXFXHUVNXHABWJEFGWJHILM
+      UPUQURUSUTVAVBVCVDVEUUQXFXVHXWSVWRVWRWEZWEXWRXVHXWSXXRXXKXVHVWRVWRXXJXXJX
+      MXMABWJWJEFGWJIVJVKVLVMVNVOVPVQVRVSVTWAYGXFEXVMXWPXWKYFXLXVHUYKXWLUYMXWMX
+      VHUXNXVMUYJXWKXVHUXMXVLWLXVHUXLXVKWQXVHUXLGWFHWGWHZWGWHZXVKXVHUXLGWJUXBWB
+      XXSWNZWOZWJWSZWPZWGWHZXXTXVHUXLGWJUXBWBXVJWNZWOZWJWSZWPZWGWHXYEXVHUXKXYIG
+      WGXVHCWJUXJXYHXVHUXIXYGUXBWJXVHUXHXYFWBXVHUXGXVJXVHUXFXVIWFWGXVHDWJUXEXVH
+      UWRUWPXXOUWOUWPUWQUUIZXFZYAXTYMYHYIXVGVYMXKZYLXTXVHXYIXYDGWGXVHWJXYHXYCXV
+      HXYGXYBUXBWJXVHXYFXYAWBXVHXVJXXSXVHXVIHWFWGXVHHWMWCZXVIHWIZXVHHWBXXMXSABW
+      LWMHYDZXFXTZYMYHYIYJXTYNXVHXYDXXSGWGXVHXXSWMWCXYDXXSWIXVHXXSWBXVHVXSUWHXX
+      SWBWCVXSXVHXOXJZXXMWFHXPXLXSABWLWMXXSYDXFXTYNXVHXVKUYTXXSWGWHXXTXVHXVJXXS
+      UYTWGXYPXTXVHUYTGXXSWGXVHWURWUSXVHGWBXXHXSWUTXFYOYNYPYAYBZXVHUYIXWJUXOXVH
+      UYHXWIWQXVHUYHUXPUXQWFUWMWGWHZWGWHZWGWHZXWIXVHUYHUXPUXQWJUXBWBXYSWNZWOZWJ
+      WSZWPZWGWHZWGWHZYUAXVHUYHUXPUXQWJUXBWBWFXVNWGWHZWNZWOZWJWSZWPZWGWHZWGWHYU
+      GXVHUYGYUMUXPWGXVHUYFYULUXQWGXVHDWJUYEYUKXVHUYDYUJUXBWJXVHUYCYUIWBXVHUYBY
+      UHXVHUYAXVNWFWGXVHCWJUXTXYLYAXTYMYHYIXYKYLXTXTXVHYUMYUFUXPWGXVHYULYUEUXQW
+      GXVHWJYUKYUDXVHYUJYUCUXBWJXVHYUIYUBWBXVHYUHXYSXVHXVNUWMWFWGXVHWUOXVNUWMWI
+      ZXVHUWMWBXVHVXSUWGVYFXYQXXIVYGXLZXSABWLWMUWMYDZXFZXTYMYHYIYJZXTXTYNXVHYUF
+      XYTUXPWGXVHYUEXYSUXQWGXVHXYSWMWCYUEXYSWIXVHXYSWBXVHVXSVYFXYSWBWCXYQYUOWFU
+      WMXPXLXSABWLWMXYSYDXFZXTXTZYNXVHXWIYUGYUAXVHXWIUXPUXQWJUXBWBYUEWNZWOZWJWS
+      ZWPZWGWHZWGWHZYUGXVHXWIUXPUXQWJUXBWBYULWNZWOZWJWSZWPZWGWHZWGWHYVFXVHXWHYV
+      KUXPWGXVHXWGYVJUXQWGXVHWJXWFYVIXVHXWEYVHUXBWJXVHXWDYVGWBXVHXWCYULXVHWJXWB
+      YUKXVHXWAYUJUXBWJXVHXVTYUIWBXVHXVSYUHXVHXVRXVNWFWGXVHWJXVQUXTXVHXVPUXSUXB
+      WJXVHXVOUXRWBXVHXVNUWMYUQYMYHYIYJXTYMYHYIYJYMYHYIYJXTXTXVHYVKYVEUXPWGXVHY
+      VJYVDUXQWGXVHWJYVIYVCXVHYVHYVBUXBWJXVHYVGYVAWBXVHYULYUEYURYMYHYIYJXTXTYNX
+      VHYVEYUFUXPWGXVHYVDYUEUXQWGXVHWJYVCYUDXVHYVBYUCUXBWJXVHYVAYUBWBXVHYUEXYSY
+      USYMYHYIYJXTXTYNYUTYNYPYAYBZYRXVHUXNXVMUYJXWKUYLXYRYVLYSYCYTXVGVYMUVAZWEZ
+      UYNWLUYTCWLXCWHZWLXBWHZXYHWPZWGWHZWQWPZWRZUXOUXPUXQWJUXBWBWJUXBWBWFYVPXVQ
+      WPZWGWHZWNZWOZWJWSZWPZWNZWOZWJWSZWPZWGWHZWGWHZWQWPZWRZWIZYVTYWNUYLWTZWKZY
+      VNYVTXDXWOYVPVUHWPWGWHWQWPWRZWIYVTYWRUYLWTWKZYWRYWNWIYWRYWNUYLWTWKZYWQYVN
+      XWSYVOWBWCZUWHWEZXXDWDYWSYVNXWSYXBXXDYVNUWFUWGVWRYVNUWIUWFYVNUWTUWIYVNXVG
+      UWTXVGYVMXEZXXFXFZVXDXFZVXFXFZYVNUWIUWGYXEVXHXFZVWRYVNXIXJZXHZYVNYXAUWHYV
+      NCUVOWCZYXAYVNUWJCWJUVQZWEYXJYVNUWJYXKYVNUWLUWJYVNUWTUWLYXDVXJXFVXLXFYVNY
+      VMYXKXVGYVMXKCWJUVRUVSXMCUVTUVSZCUWAXFZYVNUWIUWHYXEXXLXFZXMYVNXXCXXAYVNUW
+      OXXBUWQYVNUWRUWOYVNXVGUWRYXCXXNXFZXXPXFYVNWJYEYVNUWRUWQYXOXXQXFXHUVNXHABY
+      VOEFGWJHIJKNOPQTUAUBUCUDUEUHUIVFVGVHVIUVHXFYVNXWSVWRYVPWBWCZWEZWEYWTYVNXW
+      SYXQYXIYVNVWRYXPYXHYVNYVOWLYXMVYBYVNUULXJZUVGZXMXMABWJYVPEFGWJIVJVKVLVMVN
+      VOVPVQVRVSVTWAYGXFEYVTYWRYWNYFXLYVNUYKYWOUYMYWPYVNUXNYVTUYJYWNYVNUXMYVSWL
+      YVNUXLYVRWQYVNUXLGYVPXYCWPZWGWHZYVRYVNUXLGYVQWGWHYYAYVNUXKYVQGWGYVNCYVPUX
+      JXYHYVNUXIXYGUXBWJYVNUXHXYFWBYVNUXGXVJYVNUXFXVIWFWGYVNDWJUXEYVNUWRUWPYXOX
+      YJXFZYAXTYMYHYIYVNYVPCYVNCWLYVNCYXLUWBWLUWCWCYVNUWDXJUVPYQZYLXTYVNYVQYXTG
+      WGYVNYVPXYHXYCYVNXYGXYBUXBWJYVNXYFXYAWBYVNXVJXXSYVNXVIHWFWGYVNXYMXYNYVNHW
+      BYXNXSXYOXFXTYMYHYIYJZXTYNYVNYVRUYTYXTWGWHYYAYVNYVQYXTUYTWGYYDXTYVNUYTGYX
+      TWGYVNWURWUSYVNGWBYXFXSWUTXFYOYNYPYAYBZYVNUYIYWMUXOYVNUYHYWLWQYVNUYHUXPUX
+      QWFYVPUXTWPZWGWHZWGWHZWGWHZYWLYVNUYHUXPUXQWJUXBWBYYGWNZWOZWJWSZWPZWGWHZWG
+      WHZYYIYVNUYGYYNUXPWGYVNUYFYYMUXQWGYVNDWJUYEYYLYVNUYDYYKUXBWJYVNUYCYYJWBYV
+      NUYBYYGYVNUYAYYFWFWGYVNCYVPUXTYYCYAXTYMYHYIYYBYLXTXTYVNYYNYYHUXPWGYVNYYMY
+      YGUXQWGYVNYYGWMWCYYMYYGWIYVNYYGWBYVNVXSYYFWBWCZYYGWBWCVXSYVNXOXJZYVNVYBVY
+      FYXPYYPYXRYVNVXSUWGVYFYYQYXGVYGXLZYXSABWLYVPUWMXQXRWFYYFXPXLXSABWLWMYYGYD
+      XFZXTXTZYNYVNYWLYYOYYIYVNYWLUXPUXQWJUXBWBYYMWNZWOZWJWSZWPZWGWHZWGWHYYOYVN
+      YWKUUUEUXPWGYVNYWJUUUDUXQWGYVNWJYWIUUUCYVNYWHUUUBUXBWJYVNYWGUUUAWBYVNYWFY
+      YMYVNWJYWEYYLYVNYWDYYKUXBWJYVNYWCYYJWBYVNYWBYYGYVNYWAYYFWFWGYVNYVPXVQUXTY
+      VNXVPUXSUXBWJYVNXVOUXRWBYVNXVNUWMYVNWUOYUNYVNUWMWBYYRXSYUPXFYMYHYIYJXTYMY
+      HYIYJYMYHYIYJXTXTYVNUUUEYYNUXPWGYVNUUUDYYMUXQWGYVNWJUUUCYYLYVNUUUBYYKUXBW
+      JYVNUUUAYYJWBYVNYYMYYGYYSYMYHYIYJXTXTYNYYTYNYPYAYBZYRYVNUXNYVTUYJYWNUYLYY
+      EUUUFYSYCYTUVLUWIUWLUWSUVMUWE $.
+  $}
+
+  ${
+    $d C j $.
+    $( A stack whose entries are all zero is the stack ` 0 ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswstkz0 $p |- ( ( C e. NN0 /\ A. j e. ( ZZ>= ` 0 ) ( C NCNth j ) =
+        0 ) -> C = 0 ) $=
+      ( cn0 wcel cv cncnth co cc0 wceq cuz cfv simpr nn0uz raleqi sylibr ncnthz
+      wral wa eqeq2d biimprd ralimia syl simpl 0nn0 a1i ncntheq syl2anc mpbird
+      wb ) ACDZABEZFGZHIZBHJKZQZRZAHIZULHUKFGZIZBCQZUPUMBCQZUTUPUOVAUJUOLUMBCUN
+      MNOUMUSBCUKCDZUSUMVBURHULUKPSTUAUBUPUJHCDZUQUTUIUJUOUCVCUPUDUEBAHUFUGUH
+      $.
+  $}
+
+  ${
+    $( The entries of the stack ` 0 ` are zero.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmopswz00 $p |- A. j e. ( ZZ>= ` 0 ) ( 0 NCNth j ) = 0 $=
+      ( cc0 cv cncnth co wceq cn0 wral cuz cfv ncnthz rgen nn0uz raleqi mpbi )
+      BACZDEBFZAGHQABIJZHQAGPKLQAGRMNO $.
+  $}
+
+  ${
+    $( The machine for SWAP is a Turing machine.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmopswaptm $p |- ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+        ( ( { <. <. 0 , 0 >. , <. <. 0 , 2 >. , 0 >. >. } u. { <. <. 0 , 1 >. ,
+        <. <. 1 , 1 >. , 0 >. >. } ) u. { <. <. 0 , 2 >. , <. <. 1 , 2 >. , 0
+        >. >. } ) u. { <. <. 1 , 1 >. , <. <. 2 , 3 >. , 1 >. >. } ) u. { <. <.
+        1 , 2 >. , <. <. 6 , 1 >. , 1 >. >. } ) u. { <. <. 2 , 1 >. , <. <. 2 ,
+        1 >. , 1 >. >. } ) u. { <. <. 2 , 2 >. , <. <. 3 , 2 >. , 1 >. >. } )
+        u. { <. <. 3 , 1 >. , <. <. 3 , 1 >. , 1 >. >. } ) u. { <. <. 3 , 3 >.
+        , <. <. 4 , 3 >. , -u 1 >. >. } ) u. { <. <. 3 , 2 >. , <. <. 4 , 2 >.
+        , -u 1 >. >. } ) u. { <. <. 3 , 0 >. , <. <. 4 , 2 >. , -u 1 >. >. } )
+        u. { <. <. 4 , 1 >. , <. <. 5 , 3 >. , -u 1 >. >. } ) u. { <. <. 4 , 2
+        >. , <. <. 8 , 1 >. , -u 1 >. >. } ) u. { <. <. 5 , 1 >. , <. <. 5 , 1
+        >. , -u 1 >. >. } ) u. { <. <. 5 , 2 >. , <. <. 5 , 2 >. , -u 1 >. >. }
+        ) u. { <. <. 5 , 3 >. , <. <. 1 , 3 >. , 1 >. >. } ) u. { <. <. 6 , 1
+        >. , <. <. 6 , 1 >. , 1 >. >. } ) u. { <. <. 6 , 3 >. , <. <. 7 , 3 >.
+        , -u 1 >. >. } ) u. { <. <. 6 , 2 >. , <. <. 7 , 2 >. , -u 1 >. >. } )
+        u. { <. <. 6 , 0 >. , <. <. 7 , 2 >. , -u 1 >. >. } ) u. { <. <. 7 , 1
+        >. , <. <. 9 , 2 >. , 1 >. >. } ) u. { <. <. 8 , 1 >. , <. <. 8 , 1 >.
+        , -u 1 >. >. } ) u. { <. <. 8 , 3 >. , <. <. 9 , 2 >. , 1 >. >. } ) u.
+        { <. <. 9 , 1 >. , <. <. 9 , 1 >. , 1 >. >. } ) u. { <. <. 9 , 3 >. ,
+        <. <. 9 , 1 >. , 1 >. >. } ) u. { <. <. 9 , 2 >. , <. <. ; 1 0 , 2 >. ,
+        -u 1 >. >. } ) u. { <. <. ; 1 0 , 1 >. , <. <. ; 1 0 , 1 >. , -u 1 >.
+        >. } ) u. { <. <. ; 1 0 , 2 >. , <. <. ; 1 0 , 2 >. , -u 1 >. >. } ) u.
+        { <. <. ; 1 0 , 3 >. , <. <. ; 1 0 , 1 >. , -u 1 >. >. } ) u. { <. <. ;
+        1 0 , 0 >. , <. <. ; 1 1 , 0 >. , 1 >. >. } ) e. TM $=
+      ( cc0 c2 c1 c3 c6 wcel wn wne wo opthne mpbir nelsn ax-mp mtbir wa pm3.2i
+      1ex ioran elun orci cop csn cun c4 cneg c5 c8 c7 cdc ctm cdm cin wceq cn0
+      c9 c0 cxp 0nn0 opelxpi mp2an 2nn0 c0ex tpid2 tmsn 1nn0 opex dmsnop ineq2i
+      ctp 0re 0lt1 ltneii necomi olci eleq2i eqtri tmun mp3an 2pos 2ex 1re 1lt2
+      dmun uneq12i 3nn0 tpid3 6nn0 3pos 3ex 1lt3 2re 2lt3 4nn0 negex tpid1 5nn0
+      4pos elexi 1lt4 2lt4 3re 3lt4 8nn0 5pos 1lt5 2lt5 3lt5 4re 4lt5 6pos 1lt6
+      2lt6 3lt6 4lt6 5re 5lt6 7nn0 9nn0 7pos 1lt7 2lt7 3lt7 4lt7 5lt7 6lt7 8pos
+      disjsn 6re 1lt8 2lt8 3lt8 4lt8 5lt8 6lt8 7re 7lt8 8re 10nn0 1nn declti
+      9pos 1lt9 2lt9 3lt9 10pos 1lt10 2lt10 3lt10 4lt10 5lt10 6lt10 7lt10 8lt10
+      4lt9 5lt9 6lt9 7lt9 8lt9 9re 9lt10 11nn0 ) AAUAZABUAZAUAZUAUBZACUAZCCUAZA
+      UAZUAUBZUCZUVCCBUAZAUAZUAUBZUCZUVGBDUAZCUAZUAUBZUCZUVKECUAZCUAZUAUBZUCZBC
+      UAZUWCCUAZUAUBZUCZBBUAZDBUAZCUAZUAUBZUCZDCUAZUWLCUAZUAUBZUCZDDUAZUDDUAZCU
+      EZUAZUAUBZUCZUWHUDBUAZUWRUAZUAUBZUCZDAUAZUXCUAUBZUCZUDCUAZUFDUAZUWRUAZUAU
+      BZUCZUXBUGCUAZUWRUAZUAUBZUCZUFCUAZUXRUWRUAZUAUBZUCZUFBUAZUYBUWRUAZUAUBZUC
+      ZUXJCDUAZCUAZUAUBZUCZUVSUVTUAUBZUCZEDUAZUHDUAZUWRUAZUAUBZUCZEBUAZUHBUAZUW
+      RUAZUAUBZUCZEAUAZUYSUAUBZUCZUHCUAZUOBUAZCUAZUAUBZUCZUXNUXOUAUBZUCZUGDUAZV
+      UGUAUBZUCZUOCUAZVUOCUAZUAUBZUCZUODUAZVUPUAUBZUCZVUFCAUIZBUAZUWRUAZUAUBZUC
+      ZVVBCUAZVVGUWRUAZUAUBZUCZVVCVVDUAUBZUCZVVBDUAZVVHUAUBZUCZUJFZVVBAUAZCCUIZ
+      AUAZCUAZUAUBZUJFVVOUKZVWAUKZULZUPUMVVOVWAUCUJFVVLUJFZVVNUJFVVLUKZVVNUKZUL
+      ZUPUMVVPVVJUJFZVVKUJFVVJUKZVVKUKZULZUPUMVWEVVFUJFZVVIUJFVVFUKZVVIUKZULZUP
+      UMVWIVVAUJFZVVEUJFVVAUKZVVEUKZULZUPUMVWMVURUJFZVUTUJFVURUKZVUTUKZULZUPUMV
+      WQVUNUJFZVUQUJFVUNUKZVUQUKZULZUPUMVXAVUKUJFZVUMUJFVUKUKZVUMUKZULZUPUMVXEV
+      UIUJFZVUJUJFVUIUKZVUJUKZULZUPUMVXIVUDUJFZVUHUJFVUDUKZVUHUKZULZUPUMVXMVUAU
+      JFZVUCUJFVUAUKZVUCUKZULZUPUMVXQUYPUJFZUYTUJFUYPUKZUYTUKZULZUPUMVYAUYKUJFZ
+      UYOUJFUYKUKZUYOUKZULZUPUMVYEUYIUJFZUYJUJFUYIUKZUYJUKZULZUPUMVYIUYEUJFZUYH
+      UJFUYEUKZUYHUKZULZUPUMVYMUYAUJFZUYDUJFUYAUKZUYDUKZULZUPUMVYQUXQUJFZUXTUJF
+      UXQUKZUXTUKZULZUPUMWUAUXMUJFZUXPUJFUXMUKZUXPUKZULZUPUMWUEUXHUJFZUXLUJFUXH
+      UKZUXLUKZULZUPUMWUIUXEUJFZUXGUJFUXEUKZUXGUKZULZUPUMWUMUXAUJFZUXDUJFUXAUKZ
+      UXDUKZULZUPUMWUQUWOUJFZUWTUJFUWOUKZUWTUKZULZUPUMWVAUWKUJFZUWNUJFUWKUKZUWN
+      UKZULZUPUMWVEUWFUJFZUWJUJFUWFUKZUWJUKZULZUPUMWVIUWBUJFZUWEUJFUWBUKZUWEUKZ
+      ULZUPUMWVMUVRUJFZUWAUJFUVRUKZUWAUKZULZUPUMWVQUVNUJFZUVQUJFUVNUKZUVQUKZULZ
+      UPUMWWAUVJUJFZUVMUJFUVJUKZUVMUKZULZUPUMWWEUVEUJFUVIUJFUVEUKZUVIUKZULZUPUM
+      WWIUVBUVDAUNFZWWPUVBUNUNUQZFURURAAUNUNUSUTUVCWWQFZAUWRACVIZFZUVDWWQWWSUQZ
+      FWWPBUNFZWWRURVAABUNUNUSUTZUWRACVBVCZUVCAWWQWWSUSUTVDUVFUVHWWPCUNFZUVFWWQ
+      FURVEACUNUNUSUTUVGWWQFZWWTUVHWXAFWXEWXEWXFVEVECCUNUNUSUTZWXDUVGAWWQWWSUSU
+      TVDWWOWWMUVFUBZULZUPWWNWXHWWMUVFUVHUVGAVFVGZVHWXIUPUMUVFWWMFZGWXKUVFUVBUB
+      ZFZUVFUVBHZWXMGWXNAAHZCAHZIWXPWXOACACVJVKVLZVMZVNACAAVBQJKUVFUVBLMWWMWXLU
+      VFUVBUVDUVCAVFVGZVONWWMUVFYGKVPUVEUVIVQVRUVCUVLWXCUVKWWQFZWWTUVLWXAFWXEWX
+      BWXTVEVACBUNUNUSUTZWXDUVKAWWQWWSUSUTVDWWLWWJUVCUBZULZUPWWKWYBWWJUVCUVLUVK
+      AVFVGZVHWYCUPUMUVCWWJFZGWYEUVCWXLWXHUCZFZWYGUVCWXLFZUVCWXHFZIZWYJGWYHGZWY
+      IGZOWYKWYLUVCUVBHZWYKWYMWXOBAHZIWYNWXOABABVJVSVLZVMZVNABAAVBVTJKUVCUVBLMU
+      VCUVFHZWYLWYQWXOBCHZIWYRWXOCBCBWAWBVLVMZVNABACVBVTJKUVCUVFLMPWYHWYIRKUVCW
+      XLWXHSNWWJWYFUVCWWJWWMWWNUCWYFUVEUVIWCWWMWXLWWNWXHWXSWXJWDVPZVONWWJUVCYGK
+      VPUVJUVMVQVRUVGUVPWXGUVOWWQFZCWWSFZUVPWXAFWXBDUNFZXUAVAWEBDUNUNUSUTUWRACQ
+      WFZUVOCWWQWWSUSUTVDWWHWWFUVGUBZULZUPWWGXUEWWFUVGUVPUVOCVFVGZVHXUFUPUMUVGW
+      WFFZGXUHUVGWYFWYBUCZFZXUJUVGWYFFZUVGWYBFZIZXUMGXUKGZXULGZOXUNXUOXUKUVGWXL
+      FZUVGWXHFZIZXURGXUPGZXUQGZOXUSXUTUVGUVBHZXUSXVAWXPWXPIWXPWXPWXRTCCAAQQJKU
+      VGUVBLMUVGUVFHZXUTXVBWXPCCHZIWXPXVCWXRTCCACQQJKUVGUVFLMPXUPXUQRKUVGWXLWXH
+      SNUVGUVCHZXUOXVDWXPCBHZIWXPXVEWXRTCCABQQJKUVGUVCLMPXUKXULRKUVGWYFWYBSNWWF
+      XUIUVGWWFWWJWWKUCXUIUVJUVMWCWWJWYFWWKWYBWYTWYDWDVPZVONWWFUVGYGKVPUVNUVQVQ
+      VRUVKUVTWYAUVSWWQFZXUBUVTWXAFEUNFZWXEXVGWGVEECUNUNUSUTZXUDUVSCWWQWWSUSUTZ
+      VDWWDWWBUVKUBZULZUPWWCXVKWWBUVKUVTUVSCVFZVGZVHXVLUPUMUVKWWBFZGXVOUVKXUIXU
+      EUCZFZXVQUVKXUIFZUVKXUEFZIZXVTGXVRGZXVSGZOXWAXWBXVRUVKWYFFZUVKWYBFZIZXWEG
+      XWCGZXWDGZOXWFXWGXWCUVKWXLFZUVKWXHFZIZXWJGXWHGZXWIGZOXWKXWLUVKUVBHZXWKXWM
+      WXPWYNIWXPWYNWXRTCBAAQVTJKUVKUVBLMUVKUVFHZXWLXWNWXPWYRIWXPWYRWXRTCBACQVTJ
+      KUVKUVFLMPXWHXWIRKUVKWXLWXHSNUVKUVCHZXWGXWOWXPBBHZIWXPXWPWXRTCBABQVTJKUVK
+      UVCLMPXWCXWDRKUVKWYFWYBSNUVKUVGHZXWBXWQXVCWYRIWYRXVCWYSVNCBCCQVTJKUVKUVGL
+      MPXVRXVSRKUVKXUIXUESNWWBXVPUVKWWBWWFWWGUCXVPUVNUVQWCWWFXUIWWGXUEXVFXUGWDV
+      PZVONWWBUVKYGKVPUVRUWAVQVRUWCUWDWXBWXEUWCWWQFZVAVEBCUNUNUSUTZXWSXUBUWDWXA
+      FXWTXUDUWCCWWQWWSUSUTVDWVTWVRUWCUBZULZUPWVSXXAWVRUWCUWDUWCCVFVGZVHXXBUPUM
+      UWCWVRFZGXXDUWCXVPXVKUCZFZXXFUWCXVPFZUWCXVKFZIZXXIGXXGGZXXHGZOXXJXXKXXGUW
+      CXUIFZUWCXUEFZIZXXNGXXLGZXXMGZOXXOXXPXXLUWCWYFFZUWCWYBFZIZXXSGXXQGZXXRGZO
+      XXTXYAXXQUWCWXLFZUWCWXHFZIZXYDGXYBGZXYCGZOXYEXYFUWCUVBHZXYEXYGWYNWXPIWYNW
+      XPWYPTBCAAVTQJKUWCUVBLMUWCUVFHZXYFXYHWYNXVCIWYNXVCWYPTBCACVTQJKUWCUVFLMPX
+      YBXYCRKUWCWXLWXHSNUWCUVCHZXYAXYIWYNXVEIWYNXVEWYPTBCABVTQJKUWCUVCLMPXXQXXR
+      RKUWCWYFWYBSNUWCUVGHZXXPXYJWYRXVCIWYRXVCWYSTBCCCVTQJKUWCUVGLMPXXLXXMRKUWC
+      XUIXUESNUWCUVKHZXXKXYKWYRXVEIWYRXVEWYSTBCCBVTQJKUWCUVKLMPXXGXXHRKUWCXVPXV
+      KSNWVRXXEUWCWVRWWBWWCUCXXEUVRUWAWCWWBXVPWWCXVKXWRXVNWDVPZVONWVRUWCYGKVPUW
+      BUWEVQVRUWGUWIWXBWXBUWGWWQFVAVABBUNUNUSUTUWHWWQFZXUBUWIWXAFXUCWXBXYMWEVAD
+      BUNUNUSUTZXUDUWHCWWQWWSUSUTVDWVPWVNUWGUBZULZUPWVOXYOWVNUWGUWIUWHCVFVGZVHX
+      YPUPUMUWGWVNFZGXYRUWGXXEXXAUCZFZXYTUWGXXEFZUWGXXAFZIZYUCGYUAGZYUBGZOYUDYU
+      EYUAUWGXVPFZUWGXVKFZIZYUHGYUFGZYUGGZOYUIYUJYUFUWGXUIFZUWGXUEFZIZYUMGYUKGZ
+      YULGZOYUNYUOYUKUWGWYFFZUWGWYBFZIZYURGYUPGZYUQGZOYUSYUTYUPUWGWXLFZUWGWXHFZ
+      IZYVCGYVAGZYVBGZOYVDYVEUWGUVBHZYVDYVFWYNWYNIWYNWYNWYPTBBAAVTVTJKUWGUVBLMU
+      WGUVFHZYVEYVGWYNWYRIWYNWYRWYPTBBACVTVTJKUWGUVFLMPYVAYVBRKUWGWXLWXHSNUWGUV
+      CHZYUTYVHWYNXWPIWYNXWPWYPTBBABVTVTJKUWGUVCLMPYUPYUQRKUWGWYFWYBSNUWGUVGHZY
+      UOYVIWYRWYRIWYRWYRWYSTBBCCVTVTJKUWGUVGLMPYUKYULRKUWGXUIXUESNUWGUVKHZYUJYV
+      JWYRXWPIWYRXWPWYSTBBCBVTVTJKUWGUVKLMPYUFYUGRKUWGXVPXVKSNUWGUWCHZYUEYVKXWP
+      WYRIWYRXWPWYSVNBBBCVTVTJKUWGUWCLMPYUAYUBRKUWGXXEXXASNWVNXYSUWGWVNWVRWVSUC
+      XYSUWBUWEWCWVRXXEWVSXXAXYLXXCWDVPZVONWVNUWGYGKVPUWFUWJVQVRUWLUWMXUCWXEUWL
+      WWQFZWEVEDCUNUNUSUTZYVMXUBUWMWXAFYVNXUDUWLCWWQWWSUSUTVDWVLWVJUWLUBZULZUPW
+      VKYVOWVJUWLUWMUWLCVFVGZVHYVPUPUMUWLWVJFZGYVRUWLXYSXYOUCZFZYVTUWLXYSFZUWLX
+      YOFZIZYWCGYWAGZYWBGZOYWDYWEYWAUWLXXEFZUWLXXAFZIZYWHGYWFGZYWGGZOYWIYWJYWFU
+      WLXVPFZUWLXVKFZIZYWMGYWKGZYWLGZOYWNYWOYWKUWLXUIFZUWLXUEFZIZYWRGYWPGZYWQGZ
+      OYWSYWTYWPUWLWYFFZUWLWYBFZIZYXCGYXAGZYXBGZOYXDYXEYXAUWLWXLFZUWLWXHFZIZYXH
+      GYXFGZYXGGZOYXIYXJUWLUVBHZYXIYXKDAHZWXPIYXLWXPADADVJWHVLZVMZTDCAAWIQJKUWL
+      UVBLMUWLUVFHZYXJYXOYXLXVCIYXLXVCYXNTDCACWIQJKUWLUVFLMPYXFYXGRKUWLWXLWXHSN
+      UWLUVCHZYXEYXPYXLXVEIYXLXVEYXNTDCABWIQJKUWLUVCLMPYXAYXBRKUWLWYFWYBSNUWLUV
+      GHZYWTYXQDCHZXVCIYXRXVCCDCDWAWJVLVMZTDCCCWIQJKUWLUVGLMPYWPYWQRKUWLXUIXUES
+      NUWLUVKHZYWOYXTYXRXVEIYXRXVEYXSTDCCBWIQJKUWLUVKLMPYWKYWLRKUWLXVPXVKSNUWLU
+      WCHZYWJYYADBHZXVCIYYBXVCBDBDWKWLVLZVMZTDCBCWIQJKUWLUWCLMPYWFYWGRKUWLXXEXX
+      ASNUWLUWGHZYWEYYEYYBXVEIYYBXVEYYDTDCBBWIQJKUWLUWGLMPYWAYWBRKUWLXYSXYOSNWV
+      JYVSUWLWVJWVNWVOUCYVSUWFUWJWCWVNXYSWVOXYOYVLXYQWDVPZVONWVJUWLYGKVPUWKUWNV
+      QVRUWPUWSXUCXUCUWPWWQFWEWEDDUNUNUSUTUWQWWQFZUWRWWSFZUWSWXAFUDUNFZXUCYYGWM
+      WEUDDUNUNUSUTUWRACCWNWOZUWQUWRWWQWWSUSUTVDWVHWVFUWPUBZULZUPWVGYYKWVFUWPUW
+      SUWQUWRVFVGZVHYYLUPUMUWPWVFFZGYYNUWPYVSYVOUCZFZYYPUWPYVSFZUWPYVOFZIZYYSGY
+      YQGZYYRGZOYYTUUUAYYQUWPXYSFZUWPXYOFZIZUUUDGUUUBGZUUUCGZOUUUEUUUFUUUBUWPXX
+      EFZUWPXXAFZIZUUUIGUUUGGZUUUHGZOUUUJUUUKUUUGUWPXVPFZUWPXVKFZIZUUUNGUUULGZU
+      UUMGZOUUUOUUUPUUULUWPXUIFZUWPXUEFZIZUUUSGUUUQGZUUURGZOUUUTUUVAUUUQUWPWYFF
+      ZUWPWYBFZIZUUVDGUUVBGZUUVCGZOUUVEUUVFUUVBUWPWXLFZUWPWXHFZIZUUVIGUUVGGZUUV
+      HGZOUUVJUUVKUWPUVBHZUUVJUUVLYXLYXLIYXLYXLYXNTDDAAWIWIJKUWPUVBLMUWPUVFHZUU
+      VKUUVMYXLYXRIYXLYXRYXNTDDACWIWIJKUWPUVFLMPUUVGUUVHRKUWPWXLWXHSNUWPUVCHZUU
+      VFUUVNYXLYYBIYXLYYBYXNTDDABWIWIJKUWPUVCLMPUUVBUUVCRKUWPWYFWYBSNUWPUVGHZUU
+      VAUUVOYXRYXRIYXRYXRYXSTDDCCWIWIJKUWPUVGLMPUUUQUUURRKUWPXUIXUESNUWPUVKHZUU
+      UPUUVPYXRYYBIYXRYYBYXSTDDCBWIWIJKUWPUVKLMPUUULUUUMRKUWPXVPXVKSNUWPUWCHZUU
+      UKUUVQYYBYXRIYYBYXRYYDTDDBCWIWIJKUWPUWCLMPUUUGUUUHRKUWPXXEXXASNUWPUWGHZUU
+      UFUUVRYYBYYBIYYBYYBYYDTDDBBWIWIJKUWPUWGLMPUUUBUUUCRKUWPXYSXYOSNUWPUWLHZUU
+      UAUUVSDDHZYXRIYXRUUVTYXSVNDDDCWIWIJKUWPUWLLMPYYQYYRRKUWPYVSYVOSNWVFYYOUWP
+      WVFWVJWVKUCYYOUWKUWNWCWVJYVSWVKYVOYYFYVQWDVPZVONWVFUWPYGKVPUWOUWTVQVRUWHU
+      XCXYNUXBWWQFZYYHUXCWXAFYYIWXBUUWBWMVAUDBUNUNUSUTZYYJUXBUWRWWQWWSUSUTZVDWV
+      DWVBUWHUBZULZUPWVCUUWEWVBUWHUXCUXBUWRVFZVGZVHUUWFUPUMUWHWVBFZGUUWIUWHYYOY
+      YKUCZFZUUWKUWHYYOFZUWHYYKFZIZUUWNGUUWLGZUUWMGZOUUWOUUWPUUWLUWHYVSFZUWHYVO
+      FZIZUUWSGUUWQGZUUWRGZOUUWTUUXAUUWQUWHXYSFZUWHXYOFZIZUUXDGUUXBGZUUXCGZOUUX
+      EUUXFUUXBUWHXXEFZUWHXXAFZIZUUXIGUUXGGZUUXHGZOUUXJUUXKUUXGUWHXVPFZUWHXVKFZ
+      IZUUXNGUUXLGZUUXMGZOUUXOUUXPUUXLUWHXUIFZUWHXUEFZIZUUXSGUUXQGZUUXRGZOUUXTU
+      UYAUUXQUWHWYFFZUWHWYBFZIZUUYDGUUYBGZUUYCGZOUUYEUUYFUUYBUWHWXLFZUWHWXHFZIZ
+      UUYIGUUYGGZUUYHGZOUUYJUUYKUWHUVBHZUUYJUUYLYXLWYNIYXLWYNYXNTDBAAWIVTJKUWHU
+      VBLMUWHUVFHZUUYKUUYMYXLWYRIYXLWYRYXNTDBACWIVTJKUWHUVFLMPUUYGUUYHRKUWHWXLW
+      XHSNUWHUVCHZUUYFUUYNYXLXWPIYXLXWPYXNTDBABWIVTJKUWHUVCLMPUUYBUUYCRKUWHWYFW
+      YBSNUWHUVGHZUUYAUUYOYXRWYRIYXRWYRYXSTDBCCWIVTJKUWHUVGLMPUUXQUUXRRKUWHXUIX
+      UESNUWHUVKHZUUXPUUYPYXRXWPIYXRXWPYXSTDBCBWIVTJKUWHUVKLMPUUXLUUXMRKUWHXVPX
+      VKSNUWHUWCHZUUXKUUYQYYBWYRIYYBWYRYYDTDBBCWIVTJKUWHUWCLMPUUXGUUXHRKUWHXXEX
+      XASNUWHUWGHZUUXFUUYRYYBXWPIYYBXWPYYDTDBBBWIVTJKUWHUWGLMPUUXBUUXCRKUWHXYSX
+      YOSNUWHUWLHZUUXAUUYSUUVTWYRIWYRUUVTWYSVNDBDCWIVTJKUWHUWLLMPUUWQUUWRRKUWHY
+      VSYVOSNUWHUWPHZUUWPUUYTUUVTBDHZIUVUAUUVTYYCVNDBDDWIVTJKUWHUWPLMPUUWLUUWMR
+      KUWHYYOYYKSNWVBUUWJUWHWVBWVFWVGUCUUWJUWOUWTWCWVFYYOWVGYYKUUWAYYMWDVPZVONW
+      VBUWHYGKVPUXAUXDVQVRUXFUXCXUCWWPUXFWWQFWEURDAUNUNUSUTUUWDVDWUTWURUXFUBZUL
+      ZUPWUSUVUCWURUXFUXCUUWGVGZVHUVUDUPUMUXFWURFZGUVUFUXFUUWJUUWEUCZFZUVUHUXFU
+      UWJFZUXFUUWEFZIZUVUKGUVUIGZUVUJGZOUVULUVUMUVUIUXFYYOFZUXFYYKFZIZUVUPGUVUN
+      GZUVUOGZOUVUQUVURUVUNUXFYVSFZUXFYVOFZIZUVVAGUVUSGZUVUTGZOUVVBUVVCUVUSUXFX
+      YSFZUXFXYOFZIZUVVFGUVVDGZUVVEGZOUVVGUVVHUVVDUXFXXEFZUXFXXAFZIZUVVKGUVVIGZ
+      UVVJGZOUVVLUVVMUVVIUXFXVPFZUXFXVKFZIZUVVPGUVVNGZUVVOGZOUVVQUVVRUVVNUXFXUI
+      FZUXFXUEFZIZUVWAGUVVSGZUVVTGZOUVWBUVWCUVVSUXFWYFFZUXFWYBFZIZUVWFGUVWDGZUV
+      WEGZOUVWGUVWHUVWDUXFWXLFZUXFWXHFZIZUVWKGUVWIGZUVWJGZOUVWLUVWMUXFUVBHZUVWL
+      UVWNYXLWXOIYXLWXOYXNTDAAAWIVBJKUXFUVBLMUXFUVFHZUVWMUVWOYXLACHZIYXLUVWPYXN
+      TDAACWIVBJKUXFUVFLMPUVWIUVWJRKUXFWXLWXHSNUXFUVCHZUVWHUVWQYXLABHZIYXLUVWRY
+      XNTDAABWIVBJKUXFUVCLMPUVWDUVWERKUXFWYFWYBSNUXFUVGHZUVWCUVWSYXRUVWPIYXRUVW
+      PYXSTDACCWIVBJKUXFUVGLMPUVVSUVVTRKUXFXUIXUESNUXFUVKHZUVVRUVWTYXRUVWRIYXRU
+      VWRYXSTDACBWIVBJKUXFUVKLMPUVVNUVVORKUXFXVPXVKSNUXFUWCHZUVVMUVXAYYBUVWPIYY
+      BUVWPYYDTDABCWIVBJKUXFUWCLMPUVVIUVVJRKUXFXXEXXASNUXFUWGHZUVVHUVXBYYBUVWRI
+      YYBUVWRYYDTDABBWIVBJKUXFUWGLMPUVVDUVVERKUXFXYSXYOSNUXFUWLHZUVVCUVXCUUVTUV
+      WPIUVWPUUVTWXQVNDADCWIVBJKUXFUWLLMPUVUSUVUTRKUXFYVSYVOSNUXFUWPHZUVURUVXDU
+      UVTADHZIUVXEUUVTYXMVNDADDWIVBJKUXFUWPLMPUVUNUVUORKUXFYYOYYKSNUXFUWHHZUVUM
+      UVXFUUVTUVWRIUVWRUUVTWYOVNDADBWIVBJKUXFUWHLMPUVUIUVUJRKUXFUUWJUUWESNWURUV
+      UGUXFWURWVBWVCUCUVUGUXAUXDWCWVBUUWJWVCUUWEUVUBUUWHWDVPZVONWURUXFYGKVPUXEU
+      XGVQVRUXIUXKYYIWXEUXIWWQFWMVEUDCUNUNUSUTUXJWWQFZYYHUXKWXAFUFUNFZXUCUVXHWP
+      WEUFDUNUNUSUTZYYJUXJUWRWWQWWSUSUTVDWUPWUNUXIUBZULZUPWUOUVXKWUNUXIUXKUXJUW
+      RVFVGZVHUVXLUPUMUXIWUNFZGUVXNUXIUVUGUVUCUCZFZUVXPUXIUVUGFZUXIUVUCFZIZUVXS
+      GUVXQGZUVXRGZOUVXTUVYAUVXQUXIUUWJFZUXIUUWEFZIZUVYDGUVYBGZUVYCGZOUVYEUVYFU
+      VYBUXIYYOFZUXIYYKFZIZUVYIGUVYGGZUVYHGZOUVYJUVYKUVYGUXIYVSFZUXIYVOFZIZUVYN
+      GUVYLGZUVYMGZOUVYOUVYPUVYLUXIXYSFZUXIXYOFZIZUVYSGUVYQGZUVYRGZOUVYTUWUAUVY
+      QUXIXXEFZUXIXXAFZIZUWUDGUWUBGZUWUCGZOUWUEUWUFUWUBUXIXVPFZUXIXVKFZIZUWUIGU
+      WUGGZUWUHGZOUWUJUWUKUWUGUXIXUIFZUXIXUEFZIZUWUNGUWULGZUWUMGZOUWUOUWUPUWULU
+      XIWYFFZUXIWYBFZIZUWUSGUWUQGZUWURGZOUWUTUWVAUWUQUXIWXLFZUXIWXHFZIZUWVDGUWV
+      BGZUWVCGZOUWVEUWVFUXIUVBHZUWVEUWVGUDAHZWXPIUWVHWXPAUDAUDVJWQVLVMZTUDCAAUD
+      UNWMWRZQJKUXIUVBLMUXIUVFHZUWVFUWVKUWVHXVCIUWVHXVCUWVITUDCACUWVJQJKUXIUVFL
+      MPUWVBUWVCRKUXIWXLWXHSNUXIUVCHZUWVAUWVLUWVHXVEIUWVHXVEUWVITUDCABUWVJQJKUX
+      IUVCLMPUWUQUWURRKUXIWYFWYBSNUXIUVGHZUWUPUWVMUDCHZXVCIUWVNXVCCUDCUDWAWSVLV
+      MZTUDCCCUWVJQJKUXIUVGLMPUWULUWUMRKUXIXUIXUESNUXIUVKHZUWUKUWVPUWVNXVEIUWVN
+      XVEUWVOTUDCCBUWVJQJKUXIUVKLMPUWUGUWUHRKUXIXVPXVKSNUXIUWCHZUWUFUWVQUDBHZXV
+      CIUWVRXVCBUDBUDWKWTVLVMZTUDCBCUWVJQJKUXIUWCLMPUWUBUWUCRKUXIXXEXXASNUXIUWG
+      HZUWUAUWVTUWVRXVEIUWVRXVEUWVSTUDCBBUWVJQJKUXIUWGLMPUVYQUVYRRKUXIXYSXYOSNU
+      XIUWLHZUVYPUWWAUDDHZXVCIUWWBXVCDUDDUDXAXBVLVMZTUDCDCUWVJQJKUXIUWLLMPUVYLU
+      VYMRKUXIYVSYVOSNUXIUWPHZUVYKUWWDUWWBCDHZIUWWBUWWEUWWCTUDCDDUWVJQJKUXIUWPL
+      MPUVYGUVYHRKUXIYYOYYKSNUXIUWHHZUVYFUWWFUWWBXVEIUWWBXVEUWWCTUDCDBUWVJQJKUX
+      IUWHLMPUVYBUVYCRKUXIUUWJUUWESNUXIUXFHZUVYAUWWGUWWBWXPIUWWBWXPUWWCTUDCDAUW
+      VJQJKUXIUXFLMPUVXQUVXRRKUXIUVUGUVUCSNWUNUVXOUXIWUNWURWUSUCUVXOUXEUXGWCWUR
+      UVUGWUSUVUCUVXGUVUEWDVPZVONWUNUXIYGKVPUXHUXLVQVRUXBUXOUUWCUXNWWQFZYYHUXOW
+      XAFUGUNFZWXEUWWIXCVEUGCUNUNUSUTZYYJUXNUWRWWQWWSUSUTZVDWULWUJUXBUBZULZUPWU
+      KUWWMWUJUXBUXOUXNUWRVFZVGZVHUWWNUPUMUXBWUJFZGUWWQUXBUVXOUVXKUCZFZUWWSUXBU
+      VXOFZUXBUVXKFZIZUWXBGUWWTGZUWXAGZOUWXCUWXDUWWTUXBUVUGFZUXBUVUCFZIZUWXGGUW
+      XEGZUWXFGZOUWXHUWXIUWXEUXBUUWJFZUXBUUWEFZIZUWXLGUWXJGZUWXKGZOUWXMUWXNUWXJ
+      UXBYYOFZUXBYYKFZIZUWXQGUWXOGZUWXPGZOUWXRUWXSUWXOUXBYVSFZUXBYVOFZIZUWYBGUW
+      XTGZUWYAGZOUWYCUWYDUWXTUXBXYSFZUXBXYOFZIZUWYGGUWYEGZUWYFGZOUWYHUWYIUWYEUX
+      BXXEFZUXBXXAFZIZUWYLGUWYJGZUWYKGZOUWYMUWYNUWYJUXBXVPFZUXBXVKFZIZUWYQGUWYO
+      GZUWYPGZOUWYRUWYSUWYOUXBXUIFZUXBXUEFZIZUXUBGUWYTGZUXUAGZOUXUCUXUDUWYTUXBW
+      YFFZUXBWYBFZIZUXUGGUXUEGZUXUFGZOUXUHUXUIUXUEUXBWXLFZUXBWXHFZIZUXULGUXUJGZ
+      UXUKGZOUXUMUXUNUXBUVBHZUXUMUXUOUWVHWYNIUWVHWYNUWVITUDBAAUWVJVTJKUXBUVBLMU
+      XBUVFHZUXUNUXUPUWVHWYRIUWVHWYRUWVITUDBACUWVJVTJKUXBUVFLMPUXUJUXUKRKUXBWXL
+      WXHSNUXBUVCHZUXUIUXUQUWVHXWPIUWVHXWPUWVITUDBABUWVJVTJKUXBUVCLMPUXUEUXUFRK
+      UXBWYFWYBSNUXBUVGHZUXUDUXURUWVNWYRIUWVNWYRUWVOTUDBCCUWVJVTJKUXBUVGLMPUWYT
+      UXUARKUXBXUIXUESNUXBUVKHZUWYSUXUSUWVNXWPIUWVNXWPUWVOTUDBCBUWVJVTJKUXBUVKL
+      MPUWYOUWYPRKUXBXVPXVKSNUXBUWCHZUWYNUXUTUWVRWYRIUWVRWYRUWVSTUDBBCUWVJVTJKU
+      XBUWCLMPUWYJUWYKRKUXBXXEXXASNUXBUWGHZUWYIUXVAUWVRXWPIUWVRXWPUWVSTUDBBBUWV
+      JVTJKUXBUWGLMPUWYEUWYFRKUXBXYSXYOSNUXBUWLHZUWYDUXVBUWWBWYRIUWWBWYRUWWCTUD
+      BDCUWVJVTJKUXBUWLLMPUWXTUWYARKUXBYVSYVOSNUXBUWPHZUWXSUXVCUWWBUVUAIUWWBUVU
+      AUWWCTUDBDDUWVJVTJKUXBUWPLMPUWXOUWXPRKUXBYYOYYKSNUXBUWHHZUWXNUXVDUWWBXWPI
+      UWWBXWPUWWCTUDBDBUWVJVTJKUXBUWHLMPUWXJUWXKRKUXBUUWJUUWESNUXBUXFHZUWXIUXVE
+      UWWBWYNIUWWBWYNUWWCTUDBDAUWVJVTJKUXBUXFLMPUWXEUWXFRKUXBUVUGUVUCSNUXBUXIHZ
+      UWXDUXVFUDUDHZWYRIWYRUXVGWYSVNUDBUDCUWVJVTJKUXBUXILMPUWWTUWXARKUXBUVXOUVX
+      KSNWUJUWWRUXBWUJWUNWUOUCUWWRUXHUXLWCWUNUVXOWUOUVXKUWWHUVXMWDVPZVONWUJUXBY
+      GKVPUXMUXPVQVRUXRUXSUVXIWXEUXRWWQFZWPVEUFCUNUNUSUTZUXVIYYHUXSWXAFUXVJYYJU
+      XRUWRWWQWWSUSUTVDWUHWUFUXRUBZULZUPWUGUXVKWUFUXRUXSUXRUWRVFVGZVHUXVLUPUMUX
+      RWUFFZGUXVNUXRUWWRUWWMUCZFZUXVPUXRUWWRFZUXRUWWMFZIZUXVSGUXVQGZUXVRGZOUXVT
+      UXWAUXVQUXRUVXOFZUXRUVXKFZIZUXWDGUXWBGZUXWCGZOUXWEUXWFUXWBUXRUVUGFZUXRUVU
+      CFZIZUXWIGUXWGGZUXWHGZOUXWJUXWKUXWGUXRUUWJFZUXRUUWEFZIZUXWNGUXWLGZUXWMGZO
+      UXWOUXWPUXWLUXRYYOFZUXRYYKFZIZUXWSGUXWQGZUXWRGZOUXWTUXXAUXWQUXRYVSFZUXRYV
+      OFZIZUXXDGUXXBGZUXXCGZOUXXEUXXFUXXBUXRXYSFZUXRXYOFZIZUXXIGUXXGGZUXXHGZOUX
+      XJUXXKUXXGUXRXXEFZUXRXXAFZIZUXXNGUXXLGZUXXMGZOUXXOUXXPUXXLUXRXVPFZUXRXVKF
+      ZIZUXXSGUXXQGZUXXRGZOUXXTUXYAUXXQUXRXUIFZUXRXUEFZIZUXYDGUXYBGZUXYCGZOUXYE
+      UXYFUXYBUXRWYFFZUXRWYBFZIZUXYIGUXYGGZUXYHGZOUXYJUXYKUXYGUXRWXLFZUXRWXHFZI
+      ZUXYNGUXYLGZUXYMGZOUXYOUXYPUXRUVBHZUXYOUXYQUFAHZWXPIUXYRWXPAUFAUFVJXDVLVM
+      ZTUFCAAUFUNWPWRZQJKUXRUVBLMUXRUVFHZUXYPUYUAUXYRXVCIUXYRXVCUXYSTUFCACUXYTQ
+      JKUXRUVFLMPUXYLUXYMRKUXRWXLWXHSNUXRUVCHZUXYKUYUBUXYRXVEIUXYRXVEUXYSTUFCAB
+      UXYTQJKUXRUVCLMPUXYGUXYHRKUXRWYFWYBSNUXRUVGHZUXYFUYUCUFCHZXVCIUYUDXVCCUFC
+      UFWAXEVLVMZTUFCCCUXYTQJKUXRUVGLMPUXYBUXYCRKUXRXUIXUESNUXRUVKHZUXYAUYUFUYU
+      DXVEIUYUDXVEUYUETUFCCBUXYTQJKUXRUVKLMPUXXQUXXRRKUXRXVPXVKSNUXRUWCHZUXXPUY
+      UGUFBHZXVCIUYUHXVCBUFBUFWKXFVLVMZTUFCBCUXYTQJKUXRUWCLMPUXXLUXXMRKUXRXXEXX
+      ASNUXRUWGHZUXXKUYUJUYUHXVEIUYUHXVEUYUITUFCBBUXYTQJKUXRUWGLMPUXXGUXXHRKUXR
+      XYSXYOSNUXRUWLHZUXXFUYUKUFDHZXVCIUYULXVCDUFDUFXAXGVLVMZTUFCDCUXYTQJKUXRUW
+      LLMPUXXBUXXCRKUXRYVSYVOSNUXRUWPHZUXXAUYUNUYULUWWEIUYULUWWEUYUMTUFCDDUXYTQ
+      JKUXRUWPLMPUXWQUXWRRKUXRYYOYYKSNUXRUWHHZUXWPUYUOUYULXVEIUYULXVEUYUMTUFCDB
+      UXYTQJKUXRUWHLMPUXWLUXWMRKUXRUUWJUUWESNUXRUXFHZUXWKUYUPUYULWXPIUYULWXPUYU
+      MTUFCDAUXYTQJKUXRUXFLMPUXWGUXWHRKUXRUVUGUVUCSNUXRUXIHZUXWFUYUQUFUDHZXVCIU
+      YURXVCUDUFUDUFXHXIVLVMZTUFCUDCUXYTQJKUXRUXILMPUXWBUXWCRKUXRUVXOUVXKSNUXRU
+      XBHZUXWAUYUTUYURXVEIUYURXVEUYUSTUFCUDBUXYTQJKUXRUXBLMPUXVQUXVRRKUXRUWWRUW
+      WMSNWUFUXVOUXRWUFWUJWUKUCUXVOUXMUXPWCWUJUWWRWUKUWWMUXVHUWWPWDVPZVONWUFUXR
+      YGKVPUXQUXTVQVRUYBUYCUVXIWXBUYBWWQFZWPVAUFBUNUNUSUTZUYVBYYHUYCWXAFUYVCYYJ
+      UYBUWRWWQWWSUSUTVDWUDWUBUYBUBZULZUPWUCUYVDWUBUYBUYCUYBUWRVFVGZVHUYVEUPUMU
+      YBWUBFZGUYVGUYBUXVOUXVKUCZFZUYVIUYBUXVOFZUYBUXVKFZIZUYVLGUYVJGZUYVKGZOUYV
+      MUYVNUYVJUYBUWWRFZUYBUWWMFZIZUYVQGUYVOGZUYVPGZOUYVRUYVSUYVOUYBUVXOFZUYBUV
+      XKFZIZUYWBGUYVTGZUYWAGZOUYWCUYWDUYVTUYBUVUGFZUYBUVUCFZIZUYWGGUYWEGZUYWFGZ
+      OUYWHUYWIUYWEUYBUUWJFZUYBUUWEFZIZUYWLGUYWJGZUYWKGZOUYWMUYWNUYWJUYBYYOFZUY
+      BYYKFZIZUYWQGUYWOGZUYWPGZOUYWRUYWSUYWOUYBYVSFZUYBYVOFZIZUYXBGUYWTGZUYXAGZ
+      OUYXCUYXDUYWTUYBXYSFZUYBXYOFZIZUYXGGUYXEGZUYXFGZOUYXHUYXIUYXEUYBXXEFZUYBX
+      XAFZIZUYXLGUYXJGZUYXKGZOUYXMUYXNUYXJUYBXVPFZUYBXVKFZIZUYXQGUYXOGZUYXPGZOU
+      YXRUYXSUYXOUYBXUIFZUYBXUEFZIZUYYBGUYXTGZUYYAGZOUYYCUYYDUYXTUYBWYFFZUYBWYB
+      FZIZUYYGGUYYEGZUYYFGZOUYYHUYYIUYYEUYBWXLFZUYBWXHFZIZUYYLGUYYJGZUYYKGZOUYY
+      MUYYNUYBUVBHZUYYMUYYOUXYRWYNIUXYRWYNUXYSTUFBAAUXYTVTJKUYBUVBLMUYBUVFHZUYY
+      NUYYPUXYRWYRIUXYRWYRUXYSTUFBACUXYTVTJKUYBUVFLMPUYYJUYYKRKUYBWXLWXHSNUYBUV
+      CHZUYYIUYYQUXYRXWPIUXYRXWPUXYSTUFBABUXYTVTJKUYBUVCLMPUYYEUYYFRKUYBWYFWYBS
+      NUYBUVGHZUYYDUYYRUYUDWYRIUYUDWYRUYUETUFBCCUXYTVTJKUYBUVGLMPUYXTUYYARKUYBX
+      UIXUESNUYBUVKHZUYXSUYYSUYUDXWPIUYUDXWPUYUETUFBCBUXYTVTJKUYBUVKLMPUYXOUYXP
+      RKUYBXVPXVKSNUYBUWCHZUYXNUYYTUYUHWYRIUYUHWYRUYUITUFBBCUXYTVTJKUYBUWCLMPUY
+      XJUYXKRKUYBXXEXXASNUYBUWGHZUYXIVUUAUYUHXWPIUYUHXWPUYUITUFBBBUXYTVTJKUYBUW
+      GLMPUYXEUYXFRKUYBXYSXYOSNUYBUWLHZUYXDVUUBUYULWYRIUYULWYRUYUMTUFBDCUXYTVTJ
+      KUYBUWLLMPUYWTUYXARKUYBYVSYVOSNUYBUWPHZUYWSVUUCUYULUVUAIUYULUVUAUYUMTUFBD
+      DUXYTVTJKUYBUWPLMPUYWOUYWPRKUYBYYOYYKSNUYBUWHHZUYWNVUUDUYULXWPIUYULXWPUYU
+      MTUFBDBUXYTVTJKUYBUWHLMPUYWJUYWKRKUYBUUWJUUWESNUYBUXFHZUYWIVUUEUYULWYNIUY
+      ULWYNUYUMTUFBDAUXYTVTJKUYBUXFLMPUYWEUYWFRKUYBUVUGUVUCSNUYBUXIHZUYWDVUUFUY
+      URWYRIUYURWYRUYUSTUFBUDCUXYTVTJKUYBUXILMPUYVTUYWARKUYBUVXOUVXKSNUYBUXBHZU
+      YVSVUUGUYURXWPIUYURXWPUYUSTUFBUDBUXYTVTJKUYBUXBLMPUYVOUYVPRKUYBUWWRUWWMSN
+      UYBUXRHZUYVNVUUHUFUFHZWYRIWYRVUUIWYSVNUFBUFCUXYTVTJKUYBUXRLMPUYVJUYVKRKUY
+      BUXVOUXVKSNWUBUYVHUYBWUBWUFWUGUCUYVHUXQUXTWCWUFUXVOWUGUXVKUYVAUXVMWDVPZVO
+      NWUBUYBYGKVPUYAUYDVQVRUXJUYGUVXJUYFWWQFZXUBUYGWXAFWXEXUCVUUKVEWECDUNUNUSU
+      TXUDUYFCWWQWWSUSUTVDVYTVYRUXJUBZULZUPVYSVUULVYRUXJUYGUYFCVFVGZVHVUUMUPUMU
+      XJVYRFZGVUUOUXJUYVHUYVDUCZFZVUUQUXJUYVHFZUXJUYVDFZIZVUUTGVUURGZVUUSGZOVUV
+      AVUVBVUURUXJUXVOFZUXJUXVKFZIZVUVEGVUVCGZVUVDGZOVUVFVUVGVUVCUXJUWWRFZUXJUW
+      WMFZIZVUVJGVUVHGZVUVIGZOVUVKVUVLVUVHUXJUVXOFZUXJUVXKFZIZVUVOGVUVMGZVUVNGZ
+      OVUVPVUVQVUVMUXJUVUGFZUXJUVUCFZIZVUVTGVUVRGZVUVSGZOVUWAVUWBVUVRUXJUUWJFZU
+      XJUUWEFZIZVUWEGVUWCGZVUWDGZOVUWFVUWGVUWCUXJYYOFZUXJYYKFZIZVUWJGVUWHGZVUWI
+      GZOVUWKVUWLVUWHUXJYVSFZUXJYVOFZIZVUWOGVUWMGZVUWNGZOVUWPVUWQVUWMUXJXYSFZUX
+      JXYOFZIZVUWTGVUWRGZVUWSGZOVUXAVUXBVUWRUXJXXEFZUXJXXAFZIZVUXEGVUXCGZVUXDGZ
+      OVUXFVUXGVUXCUXJXVPFZUXJXVKFZIZVUXJGVUXHGZVUXIGZOVUXKVUXLVUXHUXJXUIFZUXJX
+      UEFZIZVUXOGVUXMGZVUXNGZOVUXPVUXQVUXMUXJWYFFZUXJWYBFZIZVUXTGVUXRGZVUXSGZOV
+      UYAVUYBVUXRUXJWXLFZUXJWXHFZIZVUYEGVUYCGZVUYDGZOVUYFVUYGUXJUVBHZVUYFVUYHUX
+      YRYXLIUXYRYXLUXYSTUFDAAUXYTWIJKUXJUVBLMUXJUVFHZVUYGVUYIUXYRYXRIUXYRYXRUXY
+      STUFDACUXYTWIJKUXJUVFLMPVUYCVUYDRKUXJWXLWXHSNUXJUVCHZVUYBVUYJUXYRYYBIUXYR
+      YYBUXYSTUFDABUXYTWIJKUXJUVCLMPVUXRVUXSRKUXJWYFWYBSNUXJUVGHZVUXQVUYKUYUDYX
+      RIUYUDYXRUYUETUFDCCUXYTWIJKUXJUVGLMPVUXMVUXNRKUXJXUIXUESNUXJUVKHZVUXLVUYL
+      UYUDYYBIUYUDYYBUYUETUFDCBUXYTWIJKUXJUVKLMPVUXHVUXIRKUXJXVPXVKSNUXJUWCHZVU
+      XGVUYMUYUHYXRIUYUHYXRUYUITUFDBCUXYTWIJKUXJUWCLMPVUXCVUXDRKUXJXXEXXASNUXJU
+      WGHZVUXBVUYNUYUHYYBIUYUHYYBUYUITUFDBBUXYTWIJKUXJUWGLMPVUWRVUWSRKUXJXYSXYO
+      SNUXJUWLHZVUWQVUYOUYULYXRIUYULYXRUYUMTUFDDCUXYTWIJKUXJUWLLMPVUWMVUWNRKUXJ
+      YVSYVOSNUXJUWPHZVUWLVUYPUYULUUVTIUYULUUVTUYUMTUFDDDUXYTWIJKUXJUWPLMPVUWHV
+      UWIRKUXJYYOYYKSNUXJUWHHZVUWGVUYQUYULYYBIUYULYYBUYUMTUFDDBUXYTWIJKUXJUWHLM
+      PVUWCVUWDRKUXJUUWJUUWESNUXJUXFHZVUWBVUYRUYULYXLIUYULYXLUYUMTUFDDAUXYTWIJK
+      UXJUXFLMPVUVRVUVSRKUXJUVUGUVUCSNUXJUXIHZVUVQVUYSUYURYXRIUYURYXRUYUSTUFDUD
+      CUXYTWIJKUXJUXILMPVUVMVUVNRKUXJUVXOUVXKSNUXJUXBHZVUVLVUYTUYURYYBIUYURYYBU
+      YUSTUFDUDBUXYTWIJKUXJUXBLMPVUVHVUVIRKUXJUWWRUWWMSNUXJUXRHZVUVGVVUAVUUIYXR
+      IYXRVUUIYXSVNUFDUFCUXYTWIJKUXJUXRLMPVUVCVUVDRKUXJUXVOUXVKSNUXJUYBHZVUVBVV
+      UBVUUIYYBIYYBVUUIYYDVNUFDUFBUXYTWIJKUXJUYBLMPVUURVUUSRKUXJUYVHUYVDSNVYRVU
+      UPUXJVYRWUBWUCUCVUUPUYAUYDWCWUBUYVHWUCUYVDVUUJUYVFWDVPZVONVYRUXJYGKVPUYEU
+      YHVQVRUVSUVTXVIXVJVDVYPVYNUVSUBZULZUPVYOVVUDVYNUVSUVTXVMVGZVHVVUEUPUMUVSV
+      YNFZGVVUGUVSVUUPVUULUCZFZVVUIUVSVUUPFZUVSVUULFZIZVVULGVVUJGZVVUKGZOVVUMVV
+      UNVVUJUVSUYVHFZUVSUYVDFZIZVVUQGVVUOGZVVUPGZOVVURVVUSVVUOUVSUXVOFZUVSUXVKF
+      ZIZVVVBGVVUTGZVVVAGZOVVVCVVVDVVUTUVSUWWRFZUVSUWWMFZIZVVVGGVVVEGZVVVFGZOVV
+      VHVVVIVVVEUVSUVXOFZUVSUVXKFZIZVVVLGVVVJGZVVVKGZOVVVMVVVNVVVJUVSUVUGFZUVSU
+      VUCFZIZVVVQGVVVOGZVVVPGZOVVVRVVVSVVVOUVSUUWJFZUVSUUWEFZIZVVWBGVVVTGZVVWAG
+      ZOVVWCVVWDVVVTUVSYYOFZUVSYYKFZIZVVWGGVVWEGZVVWFGZOVVWHVVWIVVWEUVSYVSFZUVS
+      YVOFZIZVVWLGVVWJGZVVWKGZOVVWMVVWNVVWJUVSXYSFZUVSXYOFZIZVVWQGVVWOGZVVWPGZO
+      VVWRVVWSVVWOUVSXXEFZUVSXXAFZIZVVXBGVVWTGZVVXAGZOVVXCVVXDVVWTUVSXVPFZUVSXV
+      KFZIZVVXGGVVXEGZVVXFGZOVVXHVVXIVVXEUVSXUIFZUVSXUEFZIZVVXLGVVXJGZVVXKGZOVV
+      XMVVXNVVXJUVSWYFFZUVSWYBFZIZVVXQGVVXOGZVVXPGZOVVXRVVXSVVXOUVSWXLFZUVSWXHF
+      ZIZVVYBGVVXTGZVVYAGZOVVYCVVYDUVSUVBHZVVYCVVYEEAHZWXPIVVYFWXPAEAEVJXJVLVMZ
+      TECAAEUNWGWRZQJKUVSUVBLMUVSUVFHZVVYDVVYIVVYFXVCIVVYFXVCVVYGTECACVVYHQJKUV
+      SUVFLMPVVXTVVYARKUVSWXLWXHSNUVSUVCHZVVXSVVYJVVYFXVEIVVYFXVEVVYGTECABVVYHQ
+      JKUVSUVCLMPVVXOVVXPRKUVSWYFWYBSNUVSUVGHZVVXNVVYKECHZXVCIVVYLXVCCECEWAXKVL
+      VMZTECCCVVYHQJKUVSUVGLMPVVXJVVXKRKUVSXUIXUESNUVSUVKHZVVXIVVYNVVYLXVEIVVYL
+      XVEVVYMTECCBVVYHQJKUVSUVKLMPVVXEVVXFRKUVSXVPXVKSNUVSUWCHZVVXDVVYOEBHZXVCI
+      VVYPXVCBEBEWKXLVLVMZTECBCVVYHQJKUVSUWCLMPVVWTVVXARKUVSXXEXXASNUVSUWGHZVVW
+      SVVYRVVYPXVEIVVYPXVEVVYQTECBBVVYHQJKUVSUWGLMPVVWOVVWPRKUVSXYSXYOSNUVSUWLH
+      ZVVWNVVYSEDHZXVCIVVYTXVCDEDEXAXMVLVMZTECDCVVYHQJKUVSUWLLMPVVWJVVWKRKUVSYV
+      SYVOSNUVSUWPHZVVWIVWUBVVYTUWWEIVVYTUWWEVWUATECDDVVYHQJKUVSUWPLMPVVWEVVWFR
+      KUVSYYOYYKSNUVSUWHHZVVWDVWUCVVYTXVEIVVYTXVEVWUATECDBVVYHQJKUVSUWHLMPVVVTV
+      VWARKUVSUUWJUUWESNUVSUXFHZVVVSVWUDVVYTWXPIVVYTWXPVWUATECDAVVYHQJKUVSUXFLM
+      PVVVOVVVPRKUVSUVUGUVUCSNUVSUXIHZVVVNVWUEEUDHZXVCIVWUFXVCUDEUDEXHXNVLVMZTE
+      CUDCVVYHQJKUVSUXILMPVVVJVVVKRKUVSUVXOUVXKSNUVSUXBHZVVVIVWUHVWUFXVEIVWUFXV
+      EVWUGTECUDBVVYHQJKUVSUXBLMPVVVEVVVFRKUVSUWWRUWWMSNUVSUXRHZVVVDVWUIEUFHZXV
+      CIVWUJXVCUFEUFEXOXPVLVMZTECUFCVVYHQJKUVSUXRLMPVVUTVVVARKUVSUXVOUXVKSNUVSU
+      YBHZVVUSVWULVWUJXVEIVWUJXVEVWUKTECUFBVVYHQJKUVSUYBLMPVVUOVVUPRKUVSUYVHUYV
+      DSNUVSUXJHZVVUNVWUMVWUJUWWEIVWUJUWWEVWUKTECUFDVVYHQJKUVSUXJLMPVVUJVVUKRKU
+      VSVUUPVUULSNVYNVVUHUVSVYNVYRVYSUCVVUHUYEUYHWCVYRVUUPVYSVUULVVUCVUUNWDVPZV
+      ONVYNUVSYGKVPUYIUYJVQVRUYLUYNXVHXUCUYLWWQFWGWEEDUNUNUSUTUYMWWQFZYYHUYNWXA
+      FUHUNFZXUCVWUOXQWEUHDUNUNUSUTYYJUYMUWRWWQWWSUSUTVDVYLVYJUYLUBZULZUPVYKVWU
+      QVYJUYLUYNUYMUWRVFVGZVHVWURUPUMUYLVYJFZGVWUTUYLVVUHVVUDUCZFZVWVBUYLVVUHFZ
+      UYLVVUDFZIZVWVEGVWVCGZVWVDGZOVWVFVWVGVWVCUYLVUUPFZUYLVUULFZIZVWVJGVWVHGZV
+      WVIGZOVWVKVWVLVWVHUYLUYVHFZUYLUYVDFZIZVWVOGVWVMGZVWVNGZOVWVPVWVQVWVMUYLUX
+      VOFZUYLUXVKFZIZVWVTGVWVRGZVWVSGZOVWWAVWWBVWVRUYLUWWRFZUYLUWWMFZIZVWWEGVWW
+      CGZVWWDGZOVWWFVWWGVWWCUYLUVXOFZUYLUVXKFZIZVWWJGVWWHGZVWWIGZOVWWKVWWLVWWHU
+      YLUVUGFZUYLUVUCFZIZVWWOGVWWMGZVWWNGZOVWWPVWWQVWWMUYLUUWJFZUYLUUWEFZIZVWWT
+      GVWWRGZVWWSGZOVWXAVWXBVWWRUYLYYOFZUYLYYKFZIZVWXEGVWXCGZVWXDGZOVWXFVWXGVWX
+      CUYLYVSFZUYLYVOFZIZVWXJGVWXHGZVWXIGZOVWXKVWXLVWXHUYLXYSFZUYLXYOFZIZVWXOGV
+      WXMGZVWXNGZOVWXPVWXQVWXMUYLXXEFZUYLXXAFZIZVWXTGVWXRGZVWXSGZOVWYAVWYBVWXRU
+      YLXVPFZUYLXVKFZIZVWYEGVWYCGZVWYDGZOVWYFVWYGVWYCUYLXUIFZUYLXUEFZIZVWYJGVWY
+      HGZVWYIGZOVWYKVWYLVWYHUYLWYFFZUYLWYBFZIZVWYOGVWYMGZVWYNGZOVWYPVWYQVWYMUYL
+      WXLFZUYLWXHFZIZVWYTGVWYRGZVWYSGZOVXUAVXUBUYLUVBHZVXUAVXUCVVYFYXLIVVYFYXLV
+      VYGTEDAAVVYHWIJKUYLUVBLMUYLUVFHZVXUBVXUDVVYFYXRIVVYFYXRVVYGTEDACVVYHWIJKU
+      YLUVFLMPVWYRVWYSRKUYLWXLWXHSNUYLUVCHZVWYQVXUEVVYFYYBIVVYFYYBVVYGTEDABVVYH
+      WIJKUYLUVCLMPVWYMVWYNRKUYLWYFWYBSNUYLUVGHZVWYLVXUFVVYLYXRIVVYLYXRVVYMTEDC
+      CVVYHWIJKUYLUVGLMPVWYHVWYIRKUYLXUIXUESNUYLUVKHZVWYGVXUGVVYLYYBIVVYLYYBVVY
+      MTEDCBVVYHWIJKUYLUVKLMPVWYCVWYDRKUYLXVPXVKSNUYLUWCHZVWYBVXUHVVYPYXRIVVYPY
+      XRVVYQTEDBCVVYHWIJKUYLUWCLMPVWXRVWXSRKUYLXXEXXASNUYLUWGHZVWXQVXUIVVYPYYBI
+      VVYPYYBVVYQTEDBBVVYHWIJKUYLUWGLMPVWXMVWXNRKUYLXYSXYOSNUYLUWLHZVWXLVXUJVVY
+      TYXRIVVYTYXRVWUATEDDCVVYHWIJKUYLUWLLMPVWXHVWXIRKUYLYVSYVOSNUYLUWPHZVWXGVX
+      UKVVYTUUVTIVVYTUUVTVWUATEDDDVVYHWIJKUYLUWPLMPVWXCVWXDRKUYLYYOYYKSNUYLUWHH
+      ZVWXBVXULVVYTYYBIVVYTYYBVWUATEDDBVVYHWIJKUYLUWHLMPVWWRVWWSRKUYLUUWJUUWESN
+      UYLUXFHZVWWQVXUMVVYTYXLIVVYTYXLVWUATEDDAVVYHWIJKUYLUXFLMPVWWMVWWNRKUYLUVU
+      GUVUCSNUYLUXIHZVWWLVXUNVWUFYXRIVWUFYXRVWUGTEDUDCVVYHWIJKUYLUXILMPVWWHVWWI
+      RKUYLUVXOUVXKSNUYLUXBHZVWWGVXUOVWUFYYBIVWUFYYBVWUGTEDUDBVVYHWIJKUYLUXBLMP
+      VWWCVWWDRKUYLUWWRUWWMSNUYLUXRHZVWWBVXUPVWUJYXRIVWUJYXRVWUKTEDUFCVVYHWIJKU
+      YLUXRLMPVWVRVWVSRKUYLUXVOUXVKSNUYLUYBHZVWVQVXUQVWUJYYBIVWUJYYBVWUKTEDUFBV
+      VYHWIJKUYLUYBLMPVWVMVWVNRKUYLUYVHUYVDSNUYLUXJHZVWVLVXURVWUJUUVTIVWUJUUVTV
+      WUKTEDUFDVVYHWIJKUYLUXJLMPVWVHVWVIRKUYLVUUPVUULSNUYLUVSHZVWVGVXUSEEHZYXRI
+      YXRVXUTYXSVNEDECVVYHWIJKUYLUVSLMPVWVCVWVDRKUYLVVUHVVUDSNVYJVWVAUYLVYJVYNV
+      YOUCVWVAUYIUYJWCVYNVVUHVYOVVUDVWUNVVUFWDVPZVONVYJUYLYGKVPUYKUYOVQVRUYQUYS
+      XVHWXBUYQWWQFWGVAEBUNUNUSUTUYRWWQFZYYHUYSWXAFVWUPWXBVXVBXQVAUHBUNUNUSUTYY
+      JUYRUWRWWQWWSUSUTZVDVYHVYFUYQUBZULZUPVYGVXVDVYFUYQUYSUYRUWRVFZVGZVHVXVEUP
+      UMUYQVYFFZGVXVHUYQVWVAVWUQUCZFZVXVJUYQVWVAFZUYQVWUQFZIZVXVMGVXVKGZVXVLGZO
+      VXVNVXVOVXVKUYQVVUHFZUYQVVUDFZIZVXVRGVXVPGZVXVQGZOVXVSVXVTVXVPUYQVUUPFZUY
+      QVUULFZIZVXWCGVXWAGZVXWBGZOVXWDVXWEVXWAUYQUYVHFZUYQUYVDFZIZVXWHGVXWFGZVXW
+      GGZOVXWIVXWJVXWFUYQUXVOFZUYQUXVKFZIZVXWMGVXWKGZVXWLGZOVXWNVXWOVXWKUYQUWWR
+      FZUYQUWWMFZIZVXWRGVXWPGZVXWQGZOVXWSVXWTVXWPUYQUVXOFZUYQUVXKFZIZVXXCGVXXAG
+      ZVXXBGZOVXXDVXXEVXXAUYQUVUGFZUYQUVUCFZIZVXXHGVXXFGZVXXGGZOVXXIVXXJVXXFUYQ
+      UUWJFZUYQUUWEFZIZVXXMGVXXKGZVXXLGZOVXXNVXXOVXXKUYQYYOFZUYQYYKFZIZVXXRGVXX
+      PGZVXXQGZOVXXSVXXTVXXPUYQYVSFZUYQYVOFZIZVXYCGVXYAGZVXYBGZOVXYDVXYEVXYAUYQ
+      XYSFZUYQXYOFZIZVXYHGVXYFGZVXYGGZOVXYIVXYJVXYFUYQXXEFZUYQXXAFZIZVXYMGVXYKG
+      ZVXYLGZOVXYNVXYOVXYKUYQXVPFZUYQXVKFZIZVXYRGVXYPGZVXYQGZOVXYSVXYTVXYPUYQXU
+      IFZUYQXUEFZIZVYUCGVYUAGZVYUBGZOVYUDVYUEVYUAUYQWYFFZUYQWYBFZIZVYUHGVYUFGZV
+      YUGGZOVYUIVYUJVYUFUYQWXLFZUYQWXHFZIZVYUMGVYUKGZVYULGZOVYUNVYUOUYQUVBHZVYU
+      NVYUPVVYFWYNIVVYFWYNVVYGTEBAAVVYHVTJKUYQUVBLMUYQUVFHZVYUOVYUQVVYFWYRIVVYF
+      WYRVVYGTEBACVVYHVTJKUYQUVFLMPVYUKVYULRKUYQWXLWXHSNUYQUVCHZVYUJVYURVVYFXWP
+      IVVYFXWPVVYGTEBABVVYHVTJKUYQUVCLMPVYUFVYUGRKUYQWYFWYBSNUYQUVGHZVYUEVYUSVV
+      YLWYRIVVYLWYRVVYMTEBCCVVYHVTJKUYQUVGLMPVYUAVYUBRKUYQXUIXUESNUYQUVKHZVXYTV
+      YUTVVYLXWPIVVYLXWPVVYMTEBCBVVYHVTJKUYQUVKLMPVXYPVXYQRKUYQXVPXVKSNUYQUWCHZ
+      VXYOVYVAVVYPWYRIVVYPWYRVVYQTEBBCVVYHVTJKUYQUWCLMPVXYKVXYLRKUYQXXEXXASNUYQ
+      UWGHZVXYJVYVBVVYPXWPIVVYPXWPVVYQTEBBBVVYHVTJKUYQUWGLMPVXYFVXYGRKUYQXYSXYO
+      SNUYQUWLHZVXYEVYVCVVYTWYRIVVYTWYRVWUATEBDCVVYHVTJKUYQUWLLMPVXYAVXYBRKUYQY
+      VSYVOSNUYQUWPHZVXXTVYVDVVYTUVUAIVVYTUVUAVWUATEBDDVVYHVTJKUYQUWPLMPVXXPVXX
+      QRKUYQYYOYYKSNUYQUWHHZVXXOVYVEVVYTXWPIVVYTXWPVWUATEBDBVVYHVTJKUYQUWHLMPVX
+      XKVXXLRKUYQUUWJUUWESNUYQUXFHZVXXJVYVFVVYTWYNIVVYTWYNVWUATEBDAVVYHVTJKUYQU
+      XFLMPVXXFVXXGRKUYQUVUGUVUCSNUYQUXIHZVXXEVYVGVWUFWYRIVWUFWYRVWUGTEBUDCVVYH
+      VTJKUYQUXILMPVXXAVXXBRKUYQUVXOUVXKSNUYQUXBHZVXWTVYVHVWUFXWPIVWUFXWPVWUGTE
+      BUDBVVYHVTJKUYQUXBLMPVXWPVXWQRKUYQUWWRUWWMSNUYQUXRHZVXWOVYVIVWUJWYRIVWUJW
+      YRVWUKTEBUFCVVYHVTJKUYQUXRLMPVXWKVXWLRKUYQUXVOUXVKSNUYQUYBHZVXWJVYVJVWUJX
+      WPIVWUJXWPVWUKTEBUFBVVYHVTJKUYQUYBLMPVXWFVXWGRKUYQUYVHUYVDSNUYQUXJHZVXWEV
+      YVKVWUJUVUAIVWUJUVUAVWUKTEBUFDVVYHVTJKUYQUXJLMPVXWAVXWBRKUYQVUUPVUULSNUYQ
+      UVSHZVXVTVYVLVXUTWYRIWYRVXUTWYSVNEBECVVYHVTJKUYQUVSLMPVXVPVXVQRKUYQVVUHVV
+      UDSNUYQUYLHZVXVOVYVMVXUTUVUAIUVUAVXUTYYCVNEBEDVVYHVTJKUYQUYLLMPVXVKVXVLRK
+      UYQVWVAVWUQSNVYFVXVIUYQVYFVYJVYKUCVXVIUYKUYOWCVYJVWVAVYKVWUQVXVAVWUSWDVPZ
+      VONVYFUYQYGKVPUYPUYTVQVRVUBUYSXVHWWPVUBWWQFWGUREAUNUNUSUTVXVCVDVYDVYBVUBU
+      BZULZUPVYCVYVOVYBVUBUYSVXVFVGZVHVYVPUPUMVUBVYBFZGVYVRVUBVXVIVXVDUCZFZVYVT
+      VUBVXVIFZVUBVXVDFZIZVYWCGVYWAGZVYWBGZOVYWDVYWEVYWAVUBVWVAFZVUBVWUQFZIZVYW
+      HGVYWFGZVYWGGZOVYWIVYWJVYWFVUBVVUHFZVUBVVUDFZIZVYWMGVYWKGZVYWLGZOVYWNVYWO
+      VYWKVUBVUUPFZVUBVUULFZIZVYWRGVYWPGZVYWQGZOVYWSVYWTVYWPVUBUYVHFZVUBUYVDFZI
+      ZVYXCGVYXAGZVYXBGZOVYXDVYXEVYXAVUBUXVOFZVUBUXVKFZIZVYXHGVYXFGZVYXGGZOVYXI
+      VYXJVYXFVUBUWWRFZVUBUWWMFZIZVYXMGVYXKGZVYXLGZOVYXNVYXOVYXKVUBUVXOFZVUBUVX
+      KFZIZVYXRGVYXPGZVYXQGZOVYXSVYXTVYXPVUBUVUGFZVUBUVUCFZIZVYYCGVYYAGZVYYBGZO
+      VYYDVYYEVYYAVUBUUWJFZVUBUUWEFZIZVYYHGVYYFGZVYYGGZOVYYIVYYJVYYFVUBYYOFZVUB
+      YYKFZIZVYYMGVYYKGZVYYLGZOVYYNVYYOVYYKVUBYVSFZVUBYVOFZIZVYYRGVYYPGZVYYQGZO
+      VYYSVYYTVYYPVUBXYSFZVUBXYOFZIZWUUCGWUUAGZWUUBGZOWUUDWUUEWUUAVUBXXEFZVUBXX
+      AFZIZWUUHGWUUFGZWUUGGZOWUUIWUUJWUUFVUBXVPFZVUBXVKFZIZWUUMGWUUKGZWUULGZOWU
+      UNWUUOWUUKVUBXUIFZVUBXUEFZIZWUURGWUUPGZWUUQGZOWUUSWUUTWUUPVUBWYFFZVUBWYBF
+      ZIZWUVCGWUVAGZWUVBGZOWUVDWUVEWUVAVUBWXLFZVUBWXHFZIZWUVHGWUVFGZWUVGGZOWUVI
+      WUVJVUBUVBHZWUVIWUVKVVYFWXOIVVYFWXOVVYGTEAAAVVYHVBJKVUBUVBLMVUBUVFHZWUVJW
+      UVLVVYFUVWPIVVYFUVWPVVYGTEAACVVYHVBJKVUBUVFLMPWUVFWUVGRKVUBWXLWXHSNVUBUVC
+      HZWUVEWUVMVVYFUVWRIVVYFUVWRVVYGTEAABVVYHVBJKVUBUVCLMPWUVAWUVBRKVUBWYFWYBS
+      NVUBUVGHZWUUTWUVNVVYLUVWPIVVYLUVWPVVYMTEACCVVYHVBJKVUBUVGLMPWUUPWUUQRKVUB
+      XUIXUESNVUBUVKHZWUUOWUVOVVYLUVWRIVVYLUVWRVVYMTEACBVVYHVBJKVUBUVKLMPWUUKWU
+      ULRKVUBXVPXVKSNVUBUWCHZWUUJWUVPVVYPUVWPIVVYPUVWPVVYQTEABCVVYHVBJKVUBUWCLM
+      PWUUFWUUGRKVUBXXEXXASNVUBUWGHZWUUEWUVQVVYPUVWRIVVYPUVWRVVYQTEABBVVYHVBJKV
+      UBUWGLMPWUUAWUUBRKVUBXYSXYOSNVUBUWLHZVYYTWUVRVVYTUVWPIVVYTUVWPVWUATEADCVV
+      YHVBJKVUBUWLLMPVYYPVYYQRKVUBYVSYVOSNVUBUWPHZVYYOWUVSVVYTUVXEIVVYTUVXEVWUA
+      TEADDVVYHVBJKVUBUWPLMPVYYKVYYLRKVUBYYOYYKSNVUBUWHHZVYYJWUVTVVYTUVWRIVVYTU
+      VWRVWUATEADBVVYHVBJKVUBUWHLMPVYYFVYYGRKVUBUUWJUUWESNVUBUXFHZVYYEWUWAVVYTW
+      XOIVVYTWXOVWUATEADAVVYHVBJKVUBUXFLMPVYYAVYYBRKVUBUVUGUVUCSNVUBUXIHZVYXTWU
+      WBVWUFUVWPIVWUFUVWPVWUGTEAUDCVVYHVBJKVUBUXILMPVYXPVYXQRKVUBUVXOUVXKSNVUBU
+      XBHZVYXOWUWCVWUFUVWRIVWUFUVWRVWUGTEAUDBVVYHVBJKVUBUXBLMPVYXKVYXLRKVUBUWWR
+      UWWMSNVUBUXRHZVYXJWUWDVWUJUVWPIVWUJUVWPVWUKTEAUFCVVYHVBJKVUBUXRLMPVYXFVYX
+      GRKVUBUXVOUXVKSNVUBUYBHZVYXEWUWEVWUJUVWRIVWUJUVWRVWUKTEAUFBVVYHVBJKVUBUYB
+      LMPVYXAVYXBRKVUBUYVHUYVDSNVUBUXJHZVYWTWUWFVWUJUVXEIVWUJUVXEVWUKTEAUFDVVYH
+      VBJKVUBUXJLMPVYWPVYWQRKVUBVUUPVUULSNVUBUVSHZVYWOWUWGVXUTUVWPIUVWPVXUTWXQV
+      NEAECVVYHVBJKVUBUVSLMPVYWKVYWLRKVUBVVUHVVUDSNVUBUYLHZVYWJWUWHVXUTUVXEIUVX
+      EVXUTYXMVNEAEDVVYHVBJKVUBUYLLMPVYWFVYWGRKVUBVWVAVWUQSNVUBUYQHZVYWEWUWIVXU
+      TUVWRIUVWRVXUTWYOVNEAEBVVYHVBJKVUBUYQLMPVYWAVYWBRKVUBVXVIVXVDSNVYBVYVSVUB
+      VYBVYFVYGUCVYVSUYPUYTWCVYFVXVIVYGVXVDVYVNVXVGWDVPZVONVYBVUBYGKVPVUAVUCVQV
+      RVUEVUGVWUPWXEVUEWWQFXQVEUHCUNUNUSUTVUFWWQFZXUBVUGWXAFUOUNFZWXBWUWKXRVAUO
+      BUNUNUSUTZXUDVUFCWWQWWSUSUTZVDVXTVXRVUEUBZULZUPVXSWUWOVXRVUEVUGVUFCVFZVGZ
+      VHWUWPUPUMVUEVXRFZGWUWSVUEVYVSVYVOUCZFZWUXAVUEVYVSFZVUEVYVOFZIZWUXDGWUXBG
+      ZWUXCGZOWUXEWUXFWUXBVUEVXVIFZVUEVXVDFZIZWUXIGWUXGGZWUXHGZOWUXJWUXKWUXGVUE
+      VWVAFZVUEVWUQFZIZWUXNGWUXLGZWUXMGZOWUXOWUXPWUXLVUEVVUHFZVUEVVUDFZIZWUXSGW
+      UXQGZWUXRGZOWUXTWUYAWUXQVUEVUUPFZVUEVUULFZIZWUYDGWUYBGZWUYCGZOWUYEWUYFWUY
+      BVUEUYVHFZVUEUYVDFZIZWUYIGWUYGGZWUYHGZOWUYJWUYKWUYGVUEUXVOFZVUEUXVKFZIZWU
+      YNGWUYLGZWUYMGZOWUYOWUYPWUYLVUEUWWRFZVUEUWWMFZIZWUYSGWUYQGZWUYRGZOWUYTWVU
+      AWUYQVUEUVXOFZVUEUVXKFZIZWVUDGWVUBGZWVUCGZOWVUEWVUFWVUBVUEUVUGFZVUEUVUCFZ
+      IZWVUIGWVUGGZWVUHGZOWVUJWVUKWVUGVUEUUWJFZVUEUUWEFZIZWVUNGWVULGZWVUMGZOWVU
+      OWVUPWVULVUEYYOFZVUEYYKFZIZWVUSGWVUQGZWVURGZOWVUTWVVAWVUQVUEYVSFZVUEYVOFZ
+      IZWVVDGWVVBGZWVVCGZOWVVEWVVFWVVBVUEXYSFZVUEXYOFZIZWVVIGWVVGGZWVVHGZOWVVJW
+      VVKWVVGVUEXXEFZVUEXXAFZIZWVVNGWVVLGZWVVMGZOWVVOWVVPWVVLVUEXVPFZVUEXVKFZIZ
+      WVVSGWVVQGZWVVRGZOWVVTWVWAWVVQVUEXUIFZVUEXUEFZIZWVWDGWVWBGZWVWCGZOWVWEWVW
+      FWVWBVUEWYFFZVUEWYBFZIZWVWIGWVWGGZWVWHGZOWVWJWVWKWVWGVUEWXLFZVUEWXHFZIZWV
+      WNGWVWLGZWVWMGZOWVWOWVWPVUEUVBHZWVWOWVWQUHAHZWXPIWVWRWXPAUHAUHVJXSVLVMZTU
+      HCAAUHUNXQWRZQJKVUEUVBLMVUEUVFHZWVWPWVXAWVWRXVCIWVWRXVCWVWSTUHCACWVWTQJKV
+      UEUVFLMPWVWLWVWMRKVUEWXLWXHSNVUEUVCHZWVWKWVXBWVWRXVEIWVWRXVEWVWSTUHCABWVW
+      TQJKVUEUVCLMPWVWGWVWHRKVUEWYFWYBSNVUEUVGHZWVWFWVXCUHCHZXVCIWVXDXVCCUHCUHW
+      AXTVLVMZTUHCCCWVWTQJKVUEUVGLMPWVWBWVWCRKVUEXUIXUESNVUEUVKHZWVWAWVXFWVXDXV
+      EIWVXDXVEWVXETUHCCBWVWTQJKVUEUVKLMPWVVQWVVRRKVUEXVPXVKSNVUEUWCHZWVVPWVXGU
+      HBHZXVCIWVXHXVCBUHBUHWKYAVLVMZTUHCBCWVWTQJKVUEUWCLMPWVVLWVVMRKVUEXXEXXASN
+      VUEUWGHZWVVKWVXJWVXHXVEIWVXHXVEWVXITUHCBBWVWTQJKVUEUWGLMPWVVGWVVHRKVUEXYS
+      XYOSNVUEUWLHZWVVFWVXKUHDHZXVCIWVXLXVCDUHDUHXAYBVLVMZTUHCDCWVWTQJKVUEUWLLM
+      PWVVBWVVCRKVUEYVSYVOSNVUEUWPHZWVVAWVXNWVXLUWWEIWVXLUWWEWVXMTUHCDDWVWTQJKV
+      UEUWPLMPWVUQWVURRKVUEYYOYYKSNVUEUWHHZWVUPWVXOWVXLXVEIWVXLXVEWVXMTUHCDBWVW
+      TQJKVUEUWHLMPWVULWVUMRKVUEUUWJUUWESNVUEUXFHZWVUKWVXPWVXLWXPIWVXLWXPWVXMTU
+      HCDAWVWTQJKVUEUXFLMPWVUGWVUHRKVUEUVUGUVUCSNVUEUXIHZWVUFWVXQUHUDHZXVCIWVXR
+      XVCUDUHUDUHXHYCVLVMZTUHCUDCWVWTQJKVUEUXILMPWVUBWVUCRKVUEUVXOUVXKSNVUEUXBH
+      ZWVUAWVXTWVXRXVEIWVXRXVEWVXSTUHCUDBWVWTQJKVUEUXBLMPWUYQWUYRRKVUEUWWRUWWMS
+      NVUEUXRHZWUYPWVYAUHUFHZXVCIWVYBXVCUFUHUFUHXOYDVLVMZTUHCUFCWVWTQJKVUEUXRLM
+      PWUYLWUYMRKVUEUXVOUXVKSNVUEUYBHZWUYKWVYDWVYBXVEIWVYBXVEWVYCTUHCUFBWVWTQJK
+      VUEUYBLMPWUYGWUYHRKVUEUYVHUYVDSNVUEUXJHZWUYFWVYEWVYBUWWEIWVYBUWWEWVYCTUHC
+      UFDWVWTQJKVUEUXJLMPWUYBWUYCRKVUEVUUPVUULSNVUEUVSHZWUYAWVYFUHEHZXVCIWVYGXV
+      CEUHEUHYHYEVLVMZTUHCECWVWTQJKVUEUVSLMPWUXQWUXRRKVUEVVUHVVUDSNVUEUYLHZWUXP
+      WVYIWVYGUWWEIWVYGUWWEWVYHTUHCEDWVWTQJKVUEUYLLMPWUXLWUXMRKVUEVWVAVWUQSNVUE
+      UYQHZWUXKWVYJWVYGXVEIWVYGXVEWVYHTUHCEBWVWTQJKVUEUYQLMPWUXGWUXHRKVUEVXVIVX
+      VDSNVUEVUBHZWUXFWVYKWVYGWXPIWVYGWXPWVYHTUHCEAWVWTQJKVUEVUBLMPWUXBWUXCRKVU
+      EVYVSVYVOSNVXRWUWTVUEVXRVYBVYCUCWUWTVUAVUCWCVYBVYVSVYCVYVOWUWJVYVQWDVPZVO
+      NVXRVUEYGKVPVUDVUHVQVRUXNUXOUWWKUWWLVDVXPVXNUXNUBZULZUPVXOWVYMVXNUXNUXOUW
+      WOVGZVHWVYNUPUMUXNVXNFZGWVYPUXNWUWTWUWOUCZFZWVYRUXNWUWTFZUXNWUWOFZIZWWUAG
+      WVYSGZWVYTGZOWWUBWWUCWVYSUXNVYVSFZUXNVYVOFZIZWWUFGWWUDGZWWUEGZOWWUGWWUHWW
+      UDUXNVXVIFZUXNVXVDFZIZWWUKGWWUIGZWWUJGZOWWULWWUMWWUIUXNVWVAFZUXNVWUQFZIZW
+      WUPGWWUNGZWWUOGZOWWUQWWURWWUNUXNVVUHFZUXNVVUDFZIZWWVAGWWUSGZWWUTGZOWWVBWW
+      VCWWUSUXNVUUPFZUXNVUULFZIZWWVFGWWVDGZWWVEGZOWWVGWWVHWWVDUXNUYVHFZUXNUYVDF
+      ZIZWWVKGWWVIGZWWVJGZOWWVLWWVMWWVIUXNUXVOFZUXNUXVKFZIZWWVPGWWVNGZWWVOGZOWW
+      VQWWVRWWVNUXNUWWRFZUXNUWWMFZIZWWWAGWWVSGZWWVTGZOWWWBWWWCWWVSUXNUVXOFZUXNU
+      VXKFZIZWWWFGWWWDGZWWWEGZOWWWGWWWHWWWDUXNUVUGFZUXNUVUCFZIZWWWKGWWWIGZWWWJG
+      ZOWWWLWWWMWWWIUXNUUWJFZUXNUUWEFZIZWWWPGWWWNGZWWWOGZOWWWQWWWRWWWNUXNYYOFZU
+      XNYYKFZIZWWXAGWWWSGZWWWTGZOWWXBWWXCWWWSUXNYVSFZUXNYVOFZIZWWXFGWWXDGZWWXEG
+      ZOWWXGWWXHWWXDUXNXYSFZUXNXYOFZIZWWXKGWWXIGZWWXJGZOWWXLWWXMWWXIUXNXXEFZUXN
+      XXAFZIZWWXPGWWXNGZWWXOGZOWWXQWWXRWWXNUXNXVPFZUXNXVKFZIZWWYAGWWXSGZWWXTGZO
+      WWYBWWYCWWXSUXNXUIFZUXNXUEFZIZWWYFGWWYDGZWWYEGZOWWYGWWYHWWYDUXNWYFFZUXNWY
+      BFZIZWWYKGWWYIGZWWYJGZOWWYLWWYMWWYIUXNWXLFZUXNWXHFZIZWWYPGWWYNGZWWYOGZOWW
+      YQWWYRUXNUVBHZWWYQWWYSUGAHZWXPIWWYTWXPAUGAUGVJYFVLVMZTUGCAAUGUNXCWRZQJKUX
+      NUVBLMUXNUVFHZWWYRWXUCWWYTXVCIWWYTXVCWXUATUGCACWXUBQJKUXNUVFLMPWWYNWWYORK
+      UXNWXLWXHSNUXNUVCHZWWYMWXUDWWYTXVEIWWYTXVEWXUATUGCABWXUBQJKUXNUVCLMPWWYIW
+      WYJRKUXNWYFWYBSNUXNUVGHZWWYHWXUEUGCHZXVCIWXUFXVCCUGCUGWAYIVLVMZTUGCCCWXUB
+      QJKUXNUVGLMPWWYDWWYERKUXNXUIXUESNUXNUVKHZWWYCWXUHWXUFXVEIWXUFXVEWXUGTUGCC
+      BWXUBQJKUXNUVKLMPWWXSWWXTRKUXNXVPXVKSNUXNUWCHZWWXRWXUIUGBHZXVCIWXUJXVCBUG
+      BUGWKYJVLVMZTUGCBCWXUBQJKUXNUWCLMPWWXNWWXORKUXNXXEXXASNUXNUWGHZWWXMWXULWX
+      UJXVEIWXUJXVEWXUKTUGCBBWXUBQJKUXNUWGLMPWWXIWWXJRKUXNXYSXYOSNUXNUWLHZWWXHW
+      XUMUGDHZXVCIWXUNXVCDUGDUGXAYKVLVMZTUGCDCWXUBQJKUXNUWLLMPWWXDWWXERKUXNYVSY
+      VOSNUXNUWPHZWWXCWXUPWXUNUWWEIWXUNUWWEWXUOTUGCDDWXUBQJKUXNUWPLMPWWWSWWWTRK
+      UXNYYOYYKSNUXNUWHHZWWWRWXUQWXUNXVEIWXUNXVEWXUOTUGCDBWXUBQJKUXNUWHLMPWWWNW
+      WWORKUXNUUWJUUWESNUXNUXFHZWWWMWXURWXUNWXPIWXUNWXPWXUOTUGCDAWXUBQJKUXNUXFL
+      MPWWWIWWWJRKUXNUVUGUVUCSNUXNUXIHZWWWHWXUSUGUDHZXVCIWXUTXVCUDUGUDUGXHYLVLV
+      MZTUGCUDCWXUBQJKUXNUXILMPWWWDWWWERKUXNUVXOUVXKSNUXNUXBHZWWWCWXVBWXUTXVEIW
+      XUTXVEWXVATUGCUDBWXUBQJKUXNUXBLMPWWVSWWVTRKUXNUWWRUWWMSNUXNUXRHZWWVRWXVCU
+      GUFHZXVCIWXVDXVCUFUGUFUGXOYMVLVMZTUGCUFCWXUBQJKUXNUXRLMPWWVNWWVORKUXNUXVO
+      UXVKSNUXNUYBHZWWVMWXVFWXVDXVEIWXVDXVEWXVETUGCUFBWXUBQJKUXNUYBLMPWWVIWWVJR
+      KUXNUYVHUYVDSNUXNUXJHZWWVHWXVGWXVDUWWEIWXVDUWWEWXVETUGCUFDWXUBQJKUXNUXJLM
+      PWWVDWWVERKUXNVUUPVUULSNUXNUVSHZWWVCWXVHUGEHZXVCIWXVIXVCEUGEUGYHYNVLVMZTU
+      GCECWXUBQJKUXNUVSLMPWWUSWWUTRKUXNVVUHVVUDSNUXNUYLHZWWURWXVKWXVIUWWEIWXVIU
+      WWEWXVJTUGCEDWXUBQJKUXNUYLLMPWWUNWWUORKUXNVWVAVWUQSNUXNUYQHZWWUMWXVLWXVIX
+      VEIWXVIXVEWXVJTUGCEBWXUBQJKUXNUYQLMPWWUIWWUJRKUXNVXVIVXVDSNUXNVUBHZWWUHWX
+      VMWXVIWXPIWXVIWXPWXVJTUGCEAWXUBQJKUXNVUBLMPWWUDWWUERKUXNVYVSVYVOSNUXNVUEH
+      ZWWUCWXVNUGUHHZXVCIWXVOXVCUHUGUHUGYOYPVLVMZTUGCUHCWXUBQJKUXNVUELMPWVYSWVY
+      TRKUXNWUWTWUWOSNVXNWVYQUXNVXNVXRVXSUCWVYQVUDVUHWCVXRWUWTVXSWUWOWVYLWUWRWD
+      VPZVONVXNUXNYGKVPVUIVUJVQVRVULVUGUWWJXUCVULWWQFXCWEUGDUNUNUSUTWUWNVDVXLVX
+      JVULUBZULZUPVXKWXVRVXJVULVUGWUWQVGZVHWXVSUPUMVULVXJFZGWXWAVULWVYQWVYMUCZF
+      ZWXWCVULWVYQFZVULWVYMFZIZWXWFGWXWDGZWXWEGZOWXWGWXWHWXWDVULWUWTFZVULWUWOFZ
+      IZWXWKGWXWIGZWXWJGZOWXWLWXWMWXWIVULVYVSFZVULVYVOFZIZWXWPGWXWNGZWXWOGZOWXW
+      QWXWRWXWNVULVXVIFZVULVXVDFZIZWXXAGWXWSGZWXWTGZOWXXBWXXCWXWSVULVWVAFZVULVW
+      UQFZIZWXXFGWXXDGZWXXEGZOWXXGWXXHWXXDVULVVUHFZVULVVUDFZIZWXXKGWXXIGZWXXJGZ
+      OWXXLWXXMWXXIVULVUUPFZVULVUULFZIZWXXPGWXXNGZWXXOGZOWXXQWXXRWXXNVULUYVHFZV
+      ULUYVDFZIZWXYAGWXXSGZWXXTGZOWXYBWXYCWXXSVULUXVOFZVULUXVKFZIZWXYFGWXYDGZWX
+      YEGZOWXYGWXYHWXYDVULUWWRFZVULUWWMFZIZWXYKGWXYIGZWXYJGZOWXYLWXYMWXYIVULUVX
+      OFZVULUVXKFZIZWXYPGWXYNGZWXYOGZOWXYQWXYRWXYNVULUVUGFZVULUVUCFZIZWYUAGWXYS
+      GZWXYTGZOWYUBWYUCWXYSVULUUWJFZVULUUWEFZIZWYUFGWYUDGZWYUEGZOWYUGWYUHWYUDVU
+      LYYOFZVULYYKFZIZWYUKGWYUIGZWYUJGZOWYULWYUMWYUIVULYVSFZVULYVOFZIZWYUPGWYUN
+      GZWYUOGZOWYUQWYURWYUNVULXYSFZVULXYOFZIZWYVAGWYUSGZWYUTGZOWYVBWYVCWYUSVULX
+      XEFZVULXXAFZIZWYVFGWYVDGZWYVEGZOWYVGWYVHWYVDVULXVPFZVULXVKFZIZWYVKGWYVIGZ
+      WYVJGZOWYVLWYVMWYVIVULXUIFZVULXUEFZIZWYVPGWYVNGZWYVOGZOWYVQWYVRWYVNVULWYF
+      FZVULWYBFZIZWYWAGWYVSGZWYVTGZOWYWBWYWCWYVSVULWXLFZVULWXHFZIZWYWFGWYWDGZWY
+      WEGZOWYWGWYWHVULUVBHZWYWGWYWIWWYTYXLIWWYTYXLWXUATUGDAAWXUBWIJKVULUVBLMVUL
+      UVFHZWYWHWYWJWWYTYXRIWWYTYXRWXUATUGDACWXUBWIJKVULUVFLMPWYWDWYWERKVULWXLWX
+      HSNVULUVCHZWYWCWYWKWWYTYYBIWWYTYYBWXUATUGDABWXUBWIJKVULUVCLMPWYVSWYVTRKVU
+      LWYFWYBSNVULUVGHZWYVRWYWLWXUFYXRIWXUFYXRWXUGTUGDCCWXUBWIJKVULUVGLMPWYVNWY
+      VORKVULXUIXUESNVULUVKHZWYVMWYWMWXUFYYBIWXUFYYBWXUGTUGDCBWXUBWIJKVULUVKLMP
+      WYVIWYVJRKVULXVPXVKSNVULUWCHZWYVHWYWNWXUJYXRIWXUJYXRWXUKTUGDBCWXUBWIJKVUL
+      UWCLMPWYVDWYVERKVULXXEXXASNVULUWGHZWYVCWYWOWXUJYYBIWXUJYYBWXUKTUGDBBWXUBW
+      IJKVULUWGLMPWYUSWYUTRKVULXYSXYOSNVULUWLHZWYURWYWPWXUNYXRIWXUNYXRWXUOTUGDD
+      CWXUBWIJKVULUWLLMPWYUNWYUORKVULYVSYVOSNVULUWPHZWYUMWYWQWXUNUUVTIWXUNUUVTW
+      XUOTUGDDDWXUBWIJKVULUWPLMPWYUIWYUJRKVULYYOYYKSNVULUWHHZWYUHWYWRWXUNYYBIWX
+      UNYYBWXUOTUGDDBWXUBWIJKVULUWHLMPWYUDWYUERKVULUUWJUUWESNVULUXFHZWYUCWYWSWX
+      UNYXLIWXUNYXLWXUOTUGDDAWXUBWIJKVULUXFLMPWXYSWXYTRKVULUVUGUVUCSNVULUXIHZWX
+      YRWYWTWXUTYXRIWXUTYXRWXVATUGDUDCWXUBWIJKVULUXILMPWXYNWXYORKVULUVXOUVXKSNV
+      ULUXBHZWXYMWYXAWXUTYYBIWXUTYYBWXVATUGDUDBWXUBWIJKVULUXBLMPWXYIWXYJRKVULUW
+      WRUWWMSNVULUXRHZWXYHWYXBWXVDYXRIWXVDYXRWXVETUGDUFCWXUBWIJKVULUXRLMPWXYDWX
+      YERKVULUXVOUXVKSNVULUYBHZWXYCWYXCWXVDYYBIWXVDYYBWXVETUGDUFBWXUBWIJKVULUYB
+      LMPWXXSWXXTRKVULUYVHUYVDSNVULUXJHZWXXRWYXDWXVDUUVTIWXVDUUVTWXVETUGDUFDWXU
+      BWIJKVULUXJLMPWXXNWXXORKVULVUUPVUULSNVULUVSHZWXXMWYXEWXVIYXRIWXVIYXRWXVJT
+      UGDECWXUBWIJKVULUVSLMPWXXIWXXJRKVULVVUHVVUDSNVULUYLHZWXXHWYXFWXVIUUVTIWXV
+      IUUVTWXVJTUGDEDWXUBWIJKVULUYLLMPWXXDWXXERKVULVWVAVWUQSNVULUYQHZWXXCWYXGWX
+      VIYYBIWXVIYYBWXVJTUGDEBWXUBWIJKVULUYQLMPWXWSWXWTRKVULVXVIVXVDSNVULVUBHZWX
+      WRWYXHWXVIYXLIWXVIYXLWXVJTUGDEAWXUBWIJKVULVUBLMPWXWNWXWORKVULVYVSVYVOSNVU
+      LVUEHZWXWMWYXIWXVOYXRIWXVOYXRWXVPTUGDUHCWXUBWIJKVULVUELMPWXWIWXWJRKVULWUW
+      TWUWOSNVULUXNHZWXWHWYXJUGUGHZYXRIYXRWYXKYXSVNUGDUGCWXUBWIJKVULUXNLMPWXWDW
+      XWERKVULWVYQWVYMSNVXJWXWBVULVXJVXNVXOUCWXWBVUIVUJWCVXNWVYQVXOWVYMWXVQWVYO
+      WDVPZVONVXJVULYGKVPVUKVUMVQVRVUOVUPWUWLWXEVUOWWQFZXRVEUOCUNUNUSUTZWYXMXUB
+      VUPWXAFWYXNXUDVUOCWWQWWSUSUTZVDVXHVXFVUOUBZULZUPVXGWYXPVXFVUOVUPVUOCVFZVG
+      ZVHWYXQUPUMVUOVXFFZGWYXTVUOWXWBWXVRUCZFZWYYBVUOWXWBFZVUOWXVRFZIZWYYEGWYYC
+      GZWYYDGZOWYYFWYYGWYYCVUOWVYQFZVUOWVYMFZIZWYYJGWYYHGZWYYIGZOWYYKWYYLWYYHVU
+      OWUWTFZVUOWUWOFZIZWYYOGWYYMGZWYYNGZOWYYPWYYQWYYMVUOVYVSFZVUOVYVOFZIZWYYTG
+      WYYRGZWYYSGZOXUUAXUUBWYYRVUOVXVIFZVUOVXVDFZIZXUUEGXUUCGZXUUDGZOXUUFXUUGXU
+      UCVUOVWVAFZVUOVWUQFZIZXUUJGXUUHGZXUUIGZOXUUKXUULXUUHVUOVVUHFZVUOVVUDFZIZX
+      UUOGXUUMGZXUUNGZOXUUPXUUQXUUMVUOVUUPFZVUOVUULFZIZXUUTGXUURGZXUUSGZOXUVAXU
+      VBXUURVUOUYVHFZVUOUYVDFZIZXUVEGXUVCGZXUVDGZOXUVFXUVGXUVCVUOUXVOFZVUOUXVKF
+      ZIZXUVJGXUVHGZXUVIGZOXUVKXUVLXUVHVUOUWWRFZVUOUWWMFZIZXUVOGXUVMGZXUVNGZOXU
+      VPXUVQXUVMVUOUVXOFZVUOUVXKFZIZXUVTGXUVRGZXUVSGZOXUWAXUWBXUVRVUOUVUGFZVUOU
+      VUCFZIZXUWEGXUWCGZXUWDGZOXUWFXUWGXUWCVUOUUWJFZVUOUUWEFZIZXUWJGXUWHGZXUWIG
+      ZOXUWKXUWLXUWHVUOYYOFZVUOYYKFZIZXUWOGXUWMGZXUWNGZOXUWPXUWQXUWMVUOYVSFZVUO
+      YVOFZIZXUWTGXUWRGZXUWSGZOXUXAXUXBXUWRVUOXYSFZVUOXYOFZIZXUXEGXUXCGZXUXDGZO
+      XUXFXUXGXUXCVUOXXEFZVUOXXAFZIZXUXJGXUXHGZXUXIGZOXUXKXUXLXUXHVUOXVPFZVUOXV
+      KFZIZXUXOGXUXMGZXUXNGZOXUXPXUXQXUXMVUOXUIFZVUOXUEFZIZXUXTGXUXRGZXUXSGZOXU
+      YAXUYBXUXRVUOWYFFZVUOWYBFZIZXUYEGXUYCGZXUYDGZOXUYFXUYGXUYCVUOWXLFZVUOWXHF
+      ZIZXUYJGXUYHGZXUYIGZOXUYKXUYLVUOUVBHZXUYKXUYMUOAHZWXPIXUYNWXPAUOAUOVJUUAV
+      LVMZTUOCAAUOUNXRWRZQJKVUOUVBLMVUOUVFHZXUYLXUYQXUYNXVCIXUYNXVCXUYOTUOCACXU
+      YPQJKVUOUVFLMPXUYHXUYIRKVUOWXLWXHSNVUOUVCHZXUYGXUYRXUYNXVEIXUYNXVEXUYOTUO
+      CABXUYPQJKVUOUVCLMPXUYCXUYDRKVUOWYFWYBSNVUOUVGHZXUYBXUYSUOCHZXVCIXUYTXVCC
+      UOCUOWAUUBVLVMZTUOCCCXUYPQJKVUOUVGLMPXUXRXUXSRKVUOXUIXUESNVUOUVKHZXUXQXVU
+      BXUYTXVEIXUYTXVEXVUATUOCCBXUYPQJKVUOUVKLMPXUXMXUXNRKVUOXVPXVKSNVUOUWCHZXU
+      XLXVUCUOBHZXVCIXVUDXVCBUOBUOWKUUCVLVMZTUOCBCXUYPQJKVUOUWCLMPXUXHXUXIRKVUO
+      XXEXXASNVUOUWGHZXUXGXVUFXVUDXVEIXVUDXVEXVUETUOCBBXUYPQJKVUOUWGLMPXUXCXUXD
+      RKVUOXYSXYOSNVUOUWLHZXUXBXVUGUODHZXVCIXVUHXVCDUODUOXAUUDVLVMZTUOCDCXUYPQJ
+      KVUOUWLLMPXUWRXUWSRKVUOYVSYVOSNVUOUWPHZXUWQXVUJXVUHUWWEIXVUHUWWEXVUITUOCD
+      DXUYPQJKVUOUWPLMPXUWMXUWNRKVUOYYOYYKSNVUOUWHHZXUWLXVUKXVUHXVEIXVUHXVEXVUI
+      TUOCDBXUYPQJKVUOUWHLMPXUWHXUWIRKVUOUUWJUUWESNVUOUXFHZXUWGXVULXVUHWXPIXVUH
+      WXPXVUITUOCDAXUYPQJKVUOUXFLMPXUWCXUWDRKVUOUVUGUVUCSNVUOUXIHZXUWBXVUMUOUDH
+      ZXVCIXVUNXVCUDUOUDUOXHUUNVLVMZTUOCUDCXUYPQJKVUOUXILMPXUVRXUVSRKVUOUVXOUVX
+      KSNVUOUXBHZXUVQXVUPXVUNXVEIXVUNXVEXVUOTUOCUDBXUYPQJKVUOUXBLMPXUVMXUVNRKVU
+      OUWWRUWWMSNVUOUXRHZXUVLXVUQUOUFHZXVCIXVURXVCUFUOUFUOXOUUOVLVMZTUOCUFCXUYP
+      QJKVUOUXRLMPXUVHXUVIRKVUOUXVOUXVKSNVUOUYBHZXUVGXVUTXVURXVEIXVURXVEXVUSTUO
+      CUFBXUYPQJKVUOUYBLMPXUVCXUVDRKVUOUYVHUYVDSNVUOUXJHZXUVBXVVAXVURUWWEIXVURU
+      WWEXVUSTUOCUFDXUYPQJKVUOUXJLMPXUURXUUSRKVUOVUUPVUULSNVUOUVSHZXUUQXVVBUOEH
+      ZXVCIXVVCXVCEUOEUOYHUUPVLVMZTUOCECXUYPQJKVUOUVSLMPXUUMXUUNRKVUOVVUHVVUDSN
+      VUOUYLHZXUULXVVEXVVCUWWEIXVVCUWWEXVVDTUOCEDXUYPQJKVUOUYLLMPXUUHXUUIRKVUOV
+      WVAVWUQSNVUOUYQHZXUUGXVVFXVVCXVEIXVVCXVEXVVDTUOCEBXUYPQJKVUOUYQLMPXUUCXUU
+      DRKVUOVXVIVXVDSNVUOVUBHZXUUBXVVGXVVCWXPIXVVCWXPXVVDTUOCEAXUYPQJKVUOVUBLMP
+      WYYRWYYSRKVUOVYVSVYVOSNVUOVUEHZWYYQXVVHUOUHHZXVCIXVVIXVCUHUOUHUOYOUUQVLVM
+      ZTUOCUHCXUYPQJKVUOVUELMPWYYMWYYNRKVUOWUWTWUWOSNVUOUXNHZWYYLXVVKUOUGHZXVCI
+      XVVLXVCUGUOUGUOYQUURVLVMZTUOCUGCXUYPQJKVUOUXNLMPWYYHWYYIRKVUOWVYQWVYMSNVU
+      OVULHZWYYGXVVNXVVLUWWEIXVVLUWWEXVVMTUOCUGDXUYPQJKVUOVULLMPWYYCWYYDRKVUOWX
+      WBWXVRSNVXFWYYAVUOVXFVXJVXKUCWYYAVUKVUMWCVXJWXWBVXKWXVRWYXLWXVTWDVPZVONVX
+      FVUOYGKVPVUNVUQVQVRVUSVUPWUWLXUCVUSWWQFXRWEUODUNUNUSUTWYXOVDVXDVXBVUSUBZU
+      LZUPVXCXVVPVXBVUSVUPWYXRVGZVHXVVQUPUMVUSVXBFZGXVVSVUSWYYAWYXPUCZFZXVWAVUS
+      WYYAFZVUSWYXPFZIZXVWDGXVWBGZXVWCGZOXVWEXVWFXVWBVUSWXWBFZVUSWXVRFZIZXVWIGX
+      VWGGZXVWHGZOXVWJXVWKXVWGVUSWVYQFZVUSWVYMFZIZXVWNGXVWLGZXVWMGZOXVWOXVWPXVW
+      LVUSWUWTFZVUSWUWOFZIZXVWSGXVWQGZXVWRGZOXVWTXVXAXVWQVUSVYVSFZVUSVYVOFZIZXV
+      XDGXVXBGZXVXCGZOXVXEXVXFXVXBVUSVXVIFZVUSVXVDFZIZXVXIGXVXGGZXVXHGZOXVXJXVX
+      KXVXGVUSVWVAFZVUSVWUQFZIZXVXNGXVXLGZXVXMGZOXVXOXVXPXVXLVUSVVUHFZVUSVVUDFZ
+      IZXVXSGXVXQGZXVXRGZOXVXTXVYAXVXQVUSVUUPFZVUSVUULFZIZXVYDGXVYBGZXVYCGZOXVY
+      EXVYFXVYBVUSUYVHFZVUSUYVDFZIZXVYIGXVYGGZXVYHGZOXVYJXVYKXVYGVUSUXVOFZVUSUX
+      VKFZIZXVYNGXVYLGZXVYMGZOXVYOXVYPXVYLVUSUWWRFZVUSUWWMFZIZXVYSGXVYQGZXVYRGZ
+      OXVYTXWUAXVYQVUSUVXOFZVUSUVXKFZIZXWUDGXWUBGZXWUCGZOXWUEXWUFXWUBVUSUVUGFZV
+      USUVUCFZIZXWUIGXWUGGZXWUHGZOXWUJXWUKXWUGVUSUUWJFZVUSUUWEFZIZXWUNGXWULGZXW
+      UMGZOXWUOXWUPXWULVUSYYOFZVUSYYKFZIZXWUSGXWUQGZXWURGZOXWUTXWVAXWUQVUSYVSFZ
+      VUSYVOFZIZXWVDGXWVBGZXWVCGZOXWVEXWVFXWVBVUSXYSFZVUSXYOFZIZXWVIGXWVGGZXWVH
+      GZOXWVJXWVKXWVGVUSXXEFZVUSXXAFZIZXWVNGXWVLGZXWVMGZOXWVOXWVPXWVLVUSXVPFZVU
+      SXVKFZIZXWVSGXWVQGZXWVRGZOXWVTXWWAXWVQVUSXUIFZVUSXUEFZIZXWWDGXWWBGZXWWCGZ
+      OXWWEXWWFXWWBVUSWYFFZVUSWYBFZIZXWWIGXWWGGZXWWHGZOXWWJXWWKXWWGVUSWXLFZVUSW
+      XHFZIZXWWNGXWWLGZXWWMGZOXWWOXWWPVUSUVBHZXWWOXWWQXUYNYXLIXUYNYXLXUYOTUODAA
+      XUYPWIJKVUSUVBLMVUSUVFHZXWWPXWWRXUYNYXRIXUYNYXRXUYOTUODACXUYPWIJKVUSUVFLM
+      PXWWLXWWMRKVUSWXLWXHSNVUSUVCHZXWWKXWWSXUYNYYBIXUYNYYBXUYOTUODABXUYPWIJKVU
+      SUVCLMPXWWGXWWHRKVUSWYFWYBSNVUSUVGHZXWWFXWWTXUYTYXRIXUYTYXRXVUATUODCCXUYP
+      WIJKVUSUVGLMPXWWBXWWCRKVUSXUIXUESNVUSUVKHZXWWAXWXAXUYTYYBIXUYTYYBXVUATUOD
+      CBXUYPWIJKVUSUVKLMPXWVQXWVRRKVUSXVPXVKSNVUSUWCHZXWVPXWXBXVUDYXRIXVUDYXRXV
+      UETUODBCXUYPWIJKVUSUWCLMPXWVLXWVMRKVUSXXEXXASNVUSUWGHZXWVKXWXCXVUDYYBIXVU
+      DYYBXVUETUODBBXUYPWIJKVUSUWGLMPXWVGXWVHRKVUSXYSXYOSNVUSUWLHZXWVFXWXDXVUHY
+      XRIXVUHYXRXVUITUODDCXUYPWIJKVUSUWLLMPXWVBXWVCRKVUSYVSYVOSNVUSUWPHZXWVAXWX
+      EXVUHUUVTIXVUHUUVTXVUITUODDDXUYPWIJKVUSUWPLMPXWUQXWURRKVUSYYOYYKSNVUSUWHH
+      ZXWUPXWXFXVUHYYBIXVUHYYBXVUITUODDBXUYPWIJKVUSUWHLMPXWULXWUMRKVUSUUWJUUWES
+      NVUSUXFHZXWUKXWXGXVUHYXLIXVUHYXLXVUITUODDAXUYPWIJKVUSUXFLMPXWUGXWUHRKVUSU
+      VUGUVUCSNVUSUXIHZXWUFXWXHXVUNYXRIXVUNYXRXVUOTUODUDCXUYPWIJKVUSUXILMPXWUBX
+      WUCRKVUSUVXOUVXKSNVUSUXBHZXWUAXWXIXVUNYYBIXVUNYYBXVUOTUODUDBXUYPWIJKVUSUX
+      BLMPXVYQXVYRRKVUSUWWRUWWMSNVUSUXRHZXVYPXWXJXVURYXRIXVURYXRXVUSTUODUFCXUYP
+      WIJKVUSUXRLMPXVYLXVYMRKVUSUXVOUXVKSNVUSUYBHZXVYKXWXKXVURYYBIXVURYYBXVUSTU
+      ODUFBXUYPWIJKVUSUYBLMPXVYGXVYHRKVUSUYVHUYVDSNVUSUXJHZXVYFXWXLXVURUUVTIXVU
+      RUUVTXVUSTUODUFDXUYPWIJKVUSUXJLMPXVYBXVYCRKVUSVUUPVUULSNVUSUVSHZXVYAXWXMX
+      VVCYXRIXVVCYXRXVVDTUODECXUYPWIJKVUSUVSLMPXVXQXVXRRKVUSVVUHVVUDSNVUSUYLHZX
+      VXPXWXNXVVCUUVTIXVVCUUVTXVVDTUODEDXUYPWIJKVUSUYLLMPXVXLXVXMRKVUSVWVAVWUQS
+      NVUSUYQHZXVXKXWXOXVVCYYBIXVVCYYBXVVDTUODEBXUYPWIJKVUSUYQLMPXVXGXVXHRKVUSV
+      XVIVXVDSNVUSVUBHZXVXFXWXPXVVCYXLIXVVCYXLXVVDTUODEAXUYPWIJKVUSVUBLMPXVXBXV
+      XCRKVUSVYVSVYVOSNVUSVUEHZXVXAXWXQXVVIYXRIXVVIYXRXVVJTUODUHCXUYPWIJKVUSVUE
+      LMPXVWQXVWRRKVUSWUWTWUWOSNVUSUXNHZXVWPXWXRXVVLYXRIXVVLYXRXVVMTUODUGCXUYPW
+      IJKVUSUXNLMPXVWLXVWMRKVUSWVYQWVYMSNVUSVULHZXVWKXWXSXVVLUUVTIXVVLUUVTXVVMT
+      UODUGDXUYPWIJKVUSVULLMPXVWGXVWHRKVUSWXWBWXVRSNVUSVUOHZXVWFXWXTUOUOHZYXRIY
+      XRXWYAYXSVNUODUOCXUYPWIJKVUSVUOLMPXVWBXVWCRKVUSWYYAWYXPSNVXBXVVTVUSVXBVXF
+      VXGUCXVVTVUNVUQWCVXFWYYAVXGWYXPXVVOWYXSWDVPZVONVXBVUSYGKVPVURVUTVQVRVUFVV
+      DWUWMVVCWWQFZYYHVVDWXAFVVBUNFZWXBXWYCYRVAVVBBUNUNUSUTZYYJVVCUWRWWQWWSUSUT
+      ZVDVWTVWRVUFUBZULZUPVWSXWYGVWRVUFVVDVVCUWRVFZVGZVHXWYHUPUMVUFVWRFZGXWYKVU
+      FXVVTXVVPUCZFZXWYMVUFXVVTFZVUFXVVPFZIZXWYPGXWYNGZXWYOGZOXWYQXWYRXWYNVUFWY
+      YAFZVUFWYXPFZIZXXUAGXWYSGZXWYTGZOXXUBXXUCXWYSVUFWXWBFZVUFWXVRFZIZXXUFGXXU
+      DGZXXUEGZOXXUGXXUHXXUDVUFWVYQFZVUFWVYMFZIZXXUKGXXUIGZXXUJGZOXXULXXUMXXUIV
+      UFWUWTFZVUFWUWOFZIZXXUPGXXUNGZXXUOGZOXXUQXXURXXUNVUFVYVSFZVUFVYVOFZIZXXVA
+      GXXUSGZXXUTGZOXXVBXXVCXXUSVUFVXVIFZVUFVXVDFZIZXXVFGXXVDGZXXVEGZOXXVGXXVHX
+      XVDVUFVWVAFZVUFVWUQFZIZXXVKGXXVIGZXXVJGZOXXVLXXVMXXVIVUFVVUHFZVUFVVUDFZIZ
+      XXVPGXXVNGZXXVOGZOXXVQXXVRXXVNVUFVUUPFZVUFVUULFZIZXXWAGXXVSGZXXVTGZOXXWBX
+      XWCXXVSVUFUYVHFZVUFUYVDFZIZXXWFGXXWDGZXXWEGZOXXWGXXWHXXWDVUFUXVOFZVUFUXVK
+      FZIZXXWKGXXWIGZXXWJGZOXXWLXXWMXXWIVUFUWWRFZVUFUWWMFZIZXXWPGXXWNGZXXWOGZOX
+      XWQXXWRXXWNVUFUVXOFZVUFUVXKFZIZXXXAGXXWSGZXXWTGZOXXXBXXXCXXWSVUFUVUGFZVUF
+      UVUCFZIZXXXFGXXXDGZXXXEGZOXXXGXXXHXXXDVUFUUWJFZVUFUUWEFZIZXXXKGXXXIGZXXXJ
+      GZOXXXLXXXMXXXIVUFYYOFZVUFYYKFZIZXXXPGXXXNGZXXXOGZOXXXQXXXRXXXNVUFYVSFZVU
+      FYVOFZIZXXYAGXXXSGZXXXTGZOXXYBXXYCXXXSVUFXYSFZVUFXYOFZIZXXYFGXXYDGZXXYEGZ
+      OXXYGXXYHXXYDVUFXXEFZVUFXXAFZIZXXYKGXXYIGZXXYJGZOXXYLXXYMXXYIVUFXVPFZVUFX
+      VKFZIZXXYPGXXYNGZXXYOGZOXXYQXXYRXXYNVUFXUIFZVUFXUEFZIZXYUAGXXYSGZXXYTGZOX
+      YUBXYUCXXYSVUFWYFFZVUFWYBFZIZXYUFGXYUDGZXYUEGZOXYUGXYUHXYUDVUFWXLFZVUFWXH
+      FZIZXYUKGXYUIGZXYUJGZOXYULXYUMVUFUVBHZXYULXYUNXUYNWYNIXUYNWYNXUYOTUOBAAXU
+      YPVTJKVUFUVBLMVUFUVFHZXYUMXYUOXUYNWYRIXUYNWYRXUYOTUOBACXUYPVTJKVUFUVFLMPX
+      YUIXYUJRKVUFWXLWXHSNVUFUVCHZXYUHXYUPXUYNXWPIXUYNXWPXUYOTUOBABXUYPVTJKVUFU
+      VCLMPXYUDXYUERKVUFWYFWYBSNVUFUVGHZXYUCXYUQXUYTWYRIXUYTWYRXVUATUOBCCXUYPVT
+      JKVUFUVGLMPXXYSXXYTRKVUFXUIXUESNVUFUVKHZXXYRXYURXUYTXWPIXUYTXWPXVUATUOBCB
+      XUYPVTJKVUFUVKLMPXXYNXXYORKVUFXVPXVKSNVUFUWCHZXXYMXYUSXVUDWYRIXVUDWYRXVUE
+      TUOBBCXUYPVTJKVUFUWCLMPXXYIXXYJRKVUFXXEXXASNVUFUWGHZXXYHXYUTXVUDXWPIXVUDX
+      WPXVUETUOBBBXUYPVTJKVUFUWGLMPXXYDXXYERKVUFXYSXYOSNVUFUWLHZXXYCXYVAXVUHWYR
+      IXVUHWYRXVUITUOBDCXUYPVTJKVUFUWLLMPXXXSXXXTRKVUFYVSYVOSNVUFUWPHZXXXRXYVBX
+      VUHUVUAIXVUHUVUAXVUITUOBDDXUYPVTJKVUFUWPLMPXXXNXXXORKVUFYYOYYKSNVUFUWHHZX
+      XXMXYVCXVUHXWPIXVUHXWPXVUITUOBDBXUYPVTJKVUFUWHLMPXXXIXXXJRKVUFUUWJUUWESNV
+      UFUXFHZXXXHXYVDXVUHWYNIXVUHWYNXVUITUOBDAXUYPVTJKVUFUXFLMPXXXDXXXERKVUFUVU
+      GUVUCSNVUFUXIHZXXXCXYVEXVUNWYRIXVUNWYRXVUOTUOBUDCXUYPVTJKVUFUXILMPXXWSXXW
+      TRKVUFUVXOUVXKSNVUFUXBHZXXWRXYVFXVUNXWPIXVUNXWPXVUOTUOBUDBXUYPVTJKVUFUXBL
+      MPXXWNXXWORKVUFUWWRUWWMSNVUFUXRHZXXWMXYVGXVURWYRIXVURWYRXVUSTUOBUFCXUYPVT
+      JKVUFUXRLMPXXWIXXWJRKVUFUXVOUXVKSNVUFUYBHZXXWHXYVHXVURXWPIXVURXWPXVUSTUOB
+      UFBXUYPVTJKVUFUYBLMPXXWDXXWERKVUFUYVHUYVDSNVUFUXJHZXXWCXYVIXVURUVUAIXVURU
+      VUAXVUSTUOBUFDXUYPVTJKVUFUXJLMPXXVSXXVTRKVUFVUUPVUULSNVUFUVSHZXXVRXYVJXVV
+      CWYRIXVVCWYRXVVDTUOBECXUYPVTJKVUFUVSLMPXXVNXXVORKVUFVVUHVVUDSNVUFUYLHZXXV
+      MXYVKXVVCUVUAIXVVCUVUAXVVDTUOBEDXUYPVTJKVUFUYLLMPXXVIXXVJRKVUFVWVAVWUQSNV
+      UFUYQHZXXVHXYVLXVVCXWPIXVVCXWPXVVDTUOBEBXUYPVTJKVUFUYQLMPXXVDXXVERKVUFVXV
+      IVXVDSNVUFVUBHZXXVCXYVMXVVCWYNIXVVCWYNXVVDTUOBEAXUYPVTJKVUFVUBLMPXXUSXXUT
+      RKVUFVYVSVYVOSNVUFVUEHZXXURXYVNXVVIWYRIXVVIWYRXVVJTUOBUHCXUYPVTJKVUFVUELM
+      PXXUNXXUORKVUFWUWTWUWOSNVUFUXNHZXXUMXYVOXVVLWYRIXVVLWYRXVVMTUOBUGCXUYPVTJ
+      KVUFUXNLMPXXUIXXUJRKVUFWVYQWVYMSNVUFVULHZXXUHXYVPXVVLUVUAIXVVLUVUAXVVMTUO
+      BUGDXUYPVTJKVUFVULLMPXXUDXXUERKVUFWXWBWXVRSNVUFVUOHZXXUCXYVQXWYAWYRIWYRXW
+      YAWYSVNUOBUOCXUYPVTJKVUFVUOLMPXWYSXWYTRKVUFWYYAWYXPSNVUFVUSHZXWYRXYVRXWYA
+      UVUAIUVUAXWYAYYCVNUOBUODXUYPVTJKVUFVUSLMPXWYNXWYORKVUFXVVTXVVPSNVWRXWYLVU
+      FVWRVXBVXCUCXWYLVURVUTWCVXBXVVTVXCXVVPXWYBXVVRWDVPZVONVWRVUFYGKVPVVAVVEVQ
+      VRVVGVVHXWYDWXEVVGWWQFZYRVEVVBCUNUNUSUTZXYVTYYHVVHWXAFXYWAYYJVVGUWRWWQWWS
+      USUTZVDVWPVWNVVGUBZULZUPVWOXYWCVWNVVGVVHVVGUWRVFZVGZVHXYWDUPUMVVGVWNFZGXY
+      WGVVGXWYLXWYGUCZFZXYWIVVGXWYLFZVVGXWYGFZIZXYWLGXYWJGZXYWKGZOXYWMXYWNXYWJV
+      VGXVVTFZVVGXVVPFZIZXYWQGXYWOGZXYWPGZOXYWRXYWSXYWOVVGWYYAFZVVGWYXPFZIZXYXB
+      GXYWTGZXYXAGZOXYXCXYXDXYWTVVGWXWBFZVVGWXVRFZIZXYXGGXYXEGZXYXFGZOXYXHXYXIX
+      YXEVVGWVYQFZVVGWVYMFZIZXYXLGXYXJGZXYXKGZOXYXMXYXNXYXJVVGWUWTFZVVGWUWOFZIZ
+      XYXQGXYXOGZXYXPGZOXYXRXYXSXYXOVVGVYVSFZVVGVYVOFZIZXYYBGXYXTGZXYYAGZOXYYCX
+      YYDXYXTVVGVXVIFZVVGVXVDFZIZXYYGGXYYEGZXYYFGZOXYYHXYYIXYYEVVGVWVAFZVVGVWUQ
+      FZIZXYYLGXYYJGZXYYKGZOXYYMXYYNXYYJVVGVVUHFZVVGVVUDFZIZXYYQGXYYOGZXYYPGZOX
+      YYRXYYSXYYOVVGVUUPFZVVGVUULFZIZYUUBGXYYTGZYUUAGZOYUUCYUUDXYYTVVGUYVHFZVVG
+      UYVDFZIZYUUGGYUUEGZYUUFGZOYUUHYUUIYUUEVVGUXVOFZVVGUXVKFZIZYUULGYUUJGZYUUK
+      GZOYUUMYUUNYUUJVVGUWWRFZVVGUWWMFZIZYUUQGYUUOGZYUUPGZOYUURYUUSYUUOVVGUVXOF
+      ZVVGUVXKFZIZYUVBGYUUTGZYUVAGZOYUVCYUVDYUUTVVGUVUGFZVVGUVUCFZIZYUVGGYUVEGZ
+      YUVFGZOYUVHYUVIYUVEVVGUUWJFZVVGUUWEFZIZYUVLGYUVJGZYUVKGZOYUVMYUVNYUVJVVGY
+      YOFZVVGYYKFZIZYUVQGYUVOGZYUVPGZOYUVRYUVSYUVOVVGYVSFZVVGYVOFZIZYUWBGYUVTGZ
+      YUWAGZOYUWCYUWDYUVTVVGXYSFZVVGXYOFZIZYUWGGYUWEGZYUWFGZOYUWHYUWIYUWEVVGXXE
+      FZVVGXXAFZIZYUWLGYUWJGZYUWKGZOYUWMYUWNYUWJVVGXVPFZVVGXVKFZIZYUWQGYUWOGZYU
+      WPGZOYUWRYUWSYUWOVVGXUIFZVVGXUEFZIZYUXBGYUWTGZYUXAGZOYUXCYUXDYUWTVVGWYFFZ
+      VVGWYBFZIZYUXGGYUXEGZYUXFGZOYUXHYUXIYUXEVVGWXLFZVVGWXHFZIZYUXLGYUXJGZYUXK
+      GZOYUXMYUXNVVGUVBHZYUXMYUXOVVBAHZWXPIYUXPWXPAVVBAVVBVJCAAYSURURUUEYTVLVMZ
+      TVVBCAAVVBUNYRWRZQJKVVGUVBLMVVGUVFHZYUXNYUXSYUXPXVCIYUXPXVCYUXQTVVBCACYUX
+      RQJKVVGUVFLMPYUXJYUXKRKVVGWXLWXHSNVVGUVCHZYUXIYUXTYUXPXVEIYUXPXVEYUXQTVVB
+      CABYUXRQJKVVGUVCLMPYUXEYUXFRKVVGWYFWYBSNVVGUVGHZYUXDYUYAVVBCHZXVCIYUYBXVC
+      CVVBCVVBWACACYSURVEUUFYTVLVMZTVVBCCCYUXRQJKVVGUVGLMPYUWTYUXARKVVGXUIXUESN
+      VVGUVKHZYUWSYUYDYUYBXVEIYUYBXVEYUYCTVVBCCBYUXRQJKVVGUVKLMPYUWOYUWPRKVVGXV
+      PXVKSNVVGUWCHZYUWNYUYEVVBBHZXVCIYUYFXVCBVVBBVVBWKCABYSURVAUUGYTVLVMZTVVBC
+      BCYUXRQJKVVGUWCLMPYUWJYUWKRKVVGXXEXXASNVVGUWGHZYUWIYUYHYUYFXVEIYUYFXVEYUY
+      GTVVBCBBYUXRQJKVVGUWGLMPYUWEYUWFRKVVGXYSXYOSNVVGUWLHZYUWDYUYIVVBDHZXVCIYU
+      YJXVCDVVBDVVBXACADYSURWEUUHYTVLVMZTVVBCDCYUXRQJKVVGUWLLMPYUVTYUWARKVVGYVS
+      YVOSNVVGUWPHZYUVSYUYLYUYJUWWEIYUYJUWWEYUYKTVVBCDDYUXRQJKVVGUWPLMPYUVOYUVP
+      RKVVGYYOYYKSNVVGUWHHZYUVNYUYMYUYJXVEIYUYJXVEYUYKTVVBCDBYUXRQJKVVGUWHLMPYU
+      VJYUVKRKVVGUUWJUUWESNVVGUXFHZYUVIYUYNYUYJWXPIYUYJWXPYUYKTVVBCDAYUXRQJKVVG
+      UXFLMPYUVEYUVFRKVVGUVUGUVUCSNVVGUXIHZYUVDYUYOVVBUDHZXVCIYUYPXVCUDVVBUDVVB
+      XHCAUDYSURWMUUIYTVLVMZTVVBCUDCYUXRQJKVVGUXILMPYUUTYUVARKVVGUVXOUVXKSNVVGU
+      XBHZYUUSYUYRYUYPXVEIYUYPXVEYUYQTVVBCUDBYUXRQJKVVGUXBLMPYUUOYUUPRKVVGUWWRU
+      WWMSNVVGUXRHZYUUNYUYSVVBUFHZXVCIYUYTXVCUFVVBUFVVBXOCAUFYSURWPUUJYTVLVMZTV
+      VBCUFCYUXRQJKVVGUXRLMPYUUJYUUKRKVVGUXVOUXVKSNVVGUYBHZYUUIYVUBYUYTXVEIYUYT
+      XVEYVUATVVBCUFBYUXRQJKVVGUYBLMPYUUEYUUFRKVVGUYVHUYVDSNVVGUXJHZYUUDYVUCYUY
+      TUWWEIYUYTUWWEYVUATVVBCUFDYUXRQJKVVGUXJLMPXYYTYUUARKVVGVUUPVUULSNVVGUVSHZ
+      XYYSYVUDVVBEHZXVCIYVUEXVCEVVBEVVBYHCAEYSURWGUUKYTVLVMZTVVBCECYUXRQJKVVGUV
+      SLMPXYYOXYYPRKVVGVVUHVVUDSNVVGUYLHZXYYNYVUGYVUEUWWEIYVUEUWWEYVUFTVVBCEDYU
+      XRQJKVVGUYLLMPXYYJXYYKRKVVGVWVAVWUQSNVVGUYQHZXYYIYVUHYVUEXVEIYVUEXVEYVUFT
+      VVBCEBYUXRQJKVVGUYQLMPXYYEXYYFRKVVGVXVIVXVDSNVVGVUBHZXYYDYVUIYVUEWXPIYVUE
+      WXPYVUFTVVBCEAYUXRQJKVVGVUBLMPXYXTXYYARKVVGVYVSVYVOSNVVGVUEHZXYXSYVUJVVBU
+      HHZXVCIYVUKXVCUHVVBUHVVBYOCAUHYSURXQUULYTVLVMZTVVBCUHCYUXRQJKVVGVUELMPXYX
+      OXYXPRKVVGWUWTWUWOSNVVGUXNHZXYXNYVUMVVBUGHZXVCIYVUNXVCUGVVBUGVVBYQCAUGYSU
+      RXCUUMYTVLVMZTVVBCUGCYUXRQJKVVGUXNLMPXYXJXYXKRKVVGWVYQWVYMSNVVGVULHZXYXIY
+      VUPYVUNUWWEIYVUNUWWEYVUOTVVBCUGDYUXRQJKVVGVULLMPXYXEXYXFRKVVGWXWBWXVRSNVV
+      GVUOHZXYXDYVUQVVBUOHZXVCIYVURXVCUOVVBUOVVBUUSCAUOYSURXRUUTYTVLVMZTVVBCUOC
+      YUXRQJKVVGVUOLMPXYWTXYXARKVVGWYYAWYXPSNVVGVUSHZXYWSYVUTYVURUWWEIYVURUWWEY
+      VUSTVVBCUODYUXRQJKVVGVUSLMPXYWOXYWPRKVVGXVVTXVVPSNVVGVUFHZXYWNYVVAYVURXVE
+      IYVURXVEYVUSTVVBCUOBYUXRQJKVVGVUFLMPXYWJXYWKRKVVGXWYLXWYGSNVWNXYWHVVGVWNV
+      WRVWSUCXYWHVVAVVEWCVWRXWYLVWSXWYGXYVSXWYJWDVPZVONVWNVVGYGKVPVVFVVIVQVRVVC
+      VVDXWYEXWYFVDVWLVWJVVCUBZULZUPVWKYVVCVWJVVCVVDXWYIVGZVHYVVDUPUMVVCVWJFZGY
+      VVFVVCXYWHXYWCUCZFZYVVHVVCXYWHFZVVCXYWCFZIZYVVKGYVVIGZYVVJGZOYVVLYVVMYVVI
+      VVCXWYLFZVVCXWYGFZIZYVVPGYVVNGZYVVOGZOYVVQYVVRYVVNVVCXVVTFZVVCXVVPFZIZYVW
+      AGYVVSGZYVVTGZOYVWBYVWCYVVSVVCWYYAFZVVCWYXPFZIZYVWFGYVWDGZYVWEGZOYVWGYVWH
+      YVWDVVCWXWBFZVVCWXVRFZIZYVWKGYVWIGZYVWJGZOYVWLYVWMYVWIVVCWVYQFZVVCWVYMFZI
+      ZYVWPGYVWNGZYVWOGZOYVWQYVWRYVWNVVCWUWTFZVVCWUWOFZIZYVXAGYVWSGZYVWTGZOYVXB
+      YVXCYVWSVVCVYVSFZVVCVYVOFZIZYVXFGYVXDGZYVXEGZOYVXGYVXHYVXDVVCVXVIFZVVCVXV
+      DFZIZYVXKGYVXIGZYVXJGZOYVXLYVXMYVXIVVCVWVAFZVVCVWUQFZIZYVXPGYVXNGZYVXOGZO
+      YVXQYVXRYVXNVVCVVUHFZVVCVVUDFZIZYVYAGYVXSGZYVXTGZOYVYBYVYCYVXSVVCVUUPFZVV
+      CVUULFZIZYVYFGYVYDGZYVYEGZOYVYGYVYHYVYDVVCUYVHFZVVCUYVDFZIZYVYKGYVYIGZYVY
+      JGZOYVYLYVYMYVYIVVCUXVOFZVVCUXVKFZIZYVYPGYVYNGZYVYOGZOYVYQYVYRYVYNVVCUWWR
+      FZVVCUWWMFZIZYWUAGYVYSGZYVYTGZOYWUBYWUCYVYSVVCUVXOFZVVCUVXKFZIZYWUFGYWUDG
+      ZYWUEGZOYWUGYWUHYWUDVVCUVUGFZVVCUVUCFZIZYWUKGYWUIGZYWUJGZOYWULYWUMYWUIVVC
+      UUWJFZVVCUUWEFZIZYWUPGYWUNGZYWUOGZOYWUQYWURYWUNVVCYYOFZVVCYYKFZIZYWVAGYWU
+      SGZYWUTGZOYWVBYWVCYWUSVVCYVSFZVVCYVOFZIZYWVFGYWVDGZYWVEGZOYWVGYWVHYWVDVVC
+      XYSFZVVCXYOFZIZYWVKGYWVIGZYWVJGZOYWVLYWVMYWVIVVCXXEFZVVCXXAFZIZYWVPGYWVNG
+      ZYWVOGZOYWVQYWVRYWVNVVCXVPFZVVCXVKFZIZYWWAGYWVSGZYWVTGZOYWWBYWWCYWVSVVCXU
+      IFZVVCXUEFZIZYWWFGYWWDGZYWWEGZOYWWGYWWHYWWDVVCWYFFZVVCWYBFZIZYWWKGYWWIGZY
+      WWJGZOYWWLYWWMYWWIVVCWXLFZVVCWXHFZIZYWWPGYWWNGZYWWOGZOYWWQYWWRVVCUVBHZYWW
+      QYWWSYUXPWYNIYUXPWYNYUXQTVVBBAAYUXRVTJKVVCUVBLMVVCUVFHZYWWRYWWTYUXPWYRIYU
+      XPWYRYUXQTVVBBACYUXRVTJKVVCUVFLMPYWWNYWWORKVVCWXLWXHSNVVCUVCHZYWWMYWXAYUX
+      PXWPIYUXPXWPYUXQTVVBBABYUXRVTJKVVCUVCLMPYWWIYWWJRKVVCWYFWYBSNVVCUVGHZYWWH
+      YWXBYUYBWYRIYUYBWYRYUYCTVVBBCCYUXRVTJKVVCUVGLMPYWWDYWWERKVVCXUIXUESNVVCUV
+      KHZYWWCYWXCYUYBXWPIYUYBXWPYUYCTVVBBCBYUXRVTJKVVCUVKLMPYWVSYWVTRKVVCXVPXVK
+      SNVVCUWCHZYWVRYWXDYUYFWYRIYUYFWYRYUYGTVVBBBCYUXRVTJKVVCUWCLMPYWVNYWVORKVV
+      CXXEXXASNVVCUWGHZYWVMYWXEYUYFXWPIYUYFXWPYUYGTVVBBBBYUXRVTJKVVCUWGLMPYWVIY
+      WVJRKVVCXYSXYOSNVVCUWLHZYWVHYWXFYUYJWYRIYUYJWYRYUYKTVVBBDCYUXRVTJKVVCUWLL
+      MPYWVDYWVERKVVCYVSYVOSNVVCUWPHZYWVCYWXGYUYJUVUAIYUYJUVUAYUYKTVVBBDDYUXRVT
+      JKVVCUWPLMPYWUSYWUTRKVVCYYOYYKSNVVCUWHHZYWURYWXHYUYJXWPIYUYJXWPYUYKTVVBBD
+      BYUXRVTJKVVCUWHLMPYWUNYWUORKVVCUUWJUUWESNVVCUXFHZYWUMYWXIYUYJWYNIYUYJWYNY
+      UYKTVVBBDAYUXRVTJKVVCUXFLMPYWUIYWUJRKVVCUVUGUVUCSNVVCUXIHZYWUHYWXJYUYPWYR
+      IYUYPWYRYUYQTVVBBUDCYUXRVTJKVVCUXILMPYWUDYWUERKVVCUVXOUVXKSNVVCUXBHZYWUCY
+      WXKYUYPXWPIYUYPXWPYUYQTVVBBUDBYUXRVTJKVVCUXBLMPYVYSYVYTRKVVCUWWRUWWMSNVVC
+      UXRHZYVYRYWXLYUYTWYRIYUYTWYRYVUATVVBBUFCYUXRVTJKVVCUXRLMPYVYNYVYORKVVCUXV
+      OUXVKSNVVCUYBHZYVYMYWXMYUYTXWPIYUYTXWPYVUATVVBBUFBYUXRVTJKVVCUYBLMPYVYIYV
+      YJRKVVCUYVHUYVDSNVVCUXJHZYVYHYWXNYUYTUVUAIYUYTUVUAYVUATVVBBUFDYUXRVTJKVVC
+      UXJLMPYVYDYVYERKVVCVUUPVUULSNVVCUVSHZYVYCYWXOYVUEWYRIYVUEWYRYVUFTVVBBECYU
+      XRVTJKVVCUVSLMPYVXSYVXTRKVVCVVUHVVUDSNVVCUYLHZYVXRYWXPYVUEUVUAIYVUEUVUAYV
+      UFTVVBBEDYUXRVTJKVVCUYLLMPYVXNYVXORKVVCVWVAVWUQSNVVCUYQHZYVXMYWXQYVUEXWPI
+      YVUEXWPYVUFTVVBBEBYUXRVTJKVVCUYQLMPYVXIYVXJRKVVCVXVIVXVDSNVVCVUBHZYVXHYWX
+      RYVUEWYNIYVUEWYNYVUFTVVBBEAYUXRVTJKVVCVUBLMPYVXDYVXERKVVCVYVSVYVOSNVVCVUE
+      HZYVXCYWXSYVUKWYRIYVUKWYRYVULTVVBBUHCYUXRVTJKVVCVUELMPYVWSYVWTRKVVCWUWTWU
+      WOSNVVCUXNHZYVWRYWXTYVUNWYRIYVUNWYRYVUOTVVBBUGCYUXRVTJKVVCUXNLMPYVWNYVWOR
+      KVVCWVYQWVYMSNVVCVULHZYVWMYWYAYVUNUVUAIYVUNUVUAYVUOTVVBBUGDYUXRVTJKVVCVUL
+      LMPYVWIYVWJRKVVCWXWBWXVRSNVVCVUOHZYVWHYWYBYVURWYRIYVURWYRYVUSTVVBBUOCYUXR
+      VTJKVVCVUOLMPYVWDYVWERKVVCWYYAWYXPSNVVCVUSHZYVWCYWYCYVURUVUAIYVURUVUAYVUS
+      TVVBBUODYUXRVTJKVVCVUSLMPYVVSYVVTRKVVCXVVTXVVPSNVVCVUFHZYVVRYWYDYVURXWPIY
+      VURXWPYVUSTVVBBUOBYUXRVTJKVVCVUFLMPYVVNYVVORKVVCXWYLXWYGSNVVCVVGHZYVVMYWY
+      EVVBVVBHZWYRIWYRYWYFWYSVNVVBBVVBCYUXRVTJKVVCVVGLMPYVVIYVVJRKVVCXYWHXYWCSN
+      VWJYVVGVVCVWJVWNVWOUCYVVGVVFVVIWCVWNXYWHVWOXYWCYVVBXYWFWDVPZVONVWJVVCYGKV
+      PVVJVVKVQVRVVMVVHXWYDXUCVVMWWQFYRWEVVBDUNUNUSUTXYWBVDVWHVWFVVMUBZULZUPVWG
+      YWYHVWFVVMVVHXYWEVGZVHYWYIUPUMVVMVWFFZGYWYKVVMYVVGYVVCUCZFZYWYMVVMYVVGFZV
+      VMYVVCFZIZYWYPGYWYNGZYWYOGZOYWYQYWYRYWYNVVMXYWHFZVVMXYWCFZIZYXUAGYWYSGZYW
+      YTGZOYXUBYXUCYWYSVVMXWYLFZVVMXWYGFZIZYXUFGYXUDGZYXUEGZOYXUGYXUHYXUDVVMXVV
+      TFZVVMXVVPFZIZYXUKGYXUIGZYXUJGZOYXULYXUMYXUIVVMWYYAFZVVMWYXPFZIZYXUPGYXUN
+      GZYXUOGZOYXUQYXURYXUNVVMWXWBFZVVMWXVRFZIZYXVAGYXUSGZYXUTGZOYXVBYXVCYXUSVV
+      MWVYQFZVVMWVYMFZIZYXVFGYXVDGZYXVEGZOYXVGYXVHYXVDVVMWUWTFZVVMWUWOFZIZYXVKG
+      YXVIGZYXVJGZOYXVLYXVMYXVIVVMVYVSFZVVMVYVOFZIZYXVPGYXVNGZYXVOGZOYXVQYXVRYX
+      VNVVMVXVIFZVVMVXVDFZIZYXWAGYXVSGZYXVTGZOYXWBYXWCYXVSVVMVWVAFZVVMVWUQFZIZY
+      XWFGYXWDGZYXWEGZOYXWGYXWHYXWDVVMVVUHFZVVMVVUDFZIZYXWKGYXWIGZYXWJGZOYXWLYX
+      WMYXWIVVMVUUPFZVVMVUULFZIZYXWPGYXWNGZYXWOGZOYXWQYXWRYXWNVVMUYVHFZVVMUYVDF
+      ZIZYXXAGYXWSGZYXWTGZOYXXBYXXCYXWSVVMUXVOFZVVMUXVKFZIZYXXFGYXXDGZYXXEGZOYX
+      XGYXXHYXXDVVMUWWRFZVVMUWWMFZIZYXXKGYXXIGZYXXJGZOYXXLYXXMYXXIVVMUVXOFZVVMU
+      VXKFZIZYXXPGYXXNGZYXXOGZOYXXQYXXRYXXNVVMUVUGFZVVMUVUCFZIZYXYAGYXXSGZYXXTG
+      ZOYXYBYXYCYXXSVVMUUWJFZVVMUUWEFZIZYXYFGYXYDGZYXYEGZOYXYGYXYHYXYDVVMYYOFZV
+      VMYYKFZIZYXYKGYXYIGZYXYJGZOYXYLYXYMYXYIVVMYVSFZVVMYVOFZIZYXYPGYXYNGZYXYOG
+      ZOYXYQYXYRYXYNVVMXYSFZVVMXYOFZIZYYUAGYXYSGZYXYTGZOYYUBYYUCYXYSVVMXXEFZVVM
+      XXAFZIZYYUFGYYUDGZYYUEGZOYYUGYYUHYYUDVVMXVPFZVVMXVKFZIZYYUKGYYUIGZYYUJGZO
+      YYULYYUMYYUIVVMXUIFZVVMXUEFZIZYYUPGYYUNGZYYUOGZOYYUQYYURYYUNVVMWYFFZVVMWY
+      BFZIZYYVAGYYUSGZYYUTGZOYYVBYYVCYYUSVVMWXLFZVVMWXHFZIZYYVFGYYVDGZYYVEGZOYY
+      VGYYVHVVMUVBHZYYVGYYVIYUXPYXLIYUXPYXLYUXQTVVBDAAYUXRWIJKVVMUVBLMVVMUVFHZY
+      YVHYYVJYUXPYXRIYUXPYXRYUXQTVVBDACYUXRWIJKVVMUVFLMPYYVDYYVERKVVMWXLWXHSNVV
+      MUVCHZYYVCYYVKYUXPYYBIYUXPYYBYUXQTVVBDABYUXRWIJKVVMUVCLMPYYUSYYUTRKVVMWYF
+      WYBSNVVMUVGHZYYURYYVLYUYBYXRIYUYBYXRYUYCTVVBDCCYUXRWIJKVVMUVGLMPYYUNYYUOR
+      KVVMXUIXUESNVVMUVKHZYYUMYYVMYUYBYYBIYUYBYYBYUYCTVVBDCBYUXRWIJKVVMUVKLMPYY
+      UIYYUJRKVVMXVPXVKSNVVMUWCHZYYUHYYVNYUYFYXRIYUYFYXRYUYGTVVBDBCYUXRWIJKVVMU
+      WCLMPYYUDYYUERKVVMXXEXXASNVVMUWGHZYYUCYYVOYUYFYYBIYUYFYYBYUYGTVVBDBBYUXRW
+      IJKVVMUWGLMPYXYSYXYTRKVVMXYSXYOSNVVMUWLHZYXYRYYVPYUYJYXRIYUYJYXRYUYKTVVBD
+      DCYUXRWIJKVVMUWLLMPYXYNYXYORKVVMYVSYVOSNVVMUWPHZYXYMYYVQYUYJUUVTIYUYJUUVT
+      YUYKTVVBDDDYUXRWIJKVVMUWPLMPYXYIYXYJRKVVMYYOYYKSNVVMUWHHZYXYHYYVRYUYJYYBI
+      YUYJYYBYUYKTVVBDDBYUXRWIJKVVMUWHLMPYXYDYXYERKVVMUUWJUUWESNVVMUXFHZYXYCYYV
+      SYUYJYXLIYUYJYXLYUYKTVVBDDAYUXRWIJKVVMUXFLMPYXXSYXXTRKVVMUVUGUVUCSNVVMUXI
+      HZYXXRYYVTYUYPYXRIYUYPYXRYUYQTVVBDUDCYUXRWIJKVVMUXILMPYXXNYXXORKVVMUVXOUV
+      XKSNVVMUXBHZYXXMYYWAYUYPYYBIYUYPYYBYUYQTVVBDUDBYUXRWIJKVVMUXBLMPYXXIYXXJR
+      KVVMUWWRUWWMSNVVMUXRHZYXXHYYWBYUYTYXRIYUYTYXRYVUATVVBDUFCYUXRWIJKVVMUXRLM
+      PYXXDYXXERKVVMUXVOUXVKSNVVMUYBHZYXXCYYWCYUYTYYBIYUYTYYBYVUATVVBDUFBYUXRWI
+      JKVVMUYBLMPYXWSYXWTRKVVMUYVHUYVDSNVVMUXJHZYXWRYYWDYUYTUUVTIYUYTUUVTYVUATV
+      VBDUFDYUXRWIJKVVMUXJLMPYXWNYXWORKVVMVUUPVUULSNVVMUVSHZYXWMYYWEYVUEYXRIYVU
+      EYXRYVUFTVVBDECYUXRWIJKVVMUVSLMPYXWIYXWJRKVVMVVUHVVUDSNVVMUYLHZYXWHYYWFYV
+      UEUUVTIYVUEUUVTYVUFTVVBDEDYUXRWIJKVVMUYLLMPYXWDYXWERKVVMVWVAVWUQSNVVMUYQH
+      ZYXWCYYWGYVUEYYBIYVUEYYBYVUFTVVBDEBYUXRWIJKVVMUYQLMPYXVSYXVTRKVVMVXVIVXVD
+      SNVVMVUBHZYXVRYYWHYVUEYXLIYVUEYXLYVUFTVVBDEAYUXRWIJKVVMVUBLMPYXVNYXVORKVV
+      MVYVSVYVOSNVVMVUEHZYXVMYYWIYVUKYXRIYVUKYXRYVULTVVBDUHCYUXRWIJKVVMVUELMPYX
+      VIYXVJRKVVMWUWTWUWOSNVVMUXNHZYXVHYYWJYVUNYXRIYVUNYXRYVUOTVVBDUGCYUXRWIJKV
+      VMUXNLMPYXVDYXVERKVVMWVYQWVYMSNVVMVULHZYXVCYYWKYVUNUUVTIYVUNUUVTYVUOTVVBD
+      UGDYUXRWIJKVVMVULLMPYXUSYXUTRKVVMWXWBWXVRSNVVMVUOHZYXURYYWLYVURYXRIYVURYX
+      RYVUSTVVBDUOCYUXRWIJKVVMVUOLMPYXUNYXUORKVVMWYYAWYXPSNVVMVUSHZYXUMYYWMYVUR
+      UUVTIYVURUUVTYVUSTVVBDUODYUXRWIJKVVMVUSLMPYXUIYXUJRKVVMXVVTXVVPSNVVMVUFHZ
+      YXUHYYWNYVURYYBIYVURYYBYVUSTVVBDUOBYUXRWIJKVVMVUFLMPYXUDYXUERKVVMXWYLXWYG
+      SNVVMVVGHZYXUCYYWOYWYFYXRIYXRYWYFYXSVNVVBDVVBCYUXRWIJKVVMVVGLMPYWYSYWYTRK
+      VVMXYWHXYWCSNVVMVVCHZYWYRYYWPYWYFYYBIYYBYWYFYYDVNVVBDVVBBYUXRWIJKVVMVVCLM
+      PYWYNYWYORKVVMYVVGYVVCSNVWFYWYLVVMVWFVWJVWKUCYWYLVVJVVKWCVWJYVVGVWKYVVCYW
+      YGYVVEWDVPZVONVWFVVMYGKVPVVLVVNVQVRVVQVVTXWYDWWPVVQWWQFYRURVVBAUNUNUSUTVV
+      SWWQFZXUBVVTWXAFVVRUNFWWPYYWRUVAURVVRAUNUNUSUTXUDVVSCWWQWWSUSUTVDVWDVWBVV
+      QUBZULZUPVWCYYWSVWBVVQVVTVVSCVFVGVHYYWTUPUMVVQVWBFZGYYXAVVQYWYLYWYHUCZFZY
+      YXCVVQYWYLFZVVQYWYHFZIZYYXFGYYXDGZYYXEGZOYYXGYYXHYYXDVVQYVVGFZVVQYVVCFZIZ
+      YYXKGYYXIGZYYXJGZOYYXLYYXMYYXIVVQXYWHFZVVQXYWCFZIZYYXPGYYXNGZYYXOGZOYYXQY
+      YXRYYXNVVQXWYLFZVVQXWYGFZIZYYYAGYYXSGZYYXTGZOYYYBYYYCYYXSVVQXVVTFZVVQXVVP
+      FZIZYYYFGYYYDGZYYYEGZOYYYGYYYHYYYDVVQWYYAFZVVQWYXPFZIZYYYKGYYYIGZYYYJGZOY
+      YYLYYYMYYYIVVQWXWBFZVVQWXVRFZIZYYYPGYYYNGZYYYOGZOYYYQYYYRYYYNVVQWVYQFZVVQ
+      WVYMFZIZUUUUAGYYYSGZYYYTGZOUUUUBUUUUCYYYSVVQWUWTFZVVQWUWOFZIZUUUUFGUUUUDG
+      ZUUUUEGZOUUUUGUUUUHUUUUDVVQVYVSFZVVQVYVOFZIZUUUUKGUUUUIGZUUUUJGZOUUUULUUU
+      UMUUUUIVVQVXVIFZVVQVXVDFZIZUUUUPGUUUUNGZUUUUOGZOUUUUQUUUURUUUUNVVQVWVAFZV
+      VQVWUQFZIZUUUVAGUUUUSGZUUUUTGZOUUUVBUUUVCUUUUSVVQVVUHFZVVQVVUDFZIZUUUVFGU
+      UUVDGZUUUVEGZOUUUVGUUUVHUUUVDVVQVUUPFZVVQVUULFZIZUUUVKGUUUVIGZUUUVJGZOUUU
+      VLUUUVMUUUVIVVQUYVHFZVVQUYVDFZIZUUUVPGUUUVNGZUUUVOGZOUUUVQUUUVRUUUVNVVQUX
+      VOFZVVQUXVKFZIZUUUWAGUUUVSGZUUUVTGZOUUUWBUUUWCUUUVSVVQUWWRFZVVQUWWMFZIZUU
+      UWFGUUUWDGZUUUWEGZOUUUWGUUUWHUUUWDVVQUVXOFZVVQUVXKFZIZUUUWKGUUUWIGZUUUWJG
+      ZOUUUWLUUUWMUUUWIVVQUVUGFZVVQUVUCFZIZUUUWPGUUUWNGZUUUWOGZOUUUWQUUUWRUUUWN
+      VVQUUWJFZVVQUUWEFZIZUUUXAGUUUWSGZUUUWTGZOUUUXBUUUXCUUUWSVVQYYOFZVVQYYKFZI
+      ZUUUXFGUUUXDGZUUUXEGZOUUUXGUUUXHUUUXDVVQYVSFZVVQYVOFZIZUUUXKGUUUXIGZUUUXJ
+      GZOUUUXLUUUXMUUUXIVVQXYSFZVVQXYOFZIZUUUXPGUUUXNGZUUUXOGZOUUUXQUUUXRUUUXNV
+      VQXXEFZVVQXXAFZIZUUUYAGUUUXSGZUUUXTGZOUUUYBUUUYCUUUXSVVQXVPFZVVQXVKFZIZUU
+      UYFGUUUYDGZUUUYEGZOUUUYGUUUYHUUUYDVVQXUIFZVVQXUEFZIZUUUYKGUUUYIGZUUUYJGZO
+      UUUYLUUUYMUUUYIVVQWYFFZVVQWYBFZIZUUUYPGUUUYNGZUUUYOGZOUUUYQUUUYRUUUYNVVQW
+      XLFZVVQWXHFZIZUUVUAGUUUYSGZUUUYTGZOUUVUBUUVUCVVQUVBHZUUVUBUUVUDYUXPWXOIYU
+      XPWXOYUXQTVVBAAAYUXRVBJKVVQUVBLMVVQUVFHZUUVUCUUVUEYUXPUVWPIYUXPUVWPYUXQTV
+      VBAACYUXRVBJKVVQUVFLMPUUUYSUUUYTRKVVQWXLWXHSNVVQUVCHZUUUYRUUVUFYUXPUVWRIY
+      UXPUVWRYUXQTVVBAABYUXRVBJKVVQUVCLMPUUUYNUUUYORKVVQWYFWYBSNVVQUVGHZUUUYMUU
+      VUGYUYBUVWPIYUYBUVWPYUYCTVVBACCYUXRVBJKVVQUVGLMPUUUYIUUUYJRKVVQXUIXUESNVV
+      QUVKHZUUUYHUUVUHYUYBUVWRIYUYBUVWRYUYCTVVBACBYUXRVBJKVVQUVKLMPUUUYDUUUYERK
+      VVQXVPXVKSNVVQUWCHZUUUYCUUVUIYUYFUVWPIYUYFUVWPYUYGTVVBABCYUXRVBJKVVQUWCLM
+      PUUUXSUUUXTRKVVQXXEXXASNVVQUWGHZUUUXRUUVUJYUYFUVWRIYUYFUVWRYUYGTVVBABBYUX
+      RVBJKVVQUWGLMPUUUXNUUUXORKVVQXYSXYOSNVVQUWLHZUUUXMUUVUKYUYJUVWPIYUYJUVWPY
+      UYKTVVBADCYUXRVBJKVVQUWLLMPUUUXIUUUXJRKVVQYVSYVOSNVVQUWPHZUUUXHUUVULYUYJU
+      VXEIYUYJUVXEYUYKTVVBADDYUXRVBJKVVQUWPLMPUUUXDUUUXERKVVQYYOYYKSNVVQUWHHZUU
+      UXCUUVUMYUYJUVWRIYUYJUVWRYUYKTVVBADBYUXRVBJKVVQUWHLMPUUUWSUUUWTRKVVQUUWJU
+      UWESNVVQUXFHZUUUWRUUVUNYUYJWXOIYUYJWXOYUYKTVVBADAYUXRVBJKVVQUXFLMPUUUWNUU
+      UWORKVVQUVUGUVUCSNVVQUXIHZUUUWMUUVUOYUYPUVWPIYUYPUVWPYUYQTVVBAUDCYUXRVBJK
+      VVQUXILMPUUUWIUUUWJRKVVQUVXOUVXKSNVVQUXBHZUUUWHUUVUPYUYPUVWRIYUYPUVWRYUYQ
+      TVVBAUDBYUXRVBJKVVQUXBLMPUUUWDUUUWERKVVQUWWRUWWMSNVVQUXRHZUUUWCUUVUQYUYTU
+      VWPIYUYTUVWPYVUATVVBAUFCYUXRVBJKVVQUXRLMPUUUVSUUUVTRKVVQUXVOUXVKSNVVQUYBH
+      ZUUUVRUUVURYUYTUVWRIYUYTUVWRYVUATVVBAUFBYUXRVBJKVVQUYBLMPUUUVNUUUVORKVVQU
+      YVHUYVDSNVVQUXJHZUUUVMUUVUSYUYTUVXEIYUYTUVXEYVUATVVBAUFDYUXRVBJKVVQUXJLMP
+      UUUVIUUUVJRKVVQVUUPVUULSNVVQUVSHZUUUVHUUVUTYVUEUVWPIYVUEUVWPYVUFTVVBAECYU
+      XRVBJKVVQUVSLMPUUUVDUUUVERKVVQVVUHVVUDSNVVQUYLHZUUUVCUUVVAYVUEUVXEIYVUEUV
+      XEYVUFTVVBAEDYUXRVBJKVVQUYLLMPUUUUSUUUUTRKVVQVWVAVWUQSNVVQUYQHZUUUURUUVVB
+      YVUEUVWRIYVUEUVWRYVUFTVVBAEBYUXRVBJKVVQUYQLMPUUUUNUUUUORKVVQVXVIVXVDSNVVQ
+      VUBHZUUUUMUUVVCYVUEWXOIYVUEWXOYVUFTVVBAEAYUXRVBJKVVQVUBLMPUUUUIUUUUJRKVVQ
+      VYVSVYVOSNVVQVUEHZUUUUHUUVVDYVUKUVWPIYVUKUVWPYVULTVVBAUHCYUXRVBJKVVQVUELM
+      PUUUUDUUUUERKVVQWUWTWUWOSNVVQUXNHZUUUUCUUVVEYVUNUVWPIYVUNUVWPYVUOTVVBAUGC
+      YUXRVBJKVVQUXNLMPYYYSYYYTRKVVQWVYQWVYMSNVVQVULHZYYYRUUVVFYVUNUVXEIYVUNUVX
+      EYVUOTVVBAUGDYUXRVBJKVVQVULLMPYYYNYYYORKVVQWXWBWXVRSNVVQVUOHZYYYMUUVVGYVU
+      RUVWPIYVURUVWPYVUSTVVBAUOCYUXRVBJKVVQVUOLMPYYYIYYYJRKVVQWYYAWYXPSNVVQVUSH
+      ZYYYHUUVVHYVURUVXEIYVURUVXEYVUSTVVBAUODYUXRVBJKVVQVUSLMPYYYDYYYERKVVQXVVT
+      XVVPSNVVQVUFHZYYYCUUVVIYVURUVWRIYVURUVWRYVUSTVVBAUOBYUXRVBJKVVQVUFLMPYYXS
+      YYXTRKVVQXWYLXWYGSNVVQVVGHZYYXRUUVVJYWYFUVWPIUVWPYWYFWXQVNVVBAVVBCYUXRVBJ
+      KVVQVVGLMPYYXNYYXORKVVQXYWHXYWCSNVVQVVCHZYYXMUUVVKYWYFUVWRIUVWRYWYFWYOVNV
+      VBAVVBBYUXRVBJKVVQVVCLMPYYXIYYXJRKVVQYVVGYVVCSNVVQVVMHZYYXHUUVVLYWYFUVXEI
+      UVXEYWYFYXMVNVVBAVVBDYUXRVBJKVVQVVMLMPYYXDYYXERKVVQYWYLYWYHSNVWBYYXBVVQVW
+      BVWFVWGUCYYXBVVLVVNWCVWFYWYLVWGYWYHYYWQYWYJWDVPVONVWBVVQYGKVPVVOVWAVQVR
+      $.
+  $}
+
+  ${
+    $d u v $.
+    tmopswaplem1.tm $e |- D e. TM $.
+    tmopswaplem1.d01 $e |- <. 0 , 1 >. e. dom D $.
+    tmopswaplem1.f01 $e |- ( D ` <. 0 , 1 >. ) = <. <. 1 , 1 >. , 0 >. $.
+    tmopswaplem1.d02 $e |- <. 0 , 2 >. e. dom D $.
+    tmopswaplem1.f02 $e |- ( D ` <. 0 , 2 >. ) = <. <. 1 , 2 >. , 0 >. $.
+    tmopswaplem1.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopswaplem1.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopswaplem1.d12 $e |- <. 1 , 2 >. e. dom D $.
+    tmopswaplem1.f12 $e |- ( D ` <. 1 , 2 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswaplem1.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopswaplem1.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopswaplem1.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopswaplem1.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopswaplem1.d31 $e |- <. 3 , 1 >. e. dom D $.
+    tmopswaplem1.f31 $e |- ( D ` <. 3 , 1 >. ) = <. <. 3 , 1 >. , 1 >. $.
+    tmopswaplem1.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopswaplem1.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopswaplem1.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopswaplem1.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswaplem1.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopswaplem1.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswaplem1.d41 $e |- <. 4 , 1 >. e. dom D $.
+    tmopswaplem1.f41 $e |- ( D ` <. 4 , 1 >. ) = <. <. 5 , 3 >. , -u 1 >. $.
+    tmopswaplem1.d42 $e |- <. 4 , 2 >. e. dom D $.
+    tmopswaplem1.f42 $e |- ( D ` <. 4 , 2 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswaplem1.d51 $e |- <. 5 , 1 >. e. dom D $.
+    tmopswaplem1.f51 $e |- ( D ` <. 5 , 1 >. ) = <. <. 5 , 1 >. , -u 1 >. $.
+    tmopswaplem1.d52 $e |- <. 5 , 2 >. e. dom D $.
+    tmopswaplem1.f52 $e |- ( D ` <. 5 , 2 >. ) = <. <. 5 , 2 >. , -u 1 >. $.
+    tmopswaplem1.d53 $e |- <. 5 , 3 >. e. dom D $.
+    tmopswaplem1.f53 $e |- ( D ` <. 5 , 3 >. ) = <. <. 1 , 3 >. , 1 >. $.
+    tmopswaplem1.d61 $e |- <. 6 , 1 >. e. dom D $.
+    tmopswaplem1.f61 $e |- ( D ` <. 6 , 1 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswaplem1.d63 $e |- <. 6 , 3 >. e. dom D $.
+    tmopswaplem1.f63 $e |- ( D ` <. 6 , 3 >. ) = <. <. 7 , 3 >. , -u 1 >. $.
+    tmopswaplem1.d62 $e |- <. 6 , 2 >. e. dom D $.
+    tmopswaplem1.f62 $e |- ( D ` <. 6 , 2 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswaplem1.d60 $e |- <. 6 , 0 >. e. dom D $.
+    tmopswaplem1.f60 $e |- ( D ` <. 6 , 0 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswaplem1.d71 $e |- <. 7 , 1 >. e. dom D $.
+    tmopswaplem1.f71 $e |- ( D ` <. 7 , 1 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopswaplem1.d81 $e |- <. 8 , 1 >. e. dom D $.
+    tmopswaplem1.f81 $e |- ( D ` <. 8 , 1 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswaplem1.d83 $e |- <. 8 , 3 >. e. dom D $.
+    tmopswaplem1.f83 $e |- ( D ` <. 8 , 3 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopswaplem1.d91 $e |- <. 9 , 1 >. e. dom D $.
+    tmopswaplem1.f91 $e |- ( D ` <. 9 , 1 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswaplem1.d93 $e |- <. 9 , 3 >. e. dom D $.
+    tmopswaplem1.f93 $e |- ( D ` <. 9 , 3 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswaplem1.d92 $e |- <. 9 , 2 >. e. dom D $.
+    tmopswaplem1.f92 $e |- ( D ` <. 9 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1 >.
+      $.
+    tmopswaplem1.d101 $e |- <. ; 1 0 , 1 >. e. dom D $.
+    tmopswaplem1.f101 $e |- ( D ` <. ; 1 0 , 1 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopswaplem1.d102 $e |- <. ; 1 0 , 2 >. e. dom D $.
+    tmopswaplem1.f102 $e |- ( D ` <. ; 1 0 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1
+      >. $.
+    tmopswaplem1.d103 $e |- <. ; 1 0 , 3 >. e. dom D $.
+    tmopswaplem1.f103 $e |- ( D ` <. ; 1 0 , 3 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopswaplem1.d100 $e |- <. ; 1 0 , 0 >. e. dom D $.
+    tmopswaplem1.f100 $e |- ( D ` <. ; 1 0 , 0 >. ) = <. <. ; 1 1 , 0 >. , 1 >.
+      $.
+    $( Lemma for ~ tmopswap :  the run of the machine on the tape with the
+       block of ` A ` and the block of ` B ` , or a blank cell when ` V = 0 `
+       and ` B = 0 ` .  It switches to state 1 and runs the core ~ tmopswlem6 ,
+       steps right and halts.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswaplem1 $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ V e. NN0 ) /\ R e. NN0
+        /\ ( V = ( 2 NCPair R ) \/ ( V = 0 /\ B = 0 /\ R = 0 ) ) ) -> ( <. 0 ,
+        ( TMDec ` ( 0 NCPair ( A TMBlk ( seq 0 ( ( u e. _V , v e. _V |-> ( 1
+        NCPair u ) ) , ( NN0 X. { V } ) ) ` B ) ) ) ) >. = <. ; 1 1 , ( TMDec `
+        ( 0 NCPair ( B TMBlk ( A TMBlk R ) ) ) ) >. \/ <. 0 , ( TMDec ` ( 0
+        NCPair ( A TMBlk ( seq 0 ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , (
+        NN0 X. { V } ) ) ` B ) ) ) ) >. ( t* ` ( TMStep ` D ) ) <. ; 1 1 , (
+        TMDec ` ( 0 NCPair ( B TMBlk ( A TMBlk R ) ) ) ) >. ) ) $=
+      ( cn0 wcel w3a c2 cncpair co wceq cc0 wo cvv cmpo csn cxp cseq cfv ctmblk
+      c1 ctmdec cop cdc ctmstep crtcl wbr cnc2nd cnc1st 0nn0 a1i simp1 syl 1nn0
+      cv simp3 tmblkrepcl syl3anc tmopswblkst0 tmreach1 tmblkval syl2anc oveq2d
+      simp2 fveq2d opeq2d eqeq12d breq12d orbi12d wa 3jca jca tmopswlem6 oveq1d
+      mpbid eqeq2d breq2d ncpaircl tmreachtr nc2nd0 nc1st0 oveq12d ctm cdm 2nn0
+      10nn0 tmopstepr tmreachstep ncpair00 tmblkcl xpeq2d seqeq3d fveq1d mpbird
+      sneqd eqtrd ) CWGWHZDWGWHZGWGWHZWIZFWGWHZGWJFWKWLZWMGWNWMDWNWMFWNWMWIWOZW
+      IZWNWNCDBAWPWPXCBXQWKWLWQZWGGWRWSWNWTXAZXBWLZWKWLZXDXAZXEZXCXCXFZWNDCFXBW
+      LZXBWLZWKWLZXDXAZXEZWMZUVLUVREXGXAZXHXAZXIZWOWNWNCUVGWGWJUVHWKWLWRWSWNWTX
+      AZWKWLZXDXAZXEZUVMWNDUVGWGWJCUVGWGUVDWRWSWNWTXAZWKWLZWRZWSZWNWTZXAZWKWLZX
+      DXAZXEZWMZUWFUWOUWAXIZWOZUVFUWFUVMWNWNWKWLZUWLWKWLZXDXAZXEZWMZUWFUXBUWAXI
+      ZWOZUWRUVFUWFXCWNXFZWNUWMWKWLZXDXAZXEZWMZUWFUXIUWAXIZWOZUXIUXBUVTXIZUXEUV
+      FUWFUXFWNXJXAZWNXKXAZUWLWKWLZWKWLZXDXAZXEZWMZUWFUXSUWAXIZWOZUXLUVFUWFXCUW
+      EXEZWMZUWFUYCUWAXIZWOZUYCUXSWMUYCUXSUWAXIWOZUYBUVFUVLXCUVKXEZWMZUVLUYHUWA
+      XIZWOZUYFUVFUVLUYHUVTXIZUYKUVFWNWGWHZUUSUVHWGWHZUYLUYMUVFXLXMZUVFUVBUUSUV
+      BUVCUVEXNZUUSUUTUVAXNXOZUVFXCWGWHZUVAUUTUYNUYRUVFXPXMZUVFUVBUVAUYPUUSUUTU
+      VAXRXOZUVFUVBUUTUYPUUSUUTUVAYFXOZABXCDGXSXTZCEXCWNUVHWNHXLIJKLYAXTEUVLUYH
+      YBXOUVFUYIUYDUYJUYEUVFUVLUWFUYHUYCUVFUVKUWEWNUVFUVJUWDXDUVFUVIUWCWNWKUVFU
+      USUYNUVIUWCWMUYQVUBABCUVHYCYDYEYGZYHZUVFUVKUWEXCVUCYHZYIUVFUVLUWFUYHUYCUW
+      AVUDVUEYJYKYQUVFUYMUVCUVAWIZUUSUUTYLZUVEWIUYGUVFVUFVUGUVEUVFUYMUVCUVAUYOU
+      VBUVCUVEYFZUYTYMUVFUUSUUTUYQVUAYNUVBUVCUVEXRYMABCDEFWNGHMNOPQRSTUAUBUCUDU
+      EUFUGUHUIUJUKULUMUNUOUPUQURUSUTVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVQVRVSVTWA
+      WBWCWDYOXOEUWFUYCUXSUUAYDUVFUXTUXJUYAUXKUVFUXSUXIUWFUVFUXRUXHUXFUVFUXQUXG
+      XDUVFUXNWNUXPUWMWKUXNWNWMUVFUUBXMUVFUXOWNUWLWKUXOWNWMUVFUUCXMYPUUDYGYHZYR
+      UVFUXSUXIUWFUWAVUIYSYKYQUVFEUUEWHZUXFWGWHZYLZUYMUYMUWLWGWHZWIZUXFWNXEZEUU
+      FWHZVUOEXAUVMWNXEXCXEWMZYLZWIUXMUVFVULVUNVURUVFVUJVUKVUJUVFHXMVUKUVFUUHXM
+      YNUVFUYMUYMVUMUYOUYOUVFUYRUWHWGWHZUUTVUMUYSUVFWJWGWHZUWGWGWHZVUSVUTUVFUUG
+      XMZUVFUYRUVDWGWHZUUSVVAUYSUVFVUTUVCVVCVVBVUHWJFYTYDUYQABXCCUVDXSXTWJUWGYT
+      YDVUAABXCDUWHXSXTYMUVFVUPVUQVUPUVFWEXMVUQUVFWFXMYNYMWNEUVMUXFUWLWNWNUUIXO
+      EUWFUXIUXBUUJYDUVFUXCUWPUXDUWQUVFUXBUWOUWFUVFUXAUWNUVMUVFUWTUWMXDUVFUWSWN
+      UWLWKUWSWNWMUVFUUKXMYPYGYHZYRUVFUXBUWOUWFUWAVVDYSYKYQUVFUVSUWPUWBUWQUVFUV
+      LUWFUVRUWOVUDUVFUVQUWNUVMUVFUVPUWMXDUVFUVOUWLWNWKUVFUVODUVGWGWJUVNWKWLZWR
+      ZWSZWNWTZXAZUWLUVFUUTUVNWGWHZUVOVVIWMVUAUVFUUSUVCVVJUYQVUHCFUULYDABDUVNYC
+      YDUVFDVVHUWKUVFVVGUWJUVGWNUVFVVFUWIWGUVFVVEUWHUVFUVNUWGWJWKUVFUUSUVCUVNUW
+      GWMUYQVUHABCFYCYDYEUUQUUMUUNUUOUURYEYGYHZYIUVFUVLUWFUVRUWOUWAVUDVVKYJYKUU
+      P $.
+  $}
+
+  ${
+    $d D a b $.
+    $d D s $.
+    $d a c b j x $.
+    $d a w b j x $.
+    $d j u v w x $.
+    $d s u v w x $.
+    tmopswaplem2.tm $e |- D e. TM $.
+    tmopswaplem2.d00 $e |- <. 0 , 0 >. e. dom D $.
+    tmopswaplem2.f00 $e |- ( D ` <. 0 , 0 >. ) = <. <. 0 , 2 >. , 0 >. $.
+    tmopswaplem2.d01 $e |- <. 0 , 1 >. e. dom D $.
+    tmopswaplem2.f01 $e |- ( D ` <. 0 , 1 >. ) = <. <. 1 , 1 >. , 0 >. $.
+    tmopswaplem2.d02 $e |- <. 0 , 2 >. e. dom D $.
+    tmopswaplem2.f02 $e |- ( D ` <. 0 , 2 >. ) = <. <. 1 , 2 >. , 0 >. $.
+    tmopswaplem2.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopswaplem2.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopswaplem2.d12 $e |- <. 1 , 2 >. e. dom D $.
+    tmopswaplem2.f12 $e |- ( D ` <. 1 , 2 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswaplem2.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopswaplem2.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopswaplem2.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopswaplem2.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopswaplem2.d31 $e |- <. 3 , 1 >. e. dom D $.
+    tmopswaplem2.f31 $e |- ( D ` <. 3 , 1 >. ) = <. <. 3 , 1 >. , 1 >. $.
+    tmopswaplem2.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopswaplem2.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopswaplem2.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopswaplem2.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswaplem2.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopswaplem2.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopswaplem2.d41 $e |- <. 4 , 1 >. e. dom D $.
+    tmopswaplem2.f41 $e |- ( D ` <. 4 , 1 >. ) = <. <. 5 , 3 >. , -u 1 >. $.
+    tmopswaplem2.d42 $e |- <. 4 , 2 >. e. dom D $.
+    tmopswaplem2.f42 $e |- ( D ` <. 4 , 2 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswaplem2.d51 $e |- <. 5 , 1 >. e. dom D $.
+    tmopswaplem2.f51 $e |- ( D ` <. 5 , 1 >. ) = <. <. 5 , 1 >. , -u 1 >. $.
+    tmopswaplem2.d52 $e |- <. 5 , 2 >. e. dom D $.
+    tmopswaplem2.f52 $e |- ( D ` <. 5 , 2 >. ) = <. <. 5 , 2 >. , -u 1 >. $.
+    tmopswaplem2.d53 $e |- <. 5 , 3 >. e. dom D $.
+    tmopswaplem2.f53 $e |- ( D ` <. 5 , 3 >. ) = <. <. 1 , 3 >. , 1 >. $.
+    tmopswaplem2.d61 $e |- <. 6 , 1 >. e. dom D $.
+    tmopswaplem2.f61 $e |- ( D ` <. 6 , 1 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopswaplem2.d63 $e |- <. 6 , 3 >. e. dom D $.
+    tmopswaplem2.f63 $e |- ( D ` <. 6 , 3 >. ) = <. <. 7 , 3 >. , -u 1 >. $.
+    tmopswaplem2.d62 $e |- <. 6 , 2 >. e. dom D $.
+    tmopswaplem2.f62 $e |- ( D ` <. 6 , 2 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswaplem2.d60 $e |- <. 6 , 0 >. e. dom D $.
+    tmopswaplem2.f60 $e |- ( D ` <. 6 , 0 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopswaplem2.d71 $e |- <. 7 , 1 >. e. dom D $.
+    tmopswaplem2.f71 $e |- ( D ` <. 7 , 1 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopswaplem2.d81 $e |- <. 8 , 1 >. e. dom D $.
+    tmopswaplem2.f81 $e |- ( D ` <. 8 , 1 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopswaplem2.d83 $e |- <. 8 , 3 >. e. dom D $.
+    tmopswaplem2.f83 $e |- ( D ` <. 8 , 3 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopswaplem2.d91 $e |- <. 9 , 1 >. e. dom D $.
+    tmopswaplem2.f91 $e |- ( D ` <. 9 , 1 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswaplem2.d93 $e |- <. 9 , 3 >. e. dom D $.
+    tmopswaplem2.f93 $e |- ( D ` <. 9 , 3 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopswaplem2.d92 $e |- <. 9 , 2 >. e. dom D $.
+    tmopswaplem2.f92 $e |- ( D ` <. 9 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1 >.
+      $.
+    tmopswaplem2.d101 $e |- <. ; 1 0 , 1 >. e. dom D $.
+    tmopswaplem2.f101 $e |- ( D ` <. ; 1 0 , 1 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopswaplem2.d102 $e |- <. ; 1 0 , 2 >. e. dom D $.
+    tmopswaplem2.f102 $e |- ( D ` <. ; 1 0 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1
+      >. $.
+    tmopswaplem2.d103 $e |- <. ; 1 0 , 3 >. e. dom D $.
+    tmopswaplem2.f103 $e |- ( D ` <. ; 1 0 , 3 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopswaplem2.d100 $e |- <. ; 1 0 , 0 >. e. dom D $.
+    tmopswaplem2.f100 $e |- ( D ` <. ; 1 0 , 0 >. ) = <. <. ; 1 1 , 0 >. , 1 >.
+      $.
+    tmopswaplem2.h $e |- A. s e. NN0 -. <. ; 1 1 , s >. e. dom D $.
+    $( Lemma for ~ tmopswap :  a machine with these transitions carries out
+       SWAP on stacks with at least one entry written.  When only the top entry
+       is written, the second entry is zero and the machine writes its block in
+       the blank cell after the top block.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswaplem2 $p |- A. x e. NN0 A. w e. NN0 ( A. j e. ( ZZ>= ` ( w + 1 )
+        ) ( x NCNth j ) = 0 -> E. a e. NN0 E. b e. NN0 ( A. j e. ( ZZ>= ` b ) (
+        ( ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( ( NC1st ` c )
+        NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ` x ) NCNth j ) = 0 /\ ( <. 0 ,
+        ( x TMStk ( w + 1 ) ) >. = <. a , ( ( ( c e. NN0 |-> ( ( NC1st ` (
+        NC2nd ` c ) ) NCPair ( ( NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) )
+        ) ) ` x ) TMStk b ) >. \/ <. 0 , ( x TMStk ( w + 1 ) ) >. ( t* ` (
+        TMStep ` D ) ) <. a , ( ( ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) )
+        NCPair ( ( NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ` x )
+        TMStk b ) >. ) /\ -. <. a , ( ( ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c
+        ) ) NCPair ( ( NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ` x )
+        TMStk b ) >. e. dom ( TMStep ` D ) ) ) $=
+      ( vu vv cv cncnth co cc0 wceq c1 cuz cfv cn0 cnc2nd cnc1st cncpair ctmstk
+      wral cop wbr wo wcel wn w3a wi a1i syl syl3anc ncpaircl syl2anc id fveq2d
+      mpd oveq12d mpbid oveq2d eqeq2d mpbird ctmblk ctmdec cvv cmpo cseq opeq2d
+      3jca orbi12d cmin oveq1d mpoeq3dv seqeq2d eleq1d notbid caddc ctmstep cdm
+      cmpt crtcl wrex wa 11nn0 0nn0 1nn0 nn0addcld tmopswz00 nc1stcl tmstkzcons
+      cdc simpl wb eqid ovex fvmpt nc2ndcl tmstkz2nd raleqdv tmopswstkz0 nc1st0
+      simpr nc2nd0 tmstkzeq csn cxp c2 eqidd olcd tmopswaplem1 tmblkrep0 eqeq1d
+      elexd breq1d cid cres tmstksuc tmstkseq0 eqtrd nc1stpair nc2ndpair fveq1d
+      fveq12d tmstksq eqeq12d breq12d breq2d tmblkcl rspcdva tmdecstepdm mtbird
+      ctm biidd opeq1d 3anbi123d rspc2ev wne cn df-ne sylibr jca elnnne0 ax-1cn
+      nncnd cc npcand eqcomd nnm1nn0 2nn0 tmstksqcl tmblkval pm2.61dan ex rgen2
+      orcd ) AWMZDWMZWNWOWPWQDBWMZWRUUAWOZWSWTZXFZUXTHXAHWMZXBWTZXCWTZUYFXCWTZU
+      YGXBWTZXDWOZXDWOZUUDZWTZUYAWNWOWPWQZDGWMZWSWTZXFZWPUXTUYCXEWOZXGZFWMZUYNU
+      YPXEWOZXGZWQZUYTVUCCUUBWTZUUEWTZXHZXIZVUCVUEUUCZXJZXKZXLZGXAUUFFXAUUFZXMA
+      BXAXAUXTXAXJZUYBXAXJZUUGZUYEVUMVUPUYEUUGZUYBWPWQZVUMVUQVURUUGZWRWRUUOZXAX
+      JZWPWRUUAWOZWRUUAWOZXAXJUYODVVCWSWTZXFZUYTVUTUYNVVCXEWOZXGZWQZUYTVVGVUFXH
+      ZXIZVVGVUIXJZXKZXLZVUMVVAVUSUUHXNZVUSVVBWRVUSWPWRWPXAXJZVUSUUIXNZWRXAXJZV
+      USUUJXNZUUKZVVRUUKVUSVVEVVJVVLVUSVVEWPUXTXCWTZWPXDWOZXDWOZUYAWNWOWPWQDVVD
+      XFZVUSVWAUYAWNWOWPWQDVVBWSWTXFZVWCVUSWPUYAWNWOWPWQDWPWSWTZXFZVWDVWFVUSDUU
+      LXNVUSVVTXAXJZVVOVVOVWFVWDXMVUSVUNVWGVUSVUPVUNVUSVUQVUPVUQVURUUPZVUPUYEUU
+      PZXOZVUNVUOUUPZXOZUXTUUMZXOZVVPVVPVVTWPDWPUUNXPYAVUSVVOVWAXAXJZVVBXAXJZVW
+      DVWCXMVVPVUSVWGVVOVWOVWNVVPVVTWPXQXRZVVSWPVWADVVBUUNXPYAVUSUYNVWBWQZVVEVW
+      CUUQVUSUYNWPXCWTZVVTWPXBWTZXDWOZXDWOZWQZVWRVUSUYNUXTXBWTZXCWTZVVTVXDXBWTZ
+      XDWOZXDWOZWQZVXCVUSVUNVXIVWLHUXTUYLVXHXAUYMUYFUXTWQZUYHVXEUYKVXGXDVXJUYGV
+      XDXCVXJUYFUXTXBVXJXSZXTZXTVXJUYIVVTUYJVXFXDVXJUYFUXTXCVXKXTVXJUYGVXDXBVXL
+      XTYBYBUYMUURVXEVXGXDUUSUUTZXOVUSVXHVXBUYNVUSVXEVWSVXGVXAXDVUSVXDWPXCVUSVX
+      DXAXJZVXDUYAWNWOWPWQZDVWEXFZVXDWPWQVUSVUNVXNVWLUXTUVAZXOVUSVXODUYBWSWTZXF
+      ZVXPVUSUYEVXSVUSVUQUYEVWHVUPUYEUVFZXOVUSVUNVUOUYEVXSXMZVWLVUSVUPVUOVWJVUN
+      VUOUVFZXOZUXTDUYBUVBZXRYAVUSVXODVXRVWEVUSUYBWPWSVUQVURUVFZXTUVCYCVXDDUVDX
+      RZXTVUSVXFVWTVVTXDVUSVXDWPXBVYFXTYDYBYEYCVUSVXBVWBUYNVUSVWSWPVXAVWAXDVWSW
+      PWQVUSUVEXNVUSVWTWPVVTXDVWTWPWQVUSUVGXNYDYBYEYCZUYNVWBDVVCUVHXOYFVUSVVJUY
+      TVUTVWBVVCXEWOZXGZWQZUYTVYIVUFXHZXIZVUSVYLWPWPVVTWPYGWOZXDWOZYHWTZXGZVUTW
+      PWPVYMYGWOZXDWOZYHWTZXGZWQZVYPVYTVUFXHZXIZVUSWPWPVVTWPWKWLYIYIWRWKWMZXDWO
+      YJZXAWPUVIUVJWPYKWTZYGWOZXDWOZYHWTZXGZVYTWQZWUJVYTVUFXHZXIZWUCVUSVWGVVOVV
+      OXLZVVOWPUVKWPXDWOWQZWPWPWQZWUPWUPXLZXIZXLWUMVUSWUNVVOWURVUSVWGVVOVVOVWNV
+      VPVVPYMVVPVUSWUQWUOVUSWUPWUPWUPVUSWPUVLZWUSWUSYMUVMYMWLWKVVTWPCWPWPILMNOP
+      QRSTUAUBUCUDUEUFUGUHUIUJUKULUMUNUOUPUQURUSUTVAVBVCVDVEVFVGVHVIVJVKVLVMVNV
+      OVPVQVRVSVTWAWBWCWDWEWFWGWHWIUVNXOVUSWUKWUAWULWUBVUSWUJVYPVYTVUSWUIVYOWPV
+      USWUHVYNYHVUSWUGVYMWPXDVUSWUFWPVVTYGVUSWPYIXJWUFWPWQVUSWPXAVVPUVQWLWKWRYI
+      WPUVOXOYDYDXTYLZUVPVUSWUJVYPVYTVUFWUTUVRYNYCVUSVYJWUAVYKWUBVUSUYTVYPVYIVY
+      TVUSUYSVYOWPVUSUYSWPVVTUYBWKWLYIYIVXDUYBWLWMZYOWOZWNWOZWUDYGWOZYJZUVSXAUV
+      TZWPYKZWTZYGWOZXDWOZYHWTZVYOVUSVUNVUOUYSWVKWQZVWLVYCWLWKUXTUYBUWAZXRVUSWV
+      JVYNYHVUSWVIVYMWPXDVUSWVHWPVVTYGVUSWVHWPWKWLYIYIVXDWPWVAYOWOZWNWOZWUDYGWO
+      ZYJZWVFWPYKZWTZWPVUSUYBWPWVGWVRVUSWVEWVQWVFWPVUSWKWLYIYIWVDWVPVUSWVCWVOWU
+      DYGVUSWVBWVNVXDWNVUSUYBWPWVAYOVYEYPYDYPYQYRVYEUWGWVSWPWQVUSWLWKVXDWPUWBXN
+      UWCYDYDXTUWCYLZVUSVYHVYSVUTVUSVYHWPWPVVTWPWKWLYIYIWPWVNWNWOZWUDYGWOZYJZWV
+      FWPYKZWTZYGWOZYGWOZXDWOZYHWTZWQZVYHVYSWQVUSVYHWPWPVVBWKWLYIYIVWAVVBWVAYOW
+      OZWNWOZWUDYGWOZYJZWVFWPYKZWTZYGWOZXDWOZYHWTZWQZWWJVUSVYHWPVWBXCWTZVVBWKWL
+      YIYIVWBXBWTZWWKWNWOZWUDYGWOZYJZWVFWPYKZWTZYGWOZXDWOZYHWTZWQZWWTVUSVWBXAXJ
+      ZVWPWXKVUSVVOVWOWXLVVPVWQWPVWAXQXRVVSWLWKVWBVVBUWAXRVUSWXJWWSVYHVUSWXIWWR
+      YHVUSWXHWWQWPXDVUSWXAWPWXGWWPYGVUSVVOVWOWXAWPWQVVPVWQWPVWAUWDXRVUSVVBWXFW
+      WOVUSWXEWWNWVFWPVUSWKWLYIYIWXDWWMVUSWXCWWLWUDYGVUSWXBVWAWWKWNVUSVVOVWOWXB
+      VWAWQVVPVWQWPVWAUWEXRYPYPYQYRUWFYBYDXTYEYCVUSWWSWWIVYHVUSWWRWWHYHVUSWWQWW
+      GWPXDVUSWWPWWFWPYGVUSWWPVWAXCWTZWPWKWLYIYIVWAXBWTZWVNWNWOZWUDYGWOZYJZWVFW
+      PYKZWTZYGWOZWQZWWPWWFWQVUSVWOVVOWYAVWQVVPWLWKVWAWPUWHXRVUSWXTWWFWWPVUSWXM
+      VVTWXSWWEYGVUSVWGVVOWXMVVTWQVWNVVPVVTWPUWDXRVUSWPWXRWWDVUSWXQWWCWVFWPVUSW
+      KWLYIYIWXPWWBVUSWXOWWAWUDYGVUSWXNWPWVNWNVUSVWGVVOWXNWPWQVWNVVPVVTWPUWEXRY
+      PYPYQYRUWFYBYEYCYDYDXTYEYCVUSWWIVYSVYHVUSWWHVYRYHVUSWWGVYQWPXDVUSWWFVYMWP
+      YGVUSWWEWPVVTYGWWEWPWQVUSWLWKWPWPUWBXNYDYDYDXTYEYCYLZUWIVUSUYTVYPVYIVYTVU
+      FWVTWYBUWJYNYFVUSVVHVYJVVIVYKVUSVVGVYIUYTVUSVVFVYHVUTVUSUYNVWBVVCXEVYGYPY
+      LZYEVUSVVGVYIUYTVUFWYCUWKYNYFVUSVVLVYIVUIXJZXKZVUSWYEVYTVUIXJZXKVUSWYFVUT
+      VYRXBWTZXCWTZXGZCUUCZXJZVUSVUTEWMZXGZWYJXJZXKZWYKXKEXAWYHWYLWYHWQZWYNWYKW
+      YPWYMWYIWYJWYPWYLWYHVUTWYPXSYLYSYTWYOEXAXFZVUSWJXNVUSWYGXAXJZWYHXAXJVUSVY
+      RXAXJZWYRVUSVVOVYQXAXJZWYSVVPVUSVVOVYMXAXJZWYTVVPVUSVWGVVOXUAVWNVVPVVTWPU
+      WLXRWPVYMUWLXRWPVYQXQXRZVYRUVAXOWYGUUMXOUWMVUSCUWPXJZVVAWYSWYFWYKUUQXUCVU
+      SIXNVVNXUBVYRCVUTUWNXPUWOVUSWYDWYFVUSVYIVYTVUIWYBYSYTYFVUSVVKWYDVUSVVGVYI
+      VUIWYCYSYTYFYMVULVVMUYRUYTVUTVUBXGZWQZUYTXUDVUFXHZXIZXUDVUIXJZXKZXLZFGVUT
+      VVCXAXAVUAVUTWQZUYRUYRVUHXUGVUKXUIXUKUYRUWQXUKVUDXUEVUGXUFXUKVUCXUDUYTXUK
+      VUAVUTVUBXUKXSUWRZYEXUKVUCXUDUYTVUFXULUWKYNXUKVUJXUHXUKVUCXUDVUIXULYSYTUW
+      SZUYPVVCWQZUYRVVEXUGVVJXUIVVLXUNUYODUYQVVDXUNUYPVVCWSXUNXSZXTUVCXUNXUEVVH
+      XUFVVIXUNXUDVVGUYTXUNVUBVVFVUTXUNUYPVVCUYNXEXUOYDYLZYEXUNXUDVVGUYTVUFXUPU
+      WKYNXUNXUHVVKXUNXUDVVGVUIXUPYSYTUWSUWTXPVUQVURXKZUUGZVVAUYCXAXJUYODUYDXFZ
+      UYTVUTUYNUYCXEWOZXGZWQZUYTXVAVUFXHZXIZXVAVUIXJZXKZXLZVUMVVAXURUUHXNZXURUY
+      BWRXURVUPVUOXURVUQVUPVUQXUQUUPZVWIXOZVYBXOZVVQXURUUJXNUUKXURXUSXVDXVFXURX
+      USVXHUYAWNWOWPWQDUYDXFZXURVXGUYAWNWOWPWQZDVXRXFZXVLXURXVMDUYBWRYOWOZWRUUA
+      WOZWSWTZXFZXVNXURVXFUYAWNWOWPWQDXVOWSWTXFZXVRXURVXODXVQXFZXVSXURVXSXVTXUR
+      UYEVXSXURVUQUYEXVIVXTXOXURVUNVUOVYAXURVUPVUNXVJVWKXOZXVKVYDXRYAXURVXODVXR
+      XVQXURUYBXVPWSXURXVPUYBXURUYBWRXURUYBXURVUOUYBWPUXAZUUGUYBUXBXJZXURVUOXWB
+      XVKXURXUQXWBVUQXUQUVFUYBWPUXCUXDUXEUYBUXFUXDZUXHWRUXIXJXURUXGXNUXJZUXKXTU
+      VCYCXURVXNXVOXAXJZXVTXVSXMXURVUNVXNXWAVXQXOZXURXWCXWFXWDUYBUXLXOZVXDDXVOU
+      VBXRYAXURVWGVXFXAXJZXWFXVSXVRXMXURVUNVWGXWAVWMXOZXURVXNXWIXWGVXDUVAXOZXWH
+      VVTVXFDXVOUUNXPYAXURXVMDXVQVXRXURXVPUYBWSXWEXTUVCYCXURVXEXAXJZVXGXAXJZVUO
+      XVNXVLXMXURVXNXWLXWGVXDUUMXOZXURVWGXWIXWMXWJXWKVVTVXFXQXRZXVKVXEVXGDUYBUU
+      NXPYAXURVXIXUSXVLUUQXURVUNVXIXWAVXMXOZUYNVXHDUYCUVHXOYFXURXVDUYTVUTVXHUYC
+      XEWOZXGZWQZUYTXWRVUFXHZXIZXURXXAWPWPVVTVXEWUEXAUVKXVOWKWLYIYIVXFXVOWVAYOW
+      OZWNWOZWUDYGWOZYJZWVFWPYKZWTZXDWOZUVIUVJWPYKWTZYGWOZXDWOZYHWTZXGZVUTWPVXE
+      VVTXXGYGWOZYGWOZXDWOZYHWTZXGZWQZXXMXXRVUFXHZXIZXURVWGXWLXXHXAXJZXLZXXGXAX
+      JZXXHXXHWQZXXHWPWQVXEWPWQXXGWPWQXLZXIZXLXYAXURXYCXYDXYGXURVWGXWLXYBXWJXWN
+      XURUVKXAXJZXYDXYBXYHXURUXMXNXURXWIXWFXYDXWKXWHWLWKVXFXVOUXNXRZUVKXXGXQXRY
+      MXYIXURXYEXYFXURXXHUVLUXSYMWLWKVVTVXECXXGXXHILMNOPQRSTUAUBUCUDUEUFUGUHUIU
+      JUKULUMUNUOUPUQURUSUTVAVBVCVDVEVFVGVHVIVJVKVLVMVNVOVPVQVRVSVTWAWBWCWDWEWF
+      WGWHWIUVNXOXURXWSXXSXWTXXTXURUYTXXMXWRXXRXURUYSXXLWPXURUYSWVKXXLXURVUNVUO
+      WVLXWAXVKWVMXRXURWVKWPVVTVXEXXGYGWOZYGWOZXDWOZYHWTXXLXURWVJXYLYHXURWVIXYK
+      WPXDXURWVHXYJVVTYGXURXVPWKWLYIYIVXDXVPWVAYOWOZWNWOZWUDYGWOZYJZWVFWPYKZWTZ
+      XYJWQZWVHXYJWQXURVXNXWFXYSXWGXWHWLWKVXDXVOUWHXRXURXYRWVHXYJXURXVPUYBXYQWV
+      GXURXYPWVEWVFWPXURWKWLYIYIXYOWVDXURXYNWVCWUDYGXURXYMWVBVXDWNXURXVPUYBWVAY
+      OXWEYPZYDYPYQYRXWEUWGUVPYCYDYDXTXURXYLXXKYHXURXYKXXJWPXDXURXYJXXIVVTYGXUR
+      XWLXYDXYJXXIWQXWNXYIWLWKVXEXXGUXOXRYDYDXTUWCUWCYLZXURXWQXXQVUTXURXWQWPVXE
+      UYBWKWLYIYIVXGWVBWNWOZWUDYGWOZYJZWVFWPYKZWTZYGWOZXDWOZYHWTZWQZXWQXXQWQXUR
+      XWQWPVXHXCWTZUYBWKWLYIYIVXHXBWTZWVBWNWOZWUDYGWOZYJZWVFWPYKZWTZYGWOZXDWOZY
+      HWTZWQZYUJXURVXHXAXJZVUOYVAXURXWLXWMYVBXWNXWOVXEVXGXQXRXVKWLWKVXHUYBUWAXR
+      XURYUTYUIXWQXURYUSYUHYHXURYURYUGWPXDXURYUKVXEYUQYUFYGXURXWLXWMYUKVXEWQXWN
+      XWOVXEVXGUWDXRXURUYBYUPYUEXURYUOYUDWVFWPXURWKWLYIYIYUNYUCXURYUMYUBWUDYGXU
+      RYULVXGWVBWNXURXWLXWMYULVXGWQXWNXWOVXEVXGUWEXRYPYPYQYRUWFYBYDXTYEYCXURYUI
+      XXQXWQXURYUHXXPYHXURYUGXXOWPXDXURYUFXXNVXEYGXURXVPWKWLYIYIVXGXYMWNWOZWUDY
+      GWOZYJZWVFWPYKZWTZXXNWQZYUFXXNWQXURYVGVXGXCWTZXVOWKWLYIYIVXGXBWTZXXBWNWOZ
+      WUDYGWOZYJZWVFWPYKZWTZYGWOZWQZYVHXURXWMXWFYVQXWOXWHWLWKVXGXVOUWHXRXURYVPX
+      XNYVGXURYVIVVTYVOXXGYGXURVWGXWIYVIVVTWQXWJXWKVVTVXFUWDXRXURXVOYVNXXFXURYV
+      MXXEWVFWPXURWKWLYIYIYVLXXDXURYVKXXCWUDYGXURYVJVXFXXBWNXURVWGXWIYVJVXFWQXW
+      JXWKVVTVXFUWEXRYPYPYQYRUWFYBYEYCXURYVGYUFXXNXURXVPUYBYVFYUEXURYVEYUDWVFWP
+      XURWKWLYIYIYVDYUCXURYVCYUBWUDYGXURXYMWVBVXGWNXYTYDYPYQYRXWEUWGUVPYCYDYDXT
+      YEYCYLZUWIXURUYTXXMXWRXXRVUFYUAYVRUWJYNYFXURXVBXWSXVCXWTXURXVAXWRUYTXURXU
+      TXWQVUTXURUYNVXHUYCXEXWPYPYLZYEXURXVAXWRUYTVUFYVSUWKYNYFXURXVFXWRVUIXJZXK
+      ZXURYWAXXRVUIXJZXKXURYWBVUTXXPXBWTZXCWTZXGZWYJXJZXURWYOYWFXKEXAYWDWYLYWDW
+      QZWYNYWFYWGWYMYWEWYJYWGWYLYWDVUTYWGXSYLYSYTWYQXURWJXNXURYWCXAXJZYWDXAXJXU
+      RXXPXAXJZYWHXURVVOXXOXAXJZYWIVVOXURUUIXNXURXWLXXNXAXJZYWJXWNXURVWGXYDYWKX
+      WJXYIVVTXXGUWLXRVXEXXNUWLXRWPXXOXQXRZXXPUVAXOYWCUUMXOUWMXURXUCVVAYWIYWBYW
+      FUUQXUCXURIXNXVHYWLXXPCVUTUWNXPUWOXURYVTYWBXURXWRXXRVUIYVRYSYTYFXURXVEYVT
+      XURXVAXWRVUIYVSYSYTYFYMVULXVGXUJFGVUTUYCXAXAXUMUYPUYCWQZUYRXUSXUGXVDXUIXV
+      FYWMUYODUYQUYDYWMUYPUYCWSYWMXSZXTUVCYWMXUEXVBXUFXVCYWMXUDXVAUYTYWMVUBXUTV
+      UTYWMUYPUYCUYNXEYWNYDYLZYEYWMXUDXVAUYTVUFYWOUWKYNYWMXUHXVEYWMXUDXVAVUIYWO
+      YSYTUWSUWTXPUXPUXQUXR $.
+  $}
+
+  ${
+    $( The function SWAP of ~ df-stkrec maps stacks to stacks.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswapf $p |- ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( (
+        NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc2nd cfv cnc1st cncpair co cmpt eqid wcel nc2ndcl syl ncpaircl
+      id nc1stcl syl2anc fmpti ) ABBACZDEZFEZSFEZTDEZGHZGHZABUEIZUFJSBKZUABKZUD
+      BKZUEBKUGTBKZUHUGUGUJUGOZSLMZTPMUGUBBKZUCBKZUIUGUGUMUKSPMUGUJUNULTLMUBUCN
+      QUAUDNQR $.
+  $}
+
+  ${
+    $d a b c j w x $.
+    $d c d $.
+    $d s w x $.
+    $( There is a Turing machine that carries out the operation SWAP of
+       stack programs, see ~ df-stkrec :  it exchanges the blocks of the two
+       top entries.  The machine is the one of ~ tmopswaptm , and its core is
+       described in ~ tmopswlem6 .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswap $p |- E. d d TMReal ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` c ) )
+        NCPair ( ( NC1st ` c ) NCPair ( NC2nd ` ( NC2nd ` c ) ) ) ) ) $=
+      ( cc0 cop c2 csn c1 cun c3 cfv wceq wo cdm wcel wn opex elun1 ax-mp mpbir
+      wne vx vj vw vb va vs c6 c4 cneg c5 c8 c7 c9 cdc cv cnc2nd cnc1st cncpair
+      cn0 co cmpt ctmreal wbr wex cncnth caddc cuz wral ctmstk ctmstep w3a wrex
+      crtcl wi tmopswaptm snid opeldm wfun ctm tmfun funopfv mp2 elun2 0re 1nn0
+      wa 1nn 0nn0 10pos declti ltneii necomi orci 11nn0 elexi vex opthne pm3.2i
+      nelsn ioran elun mtbir 1re 1lt10 2re 2nn0 2lt10 3re 3nn0 3lt10 4nn0 4lt10
+      4re 5re 5nn0 5lt10 6re 6nn0 6lt10 7re 7nn0 7lt10 8re 8nn0 8lt10 9re 9lt10
+      9nn0 10nn0 nn0rei 0lt1 declt dmsnop uneq12i eqtri eleq2i a1i tmopswaplem2
+      dmun rgen tmopswapf tmopreal id breq1d spcev ) CCDZCEDZCDZDZFZCGDZGGDZCDZ
+      DZFZHZUUGGEDZCDZDZFZHZUULEIDZGDZDZFZHZUUQUGGDZGDZDZFZHZEGDZUVLGDZDZFZHZEE
+      DZIEDZGDZDZFZHZIGDZUWCGDZDZFZHZIIDZUHIDZGUIZDZDZFZHZUVRUHEDZUWJDZDZFZHZIC
+      DZUWPDZFZHZUHGDZUJIDZUWJDZDZFZHZUWOUKGDZUWJDZDZFZHZUJGDZUXOUWJDZDZFZHZUJE
+      DZUXTUWJDZDZFZHZUXEGIDZGDZDZFZHZUVGUVHDZFZHZUGIDZULIDZUWJDZDZFZHZUGEDZULE
+      DZUWJDZDZFZHZUGCDZVUADZFZHZULGDZUMEDZGDZDZFZHZUXJUXKDZFZHZUKIDZVUKDZFZHZU
+      MGDZVVBGDZDZFZHZUMIDZVVCDZFZHZVUJGCUNZEDZUWJDZDZFZHZVVKGDZVVQUWJDZDZFZHZV
+      VLVVMDZFZHZVVKIDZVVRDZFZHZVVKCDZGGUNZCDZGDZDZFZHZAUSAUOZUPJZUQJVWPUQJVWQU
+      PJURUTURUTVAZVBVCZBUOZVWRVBVCZBVDUAUOZUBUOZVEUTCKUBUCUOGVFUTZVGJVHVXBVWRJ
+      ZVXCVEUTCKUBUDUOZVGJVHCVXBVXDVIUTDZUEUOVXEVXFVIUTDZKVXGVXHVWOVJJZVMJVCLVX
+      HVXIMNOVKUDUSVLUEUSVLVNUCUSVHUAUSVHVWSUAUCVWOUBUFUEUDAVOUUIVWONZUUFVWOMZN
+      UUIVWHNZVXJUUIVWDNZVXLUUIVWANZVXMUUIVVPNZVXNUUIVVJNZVXOUUIVVFNZVXPUUIVVAN
+      ZVXQUUIVUQNZVXRUUIVUNNZVXSUUIVUHNZVXTUUIVUDNZVYAUUIUYRNZVYBUUIUYLNZVYCUUI
+      UYINZVYDUUIUYDNZVYEUUIUXSNZVYFUUIUXNNZVYGUUIUXINZVYHUUIUXCNZVYIUUIUWSNZVY
+      JUUIUWNNZVYKUUIUWGNZVYLUUIUWBNZVYMUUIUVPNZVYNUUIUVKNZVYOUUIUVFNZVYPUUIUVA
+      NZVYQUUIUUPNZVYRUUIUUJNVYSUUIUUFUUHPVPUUIUUJUUOQRUUIUUPUUTQRUUIUVAUVEQRUU
+      IUVFUVJQRUUIUVKUVOQRUUIUVPUWAQRUUIUWBUWFQRUUIUWGUWMQRUUIUWNUWRQRUUIUWSUXB
+      QRUUIUXCUXHQRUUIUXIUXMQRUUIUXNUXRQRUUIUXSUYCQRUUIUYDUYHQRUUIUYIUYKQRUUIUY
+      LUYQQRUUIUYRVUCQRUUIVUDVUGQRUUIVUHVUMQRUUIVUNVUPQRUUIVUQVUTQRUUIVVAVVEQRU
+      UIVVFVVIQRUUIVVJVVOQRUUIVVPVVTQRUUIVWAVWCQRUUIVWDVWGQRUUIVWHVWNQRZUUFUUHV
+      WOCCPUUGCPZVQRZVWOVRZVXJUUFVWOJUUHKVWOVSNWUCVOVWOVTRZVYTUUFUUHVWOWAWBZUUN
+      VWONZUUKVXKNUUNVWHNZWUFUUNVWDNZWUGUUNVWANZWUHUUNVVPNZWUIUUNVVJNZWUJUUNVVF
+      NZWUKUUNVVANZWULUUNVUQNZWUMUUNVUNNZWUNUUNVUHNZWUOUUNVUDNZWUPUUNUYRNZWUQUU
+      NUYLNZWURUUNUYINZWUSUUNUYDNZWUTUUNUXSNZWVAUUNUXNNZWVBUUNUXINZWVCUUNUXCNZW
+      VDUUNUWSNZWVEUUNUWNNZWVFUUNUWGNZWVGUUNUWBNZWVHUUNUVPNZWVIUUNUVKNZWVJUUNUV
+      FNZWVKUUNUVANZWVLUUNUUPNZWVMUUNUUONWVNUUNUUKUUMPVPUUNUUOUUJWCRUUNUUPUUTQR
+      UUNUVAUVEQRUUNUVFUVJQRUUNUVKUVOQRUUNUVPUWAQRUUNUWBUWFQRUUNUWGUWMQRUUNUWNU
+      WRQRUUNUWSUXBQRUUNUXCUXHQRUUNUXIUXMQRUUNUXNUXRQRUUNUXSUYCQRUUNUYDUYHQRUUN
+      UYIUYKQRUUNUYLUYQQRUUNUYRVUCQRUUNVUDVUGQRUUNVUHVUMQRUUNVUNVUPQRUUNVUQVUTQ
+      RUUNVVAVVEQRUUNVVFVVIQRUUNVVJVVOQRUUNVVPVVTQRUUNVWAVWCQRUUNVWDVWGQRUUNVWH
+      VWNQRZUUKUUMVWOCGPUULCPZVQRWUCWUFUUKVWOJUUMKWUDWVOUUKUUMVWOWAWBUUSVWONZUU
+      GVXKNUUSVWHNZWVQUUSVWDNZWVRUUSVWANZWVSUUSVVPNZWVTUUSVVJNZWWAUUSVVFNZWWBUU
+      SVVANZWWCUUSVUQNZWWDUUSVUNNZWWEUUSVUHNZWWFUUSVUDNZWWGUUSUYRNZWWHUUSUYLNZW
+      WIUUSUYINZWWJUUSUYDNZWWKUUSUXSNZWWLUUSUXNNZWWMUUSUXINZWWNUUSUXCNZWWOUUSUW
+      SNZWWPUUSUWNNZWWQUUSUWGNZWWRUUSUWBNZWWSUUSUVPNZWWTUUSUVKNZWXAUUSUVFNZWXBU
+      USUVANZWXCUUSUUTNWXDUUSUUGUURPVPUUSUUTUUPWCRUUSUVAUVEQRUUSUVFUVJQRUUSUVKU
+      VOQRUUSUVPUWAQRUUSUWBUWFQRUUSUWGUWMQRUUSUWNUWRQRUUSUWSUXBQRUUSUXCUXHQRUUS
+      UXIUXMQRUUSUXNUXRQRUUSUXSUYCQRUUSUYDUYHQRUUSUYIUYKQRUUSUYLUYQQRUUSUYRVUCQ
+      RUUSVUDVUGQRUUSVUHVUMQRUUSVUNVUPQRUUSVUQVUTQRUUSVVAVVEQRUUSVVFVVIQRUUSVVJ
+      VVOQRUUSVVPVVTQRUUSVWAVWCQRUUSVWDVWGQRUUSVWHVWNQRZUUGUURVWOCEPUUQCPZVQRWU
+      CWVQUUGVWOJUURKWUDWXEUUGUURVWOWAWBUVDVWONZUULVXKNUVDVWHNZWXGUVDVWDNZWXHUV
+      DVWANZWXIUVDVVPNZWXJUVDVVJNZWXKUVDVVFNZWXLUVDVVANZWXMUVDVUQNZWXNUVDVUNNZW
+      XOUVDVUHNZWXPUVDVUDNZWXQUVDUYRNZWXRUVDUYLNZWXSUVDUYINZWXTUVDUYDNZWYAUVDUX
+      SNZWYBUVDUXNNZWYCUVDUXINZWYDUVDUXCNZWYEUVDUWSNZWYFUVDUWNNZWYGUVDUWGNZWYHU
+      VDUWBNZWYIUVDUVPNZWYJUVDUVKNZWYKUVDUVFNZWYLUVDUVENWYMUVDUULUVCPVPUVDUVEUV
+      AWCRUVDUVFUVJQRUVDUVKUVOQRUVDUVPUWAQRUVDUWBUWFQRUVDUWGUWMQRUVDUWNUWRQRUVD
+      UWSUXBQRUVDUXCUXHQRUVDUXIUXMQRUVDUXNUXRQRUVDUXSUYCQRUVDUYDUYHQRUVDUYIUYKQ
+      RUVDUYLUYQQRUVDUYRVUCQRUVDVUDVUGQRUVDVUHVUMQRUVDVUNVUPQRUVDVUQVUTQRUVDVVA
+      VVEQRUVDVVFVVIQRUVDVVJVVOQRUVDVVPVVTQRUVDVWAVWCQRUVDVWDVWGQRUVDVWHVWNQRZU
+      ULUVCVWOGGPUVBGPZVQRWUCWXGUULVWOJUVCKWUDWYNUULUVCVWOWAWBUVIVWONZUUQVXKNUV
+      IVWHNZWYPUVIVWDNZWYQUVIVWANZWYRUVIVVPNZWYSUVIVVJNZWYTUVIVVFNZXUAUVIVVANZX
+      UBUVIVUQNZXUCUVIVUNNZXUDUVIVUHNZXUEUVIVUDNZXUFUVIUYRNZXUGUVIUYLNZXUHUVIUY
+      INZXUIUVIUYDNZXUJUVIUXSNZXUKUVIUXNNZXULUVIUXINZXUMUVIUXCNZXUNUVIUWSNZXUOU
+      VIUWNNZXUPUVIUWGNZXUQUVIUWBNZXURUVIUVPNZXUSUVIUVKNZXUTUVIUVJNXVAUVIUUQUVH
+      PVPUVIUVJUVFWCRUVIUVKUVOQRUVIUVPUWAQRUVIUWBUWFQRUVIUWGUWMQRUVIUWNUWRQRUVI
+      UWSUXBQRUVIUXCUXHQRUVIUXIUXMQRUVIUXNUXRQRUVIUXSUYCQRUVIUYDUYHQRUVIUYIUYKQ
+      RUVIUYLUYQQRUVIUYRVUCQRUVIVUDVUGQRUVIVUHVUMQRUVIVUNVUPQRUVIVUQVUTQRUVIVVA
+      VVEQRUVIVVFVVIQRUVIVVJVVOQRUVIVVPVVTQRUVIVWAVWCQRUVIVWDVWGQRUVIVWHVWNQRZU
+      UQUVHVWOGEPUVGGPZVQRWUCWYPUUQVWOJUVHKWUDXVBUUQUVHVWOWAWBUVNVWONZUVLVXKNUV
+      NVWHNZXVDUVNVWDNZXVEUVNVWANZXVFUVNVVPNZXVGUVNVVJNZXVHUVNVVFNZXVIUVNVVANZX
+      VJUVNVUQNZXVKUVNVUNNZXVLUVNVUHNZXVMUVNVUDNZXVNUVNUYRNZXVOUVNUYLNZXVPUVNUY
+      INZXVQUVNUYDNZXVRUVNUXSNZXVSUVNUXNNZXVTUVNUXINZXWAUVNUXCNZXWBUVNUWSNZXWCU
+      VNUWNNZXWDUVNUWGNZXWEUVNUWBNZXWFUVNUVPNZXWGUVNUVONXWHUVNUVLUVMPVPUVNUVOUV
+      KWCRUVNUVPUWAQRUVNUWBUWFQRUVNUWGUWMQRUVNUWNUWRQRUVNUWSUXBQRUVNUXCUXHQRUVN
+      UXIUXMQRUVNUXNUXRQRUVNUXSUYCQRUVNUYDUYHQRUVNUYIUYKQRUVNUYLUYQQRUVNUYRVUCQ
+      RUVNVUDVUGQRUVNVUHVUMQRUVNVUNVUPQRUVNVUQVUTQRUVNVVAVVEQRUVNVVFVVIQRUVNVVJ
+      VVOQRUVNVVPVVTQRUVNVWAVWCQRUVNVWDVWGQRUVNVWHVWNQRZUVLUVMVWOEGPUVLGPZVQRWU
+      CXVDUVLVWOJUVMKWUDXWIUVLUVMVWOWAWBUVTVWONZUVQVXKNUVTVWHNZXWKUVTVWDNZXWLUV
+      TVWANZXWMUVTVVPNZXWNUVTVVJNZXWOUVTVVFNZXWPUVTVVANZXWQUVTVUQNZXWRUVTVUNNZX
+      WSUVTVUHNZXWTUVTVUDNZXXAUVTUYRNZXXBUVTUYLNZXXCUVTUYINZXXDUVTUYDNZXXEUVTUX
+      SNZXXFUVTUXNNZXXGUVTUXINZXXHUVTUXCNZXXIUVTUWSNZXXJUVTUWNNZXXKUVTUWGNZXXLU
+      VTUWBNZXXMUVTUWANXXNUVTUVQUVSPVPUVTUWAUVPWCRUVTUWBUWFQRUVTUWGUWMQRUVTUWNU
+      WRQRUVTUWSUXBQRUVTUXCUXHQRUVTUXIUXMQRUVTUXNUXRQRUVTUXSUYCQRUVTUYDUYHQRUVT
+      UYIUYKQRUVTUYLUYQQRUVTUYRVUCQRUVTVUDVUGQRUVTVUHVUMQRUVTVUNVUPQRUVTVUQVUTQ
+      RUVTVVAVVEQRUVTVVFVVIQRUVTVVJVVOQRUVTVVPVVTQRUVTVWAVWCQRUVTVWDVWGQRUVTVWH
+      VWNQRZUVQUVSVWOEEPUVRGPZVQRWUCXWKUVQVWOJUVSKWUDXXOUVQUVSVWOWAWBUWEVWONZUW
+      CVXKNUWEVWHNZXXQUWEVWDNZXXRUWEVWANZXXSUWEVVPNZXXTUWEVVJNZXYAUWEVVFNZXYBUW
+      EVVANZXYCUWEVUQNZXYDUWEVUNNZXYEUWEVUHNZXYFUWEVUDNZXYGUWEUYRNZXYHUWEUYLNZX
+      YIUWEUYINZXYJUWEUYDNZXYKUWEUXSNZXYLUWEUXNNZXYMUWEUXINZXYNUWEUXCNZXYOUWEUW
+      SNZXYPUWEUWNNZXYQUWEUWGNZXYRUWEUWFNXYSUWEUWCUWDPVPUWEUWFUWBWCRUWEUWGUWMQR
+      UWEUWNUWRQRUWEUWSUXBQRUWEUXCUXHQRUWEUXIUXMQRUWEUXNUXRQRUWEUXSUYCQRUWEUYDU
+      YHQRUWEUYIUYKQRUWEUYLUYQQRUWEUYRVUCQRUWEVUDVUGQRUWEVUHVUMQRUWEVUNVUPQRUWE
+      VUQVUTQRUWEVVAVVEQRUWEVVFVVIQRUWEVVJVVOQRUWEVVPVVTQRUWEVWAVWCQRUWEVWDVWGQ
+      RUWEVWHVWNQRZUWCUWDVWOIGPUWCGPZVQRWUCXXQUWCVWOJUWDKWUDXYTUWCUWDVWOWAWBUWL
+      VWONZUWHVXKNUWLVWHNZYUBUWLVWDNZYUCUWLVWANZYUDUWLVVPNZYUEUWLVVJNZYUFUWLVVF
+      NZYUGUWLVVANZYUHUWLVUQNZYUIUWLVUNNZYUJUWLVUHNZYUKUWLVUDNZYULUWLUYRNZYUMUW
+      LUYLNZYUNUWLUYINZYUOUWLUYDNZYUPUWLUXSNZYUQUWLUXNNZYURUWLUXINZYUSUWLUXCNZY
+      UTUWLUWSNZYVAUWLUWNNZYVBUWLUWMNYVCUWLUWHUWKPVPUWLUWMUWGWCRUWLUWNUWRQRUWLU
+      WSUXBQRUWLUXCUXHQRUWLUXIUXMQRUWLUXNUXRQRUWLUXSUYCQRUWLUYDUYHQRUWLUYIUYKQR
+      UWLUYLUYQQRUWLUYRVUCQRUWLVUDVUGQRUWLVUHVUMQRUWLVUNVUPQRUWLVUQVUTQRUWLVVAV
+      VEQRUWLVVFVVIQRUWLVVJVVOQRUWLVVPVVTQRUWLVWAVWCQRUWLVWDVWGQRUWLVWHVWNQRZUW
+      HUWKVWOIIPUWIUWJPZVQRWUCYUBUWHVWOJUWKKWUDYVDUWHUWKVWOWAWBUWQVWONZUVRVXKNU
+      WQVWHNZYVFUWQVWDNZYVGUWQVWANZYVHUWQVVPNZYVIUWQVVJNZYVJUWQVVFNZYVKUWQVVANZ
+      YVLUWQVUQNZYVMUWQVUNNZYVNUWQVUHNZYVOUWQVUDNZYVPUWQUYRNZYVQUWQUYLNZYVRUWQU
+      YINZYVSUWQUYDNZYVTUWQUXSNZYWAUWQUXNNZYWBUWQUXINZYWCUWQUXCNZYWDUWQUWSNZYWE
+      UWQUWRNYWFUWQUVRUWPPVPUWQUWRUWNWCRUWQUWSUXBQRUWQUXCUXHQRUWQUXIUXMQRUWQUXN
+      UXRQRUWQUXSUYCQRUWQUYDUYHQRUWQUYIUYKQRUWQUYLUYQQRUWQUYRVUCQRUWQVUDVUGQRUW
+      QVUHVUMQRUWQVUNVUPQRUWQVUQVUTQRUWQVVAVVEQRUWQVVFVVIQRUWQVVJVVOQRUWQVVPVVT
+      QRUWQVWAVWCQRUWQVWDVWGQRUWQVWHVWNQRZUVRUWPVWOIEPUWOUWJPZVQRWUCYVFUVRVWOJU
+      WPKWUDYWGUVRUWPVWOWAWBUXAVWONZUWTVXKNUXAVWHNZYWIUXAVWDNZYWJUXAVWANZYWKUXA
+      VVPNZYWLUXAVVJNZYWMUXAVVFNZYWNUXAVVANZYWOUXAVUQNZYWPUXAVUNNZYWQUXAVUHNZYW
+      RUXAVUDNZYWSUXAUYRNZYWTUXAUYLNZYXAUXAUYINZYXBUXAUYDNZYXCUXAUXSNZYXDUXAUXN
+      NZYXEUXAUXINZYXFUXAUXCNZYXGUXAUXBNYXHUXAUWTUWPPVPUXAUXBUWSWCRUXAUXCUXHQRU
+      XAUXIUXMQRUXAUXNUXRQRUXAUXSUYCQRUXAUYDUYHQRUXAUYIUYKQRUXAUYLUYQQRUXAUYRVU
+      CQRUXAVUDVUGQRUXAVUHVUMQRUXAVUNVUPQRUXAVUQVUTQRUXAVVAVVEQRUXAVVFVVIQRUXAV
+      VJVVOQRUXAVVPVVTQRUXAVWAVWCQRUXAVWDVWGQRUXAVWHVWNQRZUWTUWPVWOICPYWHVQRWUC
+      YWIUWTVWOJUWPKWUDYXIUWTUWPVWOWAWBUXGVWONZUXDVXKNUXGVWHNZYXJUXGVWDNZYXKUXG
+      VWANZYXLUXGVVPNZYXMUXGVVJNZYXNUXGVVFNZYXOUXGVVANZYXPUXGVUQNZYXQUXGVUNNZYX
+      RUXGVUHNZYXSUXGVUDNZYXTUXGUYRNZYYAUXGUYLNZYYBUXGUYINZYYCUXGUYDNZYYDUXGUXS
+      NZYYEUXGUXNNZYYFUXGUXINZYYGUXGUXHNYYHUXGUXDUXFPVPUXGUXHUXCWCRUXGUXIUXMQRU
+      XGUXNUXRQRUXGUXSUYCQRUXGUYDUYHQRUXGUYIUYKQRUXGUYLUYQQRUXGUYRVUCQRUXGVUDVU
+      GQRUXGVUHVUMQRUXGVUNVUPQRUXGVUQVUTQRUXGVVAVVEQRUXGVVFVVIQRUXGVVJVVOQRUXGV
+      VPVVTQRUXGVWAVWCQRUXGVWDVWGQRUXGVWHVWNQRZUXDUXFVWOUHGPUXEUWJPZVQRWUCYXJUX
+      DVWOJUXFKWUDYYIUXDUXFVWOWAWBUXLVWONZUWOVXKNUXLVWHNZYYKUXLVWDNZYYLUXLVWANZ
+      YYMUXLVVPNZYYNUXLVVJNZYYOUXLVVFNZYYPUXLVVANZYYQUXLVUQNZYYRUXLVUNNZYYSUXLV
+      UHNZYYTUXLVUDNZUUUAUXLUYRNZUUUBUXLUYLNZUUUCUXLUYINZUUUDUXLUYDNZUUUEUXLUXS
+      NZUUUFUXLUXNNZUUUGUXLUXMNUUUHUXLUWOUXKPVPUXLUXMUXIWCRUXLUXNUXRQRUXLUXSUYC
+      QRUXLUYDUYHQRUXLUYIUYKQRUXLUYLUYQQRUXLUYRVUCQRUXLVUDVUGQRUXLVUHVUMQRUXLVU
+      NVUPQRUXLVUQVUTQRUXLVVAVVEQRUXLVVFVVIQRUXLVVJVVOQRUXLVVPVVTQRUXLVWAVWCQRU
+      XLVWDVWGQRUXLVWHVWNQRZUWOUXKVWOUHEPUXJUWJPZVQRWUCYYKUWOVWOJUXKKWUDUUUIUWO
+      UXKVWOWAWBUXQVWONZUXOVXKNUXQVWHNZUUUKUXQVWDNZUUULUXQVWANZUUUMUXQVVPNZUUUN
+      UXQVVJNZUUUOUXQVVFNZUUUPUXQVVANZUUUQUXQVUQNZUUURUXQVUNNZUUUSUXQVUHNZUUUTU
+      XQVUDNZUUVAUXQUYRNZUUVBUXQUYLNZUUVCUXQUYINZUUVDUXQUYDNZUUVEUXQUXSNZUUVFUX
+      QUXRNUUVGUXQUXOUXPPVPUXQUXRUXNWCRUXQUXSUYCQRUXQUYDUYHQRUXQUYIUYKQRUXQUYLU
+      YQQRUXQUYRVUCQRUXQVUDVUGQRUXQVUHVUMQRUXQVUNVUPQRUXQVUQVUTQRUXQVVAVVEQRUXQ
+      VVFVVIQRUXQVVJVVOQRUXQVVPVVTQRUXQVWAVWCQRUXQVWDVWGQRUXQVWHVWNQRZUXOUXPVWO
+      UJGPUXOUWJPZVQRWUCUUUKUXOVWOJUXPKWUDUUVHUXOUXPVWOWAWBUYBVWONZUXTVXKNUYBVW
+      HNZUUVJUYBVWDNZUUVKUYBVWANZUUVLUYBVVPNZUUVMUYBVVJNZUUVNUYBVVFNZUUVOUYBVVA
+      NZUUVPUYBVUQNZUUVQUYBVUNNZUUVRUYBVUHNZUUVSUYBVUDNZUUVTUYBUYRNZUUWAUYBUYLN
+      ZUUWBUYBUYINZUUWCUYBUYDNZUUWDUYBUYCNUUWEUYBUXTUYAPVPUYBUYCUXSWCRUYBUYDUYH
+      QRUYBUYIUYKQRUYBUYLUYQQRUYBUYRVUCQRUYBVUDVUGQRUYBVUHVUMQRUYBVUNVUPQRUYBVU
+      QVUTQRUYBVVAVVEQRUYBVVFVVIQRUYBVVJVVOQRUYBVVPVVTQRUYBVWAVWCQRUYBVWDVWGQRU
+      YBVWHVWNQRZUXTUYAVWOUJEPUXTUWJPZVQRWUCUUVJUXTVWOJUYAKWUDUUWFUXTUYAVWOWAWB
+      UYGVWONZUXEVXKNUYGVWHNZUUWHUYGVWDNZUUWIUYGVWANZUUWJUYGVVPNZUUWKUYGVVJNZUU
+      WLUYGVVFNZUUWMUYGVVANZUUWNUYGVUQNZUUWOUYGVUNNZUUWPUYGVUHNZUUWQUYGVUDNZUUW
+      RUYGUYRNZUUWSUYGUYLNZUUWTUYGUYINZUUXAUYGUYHNUUXBUYGUXEUYFPVPUYGUYHUYDWCRU
+      YGUYIUYKQRUYGUYLUYQQRUYGUYRVUCQRUYGVUDVUGQRUYGVUHVUMQRUYGVUNVUPQRUYGVUQVU
+      TQRUYGVVAVVEQRUYGVVFVVIQRUYGVVJVVOQRUYGVVPVVTQRUYGVWAVWCQRUYGVWDVWGQRUYGV
+      WHVWNQRZUXEUYFVWOUJIPUYEGPZVQRWUCUUWHUXEVWOJUYFKWUDUUXCUXEUYFVWOWAWBUYJVW
+      ONZUVGVXKNUYJVWHNZUUXEUYJVWDNZUUXFUYJVWANZUUXGUYJVVPNZUUXHUYJVVJNZUUXIUYJ
+      VVFNZUUXJUYJVVANZUUXKUYJVUQNZUUXLUYJVUNNZUUXMUYJVUHNZUUXNUYJVUDNZUUXOUYJU
+      YRNZUUXPUYJUYLNZUUXQUYJUYKNUUXRUYJUVGUVHPVPUYJUYKUYIWCRUYJUYLUYQQRUYJUYRV
+      UCQRUYJVUDVUGQRUYJVUHVUMQRUYJVUNVUPQRUYJVUQVUTQRUYJVVAVVEQRUYJVVFVVIQRUYJ
+      VVJVVOQRUYJVVPVVTQRUYJVWAVWCQRUYJVWDVWGQRUYJVWHVWNQRZUVGUVHVWOUGGPXVCVQRW
+      UCUUXEUVGVWOJUVHKWUDUUXSUVGUVHVWOWAWBUYPVWONZUYMVXKNUYPVWHNZUUXTUYPVWDNZU
+      UYAUYPVWANZUUYBUYPVVPNZUUYCUYPVVJNZUUYDUYPVVFNZUUYEUYPVVANZUUYFUYPVUQNZUU
+      YGUYPVUNNZUUYHUYPVUHNZUUYIUYPVUDNZUUYJUYPUYRNZUUYKUYPUYQNUUYLUYPUYMUYOPVP
+      UYPUYQUYLWCRUYPUYRVUCQRUYPVUDVUGQRUYPVUHVUMQRUYPVUNVUPQRUYPVUQVUTQRUYPVVA
+      VVEQRUYPVVFVVIQRUYPVVJVVOQRUYPVVPVVTQRUYPVWAVWCQRUYPVWDVWGQRUYPVWHVWNQRZU
+      YMUYOVWOUGIPUYNUWJPZVQRWUCUUXTUYMVWOJUYOKWUDUUYMUYMUYOVWOWAWBVUBVWONZUYSV
+      XKNVUBVWHNZUUYOVUBVWDNZUUYPVUBVWANZUUYQVUBVVPNZUUYRVUBVVJNZUUYSVUBVVFNZUU
+      YTVUBVVANZUVUAVUBVUQNZUVUBVUBVUNNZUVUCVUBVUHNZUVUDVUBVUDNZUVUEVUBVUCNUVUF
+      VUBUYSVUAPVPVUBVUCUYRWCRVUBVUDVUGQRVUBVUHVUMQRVUBVUNVUPQRVUBVUQVUTQRVUBVV
+      AVVEQRVUBVVFVVIQRVUBVVJVVOQRVUBVVPVVTQRVUBVWAVWCQRVUBVWDVWGQRVUBVWHVWNQRZ
+      UYSVUAVWOUGEPUYTUWJPZVQRWUCUUYOUYSVWOJVUAKWUDUVUGUYSVUAVWOWAWBVUFVWONZVUE
+      VXKNVUFVWHNZUVUIVUFVWDNZUVUJVUFVWANZUVUKVUFVVPNZUVULVUFVVJNZUVUMVUFVVFNZU
+      VUNVUFVVANZUVUOVUFVUQNZUVUPVUFVUNNZUVUQVUFVUHNZUVURVUFVUGNUVUSVUFVUEVUAPV
+      PVUFVUGVUDWCRVUFVUHVUMQRVUFVUNVUPQRVUFVUQVUTQRVUFVVAVVEQRVUFVVFVVIQRVUFVV
+      JVVOQRVUFVVPVVTQRVUFVWAVWCQRVUFVWDVWGQRVUFVWHVWNQRZVUEVUAVWOUGCPUVUHVQRWU
+      CUVUIVUEVWOJVUAKWUDUVUTVUEVUAVWOWAWBVULVWONZVUIVXKNVULVWHNZUVVAVULVWDNZUV
+      VBVULVWANZUVVCVULVVPNZUVVDVULVVJNZUVVEVULVVFNZUVVFVULVVANZUVVGVULVUQNZUVV
+      HVULVUNNZUVVIVULVUMNUVVJVULVUIVUKPVPVULVUMVUHWCRVULVUNVUPQRVULVUQVUTQRVUL
+      VVAVVEQRVULVVFVVIQRVULVVJVVOQRVULVVPVVTQRVULVWAVWCQRVULVWDVWGQRVULVWHVWNQ
+      RZVUIVUKVWOULGPVUJGPZVQRWUCUVVAVUIVWOJVUKKWUDUVVKVUIVUKVWOWAWBVUOVWONZUXJ
+      VXKNVUOVWHNZUVVMVUOVWDNZUVVNVUOVWANZUVVOVUOVVPNZUVVPVUOVVJNZUVVQVUOVVFNZU
+      VVRVUOVVANZUVVSVUOVUQNZUVVTVUOVUPNUVWAVUOUXJUXKPVPVUOVUPVUNWCRVUOVUQVUTQR
+      VUOVVAVVEQRVUOVVFVVIQRVUOVVJVVOQRVUOVVPVVTQRVUOVWAVWCQRVUOVWDVWGQRVUOVWHV
+      WNQRZUXJUXKVWOUKGPUUUJVQRWUCUVVMUXJVWOJUXKKWUDUVWBUXJUXKVWOWAWBVUSVWONZVU
+      RVXKNVUSVWHNZUVWCVUSVWDNZUVWDVUSVWANZUVWEVUSVVPNZUVWFVUSVVJNZUVWGVUSVVFNZ
+      UVWHVUSVVANZUVWIVUSVUTNUVWJVUSVURVUKPVPVUSVUTVUQWCRVUSVVAVVEQRVUSVVFVVIQR
+      VUSVVJVVOQRVUSVVPVVTQRVUSVWAVWCQRVUSVWDVWGQRVUSVWHVWNQRZVURVUKVWOUKIPUVVL
+      VQRWUCUVWCVURVWOJVUKKWUDUVWKVURVUKVWOWAWBVVDVWONZVVBVXKNVVDVWHNZUVWLVVDVW
+      DNZUVWMVVDVWANZUVWNVVDVVPNZUVWOVVDVVJNZUVWPVVDVVFNZUVWQVVDVVENUVWRVVDVVBV
+      VCPVPVVDVVEVVAWCRVVDVVFVVIQRVVDVVJVVOQRVVDVVPVVTQRVVDVWAVWCQRVVDVWDVWGQRV
+      VDVWHVWNQRZVVBVVCVWOUMGPVVBGPZVQRWUCUVWLVVBVWOJVVCKWUDUVWSVVBVVCVWOWAWBVV
+      HVWONZVVGVXKNVVHVWHNZUVXAVVHVWDNZUVXBVVHVWANZUVXCVVHVVPNZUVXDVVHVVJNZUVXE
+      VVHVVINUVXFVVHVVGVVCPVPVVHVVIVVFWCRVVHVVJVVOQRVVHVVPVVTQRVVHVWAVWCQRVVHVW
+      DVWGQRVVHVWHVWNQRZVVGVVCVWOUMIPUVWTVQRWUCUVXAVVGVWOJVVCKWUDUVXGVVGVVCVWOW
+      AWBVVNVWONZVUJVXKNVVNVWHNZUVXHVVNVWDNZUVXIVVNVWANZUVXJVVNVVPNZUVXKVVNVVON
+      UVXLVVNVUJVVMPVPVVNVVOVVJWCRVVNVVPVVTQRVVNVWAVWCQRVVNVWDVWGQRVVNVWHVWNQRZ
+      VUJVVMVWOUMEPVVLUWJPZVQRWUCUVXHVUJVWOJVVMKWUDUVXMVUJVVMVWOWAWBVVSVWONZVVQ
+      VXKNVVSVWHNZUVXOVVSVWDNZUVXPVVSVWANZUVXQVVSVVTNUVXRVVSVVQVVRPVPVVSVVTVVPW
+      CRVVSVWAVWCQRVVSVWDVWGQRVVSVWHVWNQRZVVQVVRVWOVVKGPVVQUWJPZVQRWUCUVXOVVQVW
+      OJVVRKWUDUVXSVVQVVRVWOWAWBVWBVWONZVVLVXKNVWBVWHNZUVYAVWBVWDNZUVYBVWBVWCNU
+      VYCVWBVVLVVMPVPVWBVWCVWAWCRVWBVWDVWGQRVWBVWHVWNQRZVVLVVMVWOVVKEPUVXNVQRWU
+      CUVYAVVLVWOJVVMKWUDUVYDVVLVVMVWOWAWBVWFVWONZVWEVXKNVWFVWHNZUVYEVWFVWGNUVY
+      FVWFVWEVVRPVPVWFVWGVWDWCRVWFVWHVWNQRZVWEVVRVWOVVKIPUVXTVQRWUCUVYEVWEVWOJV
+      VRKWUDUVYGVWEVVRVWOWAWBVWMVWONZVWIVXKNVWMVWNNUVYHVWMVWIVWLPVPVWMVWNVWHWCR
+      ZVWIVWLVWOVVKCPVWKGPZVQRWUCUVYHVWIVWOJVWLKWUDUVYIVWIVWLVWOWAWBVWJUFUOZDZV
+      XKNZOZUFUSUVYNUVYKUSNUVYMUVYLUUFFZUUKFZHZUUGFZHZUULFZHZUUQFZHZUVLFZHZUVQF
+      ZHZUWCFZHZUWHFZHZUVRFZHZUWTFZHZUXDFZHZUWOFZHZUXOFZHZUXTFZHZUXEFZHZUVGFZHZ
+      UYMFZHZUYSFZHZVUEFZHZVUIFZHZUXJFZHZVURFZHZVVBFZHZVVGFZHZVUJFZHZVVQFZHZVVL
+      FZHZVWEFZHZVWIFZHZNZUWWNUVYLUWWKNZUVYLUWWLNZLZUWWQOUWWOOZUWWPOZWFUWWRUWWS
+      UWWOUVYLUWWINZUVYLUWWJNZLZUWXBOUWWTOZUWXAOZWFUWXCUWXDUWWTUVYLUWWGNZUVYLUW
+      WHNZLZUWXGOUWXEOZUWXFOZWFUWXHUWXIUWXEUVYLUWWENZUVYLUWWFNZLZUWXLOUWXJOZUWX
+      KOZWFUWXMUWXNUWXJUVYLUWWCNZUVYLUWWDNZLZUWXQOUWXOOZUWXPOZWFUWXRUWXSUWXOUVY
+      LUWWANZUVYLUWWBNZLZUWYBOUWXTOZUWYAOZWFUWYCUWYDUWXTUVYLUWVSNZUVYLUWVTNZLZU
+      WYGOUWYEOZUWYFOZWFUWYHUWYIUWYEUVYLUWVQNZUVYLUWVRNZLZUWYLOUWYJOZUWYKOZWFUW
+      YMUWYNUWYJUVYLUWVONZUVYLUWVPNZLZUWYQOUWYOOZUWYPOZWFUWYRUWYSUWYOUVYLUWVMNZ
+      UVYLUWVNNZLZUXUBOUWYTOZUXUAOZWFUXUCUXUDUWYTUVYLUWVKNZUVYLUWVLNZLZUXUGOUXU
+      EOZUXUFOZWFUXUHUXUIUXUEUVYLUWVINZUVYLUWVJNZLZUXULOUXUJOZUXUKOZWFUXUMUXUNU
+      XUJUVYLUWVGNZUVYLUWVHNZLZUXUQOUXUOOZUXUPOZWFUXURUXUSUXUOUVYLUWVENZUVYLUWV
+      FNZLZUXVBOUXUTOZUXVAOZWFUXVCUXVDUXUTUVYLUWVCNZUVYLUWVDNZLZUXVGOUXVEOZUXVF
+      OZWFUXVHUXVIUXVEUVYLUWVANZUVYLUWVBNZLZUXVLOUXVJOZUXVKOZWFUXVMUXVNUXVJUVYL
+      UWUSNZUVYLUWUTNZLZUXVQOUXVOOZUXVPOZWFUXVRUXVSUXVOUVYLUWUQNZUVYLUWURNZLZUX
+      WBOUXVTOZUXWAOZWFUXWCUXWDUXVTUVYLUWUONZUVYLUWUPNZLZUXWGOUXWEOZUXWFOZWFUXW
+      HUXWIUXWEUVYLUWUMNZUVYLUWUNNZLZUXWLOUXWJOZUXWKOZWFUXWMUXWNUXWJUVYLUWUKNZU
+      VYLUWULNZLZUXWQOUXWOOZUXWPOZWFUXWRUXWSUXWOUVYLUWUINZUVYLUWUJNZLZUXXBOUXWT
+      OZUXXAOZWFUXXCUXXDUXWTUVYLUWUGNZUVYLUWUHNZLZUXXGOUXXEOZUXXFOZWFUXXHUXXIUX
+      XEUVYLUWUENZUVYLUWUFNZLZUXXLOUXXJOZUXXKOZWFUXXMUXXNUXXJUVYLUWUCNZUVYLUWUD
+      NZLZUXXQOUXXOOZUXXPOZWFUXXRUXXSUXXOUVYLUWUANZUVYLUWUBNZLZUXYBOUXXTOZUXYAO
+      ZWFUXYCUXYDUXXTUVYLUVYSNZUVYLUVYTNZLZUXYGOUXYEOZUXYFOZWFUXYHUXYIUXYEUVYLU
+      VYQNZUVYLUVYRNZLZUXYLOUXYJOZUXYKOZWFUXYMUXYNUXYJUVYLUVYONZUVYLUVYPNZLZUXY
+      QOUXYOOZUXYPOZWFUXYRUXYSUVYLUUFTZUXYRUXYTVWJCTZUVYKCTZLUYUAUYUBCVWJCVWJWD
+      GGCWGWEWHWIWJWKWLZWMVWJUVYKCCVWJUSWNWOZUFWPZWQSUVYLUUFWSRUVYLUUKTZUXYSUYU
+      FUYUAUVYKGTZLUYUAUYUGUYUCWMVWJUVYKCGUYUDUYUEWQSUVYLUUKWSRWRUXYOUXYPWTSUVY
+      LUVYOUVYPXAXBUVYLUUGTZUXYNUYUHUYUAUVYKETZLUYUAUYUIUYUCWMVWJUVYKCEUYUDUYUE
+      WQSUVYLUUGWSRWRUXYJUXYKWTSUVYLUVYQUVYRXAXBUVYLUULTZUXYIUYUJVWJGTZUYUGLUYU
+      KUYUGGVWJGVWJXCGGGWGWEWEXDWJWKWLZWMVWJUVYKGGUYUDUYUEWQSUVYLUULWSRWRUXYEUX
+      YFWTSUVYLUVYSUVYTXAXBUVYLUUQTZUXYDUYUMUYUKUYUILUYUKUYUIUYULWMVWJUVYKGEUYU
+      DUYUEWQSUVYLUUQWSRWRUXXTUXYAWTSUVYLUWUAUWUBXAXBUVYLUVLTZUXXSUYUNVWJETZUYU
+      GLUYUOUYUGEVWJEVWJXEGGEWGWEXFXGWJWKWLZWMVWJUVYKEGUYUDUYUEWQSUVYLUVLWSRWRU
+      XXOUXXPWTSUVYLUWUCUWUDXAXBUVYLUVQTZUXXNUYUQUYUOUYUILUYUOUYUIUYUPWMVWJUVYK
+      EEUYUDUYUEWQSUVYLUVQWSRWRUXXJUXXKWTSUVYLUWUEUWUFXAXBUVYLUWCTZUXXIUYURVWJI
+      TZUYUGLUYUSUYUGIVWJIVWJXHGGIWGWEXIXJWJWKWLZWMVWJUVYKIGUYUDUYUEWQSUVYLUWCW
+      SRWRUXXEUXXFWTSUVYLUWUGUWUHXAXBUVYLUWHTZUXXDUYVAUYUSUVYKITZLUYUSUYVBUYUTW
+      MVWJUVYKIIUYUDUYUEWQSUVYLUWHWSRWRUXWTUXXAWTSUVYLUWUIUWUJXAXBUVYLUVRTZUXWS
+      UYVCUYUSUYUILUYUSUYUIUYUTWMVWJUVYKIEUYUDUYUEWQSUVYLUVRWSRWRUXWOUXWPWTSUVY
+      LUWUKUWULXAXBUVYLUWTTZUXWNUYVDUYUSUYUBLUYUSUYUBUYUTWMVWJUVYKICUYUDUYUEWQS
+      UVYLUWTWSRWRUXWJUXWKWTSUVYLUWUMUWUNXAXBUVYLUXDTZUXWIUYVEVWJUHTZUYUGLUYVFU
+      YUGUHVWJUHVWJXMGGUHWGWEXKXLWJWKWLZWMVWJUVYKUHGUYUDUYUEWQSUVYLUXDWSRWRUXWE
+      UXWFWTSUVYLUWUOUWUPXAXBUVYLUWOTZUXWDUYVHUYVFUYUILUYVFUYUIUYVGWMVWJUVYKUHE
+      UYUDUYUEWQSUVYLUWOWSRWRUXVTUXWAWTSUVYLUWUQUWURXAXBUVYLUXOTZUXVSUYVIVWJUJT
+      ZUYUGLUYVJUYUGUJVWJUJVWJXNGGUJWGWEXOXPWJWKWLZWMVWJUVYKUJGUYUDUYUEWQSUVYLU
+      XOWSRWRUXVOUXVPWTSUVYLUWUSUWUTXAXBUVYLUXTTZUXVNUYVLUYVJUYUILUYVJUYUIUYVKW
+      MVWJUVYKUJEUYUDUYUEWQSUVYLUXTWSRWRUXVJUXVKWTSUVYLUWVAUWVBXAXBUVYLUXETZUXV
+      IUYVMUYVJUYVBLUYVJUYVBUYVKWMVWJUVYKUJIUYUDUYUEWQSUVYLUXEWSRWRUXVEUXVFWTSU
+      VYLUWVCUWVDXAXBUVYLUVGTZUXVDUYVNVWJUGTZUYUGLUYVOUYUGUGVWJUGVWJXQGGUGWGWEX
+      RXSWJWKWLZWMVWJUVYKUGGUYUDUYUEWQSUVYLUVGWSRWRUXUTUXVAWTSUVYLUWVEUWVFXAXBU
+      VYLUYMTZUXUSUYVQUYVOUYVBLUYVOUYVBUYVPWMVWJUVYKUGIUYUDUYUEWQSUVYLUYMWSRWRU
+      XUOUXUPWTSUVYLUWVGUWVHXAXBUVYLUYSTZUXUNUYVRUYVOUYUILUYVOUYUIUYVPWMVWJUVYK
+      UGEUYUDUYUEWQSUVYLUYSWSRWRUXUJUXUKWTSUVYLUWVIUWVJXAXBUVYLVUETZUXUIUYVSUYV
+      OUYUBLUYVOUYUBUYVPWMVWJUVYKUGCUYUDUYUEWQSUVYLVUEWSRWRUXUEUXUFWTSUVYLUWVKU
+      WVLXAXBUVYLVUITZUXUDUYVTVWJULTZUYUGLUYWAUYUGULVWJULVWJXTGGULWGWEYAYBWJWKW
+      LWMVWJUVYKULGUYUDUYUEWQSUVYLVUIWSRWRUWYTUXUAWTSUVYLUWVMUWVNXAXBUVYLUXJTZU
+      WYSUYWBVWJUKTZUYUGLUYWCUYUGUKVWJUKVWJYCGGUKWGWEYDYEWJWKWLZWMVWJUVYKUKGUYU
+      DUYUEWQSUVYLUXJWSRWRUWYOUWYPWTSUVYLUWVOUWVPXAXBUVYLVURTZUWYNUYWEUYWCUYVBL
+      UYWCUYVBUYWDWMVWJUVYKUKIUYUDUYUEWQSUVYLVURWSRWRUWYJUWYKWTSUVYLUWVQUWVRXAX
+      BUVYLVVBTZUWYIUYWFVWJUMTZUYUGLUYWGUYUGUMVWJUMVWJYFGGUMWGWEYHYGWJWKWLZWMVW
+      JUVYKUMGUYUDUYUEWQSUVYLVVBWSRWRUWYEUWYFWTSUVYLUWVSUWVTXAXBUVYLVVGTZUWYDUY
+      WIUYWGUYVBLUYWGUYVBUYWHWMVWJUVYKUMIUYUDUYUEWQSUVYLVVGWSRWRUWXTUWYAWTSUVYL
+      UWWAUWWBXAXBUVYLVUJTZUWXSUYWJUYWGUYUILUYWGUYUIUYWHWMVWJUVYKUMEUYUDUYUEWQS
+      UVYLVUJWSRWRUWXOUWXPWTSUVYLUWWCUWWDXAXBUVYLVVQTZUWXNUYWKVWJVVKTZUYUGLUYWL
+      UYUGVVKVWJVVKVWJVVKYIYJGCGWEWHWGYKYLWKWLZWMVWJUVYKVVKGUYUDUYUEWQSUVYLVVQW
+      SRWRUWXJUWXKWTSUVYLUWWEUWWFXAXBUVYLVVLTZUWXIUYWNUYWLUYUILUYWLUYUIUYWMWMVW
+      JUVYKVVKEUYUDUYUEWQSUVYLVVLWSRWRUWXEUWXFWTSUVYLUWWGUWWHXAXBUVYLVWETZUWXDU
+      YWOUYWLUYVBLUYWLUYVBUYWMWMVWJUVYKVVKIUYUDUYUEWQSUVYLVWEWSRWRUWWTUWXAWTSUV
+      YLUWWIUWWJXAXBUVYLVWITZUWWSUYWPUYWLUYUBLUYWLUYUBUYWMWMVWJUVYKVVKCUYUDUYUE
+      WQSUVYLVWIWSRWRUWWOUWWPWTSUVYLUWWKUWWLXAXBVXKUWWMUVYLVXKVWHMZVWNMZHUWWMVW
+      HVWNYSUYWQUWWKUYWRUWWLUYWQVWDMZVWGMZHUWWKVWDVWGYSUYWSUWWIUYWTUWWJUYWSVWAM
+      ZVWCMZHUWWIVWAVWCYSUYXAUWWGUYXBUWWHUYXAVVPMZVVTMZHUWWGVVPVVTYSUYXCUWWEUYX
+      DUWWFUYXCVVJMZVVOMZHUWWEVVJVVOYSUYXEUWWCUYXFUWWDUYXEVVFMZVVIMZHUWWCVVFVVI
+      YSUYXGUWWAUYXHUWWBUYXGVVAMZVVEMZHUWWAVVAVVEYSUYXIUWVSUYXJUWVTUYXIVUQMZVUT
+      MZHUWVSVUQVUTYSUYXKUWVQUYXLUWVRUYXKVUNMZVUPMZHUWVQVUNVUPYSUYXMUWVOUYXNUWV
+      PUYXMVUHMZVUMMZHUWVOVUHVUMYSUYXOUWVMUYXPUWVNUYXOVUDMZVUGMZHUWVMVUDVUGYSUY
+      XQUWVKUYXRUWVLUYXQUYRMZVUCMZHUWVKUYRVUCYSUYXSUWVIUYXTUWVJUYXSUYLMZUYQMZHU
+      WVIUYLUYQYSUYYAUWVGUYYBUWVHUYYAUYIMZUYKMZHUWVGUYIUYKYSUYYCUWVEUYYDUWVFUYY
+      CUYDMZUYHMZHUWVEUYDUYHYSUYYEUWVCUYYFUWVDUYYEUXSMZUYCMZHUWVCUXSUYCYSUYYGUW
+      VAUYYHUWVBUYYGUXNMZUXRMZHUWVAUXNUXRYSUYYIUWUSUYYJUWUTUYYIUXIMZUXMMZHUWUSU
+      XIUXMYSUYYKUWUQUYYLUWURUYYKUXCMZUXHMZHUWUQUXCUXHYSUYYMUWUOUYYNUWUPUYYMUWS
+      MZUXBMZHUWUOUWSUXBYSUYYOUWUMUYYPUWUNUYYOUWNMZUWRMZHUWUMUWNUWRYSUYYQUWUKUY
+      YRUWULUYYQUWGMZUWMMZHUWUKUWGUWMYSUYYSUWUIUYYTUWUJUYYSUWBMZUWFMZHUWUIUWBUW
+      FYSVUUAUWUGVUUBUWUHVUUAUVPMZUWAMZHUWUGUVPUWAYSVUUCUWUEVUUDUWUFVUUCUVKMZUV
+      OMZHUWUEUVKUVOYSVUUEUWUCVUUFUWUDVUUEUVFMZUVJMZHUWUCUVFUVJYSVUUGUWUAVUUHUW
+      UBVUUGUVAMZUVEMZHUWUAUVAUVEYSVUUIUVYSVUUJUVYTVUUIUUPMZUUTMZHUVYSUUPUUTYSV
+      UUKUVYQVUULUVYRVUUKUUJMZUUOMZHUVYQUUJUUOYSVUUMUVYOVUUNUVYPUUFUUHWUAYMUUKU
+      UMWVPYMYNYOUUGUURWXFYMYNYOUULUVCWYOYMYNYOUUQUVHXVCYMYNYOUVLUVMXWJYMYNYOUV
+      QUVSXXPYMYNYOUWCUWDYUAYMYNYOUWHUWKYVEYMYNYOUVRUWPYWHYMYNYOUWTUWPYWHYMYNYO
+      UXDUXFYYJYMYNYOUWOUXKUUUJYMYNYOUXOUXPUUVIYMYNYOUXTUYAUUWGYMYNYOUXEUYFUUXD
+      YMYNYOUVGUVHXVCYMYNYOUYMUYOUUYNYMYNYOUYSVUAUVUHYMYNYOVUEVUAUVUHYMYNYOVUIV
+      UKUVVLYMYNYOUXJUXKUUUJYMYNYOVURVUKUVVLYMYNYOVVBVVCUVWTYMYNYOVVGVVCUVWTYMY
+      NYOVUJVVMUVXNYMYNYOVVQVVRUVXTYMYNYOVVLVVMUVXNYMYNYOVWEVVRUVXTYMYNYOVWIVWL
+      UVYJYMYNYOYPXBYQYTYRUAUCVWOUBVWRUEUDVOAUUAWUBWUEUUBRVXAVWSBVWOVWOVSVOWOVW
+      TVWOKZVWTVWOVWRVBVUUOUUCUUDUUER $.
+  $}
+
+  ${
+    $( The machine for SW23 (exchange of the second and third entries) is a
+       Turing machine.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopsw23tm $p |- ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+        ( ( ( ( ( { <. <. 0 , 0 >. , <. <. 0 , 2 >. , 0 >. >. } u. { <. <. 0 ,
+        1 >. , <. <. 0 , 1 >. , 1 >. >. } ) u. { <. <. 0 , 2 >. , <. <. 1 , 4
+        >. , 1 >. >. } ) u. { <. <. 1 , 0 >. , <. <. ; 1 0 , 0 >. , -u 1 >. >.
+        } ) u. { <. <. 1 , 1 >. , <. <. 2 , 3 >. , 1 >. >. } ) u. { <. <. 1 , 2
+        >. , <. <. 6 , 1 >. , 1 >. >. } ) u. { <. <. 2 , 1 >. , <. <. 2 , 1 >.
+        , 1 >. >. } ) u. { <. <. 2 , 2 >. , <. <. 3 , 2 >. , 1 >. >. } ) u. {
+        <. <. 3 , 1 >. , <. <. 3 , 1 >. , 1 >. >. } ) u. { <. <. 3 , 3 >. , <.
+        <. 4 , 3 >. , -u 1 >. >. } ) u. { <. <. 3 , 2 >. , <. <. 4 , 2 >. , -u
+        1 >. >. } ) u. { <. <. 3 , 0 >. , <. <. 4 , 2 >. , -u 1 >. >. } ) u. {
+        <. <. 4 , 1 >. , <. <. 5 , 3 >. , -u 1 >. >. } ) u. { <. <. 4 , 2 >. ,
+        <. <. 8 , 1 >. , -u 1 >. >. } ) u. { <. <. 5 , 1 >. , <. <. 5 , 1 >. ,
+        -u 1 >. >. } ) u. { <. <. 5 , 2 >. , <. <. 5 , 2 >. , -u 1 >. >. } ) u.
+        { <. <. 5 , 3 >. , <. <. 1 , 3 >. , 1 >. >. } ) u. { <. <. 6 , 1 >. ,
+        <. <. 6 , 1 >. , 1 >. >. } ) u. { <. <. 6 , 3 >. , <. <. 7 , 3 >. , -u
+        1 >. >. } ) u. { <. <. 6 , 2 >. , <. <. 7 , 2 >. , -u 1 >. >. } ) u. {
+        <. <. 6 , 0 >. , <. <. 7 , 2 >. , -u 1 >. >. } ) u. { <. <. 7 , 1 >. ,
+        <. <. 9 , 2 >. , 1 >. >. } ) u. { <. <. 8 , 1 >. , <. <. 8 , 1 >. , -u
+        1 >. >. } ) u. { <. <. 8 , 3 >. , <. <. 9 , 2 >. , 1 >. >. } ) u. { <.
+        <. 9 , 1 >. , <. <. 9 , 1 >. , 1 >. >. } ) u. { <. <. 9 , 3 >. , <. <.
+        9 , 1 >. , 1 >. >. } ) u. { <. <. 9 , 2 >. , <. <. ; 1 0 , 2 >. , -u 1
+        >. >. } ) u. { <. <. ; 1 0 , 1 >. , <. <. ; 1 0 , 1 >. , -u 1 >. >. } )
+        u. { <. <. ; 1 0 , 2 >. , <. <. ; 1 0 , 2 >. , -u 1 >. >. } ) u. { <.
+        <. ; 1 0 , 3 >. , <. <. ; 1 0 , 1 >. , -u 1 >. >. } ) u. { <. <. ; 1 0
+        , 4 >. , <. <. ; 1 1 , 2 >. , -u 1 >. >. } ) u. { <. <. ; 1 1 , 1 >. ,
+        <. <. ; 1 1 , 1 >. , -u 1 >. >. } ) u. { <. <. ; 1 1 , 0 >. , <. <. ; 1
+        2 , 0 >. , 1 >. >. } ) e. TM $=
+      ( cc0 c2 c1 c3 c6 wcel 1ex wn wo opthne mpbir nelsn ax-mp mtbir wa pm3.2i
+      wne ioran elun orci cop csn cun c4 cdc cneg c5 c8 c7 ctm cdm cin wceq cn0
+      c9 cxp 0nn0 opelxpi mp2an ctp 2nn0 c0ex tpid2 tmsn 1nn0 tpid3 opex dmsnop
+      c0 ineq2i 0re 0lt1 ltneii necomi olci eleq2i disjsn eqtri tmun mp3an 4nn0
+      2pos 2ex 1re 1lt2 dmun uneq12i 10nn0 negex tpid1 3nn0 6nn0 3pos 1lt3 2lt3
+      3ex 2re 5nn0 4pos elexi 1lt4 2lt4 3lt4 8nn0 5pos 1lt5 2lt5 3lt5 4lt5 6pos
+      3re 4re 1lt6 2lt6 3lt6 4lt6 5re 5lt6 7nn0 9nn0 7pos 1lt7 2lt7 6re 7re 8re
+      1nn 10pos 1lt10 2lt10 3lt10 4lt10 5lt10 6lt10 7lt10 8lt10 9re 9lt10 11nn0
+      declti 3lt7 4lt7 5lt7 6lt7 8pos 1lt8 2lt8 3lt8 4lt8 5lt8 6lt8 7lt8 nn0rei
+      9pos 1lt9 2lt9 3lt9 4lt9 5lt9 6lt9 7lt9 8lt9 declt 12nn0 ) AAUAZABUAZAUAZ
+      UAUBZACUAZUVICUAZUAUBZUCZUVFCUDUAZCUAZUAUBZUCZCAUAZCAUEZAUAZCUFZUAZUAUBZU
+      CZCCUAZBDUAZCUAZUAUBZUCZCBUAZECUAZCUAZUAUBZUCZBCUAZUWNCUAZUAUBZUCZBBUAZDB
+      UAZCUAZUAUBZUCZDCUAZUXCCUAZUAUBZUCZDDUAZUDDUAZUVTUAZUAUBZUCZUWSUDBUAZUVTU
+      AZUAUBZUCZDAUAZUXMUAUBZUCZUDCUAZUGDUAZUVTUAZUAUBZUCZUXLUHCUAZUVTUAZUAUBZU
+      CZUGCUAZUYHUVTUAZUAUBZUCZUGBUAZUYLUVTUAZUAUBZUCZUXTCDUAZCUAZUAUBZUCZUWJUW
+      KUAUBZUCZEDUAZUIDUAZUVTUAZUAUBZUCZEBUAZUIBUAZUVTUAZUAUBZUCZEAUAZVUIUAUBZU
+      CZUICUAZUOBUAZCUAZUAUBZUCZUYDUYEUAUBZUCZUHDUAZVUQUAUBZUCZUOCUAZVVECUAZUAU
+      BZUCZUODUAZVVFUAUBZUCZVUPUVRBUAZUVTUAZUAUBZUCZUVRCUAZVVPUVTUAZUAUBZUCZVVL
+      VVMUAUBZUCZUVRDUAZVVQUAUBZUCZUVRUDUAZCCUEZBUAZUVTUAZUAUBZUCZVWFCUAZVWKUVT
+      UAZUAUBZUCZUJFZVWFAUAZCBUEZAUAZCUAZUAUBZUJFVWNUKZVWTUKZULZVIUMVWNVWTUCUJF
+      VWJUJFZVWMUJFVWJUKZVWMUKZULZVIUMVWOVWDUJFZVWIUJFVWDUKZVWIUKZULZVIUMVXDVWA
+      UJFZVWCUJFVWAUKZVWCUKZULZVIUMVXHVVSUJFZVVTUJFVVSUKZVVTUKZULZVIUMVXLVVOUJF
+      ZVVRUJFVVOUKZVVRUKZULZVIUMVXPVVKUJFZVVNUJFVVKUKZVVNUKZULZVIUMVXTVVHUJFZVV
+      JUJFVVHUKZVVJUKZULZVIUMVYDVVDUJFZVVGUJFVVDUKZVVGUKZULZVIUMVYHVVAUJFZVVCUJ
+      FVVAUKZVVCUKZULZVIUMVYLVUSUJFZVUTUJFVUSUKZVUTUKZULZVIUMVYPVUNUJFZVURUJFVU
+      NUKZVURUKZULZVIUMVYTVUKUJFZVUMUJFVUKUKZVUMUKZULZVIUMWUDVUFUJFZVUJUJFVUFUK
+      ZVUJUKZULZVIUMWUHVUAUJFZVUEUJFVUAUKZVUEUKZULZVIUMWULUYSUJFZUYTUJFUYSUKZUY
+      TUKZULZVIUMWUPUYOUJFZUYRUJFUYOUKZUYRUKZULZVIUMWUTUYKUJFZUYNUJFUYKUKZUYNUK
+      ZULZVIUMWVDUYGUJFZUYJUJFUYGUKZUYJUKZULZVIUMWVHUYCUJFZUYFUJFUYCUKZUYFUKZUL
+      ZVIUMWVLUXRUJFZUYBUJFUXRUKZUYBUKZULZVIUMWVPUXOUJFZUXQUJFUXOUKZUXQUKZULZVI
+      UMWVTUXKUJFZUXNUJFUXKUKZUXNUKZULZVIUMWWDUXFUJFZUXJUJFUXFUKZUXJUKZULZVIUMW
+      WHUXBUJFZUXEUJFUXBUKZUXEUKZULZVIUMWWLUWQUJFZUXAUJFUWQUKZUXAUKZULZVIUMWWPU
+      WMUJFZUWPUJFUWMUKZUWPUKZULZVIUMWWTUWHUJFZUWLUJFUWHUKZUWLUKZULZVIUMWXDUWCU
+      JFZUWGUJFUWCUKZUWGUKZULZVIUMWXHUVPUJFZUWBUJFUVPUKZUWBUKZULZVIUMWXLUVLUJFZ
+      UVOUJFUVLUKZUVOUKZULZVIUMWXPUVHUJFUVKUJFUVHUKZUVKUKZULZVIUMWXTUVEUVGAUNFZ
+      WYGUVEUNUNUPZFUQUQAAUNUNURUSUVFWYHFZAUVTACUTZFUVGWYHWYJUPZFWYGBUNFZWYIUQV
+      AABUNUNURUSZUVTACVBVCUVFAWYHWYJURUSVDUVIUVJWYGCUNFZUVIWYHFZUQVEACUNUNURUS
+      ZWYOCWYJFZUVJWYKFWYPUVTACGVFZUVICWYHWYJURUSVDWYFWYDUVIUBZULZVIWYEWYSWYDUV
+      IUVJUVICVGVHZVJWYTVIUMUVIWYDFZHXUBUVIUVEUBZFZUVIUVEQZXUDHXUEAAQZCAQZIXUGX
+      UFACACVKVLVMZVNZVOACAAVBGJKUVIUVELMWYDXUCUVIUVEUVGUVFAVGVHZVPNWYDUVIVQKVR
+      UVHUVKVSVTUVFUVNWYMUVMWYHFZWYQUVNWYKFWYNUDUNFZXUKVEWACUDUNUNURUSWYRUVMCWY
+      HWYJURUSVDWYCWYAUVFUBZULZVIWYBXUMWYAUVFUVNUVMCVGVHZVJXUNVIUMUVFWYAFZHXUPU
+      VFXUCWYSUCZFZXURUVFXUCFZUVFWYSFZIZXVAHXUSHZXUTHZOXVBXVCUVFUVEQZXVBXVDXUFB
+      AQZIXVEXUFABABVKWBVMZVNZVOABAAVBWCJKUVFUVELMUVFUVIQZXVCXVHXUFBCQZIXVIXUFC
+      BCBWDWEVMVNZVOABACVBWCJKUVFUVILMPXUSXUTRKUVFXUCWYSSNWYAXUQUVFWYAWYDWYEUCX
+      UQUVHUVKWFWYDXUCWYEWYSXUJXUAWGVRZVPNWYAUVFVQKVRUVLUVOVSVTUVQUWAWYNWYGUVQW
+      YHFVEUQCAUNUNURUSUVSWYHFZUVTWYJFZUWAWYKFUVRUNFZWYGXVLWHUQUVRAUNUNURUSUVTA
+      CCWIWJZUVSUVTWYHWYJURUSVDWXSWXQUVQUBZULZVIWXRXVPWXQUVQUWAUVSUVTVGVHZVJXVQ
+      VIUMUVQWXQFZHXVSUVQXUQXUMUCZFZXWAUVQXUQFZUVQXUMFZIZXWDHXWBHZXWCHZOXWEXWFX
+      WBUVQXUCFZUVQWYSFZIZXWIHXWGHZXWHHZOXWJXWKUVQUVEQZXWJXWLXUGXUFIXUGXUFXUITC
+      AAAGVBJKUVQUVELMUVQUVIQZXWKXWMXUGACQZIXUGXWNXUITCAACGVBJKUVQUVILMPXWGXWHR
+      KUVQXUCWYSSNUVQUVFQZXWFXWOXUGABQZIXUGXWPXUITCAABGVBJKUVQUVFLMPXWBXWCRKUVQ
+      XUQXUMSNWXQXVTUVQWXQWYAWYBUCXVTUVLUVOWFWYAXUQWYBXUMXVKXUOWGVRZVPNWXQUVQVQ
+      KVRUVPUWBVSVTUWDUWFWYNWYNUWDWYHFVEVECCUNUNURUSUWEWYHFZWYQUWFWYKFWYLDUNFZX
+      WRVAWKBDUNUNURUSWYRUWECWYHWYJURUSVDWXOWXMUWDUBZULZVIWXNXWTWXMUWDUWFUWECVG
+      VHZVJXXAVIUMUWDWXMFZHXXCUWDXVTXVPUCZFZXXEUWDXVTFZUWDXVPFZIZXXHHXXFHZXXGHZ
+      OXXIXXJXXFUWDXUQFZUWDXUMFZIZXXMHXXKHZXXLHZOXXNXXOXXKUWDXUCFZUWDWYSFZIZXXR
+      HXXPHZXXQHZOXXSXXTUWDUVEQZXXSXYAXUGXUGIXUGXUGXUITCCAAGGJKUWDUVELMUWDUVIQZ
+      XXTXYBXUGCCQZIXUGXYCXUITCCACGGJKUWDUVILMPXXPXXQRKUWDXUCWYSSNUWDUVFQZXXOXY
+      DXUGCBQZIXUGXYEXUITCCABGGJKUWDUVFLMPXXKXXLRKUWDXUQXUMSNUWDUVQQZXXJXYFXYCX
+      UGIXUGXYCXUIVOCCCAGGJKUWDUVQLMPXXFXXGRKUWDXVTXVPSNWXMXXDUWDWXMWXQWXRUCXXD
+      UVPUWBWFWXQXVTWXRXVPXWQXVRWGVRZVPNWXMUWDVQKVRUWCUWGVSVTUWIUWKWYNWYLUWIWYH
+      FVEVACBUNUNURUSUWJWYHFZWYQUWKWYKFEUNFZWYNXYHWLVEECUNUNURUSZWYRUWJCWYHWYJU
+      RUSZVDWXKWXIUWIUBZULZVIWXJXYLWXIUWIUWKUWJCVGZVHZVJXYMVIUMUWIWXIFZHXYPUWIX
+      XDXWTUCZFZXYRUWIXXDFZUWIXWTFZIZYUAHXYSHZXYTHZOYUBYUCXYSUWIXVTFZUWIXVPFZIZ
+      YUFHYUDHZYUEHZOYUGYUHYUDUWIXUQFZUWIXUMFZIZYUKHYUIHZYUJHZOYULYUMYUIUWIXUCF
+      ZUWIWYSFZIZYUPHYUNHZYUOHZOYUQYURUWIUVEQZYUQYUSXUGXVEIXUGXVEXUITCBAAGWCJKU
+      WIUVELMUWIUVIQZYURYUTXUGXVIIXUGXVIXUITCBACGWCJKUWIUVILMPYUNYUORKUWIXUCWYS
+      SNUWIUVFQZYUMYVAXUGBBQZIXUGYVBXUITCBABGWCJKUWIUVFLMPYUIYUJRKUWIXUQXUMSNUW
+      IUVQQZYUHYVCXYCXVEIXVEXYCXVGVOCBCAGWCJKUWIUVQLMPYUDYUERKUWIXVTXVPSNUWIUWD
+      QZYUCYVDXYCXVIIXVIXYCXVJVOCBCCGWCJKUWIUWDLMPXYSXYTRKUWIXXDXWTSNWXIXYQUWIW
+      XIWXMWXNUCXYQUWCUWGWFWXMXXDWXNXWTXYGXXBWGVRZVPNWXIUWIVQKVRUWHUWLVSVTUWNUW
+      OWYLWYNUWNWYHFZVAVEBCUNUNURUSZYVFWYQUWOWYKFYVGWYRUWNCWYHWYJURUSVDWXGWXEUW
+      NUBZULZVIWXFYVHWXEUWNUWOUWNCVGVHZVJYVIVIUMUWNWXEFZHYVKUWNXYQXYLUCZFZYVMUW
+      NXYQFZUWNXYLFZIZYVPHYVNHZYVOHZOYVQYVRYVNUWNXXDFZUWNXWTFZIZYWAHYVSHZYVTHZO
+      YWBYWCYVSUWNXVTFZUWNXVPFZIZYWFHYWDHZYWEHZOYWGYWHYWDUWNXUQFZUWNXUMFZIZYWKH
+      YWIHZYWJHZOYWLYWMYWIUWNXUCFZUWNWYSFZIZYWPHYWNHZYWOHZOYWQYWRUWNUVEQZYWQYWS
+      XVEXUGIXVEXUGXVGTBCAAWCGJKUWNUVELMUWNUVIQZYWRYWTXVEXYCIXVEXYCXVGTBCACWCGJ
+      KUWNUVILMPYWNYWORKUWNXUCWYSSNUWNUVFQZYWMYXAXVEXYEIXVEXYEXVGTBCABWCGJKUWNU
+      VFLMPYWIYWJRKUWNXUQXUMSNUWNUVQQZYWHYXBXVIXUGIXVIXUGXVJTBCCAWCGJKUWNUVQLMP
+      YWDYWERKUWNXVTXVPSNUWNUWDQZYWCYXCXVIXYCIXVIXYCXVJTBCCCWCGJKUWNUWDLMPYVSYV
+      TRKUWNXXDXWTSNUWNUWIQZYVRYXDXVIXYEIXVIXYEXVJTBCCBWCGJKUWNUWILMPYVNYVORKUW
+      NXYQXYLSNWXEYVLUWNWXEWXIWXJUCYVLUWHUWLWFWXIXYQWXJXYLYVEXYOWGVRZVPNWXEUWNV
+      QKVRUWMUWPVSVTUWRUWTWYLWYLUWRWYHFVAVABBUNUNURUSUWSWYHFZWYQUWTWYKFXWSWYLYX
+      FWKVADBUNUNURUSZWYRUWSCWYHWYJURUSVDWXCWXAUWRUBZULZVIWXBYXHWXAUWRUWTUWSCVG
+      VHZVJYXIVIUMUWRWXAFZHYXKUWRYVLYVHUCZFZYXMUWRYVLFZUWRYVHFZIZYXPHYXNHZYXOHZ
+      OYXQYXRYXNUWRXYQFZUWRXYLFZIZYYAHYXSHZYXTHZOYYBYYCYXSUWRXXDFZUWRXWTFZIZYYF
+      HYYDHZYYEHZOYYGYYHYYDUWRXVTFZUWRXVPFZIZYYKHYYIHZYYJHZOYYLYYMYYIUWRXUQFZUW
+      RXUMFZIZYYPHYYNHZYYOHZOYYQYYRYYNUWRXUCFZUWRWYSFZIZUUUAHYYSHZYYTHZOUUUBUUU
+      CUWRUVEQZUUUBUUUDXVEXVEIXVEXVEXVGTBBAAWCWCJKUWRUVELMUWRUVIQZUUUCUUUEXVEXV
+      IIXVEXVIXVGTBBACWCWCJKUWRUVILMPYYSYYTRKUWRXUCWYSSNUWRUVFQZYYRUUUFXVEYVBIX
+      VEYVBXVGTBBABWCWCJKUWRUVFLMPYYNYYORKUWRXUQXUMSNUWRUVQQZYYMUUUGXVIXVEIXVIX
+      VEXVJTBBCAWCWCJKUWRUVQLMPYYIYYJRKUWRXVTXVPSNUWRUWDQZYYHUUUHXVIXVIIXVIXVIX
+      VJTBBCCWCWCJKUWRUWDLMPYYDYYERKUWRXXDXWTSNUWRUWIQZYYCUUUIXVIYVBIXVIYVBXVJT
+      BBCBWCWCJKUWRUWILMPYXSYXTRKUWRXYQXYLSNUWRUWNQZYXRUUUJYVBXVIIXVIYVBXVJVOBB
+      BCWCWCJKUWRUWNLMPYXNYXORKUWRYVLYVHSNWXAYXLUWRWXAWXEWXFUCYXLUWMUWPWFWXEYVL
+      WXFYVHYXEYVJWGVRZVPNWXAUWRVQKVRUWQUXAVSVTUXCUXDXWSWYNUXCWYHFZWKVEDCUNUNUR
+      USZUUULWYQUXDWYKFUUUMWYRUXCCWYHWYJURUSVDWWSWWQUXCUBZULZVIWWRUUUNWWQUXCUXD
+      UXCCVGVHZVJUUUOVIUMUXCWWQFZHUUUQUXCYXLYXHUCZFZUUUSUXCYXLFZUXCYXHFZIZUUVBH
+      UUUTHZUUVAHZOUUVCUUVDUUUTUXCYVLFZUXCYVHFZIZUUVGHUUVEHZUUVFHZOUUVHUUVIUUVE
+      UXCXYQFZUXCXYLFZIZUUVLHUUVJHZUUVKHZOUUVMUUVNUUVJUXCXXDFZUXCXWTFZIZUUVQHUU
+      VOHZUUVPHZOUUVRUUVSUUVOUXCXVTFZUXCXVPFZIZUUWBHUUVTHZUUWAHZOUUWCUUWDUUVTUX
+      CXUQFZUXCXUMFZIZUUWGHUUWEHZUUWFHZOUUWHUUWIUUWEUXCXUCFZUXCWYSFZIZUUWLHUUWJ
+      HZUUWKHZOUUWMUUWNUXCUVEQZUUWMUUWODAQZXUGIUUWPXUGADADVKWMVMZVNZTDCAAWPGJKU
+      XCUVELMUXCUVIQZUUWNUUWSUUWPXYCIUUWPXYCUUWRTDCACWPGJKUXCUVILMPUUWJUUWKRKUX
+      CXUCWYSSNUXCUVFQZUUWIUUWTUUWPXYEIUUWPXYEUUWRTDCABWPGJKUXCUVFLMPUUWEUUWFRK
+      UXCXUQXUMSNUXCUVQQZUUWDUUXADCQZXUGIUUXBXUGCDCDWDWNVMVNZTDCCAWPGJKUXCUVQLM
+      PUUVTUUWARKUXCXVTXVPSNUXCUWDQZUUVSUUXDUUXBXYCIUUXBXYCUUXCTDCCCWPGJKUXCUWD
+      LMPUUVOUUVPRKUXCXXDXWTSNUXCUWIQZUUVNUUXEUUXBXYEIUUXBXYEUUXCTDCCBWPGJKUXCU
+      WILMPUUVJUUVKRKUXCXYQXYLSNUXCUWNQZUUVIUUXFDBQZXYCIUUXGXYCBDBDWQWOVMZVNZTD
+      CBCWPGJKUXCUWNLMPUUVEUUVFRKUXCYVLYVHSNUXCUWRQZUUVDUUXJUUXGXYEIUUXGXYEUUXI
+      TDCBBWPGJKUXCUWRLMPUUUTUUVARKUXCYXLYXHSNWWQUUURUXCWWQWXAWXBUCUUURUWQUXAWF
+      WXAYXLWXBYXHUUUKYXJWGVRZVPNWWQUXCVQKVRUXBUXEVSVTUXGUXIXWSXWSUXGWYHFWKWKDD
+      UNUNURUSUXHWYHFZXVMUXIWYKFXULXWSUUXLWAWKUDDUNUNURUSXVOUXHUVTWYHWYJURUSVDW
+      WOWWMUXGUBZULZVIWWNUUXMWWMUXGUXIUXHUVTVGVHZVJUUXNVIUMUXGWWMFZHUUXPUXGUUUR
+      UUUNUCZFZUUXRUXGUUURFZUXGUUUNFZIZUUYAHUUXSHZUUXTHZOUUYBUUYCUUXSUXGYXLFZUX
+      GYXHFZIZUUYFHUUYDHZUUYEHZOUUYGUUYHUUYDUXGYVLFZUXGYVHFZIZUUYKHUUYIHZUUYJHZ
+      OUUYLUUYMUUYIUXGXYQFZUXGXYLFZIZUUYPHUUYNHZUUYOHZOUUYQUUYRUUYNUXGXXDFZUXGX
+      WTFZIZUVUAHUUYSHZUUYTHZOUVUBUVUCUUYSUXGXVTFZUXGXVPFZIZUVUFHUVUDHZUVUEHZOU
+      VUGUVUHUVUDUXGXUQFZUXGXUMFZIZUVUKHUVUIHZUVUJHZOUVULUVUMUVUIUXGXUCFZUXGWYS
+      FZIZUVUPHUVUNHZUVUOHZOUVUQUVURUXGUVEQZUVUQUVUSUUWPUUWPIUUWPUUWPUUWRTDDAAW
+      PWPJKUXGUVELMUXGUVIQZUVURUVUTUUWPUUXBIUUWPUUXBUUWRTDDACWPWPJKUXGUVILMPUVU
+      NUVUORKUXGXUCWYSSNUXGUVFQZUVUMUVVAUUWPUUXGIUUWPUUXGUUWRTDDABWPWPJKUXGUVFL
+      MPUVUIUVUJRKUXGXUQXUMSNUXGUVQQZUVUHUVVBUUXBUUWPIUUXBUUWPUUXCTDDCAWPWPJKUX
+      GUVQLMPUVUDUVUERKUXGXVTXVPSNUXGUWDQZUVUCUVVCUUXBUUXBIUUXBUUXBUUXCTDDCCWPW
+      PJKUXGUWDLMPUUYSUUYTRKUXGXXDXWTSNUXGUWIQZUUYRUVVDUUXBUUXGIUUXBUUXGUUXCTDD
+      CBWPWPJKUXGUWILMPUUYNUUYORKUXGXYQXYLSNUXGUWNQZUUYMUVVEUUXGUUXBIUUXGUUXBUU
+      XITDDBCWPWPJKUXGUWNLMPUUYIUUYJRKUXGYVLYVHSNUXGUWRQZUUYHUVVFUUXGUUXGIUUXGU
+      UXGUUXITDDBBWPWPJKUXGUWRLMPUUYDUUYERKUXGYXLYXHSNUXGUXCQZUUYCUVVGDDQZUUXBI
+      UUXBUVVHUUXCVODDDCWPWPJKUXGUXCLMPUUXSUUXTRKUXGUUURUUUNSNWWMUUXQUXGWWMWWQW
+      WRUCUUXQUXBUXEWFWWQUUURWWRUUUNUUXKUUUPWGVRZVPNWWMUXGVQKVRUXFUXJVSVTUWSUXM
+      YXGUXLWYHFZXVMUXMWYKFXULWYLUVVJWAVAUDBUNUNURUSZXVOUXLUVTWYHWYJURUSZVDWWKW
+      WIUWSUBZULZVIWWJUVVMWWIUWSUXMUXLUVTVGZVHZVJUVVNVIUMUWSWWIFZHUVVQUWSUUXQUU
+      XMUCZFZUVVSUWSUUXQFZUWSUUXMFZIZUVWBHUVVTHZUVWAHZOUVWCUVWDUVVTUWSUUURFZUWS
+      UUUNFZIZUVWGHUVWEHZUVWFHZOUVWHUVWIUVWEUWSYXLFZUWSYXHFZIZUVWLHUVWJHZUVWKHZ
+      OUVWMUVWNUVWJUWSYVLFZUWSYVHFZIZUVWQHUVWOHZUVWPHZOUVWRUVWSUVWOUWSXYQFZUWSX
+      YLFZIZUVXBHUVWTHZUVXAHZOUVXCUVXDUVWTUWSXXDFZUWSXWTFZIZUVXGHUVXEHZUVXFHZOU
+      VXHUVXIUVXEUWSXVTFZUWSXVPFZIZUVXLHUVXJHZUVXKHZOUVXMUVXNUVXJUWSXUQFZUWSXUM
+      FZIZUVXQHUVXOHZUVXPHZOUVXRUVXSUVXOUWSXUCFZUWSWYSFZIZUVYBHUVXTHZUVYAHZOUVY
+      CUVYDUWSUVEQZUVYCUVYEUUWPXVEIUUWPXVEUUWRTDBAAWPWCJKUWSUVELMUWSUVIQZUVYDUV
+      YFUUWPXVIIUUWPXVIUUWRTDBACWPWCJKUWSUVILMPUVXTUVYARKUWSXUCWYSSNUWSUVFQZUVX
+      SUVYGUUWPYVBIUUWPYVBUUWRTDBABWPWCJKUWSUVFLMPUVXOUVXPRKUWSXUQXUMSNUWSUVQQZ
+      UVXNUVYHUUXBXVEIUUXBXVEUUXCTDBCAWPWCJKUWSUVQLMPUVXJUVXKRKUWSXVTXVPSNUWSUW
+      DQZUVXIUVYIUUXBXVIIUUXBXVIUUXCTDBCCWPWCJKUWSUWDLMPUVXEUVXFRKUWSXXDXWTSNUW
+      SUWIQZUVXDUVYJUUXBYVBIUUXBYVBUUXCTDBCBWPWCJKUWSUWILMPUVWTUVXARKUWSXYQXYLS
+      NUWSUWNQZUVWSUVYKUUXGXVIIUUXGXVIUUXITDBBCWPWCJKUWSUWNLMPUVWOUVWPRKUWSYVLY
+      VHSNUWSUWRQZUVWNUVYLUUXGYVBIUUXGYVBUUXITDBBBWPWCJKUWSUWRLMPUVWJUVWKRKUWSY
+      XLYXHSNUWSUXCQZUVWIUVYMUVVHXVIIXVIUVVHXVJVODBDCWPWCJKUWSUXCLMPUVWEUVWFRKU
+      WSUUURUUUNSNUWSUXGQZUVWDUVYNUVVHBDQZIUVYOUVVHUUXHVODBDDWPWCJKUWSUXGLMPUVV
+      TUVWARKUWSUUXQUUXMSNWWIUVVRUWSWWIWWMWWNUCUVVRUXFUXJWFWWMUUXQWWNUUXMUVVIUU
+      XOWGVRZVPNWWIUWSVQKVRUXKUXNVSVTUXPUXMXWSWYGUXPWYHFWKUQDAUNUNURUSUVVLVDWWG
+      WWEUXPUBZULZVIWWFUVYQWWEUXPUXMUVVOVHZVJUVYRVIUMUXPWWEFZHUVYTUXPUVVRUVVMUC
+      ZFZUWUBUXPUVVRFZUXPUVVMFZIZUWUEHUWUCHZUWUDHZOUWUFUWUGUWUCUXPUUXQFZUXPUUXM
+      FZIZUWUJHUWUHHZUWUIHZOUWUKUWULUWUHUXPUUURFZUXPUUUNFZIZUWUOHUWUMHZUWUNHZOU
+      WUPUWUQUWUMUXPYXLFZUXPYXHFZIZUWUTHUWURHZUWUSHZOUWVAUWVBUWURUXPYVLFZUXPYVH
+      FZIZUWVEHUWVCHZUWVDHZOUWVFUWVGUWVCUXPXYQFZUXPXYLFZIZUWVJHUWVHHZUWVIHZOUWV
+      KUWVLUWVHUXPXXDFZUXPXWTFZIZUWVOHUWVMHZUWVNHZOUWVPUWVQUWVMUXPXVTFZUXPXVPFZ
+      IZUWVTHUWVRHZUWVSHZOUWWAUWWBUWVRUXPXUQFZUXPXUMFZIZUWWEHUWWCHZUWWDHZOUWWFU
+      WWGUWWCUXPXUCFZUXPWYSFZIZUWWJHUWWHHZUWWIHZOUWWKUWWLUXPUVEQZUWWKUWWMUUWPXU
+      FIUUWPXUFUUWRTDAAAWPVBJKUXPUVELMUXPUVIQZUWWLUWWNUUWPXWNIUUWPXWNUUWRTDAACW
+      PVBJKUXPUVILMPUWWHUWWIRKUXPXUCWYSSNUXPUVFQZUWWGUWWOUUWPXWPIUUWPXWPUUWRTDA
+      ABWPVBJKUXPUVFLMPUWWCUWWDRKUXPXUQXUMSNUXPUVQQZUWWBUWWPUUXBXUFIUUXBXUFUUXC
+      TDACAWPVBJKUXPUVQLMPUWVRUWVSRKUXPXVTXVPSNUXPUWDQZUWVQUWWQUUXBXWNIUUXBXWNU
+      UXCTDACCWPVBJKUXPUWDLMPUWVMUWVNRKUXPXXDXWTSNUXPUWIQZUWVLUWWRUUXBXWPIUUXBX
+      WPUUXCTDACBWPVBJKUXPUWILMPUWVHUWVIRKUXPXYQXYLSNUXPUWNQZUWVGUWWSUUXGXWNIUU
+      XGXWNUUXITDABCWPVBJKUXPUWNLMPUWVCUWVDRKUXPYVLYVHSNUXPUWRQZUWVBUWWTUUXGXWP
+      IUUXGXWPUUXITDABBWPVBJKUXPUWRLMPUWURUWUSRKUXPYXLYXHSNUXPUXCQZUWUQUWXAUVVH
+      XWNIXWNUVVHXUHVODADCWPVBJKUXPUXCLMPUWUMUWUNRKUXPUUURUUUNSNUXPUXGQZUWULUWX
+      BUVVHADQZIUWXCUVVHUUWQVODADDWPVBJKUXPUXGLMPUWUHUWUIRKUXPUUXQUUXMSNUXPUWSQ
+      ZUWUGUWXDUVVHXWPIXWPUVVHXVFVODADBWPVBJKUXPUWSLMPUWUCUWUDRKUXPUVVRUVVMSNWW
+      EUWUAUXPWWEWWIWWJUCUWUAUXKUXNWFWWIUVVRWWJUVVMUVYPUVVPWGVRZVPNWWEUXPVQKVRU
+      XOUXQVSVTUXSUYAXULWYNUXSWYHFWAVEUDCUNUNURUSUXTWYHFZXVMUYAWYKFUGUNFZXWSUWX
+      FWRWKUGDUNUNURUSZXVOUXTUVTWYHWYJURUSVDWWCWWAUXSUBZULZVIWWBUWXIWWAUXSUYAUX
+      TUVTVGVHZVJUWXJVIUMUXSWWAFZHUWXLUXSUWUAUVYQUCZFZUWXNUXSUWUAFZUXSUVYQFZIZU
+      WXQHUWXOHZUWXPHZOUWXRUWXSUWXOUXSUVVRFZUXSUVVMFZIZUWYBHUWXTHZUWYAHZOUWYCUW
+      YDUWXTUXSUUXQFZUXSUUXMFZIZUWYGHUWYEHZUWYFHZOUWYHUWYIUWYEUXSUUURFZUXSUUUNF
+      ZIZUWYLHUWYJHZUWYKHZOUWYMUWYNUWYJUXSYXLFZUXSYXHFZIZUWYQHUWYOHZUWYPHZOUWYR
+      UWYSUWYOUXSYVLFZUXSYVHFZIZUXUBHUWYTHZUXUAHZOUXUCUXUDUWYTUXSXYQFZUXSXYLFZI
+      ZUXUGHUXUEHZUXUFHZOUXUHUXUIUXUEUXSXXDFZUXSXWTFZIZUXULHUXUJHZUXUKHZOUXUMUX
+      UNUXUJUXSXVTFZUXSXVPFZIZUXUQHUXUOHZUXUPHZOUXURUXUSUXUOUXSXUQFZUXSXUMFZIZU
+      XVBHUXUTHZUXVAHZOUXVCUXVDUXUTUXSXUCFZUXSWYSFZIZUXVGHUXVEHZUXVFHZOUXVHUXVI
+      UXSUVEQZUXVHUXVJUDAQZXUGIUXVKXUGAUDAUDVKWSVMVNZTUDCAAUDUNWAWTZGJKUXSUVELM
+      UXSUVIQZUXVIUXVNUXVKXYCIUXVKXYCUXVLTUDCACUXVMGJKUXSUVILMPUXVEUXVFRKUXSXUC
+      WYSSNUXSUVFQZUXVDUXVOUXVKXYEIUXVKXYEUXVLTUDCABUXVMGJKUXSUVFLMPUXUTUXVARKU
+      XSXUQXUMSNUXSUVQQZUXUSUXVPUDCQZXUGIUXVQXUGCUDCUDWDXAVMVNZTUDCCAUXVMGJKUXS
+      UVQLMPUXUOUXUPRKUXSXVTXVPSNUXSUWDQZUXUNUXVSUXVQXYCIUXVQXYCUXVRTUDCCCUXVMG
+      JKUXSUWDLMPUXUJUXUKRKUXSXXDXWTSNUXSUWIQZUXUIUXVTUXVQXYEIUXVQXYEUXVRTUDCCB
+      UXVMGJKUXSUWILMPUXUEUXUFRKUXSXYQXYLSNUXSUWNQZUXUDUXWAUDBQZXYCIUXWBXYCBUDB
+      UDWQXBVMVNZTUDCBCUXVMGJKUXSUWNLMPUWYTUXUARKUXSYVLYVHSNUXSUWRQZUWYSUXWDUXW
+      BXYEIUXWBXYEUXWCTUDCBBUXVMGJKUXSUWRLMPUWYOUWYPRKUXSYXLYXHSNUXSUXCQZUWYNUX
+      WEUDDQZXYCIUXWFXYCDUDDUDXKXCVMVNZTUDCDCUXVMGJKUXSUXCLMPUWYJUWYKRKUXSUUURU
+      UUNSNUXSUXGQZUWYIUXWHUXWFCDQZIUXWFUXWIUXWGTUDCDDUXVMGJKUXSUXGLMPUWYEUWYFR
+      KUXSUUXQUUXMSNUXSUWSQZUWYDUXWJUXWFXYEIUXWFXYEUXWGTUDCDBUXVMGJKUXSUWSLMPUW
+      XTUWYARKUXSUVVRUVVMSNUXSUXPQZUWXSUXWKUXWFXUGIUXWFXUGUXWGTUDCDAUXVMGJKUXSU
+      XPLMPUWXOUWXPRKUXSUWUAUVYQSNWWAUWXMUXSWWAWWEWWFUCUWXMUXOUXQWFWWEUWUAWWFUV
+      YQUWXEUVYSWGVRZVPNWWAUXSVQKVRUXRUYBVSVTUXLUYEUVVKUYDWYHFZXVMUYEWYKFUHUNFZ
+      WYNUXWMXDVEUHCUNUNURUSZXVOUYDUVTWYHWYJURUSZVDWVSWVQUXLUBZULZVIWVRUXWQWVQU
+      XLUYEUYDUVTVGZVHZVJUXWRVIUMUXLWVQFZHUXXAUXLUWXMUWXIUCZFZUXXCUXLUWXMFZUXLU
+      WXIFZIZUXXFHUXXDHZUXXEHZOUXXGUXXHUXXDUXLUWUAFZUXLUVYQFZIZUXXKHUXXIHZUXXJH
+      ZOUXXLUXXMUXXIUXLUVVRFZUXLUVVMFZIZUXXPHUXXNHZUXXOHZOUXXQUXXRUXXNUXLUUXQFZ
+      UXLUUXMFZIZUXYAHUXXSHZUXXTHZOUXYBUXYCUXXSUXLUUURFZUXLUUUNFZIZUXYFHUXYDHZU
+      XYEHZOUXYGUXYHUXYDUXLYXLFZUXLYXHFZIZUXYKHUXYIHZUXYJHZOUXYLUXYMUXYIUXLYVLF
+      ZUXLYVHFZIZUXYPHUXYNHZUXYOHZOUXYQUXYRUXYNUXLXYQFZUXLXYLFZIZUYUAHUXYSHZUXY
+      THZOUYUBUYUCUXYSUXLXXDFZUXLXWTFZIZUYUFHUYUDHZUYUEHZOUYUGUYUHUYUDUXLXVTFZU
+      XLXVPFZIZUYUKHUYUIHZUYUJHZOUYULUYUMUYUIUXLXUQFZUXLXUMFZIZUYUPHUYUNHZUYUOH
+      ZOUYUQUYURUYUNUXLXUCFZUXLWYSFZIZUYVAHUYUSHZUYUTHZOUYVBUYVCUXLUVEQZUYVBUYV
+      DUXVKXVEIUXVKXVEUXVLTUDBAAUXVMWCJKUXLUVELMUXLUVIQZUYVCUYVEUXVKXVIIUXVKXVI
+      UXVLTUDBACUXVMWCJKUXLUVILMPUYUSUYUTRKUXLXUCWYSSNUXLUVFQZUYURUYVFUXVKYVBIU
+      XVKYVBUXVLTUDBABUXVMWCJKUXLUVFLMPUYUNUYUORKUXLXUQXUMSNUXLUVQQZUYUMUYVGUXV
+      QXVEIUXVQXVEUXVRTUDBCAUXVMWCJKUXLUVQLMPUYUIUYUJRKUXLXVTXVPSNUXLUWDQZUYUHU
+      YVHUXVQXVIIUXVQXVIUXVRTUDBCCUXVMWCJKUXLUWDLMPUYUDUYUERKUXLXXDXWTSNUXLUWIQ
+      ZUYUCUYVIUXVQYVBIUXVQYVBUXVRTUDBCBUXVMWCJKUXLUWILMPUXYSUXYTRKUXLXYQXYLSNU
+      XLUWNQZUXYRUYVJUXWBXVIIUXWBXVIUXWCTUDBBCUXVMWCJKUXLUWNLMPUXYNUXYORKUXLYVL
+      YVHSNUXLUWRQZUXYMUYVKUXWBYVBIUXWBYVBUXWCTUDBBBUXVMWCJKUXLUWRLMPUXYIUXYJRK
+      UXLYXLYXHSNUXLUXCQZUXYHUYVLUXWFXVIIUXWFXVIUXWGTUDBDCUXVMWCJKUXLUXCLMPUXYD
+      UXYERKUXLUUURUUUNSNUXLUXGQZUXYCUYVMUXWFUVYOIUXWFUVYOUXWGTUDBDDUXVMWCJKUXL
+      UXGLMPUXXSUXXTRKUXLUUXQUUXMSNUXLUWSQZUXXRUYVNUXWFYVBIUXWFYVBUXWGTUDBDBUXV
+      MWCJKUXLUWSLMPUXXNUXXORKUXLUVVRUVVMSNUXLUXPQZUXXMUYVOUXWFXVEIUXWFXVEUXWGT
+      UDBDAUXVMWCJKUXLUXPLMPUXXIUXXJRKUXLUWUAUVYQSNUXLUXSQZUXXHUYVPUDUDQZXVIIXV
+      IUYVQXVJVOUDBUDCUXVMWCJKUXLUXSLMPUXXDUXXERKUXLUWXMUWXISNWVQUXXBUXLWVQWWAW
+      WBUCUXXBUXRUYBWFWWAUWXMWWBUWXIUXWLUWXKWGVRZVPNWVQUXLVQKVRUYCUYFVSVTUYHUYI
+      UWXGWYNUYHWYHFZWRVEUGCUNUNURUSZUYVSXVMUYIWYKFUYVTXVOUYHUVTWYHWYJURUSVDWVO
+      WVMUYHUBZULZVIWVNUYWAWVMUYHUYIUYHUVTVGVHZVJUYWBVIUMUYHWVMFZHUYWDUYHUXXBUX
+      WQUCZFZUYWFUYHUXXBFZUYHUXWQFZIZUYWIHUYWGHZUYWHHZOUYWJUYWKUYWGUYHUWXMFZUYH
+      UWXIFZIZUYWNHUYWLHZUYWMHZOUYWOUYWPUYWLUYHUWUAFZUYHUVYQFZIZUYWSHUYWQHZUYWR
+      HZOUYWTUYXAUYWQUYHUVVRFZUYHUVVMFZIZUYXDHUYXBHZUYXCHZOUYXEUYXFUYXBUYHUUXQF
+      ZUYHUUXMFZIZUYXIHUYXGHZUYXHHZOUYXJUYXKUYXGUYHUUURFZUYHUUUNFZIZUYXNHUYXLHZ
+      UYXMHZOUYXOUYXPUYXLUYHYXLFZUYHYXHFZIZUYXSHUYXQHZUYXRHZOUYXTUYYAUYXQUYHYVL
+      FZUYHYVHFZIZUYYDHUYYBHZUYYCHZOUYYEUYYFUYYBUYHXYQFZUYHXYLFZIZUYYIHUYYGHZUY
+      YHHZOUYYJUYYKUYYGUYHXXDFZUYHXWTFZIZUYYNHUYYLHZUYYMHZOUYYOUYYPUYYLUYHXVTFZ
+      UYHXVPFZIZUYYSHUYYQHZUYYRHZOUYYTVUUAUYYQUYHXUQFZUYHXUMFZIZVUUDHVUUBHZVUUC
+      HZOVUUEVUUFVUUBUYHXUCFZUYHWYSFZIZVUUIHVUUGHZVUUHHZOVUUJVUUKUYHUVEQZVUUJVU
+      ULUGAQZXUGIVUUMXUGAUGAUGVKXEVMVNZTUGCAAUGUNWRWTZGJKUYHUVELMUYHUVIQZVUUKVU
+      UPVUUMXYCIVUUMXYCVUUNTUGCACVUUOGJKUYHUVILMPVUUGVUUHRKUYHXUCWYSSNUYHUVFQZV
+      UUFVUUQVUUMXYEIVUUMXYEVUUNTUGCABVUUOGJKUYHUVFLMPVUUBVUUCRKUYHXUQXUMSNUYHU
+      VQQZVUUAVUURUGCQZXUGIVUUSXUGCUGCUGWDXFVMVNZTUGCCAVUUOGJKUYHUVQLMPUYYQUYYR
+      RKUYHXVTXVPSNUYHUWDQZUYYPVUVAVUUSXYCIVUUSXYCVUUTTUGCCCVUUOGJKUYHUWDLMPUYY
+      LUYYMRKUYHXXDXWTSNUYHUWIQZUYYKVUVBVUUSXYEIVUUSXYEVUUTTUGCCBVUUOGJKUYHUWIL
+      MPUYYGUYYHRKUYHXYQXYLSNUYHUWNQZUYYFVUVCUGBQZXYCIVUVDXYCBUGBUGWQXGVMVNZTUG
+      CBCVUUOGJKUYHUWNLMPUYYBUYYCRKUYHYVLYVHSNUYHUWRQZUYYAVUVFVUVDXYEIVUVDXYEVU
+      VETUGCBBVUUOGJKUYHUWRLMPUYXQUYXRRKUYHYXLYXHSNUYHUXCQZUYXPVUVGUGDQZXYCIVUV
+      HXYCDUGDUGXKXHVMVNZTUGCDCVUUOGJKUYHUXCLMPUYXLUYXMRKUYHUUURUUUNSNUYHUXGQZU
+      YXKVUVJVUVHUXWIIVUVHUXWIVUVITUGCDDVUUOGJKUYHUXGLMPUYXGUYXHRKUYHUUXQUUXMSN
+      UYHUWSQZUYXFVUVKVUVHXYEIVUVHXYEVUVITUGCDBVUUOGJKUYHUWSLMPUYXBUYXCRKUYHUVV
+      RUVVMSNUYHUXPQZUYXAVUVLVUVHXUGIVUVHXUGVUVITUGCDAVUUOGJKUYHUXPLMPUYWQUYWRR
+      KUYHUWUAUVYQSNUYHUXSQZUYWPVUVMUGUDQZXYCIVUVNXYCUDUGUDUGXLXIVMVNZTUGCUDCVU
+      UOGJKUYHUXSLMPUYWLUYWMRKUYHUWXMUWXISNUYHUXLQZUYWKVUVPVUVNXYEIVUVNXYEVUVOT
+      UGCUDBVUUOGJKUYHUXLLMPUYWGUYWHRKUYHUXXBUXWQSNWVMUYWEUYHWVMWVQWVRUCUYWEUYC
+      UYFWFWVQUXXBWVRUXWQUYVRUXWTWGVRZVPNWVMUYHVQKVRUYGUYJVSVTUYLUYMUWXGWYLUYLW
+      YHFZWRVAUGBUNUNURUSZVUVRXVMUYMWYKFVUVSXVOUYLUVTWYHWYJURUSVDWVKWVIUYLUBZUL
+      ZVIWVJVUVTWVIUYLUYMUYLUVTVGVHZVJVUWAVIUMUYLWVIFZHVUWCUYLUYWEUYWAUCZFZVUWE
+      UYLUYWEFZUYLUYWAFZIZVUWHHVUWFHZVUWGHZOVUWIVUWJVUWFUYLUXXBFZUYLUXWQFZIZVUW
+      MHVUWKHZVUWLHZOVUWNVUWOVUWKUYLUWXMFZUYLUWXIFZIZVUWRHVUWPHZVUWQHZOVUWSVUWT
+      VUWPUYLUWUAFZUYLUVYQFZIZVUXCHVUXAHZVUXBHZOVUXDVUXEVUXAUYLUVVRFZUYLUVVMFZI
+      ZVUXHHVUXFHZVUXGHZOVUXIVUXJVUXFUYLUUXQFZUYLUUXMFZIZVUXMHVUXKHZVUXLHZOVUXN
+      VUXOVUXKUYLUUURFZUYLUUUNFZIZVUXRHVUXPHZVUXQHZOVUXSVUXTVUXPUYLYXLFZUYLYXHF
+      ZIZVUYCHVUYAHZVUYBHZOVUYDVUYEVUYAUYLYVLFZUYLYVHFZIZVUYHHVUYFHZVUYGHZOVUYI
+      VUYJVUYFUYLXYQFZUYLXYLFZIZVUYMHVUYKHZVUYLHZOVUYNVUYOVUYKUYLXXDFZUYLXWTFZI
+      ZVUYRHVUYPHZVUYQHZOVUYSVUYTVUYPUYLXVTFZUYLXVPFZIZVVUCHVVUAHZVVUBHZOVVUDVV
+      UEVVUAUYLXUQFZUYLXUMFZIZVVUHHVVUFHZVVUGHZOVVUIVVUJVVUFUYLXUCFZUYLWYSFZIZV
+      VUMHVVUKHZVVULHZOVVUNVVUOUYLUVEQZVVUNVVUPVUUMXVEIVUUMXVEVUUNTUGBAAVUUOWCJ
+      KUYLUVELMUYLUVIQZVVUOVVUQVUUMXVIIVUUMXVIVUUNTUGBACVUUOWCJKUYLUVILMPVVUKVV
+      ULRKUYLXUCWYSSNUYLUVFQZVVUJVVURVUUMYVBIVUUMYVBVUUNTUGBABVUUOWCJKUYLUVFLMP
+      VVUFVVUGRKUYLXUQXUMSNUYLUVQQZVVUEVVUSVUUSXVEIVUUSXVEVUUTTUGBCAVUUOWCJKUYL
+      UVQLMPVVUAVVUBRKUYLXVTXVPSNUYLUWDQZVUYTVVUTVUUSXVIIVUUSXVIVUUTTUGBCCVUUOW
+      CJKUYLUWDLMPVUYPVUYQRKUYLXXDXWTSNUYLUWIQZVUYOVVVAVUUSYVBIVUUSYVBVUUTTUGBC
+      BVUUOWCJKUYLUWILMPVUYKVUYLRKUYLXYQXYLSNUYLUWNQZVUYJVVVBVUVDXVIIVUVDXVIVUV
+      ETUGBBCVUUOWCJKUYLUWNLMPVUYFVUYGRKUYLYVLYVHSNUYLUWRQZVUYEVVVCVUVDYVBIVUVD
+      YVBVUVETUGBBBVUUOWCJKUYLUWRLMPVUYAVUYBRKUYLYXLYXHSNUYLUXCQZVUXTVVVDVUVHXV
+      IIVUVHXVIVUVITUGBDCVUUOWCJKUYLUXCLMPVUXPVUXQRKUYLUUURUUUNSNUYLUXGQZVUXOVV
+      VEVUVHUVYOIVUVHUVYOVUVITUGBDDVUUOWCJKUYLUXGLMPVUXKVUXLRKUYLUUXQUUXMSNUYLU
+      WSQZVUXJVVVFVUVHYVBIVUVHYVBVUVITUGBDBVUUOWCJKUYLUWSLMPVUXFVUXGRKUYLUVVRUV
+      VMSNUYLUXPQZVUXEVVVGVUVHXVEIVUVHXVEVUVITUGBDAVUUOWCJKUYLUXPLMPVUXAVUXBRKU
+      YLUWUAUVYQSNUYLUXSQZVUWTVVVHVUVNXVIIVUVNXVIVUVOTUGBUDCVUUOWCJKUYLUXSLMPVU
+      WPVUWQRKUYLUWXMUWXISNUYLUXLQZVUWOVVVIVUVNYVBIVUVNYVBVUVOTUGBUDBVUUOWCJKUY
+      LUXLLMPVUWKVUWLRKUYLUXXBUXWQSNUYLUYHQZVUWJVVVJUGUGQZXVIIXVIVVVKXVJVOUGBUG
+      CVUUOWCJKUYLUYHLMPVUWFVUWGRKUYLUYWEUYWASNWVIVUWDUYLWVIWVMWVNUCVUWDUYGUYJW
+      FWVMUYWEWVNUYWAVUVQUYWCWGVRZVPNWVIUYLVQKVRUYKUYNVSVTUXTUYQUWXHUYPWYHFZWYQ
+      UYQWYKFWYNXWSVVVMVEWKCDUNUNURUSWYRUYPCWYHWYJURUSVDWVGWVEUXTUBZULZVIWVFVVV
+      NWVEUXTUYQUYPCVGVHZVJVVVOVIUMUXTWVEFZHVVVQUXTVUWDVUVTUCZFZVVVSUXTVUWDFZUX
+      TVUVTFZIZVVWBHVVVTHZVVWAHZOVVWCVVWDVVVTUXTUYWEFZUXTUYWAFZIZVVWGHVVWEHZVVW
+      FHZOVVWHVVWIVVWEUXTUXXBFZUXTUXWQFZIZVVWLHVVWJHZVVWKHZOVVWMVVWNVVWJUXTUWXM
+      FZUXTUWXIFZIZVVWQHVVWOHZVVWPHZOVVWRVVWSVVWOUXTUWUAFZUXTUVYQFZIZVVXBHVVWTH
+      ZVVXAHZOVVXCVVXDVVWTUXTUVVRFZUXTUVVMFZIZVVXGHVVXEHZVVXFHZOVVXHVVXIVVXEUXT
+      UUXQFZUXTUUXMFZIZVVXLHVVXJHZVVXKHZOVVXMVVXNVVXJUXTUUURFZUXTUUUNFZIZVVXQHV
+      VXOHZVVXPHZOVVXRVVXSVVXOUXTYXLFZUXTYXHFZIZVVYBHVVXTHZVVYAHZOVVYCVVYDVVXTU
+      XTYVLFZUXTYVHFZIZVVYGHVVYEHZVVYFHZOVVYHVVYIVVYEUXTXYQFZUXTXYLFZIZVVYLHVVY
+      JHZVVYKHZOVVYMVVYNVVYJUXTXXDFZUXTXWTFZIZVVYQHVVYOHZVVYPHZOVVYRVVYSVVYOUXT
+      XVTFZUXTXVPFZIZVWUBHVVYTHZVWUAHZOVWUCVWUDVVYTUXTXUQFZUXTXUMFZIZVWUGHVWUEH
+      ZVWUFHZOVWUHVWUIVWUEUXTXUCFZUXTWYSFZIZVWULHVWUJHZVWUKHZOVWUMVWUNUXTUVEQZV
+      WUMVWUOVUUMUUWPIVUUMUUWPVUUNTUGDAAVUUOWPJKUXTUVELMUXTUVIQZVWUNVWUPVUUMUUX
+      BIVUUMUUXBVUUNTUGDACVUUOWPJKUXTUVILMPVWUJVWUKRKUXTXUCWYSSNUXTUVFQZVWUIVWU
+      QVUUMUUXGIVUUMUUXGVUUNTUGDABVUUOWPJKUXTUVFLMPVWUEVWUFRKUXTXUQXUMSNUXTUVQQ
+      ZVWUDVWURVUUSUUWPIVUUSUUWPVUUTTUGDCAVUUOWPJKUXTUVQLMPVVYTVWUARKUXTXVTXVPS
+      NUXTUWDQZVVYSVWUSVUUSUUXBIVUUSUUXBVUUTTUGDCCVUUOWPJKUXTUWDLMPVVYOVVYPRKUX
+      TXXDXWTSNUXTUWIQZVVYNVWUTVUUSUUXGIVUUSUUXGVUUTTUGDCBVUUOWPJKUXTUWILMPVVYJ
+      VVYKRKUXTXYQXYLSNUXTUWNQZVVYIVWVAVUVDUUXBIVUVDUUXBVUVETUGDBCVUUOWPJKUXTUW
+      NLMPVVYEVVYFRKUXTYVLYVHSNUXTUWRQZVVYDVWVBVUVDUUXGIVUVDUUXGVUVETUGDBBVUUOW
+      PJKUXTUWRLMPVVXTVVYARKUXTYXLYXHSNUXTUXCQZVVXSVWVCVUVHUUXBIVUVHUUXBVUVITUG
+      DDCVUUOWPJKUXTUXCLMPVVXOVVXPRKUXTUUURUUUNSNUXTUXGQZVVXNVWVDVUVHUVVHIVUVHU
+      VVHVUVITUGDDDVUUOWPJKUXTUXGLMPVVXJVVXKRKUXTUUXQUUXMSNUXTUWSQZVVXIVWVEVUVH
+      UUXGIVUVHUUXGVUVITUGDDBVUUOWPJKUXTUWSLMPVVXEVVXFRKUXTUVVRUVVMSNUXTUXPQZVV
+      XDVWVFVUVHUUWPIVUVHUUWPVUVITUGDDAVUUOWPJKUXTUXPLMPVVWTVVXARKUXTUWUAUVYQSN
+      UXTUXSQZVVWSVWVGVUVNUUXBIVUVNUUXBVUVOTUGDUDCVUUOWPJKUXTUXSLMPVVWOVVWPRKUX
+      TUWXMUWXISNUXTUXLQZVVWNVWVHVUVNUUXGIVUVNUUXGVUVOTUGDUDBVUUOWPJKUXTUXLLMPV
+      VWJVVWKRKUXTUXXBUXWQSNUXTUYHQZVVWIVWVIVVVKUUXBIUUXBVVVKUUXCVOUGDUGCVUUOWP
+      JKUXTUYHLMPVVWEVVWFRKUXTUYWEUYWASNUXTUYLQZVVWDVWVJVVVKUUXGIUUXGVVVKUUXIVO
+      UGDUGBVUUOWPJKUXTUYLLMPVVVTVVWARKUXTVUWDVUVTSNWVEVVVRUXTWVEWVIWVJUCVVVRUY
+      KUYNWFWVIVUWDWVJVUVTVVVLVUWBWGVRZVPNWVEUXTVQKVRUYOUYRVSVTUWJUWKXYJXYKVDWV
+      CWVAUWJUBZULZVIWVBVWVLWVAUWJUWKXYNVHZVJVWVMVIUMUWJWVAFZHVWVOUWJVVVRVVVNUC
+      ZFZVWVQUWJVVVRFZUWJVVVNFZIZVWVTHVWVRHZVWVSHZOVWWAVWWBVWVRUWJVUWDFZUWJVUVT
+      FZIZVWWEHVWWCHZVWWDHZOVWWFVWWGVWWCUWJUYWEFZUWJUYWAFZIZVWWJHVWWHHZVWWIHZOV
+      WWKVWWLVWWHUWJUXXBFZUWJUXWQFZIZVWWOHVWWMHZVWWNHZOVWWPVWWQVWWMUWJUWXMFZUWJ
+      UWXIFZIZVWWTHVWWRHZVWWSHZOVWXAVWXBVWWRUWJUWUAFZUWJUVYQFZIZVWXEHVWXCHZVWXD
+      HZOVWXFVWXGVWXCUWJUVVRFZUWJUVVMFZIZVWXJHVWXHHZVWXIHZOVWXKVWXLVWXHUWJUUXQF
+      ZUWJUUXMFZIZVWXOHVWXMHZVWXNHZOVWXPVWXQVWXMUWJUUURFZUWJUUUNFZIZVWXTHVWXRHZ
+      VWXSHZOVWYAVWYBVWXRUWJYXLFZUWJYXHFZIZVWYEHVWYCHZVWYDHZOVWYFVWYGVWYCUWJYVL
+      FZUWJYVHFZIZVWYJHVWYHHZVWYIHZOVWYKVWYLVWYHUWJXYQFZUWJXYLFZIZVWYOHVWYMHZVW
+      YNHZOVWYPVWYQVWYMUWJXXDFZUWJXWTFZIZVWYTHVWYRHZVWYSHZOVXUAVXUBVWYRUWJXVTFZ
+      UWJXVPFZIZVXUEHVXUCHZVXUDHZOVXUFVXUGVXUCUWJXUQFZUWJXUMFZIZVXUJHVXUHHZVXUI
+      HZOVXUKVXULVXUHUWJXUCFZUWJWYSFZIZVXUOHVXUMHZVXUNHZOVXUPVXUQUWJUVEQZVXUPVX
+      UREAQZXUGIVXUSXUGAEAEVKXJVMVNZTECAAEUNWLWTZGJKUWJUVELMUWJUVIQZVXUQVXVBVXU
+      SXYCIVXUSXYCVXUTTECACVXVAGJKUWJUVILMPVXUMVXUNRKUWJXUCWYSSNUWJUVFQZVXULVXV
+      CVXUSXYEIVXUSXYEVXUTTECABVXVAGJKUWJUVFLMPVXUHVXUIRKUWJXUQXUMSNUWJUVQQZVXU
+      GVXVDECQZXUGIVXVEXUGCECEWDXMVMVNZTECCAVXVAGJKUWJUVQLMPVXUCVXUDRKUWJXVTXVP
+      SNUWJUWDQZVXUBVXVGVXVEXYCIVXVEXYCVXVFTECCCVXVAGJKUWJUWDLMPVWYRVWYSRKUWJXX
+      DXWTSNUWJUWIQZVWYQVXVHVXVEXYEIVXVEXYEVXVFTECCBVXVAGJKUWJUWILMPVWYMVWYNRKU
+      WJXYQXYLSNUWJUWNQZVWYLVXVIEBQZXYCIVXVJXYCBEBEWQXNVMVNZTECBCVXVAGJKUWJUWNL
+      MPVWYHVWYIRKUWJYVLYVHSNUWJUWRQZVWYGVXVLVXVJXYEIVXVJXYEVXVKTECBBVXVAGJKUWJ
+      UWRLMPVWYCVWYDRKUWJYXLYXHSNUWJUXCQZVWYBVXVMEDQZXYCIVXVNXYCDEDEXKXOVMVNZTE
+      CDCVXVAGJKUWJUXCLMPVWXRVWXSRKUWJUUURUUUNSNUWJUXGQZVWXQVXVPVXVNUXWIIVXVNUX
+      WIVXVOTECDDVXVAGJKUWJUXGLMPVWXMVWXNRKUWJUUXQUUXMSNUWJUWSQZVWXLVXVQVXVNXYE
+      IVXVNXYEVXVOTECDBVXVAGJKUWJUWSLMPVWXHVWXIRKUWJUVVRUVVMSNUWJUXPQZVWXGVXVRV
+      XVNXUGIVXVNXUGVXVOTECDAVXVAGJKUWJUXPLMPVWXCVWXDRKUWJUWUAUVYQSNUWJUXSQZVWX
+      BVXVSEUDQZXYCIVXVTXYCUDEUDEXLXPVMVNZTECUDCVXVAGJKUWJUXSLMPVWWRVWWSRKUWJUW
+      XMUWXISNUWJUXLQZVWWQVXWBVXVTXYEIVXVTXYEVXWATECUDBVXVAGJKUWJUXLLMPVWWMVWWN
+      RKUWJUXXBUXWQSNUWJUYHQZVWWLVXWCEUGQZXYCIVXWDXYCUGEUGEXQXRVMVNZTECUGCVXVAG
+      JKUWJUYHLMPVWWHVWWIRKUWJUYWEUYWASNUWJUYLQZVWWGVXWFVXWDXYEIVXWDXYEVXWETECU
+      GBVXVAGJKUWJUYLLMPVWWCVWWDRKUWJVUWDVUVTSNUWJUXTQZVWWBVXWGVXWDUXWIIVXWDUXW
+      IVXWETECUGDVXVAGJKUWJUXTLMPVWVRVWVSRKUWJVVVRVVVNSNWVAVWVPUWJWVAWVEWVFUCVW
+      VPUYOUYRWFWVEVVVRWVFVVVNVWVKVVVPWGVRZVPNWVAUWJVQKVRUYSUYTVSVTVUBVUDXYIXWS
+      VUBWYHFWLWKEDUNUNURUSVUCWYHFZXVMVUDWYKFUIUNFZXWSVXWIXSWKUIDUNUNURUSXVOVUC
+      UVTWYHWYJURUSVDWUSWUQVUBUBZULZVIWURVXWKWUQVUBVUDVUCUVTVGVHZVJVXWLVIUMVUBW
+      UQFZHVXWNVUBVWVPVWVLUCZFZVXWPVUBVWVPFZVUBVWVLFZIZVXWSHVXWQHZVXWRHZOVXWTVX
+      XAVXWQVUBVVVRFZVUBVVVNFZIZVXXDHVXXBHZVXXCHZOVXXEVXXFVXXBVUBVUWDFZVUBVUVTF
+      ZIZVXXIHVXXGHZVXXHHZOVXXJVXXKVXXGVUBUYWEFZVUBUYWAFZIZVXXNHVXXLHZVXXMHZOVX
+      XOVXXPVXXLVUBUXXBFZVUBUXWQFZIZVXXSHVXXQHZVXXRHZOVXXTVXYAVXXQVUBUWXMFZVUBU
+      WXIFZIZVXYDHVXYBHZVXYCHZOVXYEVXYFVXYBVUBUWUAFZVUBUVYQFZIZVXYIHVXYGHZVXYHH
+      ZOVXYJVXYKVXYGVUBUVVRFZVUBUVVMFZIZVXYNHVXYLHZVXYMHZOVXYOVXYPVXYLVUBUUXQFZ
+      VUBUUXMFZIZVXYSHVXYQHZVXYRHZOVXYTVYUAVXYQVUBUUURFZVUBUUUNFZIZVYUDHVYUBHZV
+      YUCHZOVYUEVYUFVYUBVUBYXLFZVUBYXHFZIZVYUIHVYUGHZVYUHHZOVYUJVYUKVYUGVUBYVLF
+      ZVUBYVHFZIZVYUNHVYULHZVYUMHZOVYUOVYUPVYULVUBXYQFZVUBXYLFZIZVYUSHVYUQHZVYU
+      RHZOVYUTVYVAVYUQVUBXXDFZVUBXWTFZIZVYVDHVYVBHZVYVCHZOVYVEVYVFVYVBVUBXVTFZV
+      UBXVPFZIZVYVIHVYVGHZVYVHHZOVYVJVYVKVYVGVUBXUQFZVUBXUMFZIZVYVNHVYVLHZVYVMH
+      ZOVYVOVYVPVYVLVUBXUCFZVUBWYSFZIZVYVSHVYVQHZVYVRHZOVYVTVYWAVUBUVEQZVYVTVYW
+      BVXUSUUWPIVXUSUUWPVXUTTEDAAVXVAWPJKVUBUVELMVUBUVIQZVYWAVYWCVXUSUUXBIVXUSU
+      UXBVXUTTEDACVXVAWPJKVUBUVILMPVYVQVYVRRKVUBXUCWYSSNVUBUVFQZVYVPVYWDVXUSUUX
+      GIVXUSUUXGVXUTTEDABVXVAWPJKVUBUVFLMPVYVLVYVMRKVUBXUQXUMSNVUBUVQQZVYVKVYWE
+      VXVEUUWPIVXVEUUWPVXVFTEDCAVXVAWPJKVUBUVQLMPVYVGVYVHRKVUBXVTXVPSNVUBUWDQZV
+      YVFVYWFVXVEUUXBIVXVEUUXBVXVFTEDCCVXVAWPJKVUBUWDLMPVYVBVYVCRKVUBXXDXWTSNVU
+      BUWIQZVYVAVYWGVXVEUUXGIVXVEUUXGVXVFTEDCBVXVAWPJKVUBUWILMPVYUQVYURRKVUBXYQ
+      XYLSNVUBUWNQZVYUPVYWHVXVJUUXBIVXVJUUXBVXVKTEDBCVXVAWPJKVUBUWNLMPVYULVYUMR
+      KVUBYVLYVHSNVUBUWRQZVYUKVYWIVXVJUUXGIVXVJUUXGVXVKTEDBBVXVAWPJKVUBUWRLMPVY
+      UGVYUHRKVUBYXLYXHSNVUBUXCQZVYUFVYWJVXVNUUXBIVXVNUUXBVXVOTEDDCVXVAWPJKVUBU
+      XCLMPVYUBVYUCRKVUBUUURUUUNSNVUBUXGQZVYUAVYWKVXVNUVVHIVXVNUVVHVXVOTEDDDVXV
+      AWPJKVUBUXGLMPVXYQVXYRRKVUBUUXQUUXMSNVUBUWSQZVXYPVYWLVXVNUUXGIVXVNUUXGVXV
+      OTEDDBVXVAWPJKVUBUWSLMPVXYLVXYMRKVUBUVVRUVVMSNVUBUXPQZVXYKVYWMVXVNUUWPIVX
+      VNUUWPVXVOTEDDAVXVAWPJKVUBUXPLMPVXYGVXYHRKVUBUWUAUVYQSNVUBUXSQZVXYFVYWNVX
+      VTUUXBIVXVTUUXBVXWATEDUDCVXVAWPJKVUBUXSLMPVXYBVXYCRKVUBUWXMUWXISNVUBUXLQZ
+      VXYAVYWOVXVTUUXGIVXVTUUXGVXWATEDUDBVXVAWPJKVUBUXLLMPVXXQVXXRRKVUBUXXBUXWQ
+      SNVUBUYHQZVXXPVYWPVXWDUUXBIVXWDUUXBVXWETEDUGCVXVAWPJKVUBUYHLMPVXXLVXXMRKV
+      UBUYWEUYWASNVUBUYLQZVXXKVYWQVXWDUUXGIVXWDUUXGVXWETEDUGBVXVAWPJKVUBUYLLMPV
+      XXGVXXHRKVUBVUWDVUVTSNVUBUXTQZVXXFVYWRVXWDUVVHIVXWDUVVHVXWETEDUGDVXVAWPJK
+      VUBUXTLMPVXXBVXXCRKVUBVVVRVVVNSNVUBUWJQZVXXAVYWSEEQZUUXBIUUXBVYWTUUXCVOED
+      ECVXVAWPJKVUBUWJLMPVXWQVXWRRKVUBVWVPVWVLSNWUQVXWOVUBWUQWVAWVBUCVXWOUYSUYT
+      WFWVAVWVPWVBVWVLVXWHVWVNWGVRZVPNWUQVUBVQKVRVUAVUEVSVTVUGVUIXYIWYLVUGWYHFW
+      LVAEBUNUNURUSVUHWYHFZXVMVUIWYKFVXWJWYLVYXBXSVAUIBUNUNURUSXVOVUHUVTWYHWYJU
+      RUSZVDWUOWUMVUGUBZULZVIWUNVYXDWUMVUGVUIVUHUVTVGZVHZVJVYXEVIUMVUGWUMFZHVYX
+      HVUGVXWOVXWKUCZFZVYXJVUGVXWOFZVUGVXWKFZIZVYXMHVYXKHZVYXLHZOVYXNVYXOVYXKVU
+      GVWVPFZVUGVWVLFZIZVYXRHVYXPHZVYXQHZOVYXSVYXTVYXPVUGVVVRFZVUGVVVNFZIZVYYCH
+      VYYAHZVYYBHZOVYYDVYYEVYYAVUGVUWDFZVUGVUVTFZIZVYYHHVYYFHZVYYGHZOVYYIVYYJVY
+      YFVUGUYWEFZVUGUYWAFZIZVYYMHVYYKHZVYYLHZOVYYNVYYOVYYKVUGUXXBFZVUGUXWQFZIZV
+      YYRHVYYPHZVYYQHZOVYYSVYYTVYYPVUGUWXMFZVUGUWXIFZIZWUUCHWUUAHZWUUBHZOWUUDWU
+      UEWUUAVUGUWUAFZVUGUVYQFZIZWUUHHWUUFHZWUUGHZOWUUIWUUJWUUFVUGUVVRFZVUGUVVMF
+      ZIZWUUMHWUUKHZWUULHZOWUUNWUUOWUUKVUGUUXQFZVUGUUXMFZIZWUURHWUUPHZWUUQHZOWU
+      USWUUTWUUPVUGUUURFZVUGUUUNFZIZWUVCHWUVAHZWUVBHZOWUVDWUVEWUVAVUGYXLFZVUGYX
+      HFZIZWUVHHWUVFHZWUVGHZOWUVIWUVJWUVFVUGYVLFZVUGYVHFZIZWUVMHWUVKHZWUVLHZOWU
+      VNWUVOWUVKVUGXYQFZVUGXYLFZIZWUVRHWUVPHZWUVQHZOWUVSWUVTWUVPVUGXXDFZVUGXWTF
+      ZIZWUWCHWUWAHZWUWBHZOWUWDWUWEWUWAVUGXVTFZVUGXVPFZIZWUWHHWUWFHZWUWGHZOWUWI
+      WUWJWUWFVUGXUQFZVUGXUMFZIZWUWMHWUWKHZWUWLHZOWUWNWUWOWUWKVUGXUCFZVUGWYSFZI
+      ZWUWRHWUWPHZWUWQHZOWUWSWUWTVUGUVEQZWUWSWUXAVXUSXVEIVXUSXVEVXUTTEBAAVXVAWC
+      JKVUGUVELMVUGUVIQZWUWTWUXBVXUSXVIIVXUSXVIVXUTTEBACVXVAWCJKVUGUVILMPWUWPWU
+      WQRKVUGXUCWYSSNVUGUVFQZWUWOWUXCVXUSYVBIVXUSYVBVXUTTEBABVXVAWCJKVUGUVFLMPW
+      UWKWUWLRKVUGXUQXUMSNVUGUVQQZWUWJWUXDVXVEXVEIVXVEXVEVXVFTEBCAVXVAWCJKVUGUV
+      QLMPWUWFWUWGRKVUGXVTXVPSNVUGUWDQZWUWEWUXEVXVEXVIIVXVEXVIVXVFTEBCCVXVAWCJK
+      VUGUWDLMPWUWAWUWBRKVUGXXDXWTSNVUGUWIQZWUVTWUXFVXVEYVBIVXVEYVBVXVFTEBCBVXV
+      AWCJKVUGUWILMPWUVPWUVQRKVUGXYQXYLSNVUGUWNQZWUVOWUXGVXVJXVIIVXVJXVIVXVKTEB
+      BCVXVAWCJKVUGUWNLMPWUVKWUVLRKVUGYVLYVHSNVUGUWRQZWUVJWUXHVXVJYVBIVXVJYVBVX
+      VKTEBBBVXVAWCJKVUGUWRLMPWUVFWUVGRKVUGYXLYXHSNVUGUXCQZWUVEWUXIVXVNXVIIVXVN
+      XVIVXVOTEBDCVXVAWCJKVUGUXCLMPWUVAWUVBRKVUGUUURUUUNSNVUGUXGQZWUUTWUXJVXVNU
+      VYOIVXVNUVYOVXVOTEBDDVXVAWCJKVUGUXGLMPWUUPWUUQRKVUGUUXQUUXMSNVUGUWSQZWUUO
+      WUXKVXVNYVBIVXVNYVBVXVOTEBDBVXVAWCJKVUGUWSLMPWUUKWUULRKVUGUVVRUVVMSNVUGUX
+      PQZWUUJWUXLVXVNXVEIVXVNXVEVXVOTEBDAVXVAWCJKVUGUXPLMPWUUFWUUGRKVUGUWUAUVYQ
+      SNVUGUXSQZWUUEWUXMVXVTXVIIVXVTXVIVXWATEBUDCVXVAWCJKVUGUXSLMPWUUAWUUBRKVUG
+      UWXMUWXISNVUGUXLQZVYYTWUXNVXVTYVBIVXVTYVBVXWATEBUDBVXVAWCJKVUGUXLLMPVYYPV
+      YYQRKVUGUXXBUXWQSNVUGUYHQZVYYOWUXOVXWDXVIIVXWDXVIVXWETEBUGCVXVAWCJKVUGUYH
+      LMPVYYKVYYLRKVUGUYWEUYWASNVUGUYLQZVYYJWUXPVXWDYVBIVXWDYVBVXWETEBUGBVXVAWC
+      JKVUGUYLLMPVYYFVYYGRKVUGVUWDVUVTSNVUGUXTQZVYYEWUXQVXWDUVYOIVXWDUVYOVXWETE
+      BUGDVXVAWCJKVUGUXTLMPVYYAVYYBRKVUGVVVRVVVNSNVUGUWJQZVYXTWUXRVYWTXVIIXVIVY
+      WTXVJVOEBECVXVAWCJKVUGUWJLMPVYXPVYXQRKVUGVWVPVWVLSNVUGVUBQZVYXOWUXSVYWTUV
+      YOIUVYOVYWTUUXHVOEBEDVXVAWCJKVUGVUBLMPVYXKVYXLRKVUGVXWOVXWKSNWUMVYXIVUGWU
+      MWUQWURUCVYXIVUAVUEWFWUQVXWOWURVXWKVYXAVXWMWGVRZVPNWUMVUGVQKVRVUFVUJVSVTV
+      ULVUIXYIWYGVULWYHFWLUQEAUNUNURUSVYXCVDWUKWUIVULUBZULZVIWUJWUYAWUIVULVUIVY
+      XFVHZVJWUYBVIUMVULWUIFZHWUYDVULVYXIVYXDUCZFZWUYFVULVYXIFZVULVYXDFZIZWUYIH
+      WUYGHZWUYHHZOWUYJWUYKWUYGVULVXWOFZVULVXWKFZIZWUYNHWUYLHZWUYMHZOWUYOWUYPWU
+      YLVULVWVPFZVULVWVLFZIZWUYSHWUYQHZWUYRHZOWUYTWVUAWUYQVULVVVRFZVULVVVNFZIZW
+      VUDHWVUBHZWVUCHZOWVUEWVUFWVUBVULVUWDFZVULVUVTFZIZWVUIHWVUGHZWVUHHZOWVUJWV
+      UKWVUGVULUYWEFZVULUYWAFZIZWVUNHWVULHZWVUMHZOWVUOWVUPWVULVULUXXBFZVULUXWQF
+      ZIZWVUSHWVUQHZWVURHZOWVUTWVVAWVUQVULUWXMFZVULUWXIFZIZWVVDHWVVBHZWVVCHZOWV
+      VEWVVFWVVBVULUWUAFZVULUVYQFZIZWVVIHWVVGHZWVVHHZOWVVJWVVKWVVGVULUVVRFZVULU
+      VVMFZIZWVVNHWVVLHZWVVMHZOWVVOWVVPWVVLVULUUXQFZVULUUXMFZIZWVVSHWVVQHZWVVRH
+      ZOWVVTWVWAWVVQVULUUURFZVULUUUNFZIZWVWDHWVWBHZWVWCHZOWVWEWVWFWVWBVULYXLFZV
+      ULYXHFZIZWVWIHWVWGHZWVWHHZOWVWJWVWKWVWGVULYVLFZVULYVHFZIZWVWNHWVWLHZWVWMH
+      ZOWVWOWVWPWVWLVULXYQFZVULXYLFZIZWVWSHWVWQHZWVWRHZOWVWTWVXAWVWQVULXXDFZVUL
+      XWTFZIZWVXDHWVXBHZWVXCHZOWVXEWVXFWVXBVULXVTFZVULXVPFZIZWVXIHWVXGHZWVXHHZO
+      WVXJWVXKWVXGVULXUQFZVULXUMFZIZWVXNHWVXLHZWVXMHZOWVXOWVXPWVXLVULXUCFZVULWY
+      SFZIZWVXSHWVXQHZWVXRHZOWVXTWVYAVULUVEQZWVXTWVYBVXUSXUFIVXUSXUFVXUTTEAAAVX
+      VAVBJKVULUVELMVULUVIQZWVYAWVYCVXUSXWNIVXUSXWNVXUTTEAACVXVAVBJKVULUVILMPWV
+      XQWVXRRKVULXUCWYSSNVULUVFQZWVXPWVYDVXUSXWPIVXUSXWPVXUTTEAABVXVAVBJKVULUVF
+      LMPWVXLWVXMRKVULXUQXUMSNVULUVQQZWVXKWVYEVXVEXUFIVXVEXUFVXVFTEACAVXVAVBJKV
+      ULUVQLMPWVXGWVXHRKVULXVTXVPSNVULUWDQZWVXFWVYFVXVEXWNIVXVEXWNVXVFTEACCVXVA
+      VBJKVULUWDLMPWVXBWVXCRKVULXXDXWTSNVULUWIQZWVXAWVYGVXVEXWPIVXVEXWPVXVFTEAC
+      BVXVAVBJKVULUWILMPWVWQWVWRRKVULXYQXYLSNVULUWNQZWVWPWVYHVXVJXWNIVXVJXWNVXV
+      KTEABCVXVAVBJKVULUWNLMPWVWLWVWMRKVULYVLYVHSNVULUWRQZWVWKWVYIVXVJXWPIVXVJX
+      WPVXVKTEABBVXVAVBJKVULUWRLMPWVWGWVWHRKVULYXLYXHSNVULUXCQZWVWFWVYJVXVNXWNI
+      VXVNXWNVXVOTEADCVXVAVBJKVULUXCLMPWVWBWVWCRKVULUUURUUUNSNVULUXGQZWVWAWVYKV
+      XVNUWXCIVXVNUWXCVXVOTEADDVXVAVBJKVULUXGLMPWVVQWVVRRKVULUUXQUUXMSNVULUWSQZ
+      WVVPWVYLVXVNXWPIVXVNXWPVXVOTEADBVXVAVBJKVULUWSLMPWVVLWVVMRKVULUVVRUVVMSNV
+      ULUXPQZWVVKWVYMVXVNXUFIVXVNXUFVXVOTEADAVXVAVBJKVULUXPLMPWVVGWVVHRKVULUWUA
+      UVYQSNVULUXSQZWVVFWVYNVXVTXWNIVXVTXWNVXWATEAUDCVXVAVBJKVULUXSLMPWVVBWVVCR
+      KVULUWXMUWXISNVULUXLQZWVVAWVYOVXVTXWPIVXVTXWPVXWATEAUDBVXVAVBJKVULUXLLMPW
+      VUQWVURRKVULUXXBUXWQSNVULUYHQZWVUPWVYPVXWDXWNIVXWDXWNVXWETEAUGCVXVAVBJKVU
+      LUYHLMPWVULWVUMRKVULUYWEUYWASNVULUYLQZWVUKWVYQVXWDXWPIVXWDXWPVXWETEAUGBVX
+      VAVBJKVULUYLLMPWVUGWVUHRKVULVUWDVUVTSNVULUXTQZWVUFWVYRVXWDUWXCIVXWDUWXCVX
+      WETEAUGDVXVAVBJKVULUXTLMPWVUBWVUCRKVULVVVRVVVNSNVULUWJQZWVUAWVYSVYWTXWNIX
+      WNVYWTXUHVOEAECVXVAVBJKVULUWJLMPWUYQWUYRRKVULVWVPVWVLSNVULVUBQZWUYPWVYTVY
+      WTUWXCIUWXCVYWTUUWQVOEAEDVXVAVBJKVULVUBLMPWUYLWUYMRKVULVXWOVXWKSNVULVUGQZ
+      WUYKWWUAVYWTXWPIXWPVYWTXVFVOEAEBVXVAVBJKVULVUGLMPWUYGWUYHRKVULVYXIVYXDSNW
+      UIWUYEVULWUIWUMWUNUCWUYEVUFVUJWFWUMVYXIWUNVYXDWUXTVYXGWGVRZVPNWUIVULVQKVR
+      VUKVUMVSVTVUOVUQVXWJWYNVUOWYHFXSVEUICUNUNURUSVUPWYHFZWYQVUQWYKFUOUNFZWYLW
+      WUCXTVAUOBUNUNURUSZWYRVUPCWYHWYJURUSZVDWUGWUEVUOUBZULZVIWUFWWUGWUEVUOVUQV
+      UPCVGZVHZVJWWUHVIUMVUOWUEFZHWWUKVUOWUYEWUYAUCZFZWWUMVUOWUYEFZVUOWUYAFZIZW
+      WUPHWWUNHZWWUOHZOWWUQWWURWWUNVUOVYXIFZVUOVYXDFZIZWWVAHWWUSHZWWUTHZOWWVBWW
+      VCWWUSVUOVXWOFZVUOVXWKFZIZWWVFHWWVDHZWWVEHZOWWVGWWVHWWVDVUOVWVPFZVUOVWVLF
+      ZIZWWVKHWWVIHZWWVJHZOWWVLWWVMWWVIVUOVVVRFZVUOVVVNFZIZWWVPHWWVNHZWWVOHZOWW
+      VQWWVRWWVNVUOVUWDFZVUOVUVTFZIZWWWAHWWVSHZWWVTHZOWWWBWWWCWWVSVUOUYWEFZVUOU
+      YWAFZIZWWWFHWWWDHZWWWEHZOWWWGWWWHWWWDVUOUXXBFZVUOUXWQFZIZWWWKHWWWIHZWWWJH
+      ZOWWWLWWWMWWWIVUOUWXMFZVUOUWXIFZIZWWWPHWWWNHZWWWOHZOWWWQWWWRWWWNVUOUWUAFZ
+      VUOUVYQFZIZWWXAHWWWSHZWWWTHZOWWXBWWXCWWWSVUOUVVRFZVUOUVVMFZIZWWXFHWWXDHZW
+      WXEHZOWWXGWWXHWWXDVUOUUXQFZVUOUUXMFZIZWWXKHWWXIHZWWXJHZOWWXLWWXMWWXIVUOUU
+      URFZVUOUUUNFZIZWWXPHWWXNHZWWXOHZOWWXQWWXRWWXNVUOYXLFZVUOYXHFZIZWWYAHWWXSH
+      ZWWXTHZOWWYBWWYCWWXSVUOYVLFZVUOYVHFZIZWWYFHWWYDHZWWYEHZOWWYGWWYHWWYDVUOXY
+      QFZVUOXYLFZIZWWYKHWWYIHZWWYJHZOWWYLWWYMWWYIVUOXXDFZVUOXWTFZIZWWYPHWWYNHZW
+      WYOHZOWWYQWWYRWWYNVUOXVTFZVUOXVPFZIZWXUAHWWYSHZWWYTHZOWXUBWXUCWWYSVUOXUQF
+      ZVUOXUMFZIZWXUFHWXUDHZWXUEHZOWXUGWXUHWXUDVUOXUCFZVUOWYSFZIZWXUKHWXUIHZWXU
+      JHZOWXULWXUMVUOUVEQZWXULWXUNUIAQZXUGIWXUOXUGAUIAUIVKYAVMVNZTUICAAUIUNXSWT
+      ZGJKVUOUVELMVUOUVIQZWXUMWXURWXUOXYCIWXUOXYCWXUPTUICACWXUQGJKVUOUVILMPWXUI
+      WXUJRKVUOXUCWYSSNVUOUVFQZWXUHWXUSWXUOXYEIWXUOXYEWXUPTUICABWXUQGJKVUOUVFLM
+      PWXUDWXUERKVUOXUQXUMSNVUOUVQQZWXUCWXUTUICQZXUGIWXVAXUGCUICUIWDYBVMVNZTUIC
+      CAWXUQGJKVUOUVQLMPWWYSWWYTRKVUOXVTXVPSNVUOUWDQZWWYRWXVCWXVAXYCIWXVAXYCWXV
+      BTUICCCWXUQGJKVUOUWDLMPWWYNWWYORKVUOXXDXWTSNVUOUWIQZWWYMWXVDWXVAXYEIWXVAX
+      YEWXVBTUICCBWXUQGJKVUOUWILMPWWYIWWYJRKVUOXYQXYLSNVUOUWNQZWWYHWXVEUIBQZXYC
+      IWXVFXYCBUIBUIWQYCVMVNZTUICBCWXUQGJKVUOUWNLMPWWYDWWYERKVUOYVLYVHSNVUOUWRQ
+      ZWWYCWXVHWXVFXYEIWXVFXYEWXVGTUICBBWXUQGJKVUOUWRLMPWWXSWWXTRKVUOYXLYXHSNVU
+      OUXCQZWWXRWXVIUIDQZXYCIWXVJXYCDUIDUIXKUUAVMVNZTUICDCWXUQGJKVUOUXCLMPWWXNW
+      WXORKVUOUUURUUUNSNVUOUXGQZWWXMWXVLWXVJUXWIIWXVJUXWIWXVKTUICDDWXUQGJKVUOUX
+      GLMPWWXIWWXJRKVUOUUXQUUXMSNVUOUWSQZWWXHWXVMWXVJXYEIWXVJXYEWXVKTUICDBWXUQG
+      JKVUOUWSLMPWWXDWWXERKVUOUVVRUVVMSNVUOUXPQZWWXCWXVNWXVJXUGIWXVJXUGWXVKTUIC
+      DAWXUQGJKVUOUXPLMPWWWSWWWTRKVUOUWUAUVYQSNVUOUXSQZWWWRWXVOUIUDQZXYCIWXVPXY
+      CUDUIUDUIXLUUBVMVNZTUICUDCWXUQGJKVUOUXSLMPWWWNWWWORKVUOUWXMUWXISNVUOUXLQZ
+      WWWMWXVRWXVPXYEIWXVPXYEWXVQTUICUDBWXUQGJKVUOUXLLMPWWWIWWWJRKVUOUXXBUXWQSN
+      VUOUYHQZWWWHWXVSUIUGQZXYCIWXVTXYCUGUIUGUIXQUUCVMVNZTUICUGCWXUQGJKVUOUYHLM
+      PWWWDWWWERKVUOUYWEUYWASNVUOUYLQZWWWCWXWBWXVTXYEIWXVTXYEWXWATUICUGBWXUQGJK
+      VUOUYLLMPWWVSWWVTRKVUOVUWDVUVTSNVUOUXTQZWWVRWXWCWXVTUXWIIWXVTUXWIWXWATUIC
+      UGDWXUQGJKVUOUXTLMPWWVNWWVORKVUOVVVRVVVNSNVUOUWJQZWWVMWXWDUIEQZXYCIWXWEXY
+      CEUIEUIYDUUDVMVNZTUICECWXUQGJKVUOUWJLMPWWVIWWVJRKVUOVWVPVWVLSNVUOVUBQZWWV
+      HWXWGWXWEUXWIIWXWEUXWIWXWFTUICEDWXUQGJKVUOVUBLMPWWVDWWVERKVUOVXWOVXWKSNVU
+      OVUGQZWWVCWXWHWXWEXYEIWXWEXYEWXWFTUICEBWXUQGJKVUOVUGLMPWWUSWWUTRKVUOVYXIV
+      YXDSNVUOVULQZWWURWXWIWXWEXUGIWXWEXUGWXWFTUICEAWXUQGJKVUOVULLMPWWUNWWUORKV
+      UOWUYEWUYASNWUEWWULVUOWUEWUIWUJUCWWULVUKVUMWFWUIWUYEWUJWUYAWWUBWUYCWGVRZV
+      PNWUEVUOVQKVRVUNVURVSVTUYDUYEUXWOUXWPVDWUCWUAUYDUBZULZVIWUBWXWKWUAUYDUYEU
+      XWSVHZVJWXWLVIUMUYDWUAFZHWXWNUYDWWULWWUGUCZFZWXWPUYDWWULFZUYDWWUGFZIZWXWS
+      HWXWQHZWXWRHZOWXWTWXXAWXWQUYDWUYEFZUYDWUYAFZIZWXXDHWXXBHZWXXCHZOWXXEWXXFW
+      XXBUYDVYXIFZUYDVYXDFZIZWXXIHWXXGHZWXXHHZOWXXJWXXKWXXGUYDVXWOFZUYDVXWKFZIZ
+      WXXNHWXXLHZWXXMHZOWXXOWXXPWXXLUYDVWVPFZUYDVWVLFZIZWXXSHWXXQHZWXXRHZOWXXTW
+      XYAWXXQUYDVVVRFZUYDVVVNFZIZWXYDHWXYBHZWXYCHZOWXYEWXYFWXYBUYDVUWDFZUYDVUVT
+      FZIZWXYIHWXYGHZWXYHHZOWXYJWXYKWXYGUYDUYWEFZUYDUYWAFZIZWXYNHWXYLHZWXYMHZOW
+      XYOWXYPWXYLUYDUXXBFZUYDUXWQFZIZWXYSHWXYQHZWXYRHZOWXYTWYUAWXYQUYDUWXMFZUYD
+      UWXIFZIZWYUDHWYUBHZWYUCHZOWYUEWYUFWYUBUYDUWUAFZUYDUVYQFZIZWYUIHWYUGHZWYUH
+      HZOWYUJWYUKWYUGUYDUVVRFZUYDUVVMFZIZWYUNHWYULHZWYUMHZOWYUOWYUPWYULUYDUUXQF
+      ZUYDUUXMFZIZWYUSHWYUQHZWYURHZOWYUTWYVAWYUQUYDUUURFZUYDUUUNFZIZWYVDHWYVBHZ
+      WYVCHZOWYVEWYVFWYVBUYDYXLFZUYDYXHFZIZWYVIHWYVGHZWYVHHZOWYVJWYVKWYVGUYDYVL
+      FZUYDYVHFZIZWYVNHWYVLHZWYVMHZOWYVOWYVPWYVLUYDXYQFZUYDXYLFZIZWYVSHWYVQHZWY
+      VRHZOWYVTWYWAWYVQUYDXXDFZUYDXWTFZIZWYWDHWYWBHZWYWCHZOWYWEWYWFWYWBUYDXVTFZ
+      UYDXVPFZIZWYWIHWYWGHZWYWHHZOWYWJWYWKWYWGUYDXUQFZUYDXUMFZIZWYWNHWYWLHZWYWM
+      HZOWYWOWYWPWYWLUYDXUCFZUYDWYSFZIZWYWSHWYWQHZWYWRHZOWYWTWYXAUYDUVEQZWYWTWY
+      XBUHAQZXUGIWYXCXUGAUHAUHVKUUEVMVNZTUHCAAUHUNXDWTZGJKUYDUVELMUYDUVIQZWYXAW
+      YXFWYXCXYCIWYXCXYCWYXDTUHCACWYXEGJKUYDUVILMPWYWQWYWRRKUYDXUCWYSSNUYDUVFQZ
+      WYWPWYXGWYXCXYEIWYXCXYEWYXDTUHCABWYXEGJKUYDUVFLMPWYWLWYWMRKUYDXUQXUMSNUYD
+      UVQQZWYWKWYXHUHCQZXUGIWYXIXUGCUHCUHWDUUFVMVNZTUHCCAWYXEGJKUYDUVQLMPWYWGWY
+      WHRKUYDXVTXVPSNUYDUWDQZWYWFWYXKWYXIXYCIWYXIXYCWYXJTUHCCCWYXEGJKUYDUWDLMPW
+      YWBWYWCRKUYDXXDXWTSNUYDUWIQZWYWAWYXLWYXIXYEIWYXIXYEWYXJTUHCCBWYXEGJKUYDUW
+      ILMPWYVQWYVRRKUYDXYQXYLSNUYDUWNQZWYVPWYXMUHBQZXYCIWYXNXYCBUHBUHWQUUGVMVNZ
+      TUHCBCWYXEGJKUYDUWNLMPWYVLWYVMRKUYDYVLYVHSNUYDUWRQZWYVKWYXPWYXNXYEIWYXNXY
+      EWYXOTUHCBBWYXEGJKUYDUWRLMPWYVGWYVHRKUYDYXLYXHSNUYDUXCQZWYVFWYXQUHDQZXYCI
+      WYXRXYCDUHDUHXKUUHVMVNZTUHCDCWYXEGJKUYDUXCLMPWYVBWYVCRKUYDUUURUUUNSNUYDUX
+      GQZWYVAWYXTWYXRUXWIIWYXRUXWIWYXSTUHCDDWYXEGJKUYDUXGLMPWYUQWYURRKUYDUUXQUU
+      XMSNUYDUWSQZWYUPWYYAWYXRXYEIWYXRXYEWYXSTUHCDBWYXEGJKUYDUWSLMPWYULWYUMRKUY
+      DUVVRUVVMSNUYDUXPQZWYUKWYYBWYXRXUGIWYXRXUGWYXSTUHCDAWYXEGJKUYDUXPLMPWYUGW
+      YUHRKUYDUWUAUVYQSNUYDUXSQZWYUFWYYCUHUDQZXYCIWYYDXYCUDUHUDUHXLUUIVMVNZTUHC
+      UDCWYXEGJKUYDUXSLMPWYUBWYUCRKUYDUWXMUWXISNUYDUXLQZWYUAWYYFWYYDXYEIWYYDXYE
+      WYYETUHCUDBWYXEGJKUYDUXLLMPWXYQWXYRRKUYDUXXBUXWQSNUYDUYHQZWXYPWYYGUHUGQZX
+      YCIWYYHXYCUGUHUGUHXQUUJVMVNZTUHCUGCWYXEGJKUYDUYHLMPWXYLWXYMRKUYDUYWEUYWAS
+      NUYDUYLQZWXYKWYYJWYYHXYEIWYYHXYEWYYITUHCUGBWYXEGJKUYDUYLLMPWXYGWXYHRKUYDV
+      UWDVUVTSNUYDUXTQZWXYFWYYKWYYHUXWIIWYYHUXWIWYYITUHCUGDWYXEGJKUYDUXTLMPWXYB
+      WXYCRKUYDVVVRVVVNSNUYDUWJQZWXYAWYYLUHEQZXYCIWYYMXYCEUHEUHYDUUKVMVNZTUHCEC
+      WYXEGJKUYDUWJLMPWXXQWXXRRKUYDVWVPVWVLSNUYDVUBQZWXXPWYYOWYYMUXWIIWYYMUXWIW
+      YYNTUHCEDWYXEGJKUYDVUBLMPWXXLWXXMRKUYDVXWOVXWKSNUYDVUGQZWXXKWYYPWYYMXYEIW
+      YYMXYEWYYNTUHCEBWYXEGJKUYDVUGLMPWXXGWXXHRKUYDVYXIVYXDSNUYDVULQZWXXFWYYQWY
+      YMXUGIWYYMXUGWYYNTUHCEAWYXEGJKUYDVULLMPWXXBWXXCRKUYDWUYEWUYASNUYDVUOQZWXX
+      AWYYRUHUIQZXYCIWYYSXYCUIUHUIUHYEUULVMVNZTUHCUICWYXEGJKUYDVUOLMPWXWQWXWRRK
+      UYDWWULWWUGSNWUAWXWOUYDWUAWUEWUFUCWXWOVUNVURWFWUEWWULWUFWWUGWXWJWWUJWGVRZ
+      VPNWUAUYDVQKVRVUSVUTVSVTVVBVUQUXWNXWSVVBWYHFXDWKUHDUNUNURUSWWUFVDVYSVYQVV
+      BUBZULZVIVYRXUUBVYQVVBVUQWWUIVHZVJXUUCVIUMVVBVYQFZHXUUEVVBWXWOWXWKUCZFZXU
+      UGVVBWXWOFZVVBWXWKFZIZXUUJHXUUHHZXUUIHZOXUUKXUULXUUHVVBWWULFZVVBWWUGFZIZX
+      UUOHXUUMHZXUUNHZOXUUPXUUQXUUMVVBWUYEFZVVBWUYAFZIZXUUTHXUURHZXUUSHZOXUVAXU
+      VBXUURVVBVYXIFZVVBVYXDFZIZXUVEHXUVCHZXUVDHZOXUVFXUVGXUVCVVBVXWOFZVVBVXWKF
+      ZIZXUVJHXUVHHZXUVIHZOXUVKXUVLXUVHVVBVWVPFZVVBVWVLFZIZXUVOHXUVMHZXUVNHZOXU
+      VPXUVQXUVMVVBVVVRFZVVBVVVNFZIZXUVTHXUVRHZXUVSHZOXUWAXUWBXUVRVVBVUWDFZVVBV
+      UVTFZIZXUWEHXUWCHZXUWDHZOXUWFXUWGXUWCVVBUYWEFZVVBUYWAFZIZXUWJHXUWHHZXUWIH
+      ZOXUWKXUWLXUWHVVBUXXBFZVVBUXWQFZIZXUWOHXUWMHZXUWNHZOXUWPXUWQXUWMVVBUWXMFZ
+      VVBUWXIFZIZXUWTHXUWRHZXUWSHZOXUXAXUXBXUWRVVBUWUAFZVVBUVYQFZIZXUXEHXUXCHZX
+      UXDHZOXUXFXUXGXUXCVVBUVVRFZVVBUVVMFZIZXUXJHXUXHHZXUXIHZOXUXKXUXLXUXHVVBUU
+      XQFZVVBUUXMFZIZXUXOHXUXMHZXUXNHZOXUXPXUXQXUXMVVBUUURFZVVBUUUNFZIZXUXTHXUX
+      RHZXUXSHZOXUYAXUYBXUXRVVBYXLFZVVBYXHFZIZXUYEHXUYCHZXUYDHZOXUYFXUYGXUYCVVB
+      YVLFZVVBYVHFZIZXUYJHXUYHHZXUYIHZOXUYKXUYLXUYHVVBXYQFZVVBXYLFZIZXUYOHXUYMH
+      ZXUYNHZOXUYPXUYQXUYMVVBXXDFZVVBXWTFZIZXUYTHXUYRHZXUYSHZOXVUAXVUBXUYRVVBXV
+      TFZVVBXVPFZIZXVUEHXVUCHZXVUDHZOXVUFXVUGXVUCVVBXUQFZVVBXUMFZIZXVUJHXVUHHZX
+      VUIHZOXVUKXVULXVUHVVBXUCFZVVBWYSFZIZXVUOHXVUMHZXVUNHZOXVUPXVUQVVBUVEQZXVU
+      PXVURWYXCUUWPIWYXCUUWPWYXDTUHDAAWYXEWPJKVVBUVELMVVBUVIQZXVUQXVUSWYXCUUXBI
+      WYXCUUXBWYXDTUHDACWYXEWPJKVVBUVILMPXVUMXVUNRKVVBXUCWYSSNVVBUVFQZXVULXVUTW
+      YXCUUXGIWYXCUUXGWYXDTUHDABWYXEWPJKVVBUVFLMPXVUHXVUIRKVVBXUQXUMSNVVBUVQQZX
+      VUGXVVAWYXIUUWPIWYXIUUWPWYXJTUHDCAWYXEWPJKVVBUVQLMPXVUCXVUDRKVVBXVTXVPSNV
+      VBUWDQZXVUBXVVBWYXIUUXBIWYXIUUXBWYXJTUHDCCWYXEWPJKVVBUWDLMPXUYRXUYSRKVVBX
+      XDXWTSNVVBUWIQZXUYQXVVCWYXIUUXGIWYXIUUXGWYXJTUHDCBWYXEWPJKVVBUWILMPXUYMXU
+      YNRKVVBXYQXYLSNVVBUWNQZXUYLXVVDWYXNUUXBIWYXNUUXBWYXOTUHDBCWYXEWPJKVVBUWNL
+      MPXUYHXUYIRKVVBYVLYVHSNVVBUWRQZXUYGXVVEWYXNUUXGIWYXNUUXGWYXOTUHDBBWYXEWPJ
+      KVVBUWRLMPXUYCXUYDRKVVBYXLYXHSNVVBUXCQZXUYBXVVFWYXRUUXBIWYXRUUXBWYXSTUHDD
+      CWYXEWPJKVVBUXCLMPXUXRXUXSRKVVBUUURUUUNSNVVBUXGQZXUXQXVVGWYXRUVVHIWYXRUVV
+      HWYXSTUHDDDWYXEWPJKVVBUXGLMPXUXMXUXNRKVVBUUXQUUXMSNVVBUWSQZXUXLXVVHWYXRUU
+      XGIWYXRUUXGWYXSTUHDDBWYXEWPJKVVBUWSLMPXUXHXUXIRKVVBUVVRUVVMSNVVBUXPQZXUXG
+      XVVIWYXRUUWPIWYXRUUWPWYXSTUHDDAWYXEWPJKVVBUXPLMPXUXCXUXDRKVVBUWUAUVYQSNVV
+      BUXSQZXUXBXVVJWYYDUUXBIWYYDUUXBWYYETUHDUDCWYXEWPJKVVBUXSLMPXUWRXUWSRKVVBU
+      WXMUWXISNVVBUXLQZXUWQXVVKWYYDUUXGIWYYDUUXGWYYETUHDUDBWYXEWPJKVVBUXLLMPXUW
+      MXUWNRKVVBUXXBUXWQSNVVBUYHQZXUWLXVVLWYYHUUXBIWYYHUUXBWYYITUHDUGCWYXEWPJKV
+      VBUYHLMPXUWHXUWIRKVVBUYWEUYWASNVVBUYLQZXUWGXVVMWYYHUUXGIWYYHUUXGWYYITUHDU
+      GBWYXEWPJKVVBUYLLMPXUWCXUWDRKVVBVUWDVUVTSNVVBUXTQZXUWBXVVNWYYHUVVHIWYYHUV
+      VHWYYITUHDUGDWYXEWPJKVVBUXTLMPXUVRXUVSRKVVBVVVRVVVNSNVVBUWJQZXUVQXVVOWYYM
+      UUXBIWYYMUUXBWYYNTUHDECWYXEWPJKVVBUWJLMPXUVMXUVNRKVVBVWVPVWVLSNVVBVUBQZXU
+      VLXVVPWYYMUVVHIWYYMUVVHWYYNTUHDEDWYXEWPJKVVBVUBLMPXUVHXUVIRKVVBVXWOVXWKSN
+      VVBVUGQZXUVGXVVQWYYMUUXGIWYYMUUXGWYYNTUHDEBWYXEWPJKVVBVUGLMPXUVCXUVDRKVVB
+      VYXIVYXDSNVVBVULQZXUVBXVVRWYYMUUWPIWYYMUUWPWYYNTUHDEAWYXEWPJKVVBVULLMPXUU
+      RXUUSRKVVBWUYEWUYASNVVBVUOQZXUUQXVVSWYYSUUXBIWYYSUUXBWYYTTUHDUICWYXEWPJKV
+      VBVUOLMPXUUMXUUNRKVVBWWULWWUGSNVVBUYDQZXUULXVVTUHUHQZUUXBIUUXBXVWAUUXCVOU
+      HDUHCWYXEWPJKVVBUYDLMPXUUHXUUIRKVVBWXWOWXWKSNVYQXUUFVVBVYQWUAWUBUCXUUFVUS
+      VUTWFWUAWXWOWUBWXWKXUUAWXWMWGVRZVPNVYQVVBVQKVRVVAVVCVSVTVVEVVFWWUDWYNVVEW
+      YHFZXTVEUOCUNUNURUSZXVWCWYQVVFWYKFXVWDWYRVVECWYHWYJURUSZVDVYOVYMVVEUBZULZ
+      VIVYNXVWFVYMVVEVVFVVECVGZVHZVJXVWGVIUMVVEVYMFZHXVWJVVEXUUFXUUBUCZFZXVWLVV
+      EXUUFFZVVEXUUBFZIZXVWOHXVWMHZXVWNHZOXVWPXVWQXVWMVVEWXWOFZVVEWXWKFZIZXVWTH
+      XVWRHZXVWSHZOXVXAXVXBXVWRVVEWWULFZVVEWWUGFZIZXVXEHXVXCHZXVXDHZOXVXFXVXGXV
+      XCVVEWUYEFZVVEWUYAFZIZXVXJHXVXHHZXVXIHZOXVXKXVXLXVXHVVEVYXIFZVVEVYXDFZIZX
+      VXOHXVXMHZXVXNHZOXVXPXVXQXVXMVVEVXWOFZVVEVXWKFZIZXVXTHXVXRHZXVXSHZOXVYAXV
+      YBXVXRVVEVWVPFZVVEVWVLFZIZXVYEHXVYCHZXVYDHZOXVYFXVYGXVYCVVEVVVRFZVVEVVVNF
+      ZIZXVYJHXVYHHZXVYIHZOXVYKXVYLXVYHVVEVUWDFZVVEVUVTFZIZXVYOHXVYMHZXVYNHZOXV
+      YPXVYQXVYMVVEUYWEFZVVEUYWAFZIZXVYTHXVYRHZXVYSHZOXWUAXWUBXVYRVVEUXXBFZVVEU
+      XWQFZIZXWUEHXWUCHZXWUDHZOXWUFXWUGXWUCVVEUWXMFZVVEUWXIFZIZXWUJHXWUHHZXWUIH
+      ZOXWUKXWULXWUHVVEUWUAFZVVEUVYQFZIZXWUOHXWUMHZXWUNHZOXWUPXWUQXWUMVVEUVVRFZ
+      VVEUVVMFZIZXWUTHXWURHZXWUSHZOXWVAXWVBXWURVVEUUXQFZVVEUUXMFZIZXWVEHXWVCHZX
+      WVDHZOXWVFXWVGXWVCVVEUUURFZVVEUUUNFZIZXWVJHXWVHHZXWVIHZOXWVKXWVLXWVHVVEYX
+      LFZVVEYXHFZIZXWVOHXWVMHZXWVNHZOXWVPXWVQXWVMVVEYVLFZVVEYVHFZIZXWVTHXWVRHZX
+      WVSHZOXWWAXWWBXWVRVVEXYQFZVVEXYLFZIZXWWEHXWWCHZXWWDHZOXWWFXWWGXWWCVVEXXDF
+      ZVVEXWTFZIZXWWJHXWWHHZXWWIHZOXWWKXWWLXWWHVVEXVTFZVVEXVPFZIZXWWOHXWWMHZXWW
+      NHZOXWWPXWWQXWWMVVEXUQFZVVEXUMFZIZXWWTHXWWRHZXWWSHZOXWXAXWXBXWWRVVEXUCFZV
+      VEWYSFZIZXWXEHXWXCHZXWXDHZOXWXFXWXGVVEUVEQZXWXFXWXHUOAQZXUGIXWXIXUGAUOAUO
+      VKUUNVMVNZTUOCAAUOUNXTWTZGJKVVEUVELMVVEUVIQZXWXGXWXLXWXIXYCIXWXIXYCXWXJTU
+      OCACXWXKGJKVVEUVILMPXWXCXWXDRKVVEXUCWYSSNVVEUVFQZXWXBXWXMXWXIXYEIXWXIXYEX
+      WXJTUOCABXWXKGJKVVEUVFLMPXWWRXWWSRKVVEXUQXUMSNVVEUVQQZXWWQXWXNUOCQZXUGIXW
+      XOXUGCUOCUOWDUUOVMVNZTUOCCAXWXKGJKVVEUVQLMPXWWMXWWNRKVVEXVTXVPSNVVEUWDQZX
+      WWLXWXQXWXOXYCIXWXOXYCXWXPTUOCCCXWXKGJKVVEUWDLMPXWWHXWWIRKVVEXXDXWTSNVVEU
+      WIQZXWWGXWXRXWXOXYEIXWXOXYEXWXPTUOCCBXWXKGJKVVEUWILMPXWWCXWWDRKVVEXYQXYLS
+      NVVEUWNQZXWWBXWXSUOBQZXYCIXWXTXYCBUOBUOWQUUPVMVNZTUOCBCXWXKGJKVVEUWNLMPXW
+      VRXWVSRKVVEYVLYVHSNVVEUWRQZXWVQXWYBXWXTXYEIXWXTXYEXWYATUOCBBXWXKGJKVVEUWR
+      LMPXWVMXWVNRKVVEYXLYXHSNVVEUXCQZXWVLXWYCUODQZXYCIXWYDXYCDUODUOXKUUQVMVNZT
+      UOCDCXWXKGJKVVEUXCLMPXWVHXWVIRKVVEUUURUUUNSNVVEUXGQZXWVGXWYFXWYDUXWIIXWYD
+      UXWIXWYETUOCDDXWXKGJKVVEUXGLMPXWVCXWVDRKVVEUUXQUUXMSNVVEUWSQZXWVBXWYGXWYD
+      XYEIXWYDXYEXWYETUOCDBXWXKGJKVVEUWSLMPXWURXWUSRKVVEUVVRUVVMSNVVEUXPQZXWUQX
+      WYHXWYDXUGIXWYDXUGXWYETUOCDAXWXKGJKVVEUXPLMPXWUMXWUNRKVVEUWUAUVYQSNVVEUXS
+      QZXWULXWYIUOUDQZXYCIXWYJXYCUDUOUDUOXLUURVMVNZTUOCUDCXWXKGJKVVEUXSLMPXWUHX
+      WUIRKVVEUWXMUWXISNVVEUXLQZXWUGXWYLXWYJXYEIXWYJXYEXWYKTUOCUDBXWXKGJKVVEUXL
+      LMPXWUCXWUDRKVVEUXXBUXWQSNVVEUYHQZXWUBXWYMUOUGQZXYCIXWYNXYCUGUOUGUOXQUUSV
+      MVNZTUOCUGCXWXKGJKVVEUYHLMPXVYRXVYSRKVVEUYWEUYWASNVVEUYLQZXVYQXWYPXWYNXYE
+      IXWYNXYEXWYOTUOCUGBXWXKGJKVVEUYLLMPXVYMXVYNRKVVEVUWDVUVTSNVVEUXTQZXVYLXWY
+      QXWYNUXWIIXWYNUXWIXWYOTUOCUGDXWXKGJKVVEUXTLMPXVYHXVYIRKVVEVVVRVVVNSNVVEUW
+      JQZXVYGXWYRUOEQZXYCIXWYSXYCEUOEUOYDUUTVMVNZTUOCECXWXKGJKVVEUWJLMPXVYCXVYD
+      RKVVEVWVPVWVLSNVVEVUBQZXVYBXXUAXWYSUXWIIXWYSUXWIXWYTTUOCEDXWXKGJKVVEVUBLM
+      PXVXRXVXSRKVVEVXWOVXWKSNVVEVUGQZXVXQXXUBXWYSXYEIXWYSXYEXWYTTUOCEBXWXKGJKV
+      VEVUGLMPXVXMXVXNRKVVEVYXIVYXDSNVVEVULQZXVXLXXUCXWYSXUGIXWYSXUGXWYTTUOCEAX
+      WXKGJKVVEVULLMPXVXHXVXIRKVVEWUYEWUYASNVVEVUOQZXVXGXXUDUOUIQZXYCIXXUEXYCUI
+      UOUIUOYEUVAVMVNZTUOCUICXWXKGJKVVEVUOLMPXVXCXVXDRKVVEWWULWWUGSNVVEUYDQZXVX
+      BXXUGUOUHQZXYCIXXUHXYCUHUOUHUOYFUVBVMVNZTUOCUHCXWXKGJKVVEUYDLMPXVWRXVWSRK
+      VVEWXWOWXWKSNVVEVVBQZXVWQXXUJXXUHUXWIIXXUHUXWIXXUITUOCUHDXWXKGJKVVEVVBLMP
+      XVWMXVWNRKVVEXUUFXUUBSNVYMXVWKVVEVYMVYQVYRUCXVWKVVAVVCWFVYQXUUFVYRXUUBXVW
+      BXUUDWGVRZVPNVYMVVEVQKVRVVDVVGVSVTVVIVVFWWUDXWSVVIWYHFXTWKUODUNUNURUSXVWE
+      VDVYKVYIVVIUBZULZVIVYJXXULVYIVVIVVFXVWHVHZVJXXUMVIUMVVIVYIFZHXXUOVVIXVWKX
+      VWFUCZFZXXUQVVIXVWKFZVVIXVWFFZIZXXUTHXXURHZXXUSHZOXXVAXXVBXXURVVIXUUFFZVV
+      IXUUBFZIZXXVEHXXVCHZXXVDHZOXXVFXXVGXXVCVVIWXWOFZVVIWXWKFZIZXXVJHXXVHHZXXV
+      IHZOXXVKXXVLXXVHVVIWWULFZVVIWWUGFZIZXXVOHXXVMHZXXVNHZOXXVPXXVQXXVMVVIWUYE
+      FZVVIWUYAFZIZXXVTHXXVRHZXXVSHZOXXWAXXWBXXVRVVIVYXIFZVVIVYXDFZIZXXWEHXXWCH
+      ZXXWDHZOXXWFXXWGXXWCVVIVXWOFZVVIVXWKFZIZXXWJHXXWHHZXXWIHZOXXWKXXWLXXWHVVI
+      VWVPFZVVIVWVLFZIZXXWOHXXWMHZXXWNHZOXXWPXXWQXXWMVVIVVVRFZVVIVVVNFZIZXXWTHX
+      XWRHZXXWSHZOXXXAXXXBXXWRVVIVUWDFZVVIVUVTFZIZXXXEHXXXCHZXXXDHZOXXXFXXXGXXX
+      CVVIUYWEFZVVIUYWAFZIZXXXJHXXXHHZXXXIHZOXXXKXXXLXXXHVVIUXXBFZVVIUXWQFZIZXX
+      XOHXXXMHZXXXNHZOXXXPXXXQXXXMVVIUWXMFZVVIUWXIFZIZXXXTHXXXRHZXXXSHZOXXYAXXY
+      BXXXRVVIUWUAFZVVIUVYQFZIZXXYEHXXYCHZXXYDHZOXXYFXXYGXXYCVVIUVVRFZVVIUVVMFZ
+      IZXXYJHXXYHHZXXYIHZOXXYKXXYLXXYHVVIUUXQFZVVIUUXMFZIZXXYOHXXYMHZXXYNHZOXXY
+      PXXYQXXYMVVIUUURFZVVIUUUNFZIZXXYTHXXYRHZXXYSHZOXYUAXYUBXXYRVVIYXLFZVVIYXH
+      FZIZXYUEHXYUCHZXYUDHZOXYUFXYUGXYUCVVIYVLFZVVIYVHFZIZXYUJHXYUHHZXYUIHZOXYU
+      KXYULXYUHVVIXYQFZVVIXYLFZIZXYUOHXYUMHZXYUNHZOXYUPXYUQXYUMVVIXXDFZVVIXWTFZ
+      IZXYUTHXYURHZXYUSHZOXYVAXYVBXYURVVIXVTFZVVIXVPFZIZXYVEHXYVCHZXYVDHZOXYVFX
+      YVGXYVCVVIXUQFZVVIXUMFZIZXYVJHXYVHHZXYVIHZOXYVKXYVLXYVHVVIXUCFZVVIWYSFZIZ
+      XYVOHXYVMHZXYVNHZOXYVPXYVQVVIUVEQZXYVPXYVRXWXIUUWPIXWXIUUWPXWXJTUODAAXWXK
+      WPJKVVIUVELMVVIUVIQZXYVQXYVSXWXIUUXBIXWXIUUXBXWXJTUODACXWXKWPJKVVIUVILMPX
+      YVMXYVNRKVVIXUCWYSSNVVIUVFQZXYVLXYVTXWXIUUXGIXWXIUUXGXWXJTUODABXWXKWPJKVV
+      IUVFLMPXYVHXYVIRKVVIXUQXUMSNVVIUVQQZXYVGXYWAXWXOUUWPIXWXOUUWPXWXPTUODCAXW
+      XKWPJKVVIUVQLMPXYVCXYVDRKVVIXVTXVPSNVVIUWDQZXYVBXYWBXWXOUUXBIXWXOUUXBXWXP
+      TUODCCXWXKWPJKVVIUWDLMPXYURXYUSRKVVIXXDXWTSNVVIUWIQZXYUQXYWCXWXOUUXGIXWXO
+      UUXGXWXPTUODCBXWXKWPJKVVIUWILMPXYUMXYUNRKVVIXYQXYLSNVVIUWNQZXYULXYWDXWXTU
+      UXBIXWXTUUXBXWYATUODBCXWXKWPJKVVIUWNLMPXYUHXYUIRKVVIYVLYVHSNVVIUWRQZXYUGX
+      YWEXWXTUUXGIXWXTUUXGXWYATUODBBXWXKWPJKVVIUWRLMPXYUCXYUDRKVVIYXLYXHSNVVIUX
+      CQZXYUBXYWFXWYDUUXBIXWYDUUXBXWYETUODDCXWXKWPJKVVIUXCLMPXXYRXXYSRKVVIUUURU
+      UUNSNVVIUXGQZXXYQXYWGXWYDUVVHIXWYDUVVHXWYETUODDDXWXKWPJKVVIUXGLMPXXYMXXYN
+      RKVVIUUXQUUXMSNVVIUWSQZXXYLXYWHXWYDUUXGIXWYDUUXGXWYETUODDBXWXKWPJKVVIUWSL
+      MPXXYHXXYIRKVVIUVVRUVVMSNVVIUXPQZXXYGXYWIXWYDUUWPIXWYDUUWPXWYETUODDAXWXKW
+      PJKVVIUXPLMPXXYCXXYDRKVVIUWUAUVYQSNVVIUXSQZXXYBXYWJXWYJUUXBIXWYJUUXBXWYKT
+      UODUDCXWXKWPJKVVIUXSLMPXXXRXXXSRKVVIUWXMUWXISNVVIUXLQZXXXQXYWKXWYJUUXGIXW
+      YJUUXGXWYKTUODUDBXWXKWPJKVVIUXLLMPXXXMXXXNRKVVIUXXBUXWQSNVVIUYHQZXXXLXYWL
+      XWYNUUXBIXWYNUUXBXWYOTUODUGCXWXKWPJKVVIUYHLMPXXXHXXXIRKVVIUYWEUYWASNVVIUY
+      LQZXXXGXYWMXWYNUUXGIXWYNUUXGXWYOTUODUGBXWXKWPJKVVIUYLLMPXXXCXXXDRKVVIVUWD
+      VUVTSNVVIUXTQZXXXBXYWNXWYNUVVHIXWYNUVVHXWYOTUODUGDXWXKWPJKVVIUXTLMPXXWRXX
+      WSRKVVIVVVRVVVNSNVVIUWJQZXXWQXYWOXWYSUUXBIXWYSUUXBXWYTTUODECXWXKWPJKVVIUW
+      JLMPXXWMXXWNRKVVIVWVPVWVLSNVVIVUBQZXXWLXYWPXWYSUVVHIXWYSUVVHXWYTTUODEDXWX
+      KWPJKVVIVUBLMPXXWHXXWIRKVVIVXWOVXWKSNVVIVUGQZXXWGXYWQXWYSUUXGIXWYSUUXGXWY
+      TTUODEBXWXKWPJKVVIVUGLMPXXWCXXWDRKVVIVYXIVYXDSNVVIVULQZXXWBXYWRXWYSUUWPIX
+      WYSUUWPXWYTTUODEAXWXKWPJKVVIVULLMPXXVRXXVSRKVVIWUYEWUYASNVVIVUOQZXXVQXYWS
+      XXUEUUXBIXXUEUUXBXXUFTUODUICXWXKWPJKVVIVUOLMPXXVMXXVNRKVVIWWULWWUGSNVVIUY
+      DQZXXVLXYWTXXUHUUXBIXXUHUUXBXXUITUODUHCXWXKWPJKVVIUYDLMPXXVHXXVIRKVVIWXWO
+      WXWKSNVVIVVBQZXXVGXYXAXXUHUVVHIXXUHUVVHXXUITUODUHDXWXKWPJKVVIVVBLMPXXVCXX
+      VDRKVVIXUUFXUUBSNVVIVVEQZXXVBXYXBUOUOQZUUXBIUUXBXYXCUUXCVOUODUOCXWXKWPJKV
+      VIVVELMPXXURXXUSRKVVIXVWKXVWFSNVYIXXUPVVIVYIVYMVYNUCXXUPVVDVVGWFVYMXVWKVY
+      NXVWFXXUKXVWIWGVRZVPNVYIVVIVQKVRVVHVVJVSVTVUPVVMWWUEVVLWYHFZXVMVVMWYKFXVN
+      WYLXYXEWHVAUVRBUNUNURUSZXVOVVLUVTWYHWYJURUSZVDVYGVYEVUPUBZULZVIVYFXYXHVYE
+      VUPVVMVVLUVTVGZVHZVJXYXIVIUMVUPVYEFZHXYXLVUPXXUPXXULUCZFZXYXNVUPXXUPFZVUP
+      XXULFZIZXYXQHXYXOHZXYXPHZOXYXRXYXSXYXOVUPXVWKFZVUPXVWFFZIZXYYBHXYXTHZXYYA
+      HZOXYYCXYYDXYXTVUPXUUFFZVUPXUUBFZIZXYYGHXYYEHZXYYFHZOXYYHXYYIXYYEVUPWXWOF
+      ZVUPWXWKFZIZXYYLHXYYJHZXYYKHZOXYYMXYYNXYYJVUPWWULFZVUPWWUGFZIZXYYQHXYYOHZ
+      XYYPHZOXYYRXYYSXYYOVUPWUYEFZVUPWUYAFZIZYUUBHXYYTHZYUUAHZOYUUCYUUDXYYTVUPV
+      YXIFZVUPVYXDFZIZYUUGHYUUEHZYUUFHZOYUUHYUUIYUUEVUPVXWOFZVUPVXWKFZIZYUULHYU
+      UJHZYUUKHZOYUUMYUUNYUUJVUPVWVPFZVUPVWVLFZIZYUUQHYUUOHZYUUPHZOYUURYUUSYUUO
+      VUPVVVRFZVUPVVVNFZIZYUVBHYUUTHZYUVAHZOYUVCYUVDYUUTVUPVUWDFZVUPVUVTFZIZYUV
+      GHYUVEHZYUVFHZOYUVHYUVIYUVEVUPUYWEFZVUPUYWAFZIZYUVLHYUVJHZYUVKHZOYUVMYUVN
+      YUVJVUPUXXBFZVUPUXWQFZIZYUVQHYUVOHZYUVPHZOYUVRYUVSYUVOVUPUWXMFZVUPUWXIFZI
+      ZYUWBHYUVTHZYUWAHZOYUWCYUWDYUVTVUPUWUAFZVUPUVYQFZIZYUWGHYUWEHZYUWFHZOYUWH
+      YUWIYUWEVUPUVVRFZVUPUVVMFZIZYUWLHYUWJHZYUWKHZOYUWMYUWNYUWJVUPUUXQFZVUPUUX
+      MFZIZYUWQHYUWOHZYUWPHZOYUWRYUWSYUWOVUPUUURFZVUPUUUNFZIZYUXBHYUWTHZYUXAHZO
+      YUXCYUXDYUWTVUPYXLFZVUPYXHFZIZYUXGHYUXEHZYUXFHZOYUXHYUXIYUXEVUPYVLFZVUPYV
+      HFZIZYUXLHYUXJHZYUXKHZOYUXMYUXNYUXJVUPXYQFZVUPXYLFZIZYUXQHYUXOHZYUXPHZOYU
+      XRYUXSYUXOVUPXXDFZVUPXWTFZIZYUYBHYUXTHZYUYAHZOYUYCYUYDYUXTVUPXVTFZVUPXVPF
+      ZIZYUYGHYUYEHZYUYFHZOYUYHYUYIYUYEVUPXUQFZVUPXUMFZIZYUYLHYUYJHZYUYKHZOYUYM
+      YUYNYUYJVUPXUCFZVUPWYSFZIZYUYQHYUYOHZYUYPHZOYUYRYUYSVUPUVEQZYUYRYUYTXWXIX
+      VEIXWXIXVEXWXJTUOBAAXWXKWCJKVUPUVELMVUPUVIQZYUYSYVUAXWXIXVIIXWXIXVIXWXJTU
+      OBACXWXKWCJKVUPUVILMPYUYOYUYPRKVUPXUCWYSSNVUPUVFQZYUYNYVUBXWXIYVBIXWXIYVB
+      XWXJTUOBABXWXKWCJKVUPUVFLMPYUYJYUYKRKVUPXUQXUMSNVUPUVQQZYUYIYVUCXWXOXVEIX
+      WXOXVEXWXPTUOBCAXWXKWCJKVUPUVQLMPYUYEYUYFRKVUPXVTXVPSNVUPUWDQZYUYDYVUDXWX
+      OXVIIXWXOXVIXWXPTUOBCCXWXKWCJKVUPUWDLMPYUXTYUYARKVUPXXDXWTSNVUPUWIQZYUXSY
+      VUEXWXOYVBIXWXOYVBXWXPTUOBCBXWXKWCJKVUPUWILMPYUXOYUXPRKVUPXYQXYLSNVUPUWNQ
+      ZYUXNYVUFXWXTXVIIXWXTXVIXWYATUOBBCXWXKWCJKVUPUWNLMPYUXJYUXKRKVUPYVLYVHSNV
+      UPUWRQZYUXIYVUGXWXTYVBIXWXTYVBXWYATUOBBBXWXKWCJKVUPUWRLMPYUXEYUXFRKVUPYXL
+      YXHSNVUPUXCQZYUXDYVUHXWYDXVIIXWYDXVIXWYETUOBDCXWXKWCJKVUPUXCLMPYUWTYUXARK
+      VUPUUURUUUNSNVUPUXGQZYUWSYVUIXWYDUVYOIXWYDUVYOXWYETUOBDDXWXKWCJKVUPUXGLMP
+      YUWOYUWPRKVUPUUXQUUXMSNVUPUWSQZYUWNYVUJXWYDYVBIXWYDYVBXWYETUOBDBXWXKWCJKV
+      UPUWSLMPYUWJYUWKRKVUPUVVRUVVMSNVUPUXPQZYUWIYVUKXWYDXVEIXWYDXVEXWYETUOBDAX
+      WXKWCJKVUPUXPLMPYUWEYUWFRKVUPUWUAUVYQSNVUPUXSQZYUWDYVULXWYJXVIIXWYJXVIXWY
+      KTUOBUDCXWXKWCJKVUPUXSLMPYUVTYUWARKVUPUWXMUWXISNVUPUXLQZYUVSYVUMXWYJYVBIX
+      WYJYVBXWYKTUOBUDBXWXKWCJKVUPUXLLMPYUVOYUVPRKVUPUXXBUXWQSNVUPUYHQZYUVNYVUN
+      XWYNXVIIXWYNXVIXWYOTUOBUGCXWXKWCJKVUPUYHLMPYUVJYUVKRKVUPUYWEUYWASNVUPUYLQ
+      ZYUVIYVUOXWYNYVBIXWYNYVBXWYOTUOBUGBXWXKWCJKVUPUYLLMPYUVEYUVFRKVUPVUWDVUVT
+      SNVUPUXTQZYUVDYVUPXWYNUVYOIXWYNUVYOXWYOTUOBUGDXWXKWCJKVUPUXTLMPYUUTYUVARK
+      VUPVVVRVVVNSNVUPUWJQZYUUSYVUQXWYSXVIIXWYSXVIXWYTTUOBECXWXKWCJKVUPUWJLMPYU
+      UOYUUPRKVUPVWVPVWVLSNVUPVUBQZYUUNYVURXWYSUVYOIXWYSUVYOXWYTTUOBEDXWXKWCJKV
+      UPVUBLMPYUUJYUUKRKVUPVXWOVXWKSNVUPVUGQZYUUIYVUSXWYSYVBIXWYSYVBXWYTTUOBEBX
+      WXKWCJKVUPVUGLMPYUUEYUUFRKVUPVYXIVYXDSNVUPVULQZYUUDYVUTXWYSXVEIXWYSXVEXWY
+      TTUOBEAXWXKWCJKVUPVULLMPXYYTYUUARKVUPWUYEWUYASNVUPVUOQZXYYSYVVAXXUEXVIIXX
+      UEXVIXXUFTUOBUICXWXKWCJKVUPVUOLMPXYYOXYYPRKVUPWWULWWUGSNVUPUYDQZXYYNYVVBX
+      XUHXVIIXXUHXVIXXUITUOBUHCXWXKWCJKVUPUYDLMPXYYJXYYKRKVUPWXWOWXWKSNVUPVVBQZ
+      XYYIYVVCXXUHUVYOIXXUHUVYOXXUITUOBUHDXWXKWCJKVUPVVBLMPXYYEXYYFRKVUPXUUFXUU
+      BSNVUPVVEQZXYYDYVVDXYXCXVIIXVIXYXCXVJVOUOBUOCXWXKWCJKVUPVVELMPXYXTXYYARKV
+      UPXVWKXVWFSNVUPVVIQZXYXSYVVEXYXCUVYOIUVYOXYXCUUXHVOUOBUODXWXKWCJKVUPVVILM
+      PXYXOXYXPRKVUPXXUPXXULSNVYEXYXMVUPVYEVYIVYJUCXYXMVVHVVJWFVYIXXUPVYJXXULXY
+      XDXXUNWGVRZVPNVYEVUPVQKVRVVKVVNVSVTVVPVVQXVNWYNVVPWYHFZWHVEUVRCUNUNURUSZY
+      VVGXVMVVQWYKFYVVHXVOVVPUVTWYHWYJURUSZVDVYCVYAVVPUBZULZVIVYBYVVJVYAVVPVVQV
+      VPUVTVGZVHZVJYVVKVIUMVVPVYAFZHYVVNVVPXYXMXYXHUCZFZYVVPVVPXYXMFZVVPXYXHFZI
+      ZYVVSHYVVQHZYVVRHZOYVVTYVWAYVVQVVPXXUPFZVVPXXULFZIZYVWDHYVWBHZYVWCHZOYVWE
+      YVWFYVWBVVPXVWKFZVVPXVWFFZIZYVWIHYVWGHZYVWHHZOYVWJYVWKYVWGVVPXUUFFZVVPXUU
+      BFZIZYVWNHYVWLHZYVWMHZOYVWOYVWPYVWLVVPWXWOFZVVPWXWKFZIZYVWSHYVWQHZYVWRHZO
+      YVWTYVXAYVWQVVPWWULFZVVPWWUGFZIZYVXDHYVXBHZYVXCHZOYVXEYVXFYVXBVVPWUYEFZVV
+      PWUYAFZIZYVXIHYVXGHZYVXHHZOYVXJYVXKYVXGVVPVYXIFZVVPVYXDFZIZYVXNHYVXLHZYVX
+      MHZOYVXOYVXPYVXLVVPVXWOFZVVPVXWKFZIZYVXSHYVXQHZYVXRHZOYVXTYVYAYVXQVVPVWVP
+      FZVVPVWVLFZIZYVYDHYVYBHZYVYCHZOYVYEYVYFYVYBVVPVVVRFZVVPVVVNFZIZYVYIHYVYGH
+      ZYVYHHZOYVYJYVYKYVYGVVPVUWDFZVVPVUVTFZIZYVYNHYVYLHZYVYMHZOYVYOYVYPYVYLVVP
+      UYWEFZVVPUYWAFZIZYVYSHYVYQHZYVYRHZOYVYTYWUAYVYQVVPUXXBFZVVPUXWQFZIZYWUDHY
+      WUBHZYWUCHZOYWUEYWUFYWUBVVPUWXMFZVVPUWXIFZIZYWUIHYWUGHZYWUHHZOYWUJYWUKYWU
+      GVVPUWUAFZVVPUVYQFZIZYWUNHYWULHZYWUMHZOYWUOYWUPYWULVVPUVVRFZVVPUVVMFZIZYW
+      USHYWUQHZYWURHZOYWUTYWVAYWUQVVPUUXQFZVVPUUXMFZIZYWVDHYWVBHZYWVCHZOYWVEYWV
+      FYWVBVVPUUURFZVVPUUUNFZIZYWVIHYWVGHZYWVHHZOYWVJYWVKYWVGVVPYXLFZVVPYXHFZIZ
+      YWVNHYWVLHZYWVMHZOYWVOYWVPYWVLVVPYVLFZVVPYVHFZIZYWVSHYWVQHZYWVRHZOYWVTYWW
+      AYWVQVVPXYQFZVVPXYLFZIZYWWDHYWWBHZYWWCHZOYWWEYWWFYWWBVVPXXDFZVVPXWTFZIZYW
+      WIHYWWGHZYWWHHZOYWWJYWWKYWWGVVPXVTFZVVPXVPFZIZYWWNHYWWLHZYWWMHZOYWWOYWWPY
+      WWLVVPXUQFZVVPXUMFZIZYWWSHYWWQHZYWWRHZOYWWTYWXAYWWQVVPXUCFZVVPWYSFZIZYWXD
+      HYWXBHZYWXCHZOYWXEYWXFVVPUVEQZYWXEYWXGUVRAQZXUGIYWXHXUGAUVRAUVRVKCAAYGUQU
+      QYHYTVMVNZTUVRCAAUVRUNWHWTZGJKVVPUVELMVVPUVIQZYWXFYWXKYWXHXYCIYWXHXYCYWXI
+      TUVRCACYWXJGJKVVPUVILMPYWXBYWXCRKVVPXUCWYSSNVVPUVFQZYWXAYWXLYWXHXYEIYWXHX
+      YEYWXITUVRCABYWXJGJKVVPUVFLMPYWWQYWWRRKVVPXUQXUMSNVVPUVQQZYWWPYWXMUVRCQZX
+      UGIYWXNXUGCUVRCUVRWDCACYGUQVEYIYTVMVNZTUVRCCAYWXJGJKVVPUVQLMPYWWLYWWMRKVV
+      PXVTXVPSNVVPUWDQZYWWKYWXPYWXNXYCIYWXNXYCYWXOTUVRCCCYWXJGJKVVPUWDLMPYWWGYW
+      WHRKVVPXXDXWTSNVVPUWIQZYWWFYWXQYWXNXYEIYWXNXYEYWXOTUVRCCBYWXJGJKVVPUWILMP
+      YWWBYWWCRKVVPXYQXYLSNVVPUWNQZYWWAYWXRUVRBQZXYCIYWXSXYCBUVRBUVRWQCABYGUQVA
+      YJYTVMVNZTUVRCBCYWXJGJKVVPUWNLMPYWVQYWVRRKVVPYVLYVHSNVVPUWRQZYWVPYWYAYWXS
+      XYEIYWXSXYEYWXTTUVRCBBYWXJGJKVVPUWRLMPYWVLYWVMRKVVPYXLYXHSNVVPUXCQZYWVKYW
+      YBUVRDQZXYCIYWYCXYCDUVRDUVRXKCADYGUQWKYKYTVMVNZTUVRCDCYWXJGJKVVPUXCLMPYWV
+      GYWVHRKVVPUUURUUUNSNVVPUXGQZYWVFYWYEYWYCUXWIIYWYCUXWIYWYDTUVRCDDYWXJGJKVV
+      PUXGLMPYWVBYWVCRKVVPUUXQUUXMSNVVPUWSQZYWVAYWYFYWYCXYEIYWYCXYEYWYDTUVRCDBY
+      WXJGJKVVPUWSLMPYWUQYWURRKVVPUVVRUVVMSNVVPUXPQZYWUPYWYGYWYCXUGIYWYCXUGYWYD
+      TUVRCDAYWXJGJKVVPUXPLMPYWULYWUMRKVVPUWUAUVYQSNVVPUXSQZYWUKYWYHUVRUDQZXYCI
+      YWYIXYCUDUVRUDUVRXLCAUDYGUQWAYLYTVMVNZTUVRCUDCYWXJGJKVVPUXSLMPYWUGYWUHRKV
+      VPUWXMUWXISNVVPUXLQZYWUFYWYKYWYIXYEIYWYIXYEYWYJTUVRCUDBYWXJGJKVVPUXLLMPYW
+      UBYWUCRKVVPUXXBUXWQSNVVPUYHQZYWUAYWYLUVRUGQZXYCIYWYMXYCUGUVRUGUVRXQCAUGYG
+      UQWRYMYTVMVNZTUVRCUGCYWXJGJKVVPUYHLMPYVYQYVYRRKVVPUYWEUYWASNVVPUYLQZYVYPY
+      WYOYWYMXYEIYWYMXYEYWYNTUVRCUGBYWXJGJKVVPUYLLMPYVYLYVYMRKVVPVUWDVUVTSNVVPU
+      XTQZYVYKYWYPYWYMUXWIIYWYMUXWIYWYNTUVRCUGDYWXJGJKVVPUXTLMPYVYGYVYHRKVVPVVV
+      RVVVNSNVVPUWJQZYVYFYWYQUVREQZXYCIYWYRXYCEUVREUVRYDCAEYGUQWLYNYTVMVNZTUVRC
+      ECYWXJGJKVVPUWJLMPYVYBYVYCRKVVPVWVPVWVLSNVVPVUBQZYVYAYWYTYWYRUXWIIYWYRUXW
+      IYWYSTUVRCEDYWXJGJKVVPVUBLMPYVXQYVXRRKVVPVXWOVXWKSNVVPVUGQZYVXPYXUAYWYRXY
+      EIYWYRXYEYWYSTUVRCEBYWXJGJKVVPVUGLMPYVXLYVXMRKVVPVYXIVYXDSNVVPVULQZYVXKYX
+      UBYWYRXUGIYWYRXUGYWYSTUVRCEAYWXJGJKVVPVULLMPYVXGYVXHRKVVPWUYEWUYASNVVPVUO
+      QZYVXFYXUCUVRUIQZXYCIYXUDXYCUIUVRUIUVRYECAUIYGUQXSYOYTVMVNZTUVRCUICYWXJGJ
+      KVVPVUOLMPYVXBYVXCRKVVPWWULWWUGSNVVPUYDQZYVXAYXUFUVRUHQZXYCIYXUGXYCUHUVRU
+      HUVRYFCAUHYGUQXDYPYTVMVNZTUVRCUHCYWXJGJKVVPUYDLMPYVWQYVWRRKVVPWXWOWXWKSNV
+      VPVVBQZYVWPYXUIYXUGUXWIIYXUGUXWIYXUHTUVRCUHDYWXJGJKVVPVVBLMPYVWLYVWMRKVVP
+      XUUFXUUBSNVVPVVEQZYVWKYXUJUVRUOQZXYCIYXUKXYCUOUVRUOUVRYQCAUOYGUQXTYRYTVMV
+      NZTUVRCUOCYWXJGJKVVPVVELMPYVWGYVWHRKVVPXVWKXVWFSNVVPVVIQZYVWFYXUMYXUKUXWI
+      IYXUKUXWIYXULTUVRCUODYWXJGJKVVPVVILMPYVWBYVWCRKVVPXXUPXXULSNVVPVUPQZYVWAY
+      XUNYXUKXYEIYXUKXYEYXULTUVRCUOBYWXJGJKVVPVUPLMPYVVQYVVRRKVVPXYXMXYXHSNVYAY
+      VVOVVPVYAVYEVYFUCYVVOVVKVVNWFVYEXYXMVYFXYXHYVVFXYXKWGVRZVPNVYAVVPVQKVRVVO
+      VVRVSVTVVLVVMXYXFXYXGVDVXSVXQVVLUBZULZVIVXRYXUPVXQVVLVVMXYXJVHZVJYXUQVIUM
+      VVLVXQFZHYXUSVVLYVVOYVVJUCZFZYXVAVVLYVVOFZVVLYVVJFZIZYXVDHYXVBHZYXVCHZOYX
+      VEYXVFYXVBVVLXYXMFZVVLXYXHFZIZYXVIHYXVGHZYXVHHZOYXVJYXVKYXVGVVLXXUPFZVVLX
+      XULFZIZYXVNHYXVLHZYXVMHZOYXVOYXVPYXVLVVLXVWKFZVVLXVWFFZIZYXVSHYXVQHZYXVRH
+      ZOYXVTYXWAYXVQVVLXUUFFZVVLXUUBFZIZYXWDHYXWBHZYXWCHZOYXWEYXWFYXWBVVLWXWOFZ
+      VVLWXWKFZIZYXWIHYXWGHZYXWHHZOYXWJYXWKYXWGVVLWWULFZVVLWWUGFZIZYXWNHYXWLHZY
+      XWMHZOYXWOYXWPYXWLVVLWUYEFZVVLWUYAFZIZYXWSHYXWQHZYXWRHZOYXWTYXXAYXWQVVLVY
+      XIFZVVLVYXDFZIZYXXDHYXXBHZYXXCHZOYXXEYXXFYXXBVVLVXWOFZVVLVXWKFZIZYXXIHYXX
+      GHZYXXHHZOYXXJYXXKYXXGVVLVWVPFZVVLVWVLFZIZYXXNHYXXLHZYXXMHZOYXXOYXXPYXXLV
+      VLVVVRFZVVLVVVNFZIZYXXSHYXXQHZYXXRHZOYXXTYXYAYXXQVVLVUWDFZVVLVUVTFZIZYXYD
+      HYXYBHZYXYCHZOYXYEYXYFYXYBVVLUYWEFZVVLUYWAFZIZYXYIHYXYGHZYXYHHZOYXYJYXYKY
+      XYGVVLUXXBFZVVLUXWQFZIZYXYNHYXYLHZYXYMHZOYXYOYXYPYXYLVVLUWXMFZVVLUWXIFZIZ
+      YXYSHYXYQHZYXYRHZOYXYTYYUAYXYQVVLUWUAFZVVLUVYQFZIZYYUDHYYUBHZYYUCHZOYYUEY
+      YUFYYUBVVLUVVRFZVVLUVVMFZIZYYUIHYYUGHZYYUHHZOYYUJYYUKYYUGVVLUUXQFZVVLUUXM
+      FZIZYYUNHYYULHZYYUMHZOYYUOYYUPYYULVVLUUURFZVVLUUUNFZIZYYUSHYYUQHZYYURHZOY
+      YUTYYVAYYUQVVLYXLFZVVLYXHFZIZYYVDHYYVBHZYYVCHZOYYVEYYVFYYVBVVLYVLFZVVLYVH
+      FZIZYYVIHYYVGHZYYVHHZOYYVJYYVKYYVGVVLXYQFZVVLXYLFZIZYYVNHYYVLHZYYVMHZOYYV
+      OYYVPYYVLVVLXXDFZVVLXWTFZIZYYVSHYYVQHZYYVRHZOYYVTYYWAYYVQVVLXVTFZVVLXVPFZ
+      IZYYWDHYYWBHZYYWCHZOYYWEYYWFYYWBVVLXUQFZVVLXUMFZIZYYWIHYYWGHZYYWHHZOYYWJY
+      YWKYYWGVVLXUCFZVVLWYSFZIZYYWNHYYWLHZYYWMHZOYYWOYYWPVVLUVEQZYYWOYYWQYWXHXV
+      EIYWXHXVEYWXITUVRBAAYWXJWCJKVVLUVELMVVLUVIQZYYWPYYWRYWXHXVIIYWXHXVIYWXITU
+      VRBACYWXJWCJKVVLUVILMPYYWLYYWMRKVVLXUCWYSSNVVLUVFQZYYWKYYWSYWXHYVBIYWXHYV
+      BYWXITUVRBABYWXJWCJKVVLUVFLMPYYWGYYWHRKVVLXUQXUMSNVVLUVQQZYYWFYYWTYWXNXVE
+      IYWXNXVEYWXOTUVRBCAYWXJWCJKVVLUVQLMPYYWBYYWCRKVVLXVTXVPSNVVLUWDQZYYWAYYXA
+      YWXNXVIIYWXNXVIYWXOTUVRBCCYWXJWCJKVVLUWDLMPYYVQYYVRRKVVLXXDXWTSNVVLUWIQZY
+      YVPYYXBYWXNYVBIYWXNYVBYWXOTUVRBCBYWXJWCJKVVLUWILMPYYVLYYVMRKVVLXYQXYLSNVV
+      LUWNQZYYVKYYXCYWXSXVIIYWXSXVIYWXTTUVRBBCYWXJWCJKVVLUWNLMPYYVGYYVHRKVVLYVL
+      YVHSNVVLUWRQZYYVFYYXDYWXSYVBIYWXSYVBYWXTTUVRBBBYWXJWCJKVVLUWRLMPYYVBYYVCR
+      KVVLYXLYXHSNVVLUXCQZYYVAYYXEYWYCXVIIYWYCXVIYWYDTUVRBDCYWXJWCJKVVLUXCLMPYY
+      UQYYURRKVVLUUURUUUNSNVVLUXGQZYYUPYYXFYWYCUVYOIYWYCUVYOYWYDTUVRBDDYWXJWCJK
+      VVLUXGLMPYYULYYUMRKVVLUUXQUUXMSNVVLUWSQZYYUKYYXGYWYCYVBIYWYCYVBYWYDTUVRBD
+      BYWXJWCJKVVLUWSLMPYYUGYYUHRKVVLUVVRUVVMSNVVLUXPQZYYUFYYXHYWYCXVEIYWYCXVEY
+      WYDTUVRBDAYWXJWCJKVVLUXPLMPYYUBYYUCRKVVLUWUAUVYQSNVVLUXSQZYYUAYYXIYWYIXVI
+      IYWYIXVIYWYJTUVRBUDCYWXJWCJKVVLUXSLMPYXYQYXYRRKVVLUWXMUWXISNVVLUXLQZYXYPY
+      YXJYWYIYVBIYWYIYVBYWYJTUVRBUDBYWXJWCJKVVLUXLLMPYXYLYXYMRKVVLUXXBUXWQSNVVL
+      UYHQZYXYKYYXKYWYMXVIIYWYMXVIYWYNTUVRBUGCYWXJWCJKVVLUYHLMPYXYGYXYHRKVVLUYW
+      EUYWASNVVLUYLQZYXYFYYXLYWYMYVBIYWYMYVBYWYNTUVRBUGBYWXJWCJKVVLUYLLMPYXYBYX
+      YCRKVVLVUWDVUVTSNVVLUXTQZYXYAYYXMYWYMUVYOIYWYMUVYOYWYNTUVRBUGDYWXJWCJKVVL
+      UXTLMPYXXQYXXRRKVVLVVVRVVVNSNVVLUWJQZYXXPYYXNYWYRXVIIYWYRXVIYWYSTUVRBECYW
+      XJWCJKVVLUWJLMPYXXLYXXMRKVVLVWVPVWVLSNVVLVUBQZYXXKYYXOYWYRUVYOIYWYRUVYOYW
+      YSTUVRBEDYWXJWCJKVVLVUBLMPYXXGYXXHRKVVLVXWOVXWKSNVVLVUGQZYXXFYYXPYWYRYVBI
+      YWYRYVBYWYSTUVRBEBYWXJWCJKVVLVUGLMPYXXBYXXCRKVVLVYXIVYXDSNVVLVULQZYXXAYYX
+      QYWYRXVEIYWYRXVEYWYSTUVRBEAYWXJWCJKVVLVULLMPYXWQYXWRRKVVLWUYEWUYASNVVLVUO
+      QZYXWPYYXRYXUDXVIIYXUDXVIYXUETUVRBUICYWXJWCJKVVLVUOLMPYXWLYXWMRKVVLWWULWW
+      UGSNVVLUYDQZYXWKYYXSYXUGXVIIYXUGXVIYXUHTUVRBUHCYWXJWCJKVVLUYDLMPYXWGYXWHR
+      KVVLWXWOWXWKSNVVLVVBQZYXWFYYXTYXUGUVYOIYXUGUVYOYXUHTUVRBUHDYWXJWCJKVVLVVB
+      LMPYXWBYXWCRKVVLXUUFXUUBSNVVLVVEQZYXWAYYYAYXUKXVIIYXUKXVIYXULTUVRBUOCYWXJ
+      WCJKVVLVVELMPYXVQYXVRRKVVLXVWKXVWFSNVVLVVIQZYXVPYYYBYXUKUVYOIYXUKUVYOYXUL
+      TUVRBUODYWXJWCJKVVLVVILMPYXVLYXVMRKVVLXXUPXXULSNVVLVUPQZYXVKYYYCYXUKYVBIY
+      XUKYVBYXULTUVRBUOBYWXJWCJKVVLVUPLMPYXVGYXVHRKVVLXYXMXYXHSNVVLVVPQZYXVFYYY
+      DUVRUVRQZXVIIXVIYYYEXVJVOUVRBUVRCYWXJWCJKVVLVVPLMPYXVBYXVCRKVVLYVVOYVVJSN
+      VXQYXUTVVLVXQVYAVYBUCYXUTVVOVVRWFVYAYVVOVYBYVVJYXUOYVVMWGVRZVPNVXQVVLVQKV
+      RVVSVVTVSVTVWBVVQXVNXWSVWBWYHFWHWKUVRDUNUNURUSYVVIVDVXOVXMVWBUBZULZVIVXNY
+      YYGVXMVWBVVQYVVLVHZVJYYYHVIUMVWBVXMFZHYYYJVWBYXUTYXUPUCZFZYYYLVWBYXUTFZVW
+      BYXUPFZIZYYYOHYYYMHZYYYNHZOYYYPYYYQYYYMVWBYVVOFZVWBYVVJFZIZYYYTHYYYRHZYYY
+      SHZOUUUUAUUUUBYYYRVWBXYXMFZVWBXYXHFZIZUUUUEHUUUUCHZUUUUDHZOUUUUFUUUUGUUUU
+      CVWBXXUPFZVWBXXULFZIZUUUUJHUUUUHHZUUUUIHZOUUUUKUUUULUUUUHVWBXVWKFZVWBXVWF
+      FZIZUUUUOHUUUUMHZUUUUNHZOUUUUPUUUUQUUUUMVWBXUUFFZVWBXUUBFZIZUUUUTHUUUURHZ
+      UUUUSHZOUUUVAUUUVBUUUURVWBWXWOFZVWBWXWKFZIZUUUVEHUUUVCHZUUUVDHZOUUUVFUUUV
+      GUUUVCVWBWWULFZVWBWWUGFZIZUUUVJHUUUVHHZUUUVIHZOUUUVKUUUVLUUUVHVWBWUYEFZVW
+      BWUYAFZIZUUUVOHUUUVMHZUUUVNHZOUUUVPUUUVQUUUVMVWBVYXIFZVWBVYXDFZIZUUUVTHUU
+      UVRHZUUUVSHZOUUUWAUUUWBUUUVRVWBVXWOFZVWBVXWKFZIZUUUWEHUUUWCHZUUUWDHZOUUUW
+      FUUUWGUUUWCVWBVWVPFZVWBVWVLFZIZUUUWJHUUUWHHZUUUWIHZOUUUWKUUUWLUUUWHVWBVVV
+      RFZVWBVVVNFZIZUUUWOHUUUWMHZUUUWNHZOUUUWPUUUWQUUUWMVWBVUWDFZVWBVUVTFZIZUUU
+      WTHUUUWRHZUUUWSHZOUUUXAUUUXBUUUWRVWBUYWEFZVWBUYWAFZIZUUUXEHUUUXCHZUUUXDHZ
+      OUUUXFUUUXGUUUXCVWBUXXBFZVWBUXWQFZIZUUUXJHUUUXHHZUUUXIHZOUUUXKUUUXLUUUXHV
+      WBUWXMFZVWBUWXIFZIZUUUXOHUUUXMHZUUUXNHZOUUUXPUUUXQUUUXMVWBUWUAFZVWBUVYQFZ
+      IZUUUXTHUUUXRHZUUUXSHZOUUUYAUUUYBUUUXRVWBUVVRFZVWBUVVMFZIZUUUYEHUUUYCHZUU
+      UYDHZOUUUYFUUUYGUUUYCVWBUUXQFZVWBUUXMFZIZUUUYJHUUUYHHZUUUYIHZOUUUYKUUUYLU
+      UUYHVWBUUURFZVWBUUUNFZIZUUUYOHUUUYMHZUUUYNHZOUUUYPUUUYQUUUYMVWBYXLFZVWBYX
+      HFZIZUUUYTHUUUYRHZUUUYSHZOUUVUAUUVUBUUUYRVWBYVLFZVWBYVHFZIZUUVUEHUUVUCHZU
+      UVUDHZOUUVUFUUVUGUUVUCVWBXYQFZVWBXYLFZIZUUVUJHUUVUHHZUUVUIHZOUUVUKUUVULUU
+      VUHVWBXXDFZVWBXWTFZIZUUVUOHUUVUMHZUUVUNHZOUUVUPUUVUQUUVUMVWBXVTFZVWBXVPFZ
+      IZUUVUTHUUVURHZUUVUSHZOUUVVAUUVVBUUVURVWBXUQFZVWBXUMFZIZUUVVEHUUVVCHZUUVV
+      DHZOUUVVFUUVVGUUVVCVWBXUCFZVWBWYSFZIZUUVVJHUUVVHHZUUVVIHZOUUVVKUUVVLVWBUV
+      EQZUUVVKUUVVMYWXHUUWPIYWXHUUWPYWXITUVRDAAYWXJWPJKVWBUVELMVWBUVIQZUUVVLUUV
+      VNYWXHUUXBIYWXHUUXBYWXITUVRDACYWXJWPJKVWBUVILMPUUVVHUUVVIRKVWBXUCWYSSNVWB
+      UVFQZUUVVGUUVVOYWXHUUXGIYWXHUUXGYWXITUVRDABYWXJWPJKVWBUVFLMPUUVVCUUVVDRKV
+      WBXUQXUMSNVWBUVQQZUUVVBUUVVPYWXNUUWPIYWXNUUWPYWXOTUVRDCAYWXJWPJKVWBUVQLMP
+      UUVURUUVUSRKVWBXVTXVPSNVWBUWDQZUUVUQUUVVQYWXNUUXBIYWXNUUXBYWXOTUVRDCCYWXJ
+      WPJKVWBUWDLMPUUVUMUUVUNRKVWBXXDXWTSNVWBUWIQZUUVULUUVVRYWXNUUXGIYWXNUUXGYW
+      XOTUVRDCBYWXJWPJKVWBUWILMPUUVUHUUVUIRKVWBXYQXYLSNVWBUWNQZUUVUGUUVVSYWXSUU
+      XBIYWXSUUXBYWXTTUVRDBCYWXJWPJKVWBUWNLMPUUVUCUUVUDRKVWBYVLYVHSNVWBUWRQZUUV
+      UBUUVVTYWXSUUXGIYWXSUUXGYWXTTUVRDBBYWXJWPJKVWBUWRLMPUUUYRUUUYSRKVWBYXLYXH
+      SNVWBUXCQZUUUYQUUVWAYWYCUUXBIYWYCUUXBYWYDTUVRDDCYWXJWPJKVWBUXCLMPUUUYMUUU
+      YNRKVWBUUURUUUNSNVWBUXGQZUUUYLUUVWBYWYCUVVHIYWYCUVVHYWYDTUVRDDDYWXJWPJKVW
+      BUXGLMPUUUYHUUUYIRKVWBUUXQUUXMSNVWBUWSQZUUUYGUUVWCYWYCUUXGIYWYCUUXGYWYDTU
+      VRDDBYWXJWPJKVWBUWSLMPUUUYCUUUYDRKVWBUVVRUVVMSNVWBUXPQZUUUYBUUVWDYWYCUUWP
+      IYWYCUUWPYWYDTUVRDDAYWXJWPJKVWBUXPLMPUUUXRUUUXSRKVWBUWUAUVYQSNVWBUXSQZUUU
+      XQUUVWEYWYIUUXBIYWYIUUXBYWYJTUVRDUDCYWXJWPJKVWBUXSLMPUUUXMUUUXNRKVWBUWXMU
+      WXISNVWBUXLQZUUUXLUUVWFYWYIUUXGIYWYIUUXGYWYJTUVRDUDBYWXJWPJKVWBUXLLMPUUUX
+      HUUUXIRKVWBUXXBUXWQSNVWBUYHQZUUUXGUUVWGYWYMUUXBIYWYMUUXBYWYNTUVRDUGCYWXJW
+      PJKVWBUYHLMPUUUXCUUUXDRKVWBUYWEUYWASNVWBUYLQZUUUXBUUVWHYWYMUUXGIYWYMUUXGY
+      WYNTUVRDUGBYWXJWPJKVWBUYLLMPUUUWRUUUWSRKVWBVUWDVUVTSNVWBUXTQZUUUWQUUVWIYW
+      YMUVVHIYWYMUVVHYWYNTUVRDUGDYWXJWPJKVWBUXTLMPUUUWMUUUWNRKVWBVVVRVVVNSNVWBU
+      WJQZUUUWLUUVWJYWYRUUXBIYWYRUUXBYWYSTUVRDECYWXJWPJKVWBUWJLMPUUUWHUUUWIRKVW
+      BVWVPVWVLSNVWBVUBQZUUUWGUUVWKYWYRUVVHIYWYRUVVHYWYSTUVRDEDYWXJWPJKVWBVUBLM
+      PUUUWCUUUWDRKVWBVXWOVXWKSNVWBVUGQZUUUWBUUVWLYWYRUUXGIYWYRUUXGYWYSTUVRDEBY
+      WXJWPJKVWBVUGLMPUUUVRUUUVSRKVWBVYXIVYXDSNVWBVULQZUUUVQUUVWMYWYRUUWPIYWYRU
+      UWPYWYSTUVRDEAYWXJWPJKVWBVULLMPUUUVMUUUVNRKVWBWUYEWUYASNVWBVUOQZUUUVLUUVW
+      NYXUDUUXBIYXUDUUXBYXUETUVRDUICYWXJWPJKVWBVUOLMPUUUVHUUUVIRKVWBWWULWWUGSNV
+      WBUYDQZUUUVGUUVWOYXUGUUXBIYXUGUUXBYXUHTUVRDUHCYWXJWPJKVWBUYDLMPUUUVCUUUVD
+      RKVWBWXWOWXWKSNVWBVVBQZUUUVBUUVWPYXUGUVVHIYXUGUVVHYXUHTUVRDUHDYWXJWPJKVWB
+      VVBLMPUUUURUUUUSRKVWBXUUFXUUBSNVWBVVEQZUUUUQUUVWQYXUKUUXBIYXUKUUXBYXULTUV
+      RDUOCYWXJWPJKVWBVVELMPUUUUMUUUUNRKVWBXVWKXVWFSNVWBVVIQZUUUULUUVWRYXUKUVVH
+      IYXUKUVVHYXULTUVRDUODYWXJWPJKVWBVVILMPUUUUHUUUUIRKVWBXXUPXXULSNVWBVUPQZUU
+      UUGUUVWSYXUKUUXGIYXUKUUXGYXULTUVRDUOBYWXJWPJKVWBVUPLMPUUUUCUUUUDRKVWBXYXM
+      XYXHSNVWBVVPQZUUUUBUUVWTYYYEUUXBIUUXBYYYEUUXCVOUVRDUVRCYWXJWPJKVWBVVPLMPY
+      YYRYYYSRKVWBYVVOYVVJSNVWBVVLQZYYYQUUVXAYYYEUUXGIUUXGYYYEUUXIVOUVRDUVRBYWX
+      JWPJKVWBVVLLMPYYYMYYYNRKVWBYXUTYXUPSNVXMYYYKVWBVXMVXQVXRUCYYYKVVSVVTWFVXQ
+      YXUTVXRYXUPYYYFYXURWGVRZVPNVXMVWBVQKVRVWAVWCVSVTVWEVWHXVNXULVWEWYHFWHWAUV
+      RUDUNUNURUSVWGWYHFZXVMVWHWYKFVWFUNFZWYLUUVXCYSVAVWFBUNUNURUSXVOVWGUVTWYHW
+      YJURUSVDVXKVXIVWEUBZULZVIVXJUUVXEVXIVWEVWHVWGUVTVGVHZVJUUVXFVIUMVWEVXIFZH
+      UUVXHVWEYYYKYYYGUCZFZUUVXJVWEYYYKFZVWEYYYGFZIZUUVXMHUUVXKHZUUVXLHZOUUVXNU
+      UVXOUUVXKVWEYXUTFZVWEYXUPFZIZUUVXRHUUVXPHZUUVXQHZOUUVXSUUVXTUUVXPVWEYVVOF
+      ZVWEYVVJFZIZUUVYCHUUVYAHZUUVYBHZOUUVYDUUVYEUUVYAVWEXYXMFZVWEXYXHFZIZUUVYH
+      HUUVYFHZUUVYGHZOUUVYIUUVYJUUVYFVWEXXUPFZVWEXXULFZIZUUVYMHUUVYKHZUUVYLHZOU
+      UVYNUUVYOUUVYKVWEXVWKFZVWEXVWFFZIZUUVYRHUUVYPHZUUVYQHZOUUVYSUUVYTUUVYPVWE
+      XUUFFZVWEXUUBFZIZUUWUCHUUWUAHZUUWUBHZOUUWUDUUWUEUUWUAVWEWXWOFZVWEWXWKFZIZ
+      UUWUHHUUWUFHZUUWUGHZOUUWUIUUWUJUUWUFVWEWWULFZVWEWWUGFZIZUUWUMHUUWUKHZUUWU
+      LHZOUUWUNUUWUOUUWUKVWEWUYEFZVWEWUYAFZIZUUWURHUUWUPHZUUWUQHZOUUWUSUUWUTUUW
+      UPVWEVYXIFZVWEVYXDFZIZUUWVCHUUWVAHZUUWVBHZOUUWVDUUWVEUUWVAVWEVXWOFZVWEVXW
+      KFZIZUUWVHHUUWVFHZUUWVGHZOUUWVIUUWVJUUWVFVWEVWVPFZVWEVWVLFZIZUUWVMHUUWVKH
+      ZUUWVLHZOUUWVNUUWVOUUWVKVWEVVVRFZVWEVVVNFZIZUUWVRHUUWVPHZUUWVQHZOUUWVSUUW
+      VTUUWVPVWEVUWDFZVWEVUVTFZIZUUWWCHUUWWAHZUUWWBHZOUUWWDUUWWEUUWWAVWEUYWEFZV
+      WEUYWAFZIZUUWWHHUUWWFHZUUWWGHZOUUWWIUUWWJUUWWFVWEUXXBFZVWEUXWQFZIZUUWWMHU
+      UWWKHZUUWWLHZOUUWWNUUWWOUUWWKVWEUWXMFZVWEUWXIFZIZUUWWRHUUWWPHZUUWWQHZOUUW
+      WSUUWWTUUWWPVWEUWUAFZVWEUVYQFZIZUUWXCHUUWXAHZUUWXBHZOUUWXDUUWXEUUWXAVWEUV
+      VRFZVWEUVVMFZIZUUWXHHUUWXFHZUUWXGHZOUUWXIUUWXJUUWXFVWEUUXQFZVWEUUXMFZIZUU
+      WXMHUUWXKHZUUWXLHZOUUWXNUUWXOUUWXKVWEUUURFZVWEUUUNFZIZUUWXRHUUWXPHZUUWXQH
+      ZOUUWXSUUWXTUUWXPVWEYXLFZVWEYXHFZIZUUWYCHUUWYAHZUUWYBHZOUUWYDUUWYEUUWYAVW
+      EYVLFZVWEYVHFZIZUUWYHHUUWYFHZUUWYGHZOUUWYIUUWYJUUWYFVWEXYQFZVWEXYLFZIZUUW
+      YMHUUWYKHZUUWYLHZOUUWYNUUWYOUUWYKVWEXXDFZVWEXWTFZIZUUWYRHUUWYPHZUUWYQHZOU
+      UWYSUUWYTUUWYPVWEXVTFZVWEXVPFZIZUUXUCHUUXUAHZUUXUBHZOUUXUDUUXUEUUXUAVWEXU
+      QFZVWEXUMFZIZUUXUHHUUXUFHZUUXUGHZOUUXUIUUXUJUUXUFVWEXUCFZVWEWYSFZIZUUXUMH
+      UUXUKHZUUXULHZOUUXUNUUXUOVWEUVEQZUUXUNUUXUPYWXHUXVKIYWXHUXVKYWXITUVRUDAAY
+      WXJUXVMJKVWEUVELMVWEUVIQZUUXUOUUXUQYWXHUXVQIYWXHUXVQYWXITUVRUDACYWXJUXVMJ
+      KVWEUVILMPUUXUKUUXULRKVWEXUCWYSSNVWEUVFQZUUXUJUUXURYWXHUXWBIYWXHUXWBYWXIT
+      UVRUDABYWXJUXVMJKVWEUVFLMPUUXUFUUXUGRKVWEXUQXUMSNVWEUVQQZUUXUEUUXUSYWXNUX
+      VKIYWXNUXVKYWXOTUVRUDCAYWXJUXVMJKVWEUVQLMPUUXUAUUXUBRKVWEXVTXVPSNVWEUWDQZ
+      UUWYTUUXUTYWXNUXVQIYWXNUXVQYWXOTUVRUDCCYWXJUXVMJKVWEUWDLMPUUWYPUUWYQRKVWE
+      XXDXWTSNVWEUWIQZUUWYOUUXVAYWXNUXWBIYWXNUXWBYWXOTUVRUDCBYWXJUXVMJKVWEUWILM
+      PUUWYKUUWYLRKVWEXYQXYLSNVWEUWNQZUUWYJUUXVBYWXSUXVQIYWXSUXVQYWXTTUVRUDBCYW
+      XJUXVMJKVWEUWNLMPUUWYFUUWYGRKVWEYVLYVHSNVWEUWRQZUUWYEUUXVCYWXSUXWBIYWXSUX
+      WBYWXTTUVRUDBBYWXJUXVMJKVWEUWRLMPUUWYAUUWYBRKVWEYXLYXHSNVWEUXCQZUUWXTUUXV
+      DYWYCUXVQIYWYCUXVQYWYDTUVRUDDCYWXJUXVMJKVWEUXCLMPUUWXPUUWXQRKVWEUUURUUUNS
+      NVWEUXGQZUUWXOUUXVEYWYCUXWFIYWYCUXWFYWYDTUVRUDDDYWXJUXVMJKVWEUXGLMPUUWXKU
+      UWXLRKVWEUUXQUUXMSNVWEUWSQZUUWXJUUXVFYWYCUXWBIYWYCUXWBYWYDTUVRUDDBYWXJUXV
+      MJKVWEUWSLMPUUWXFUUWXGRKVWEUVVRUVVMSNVWEUXPQZUUWXEUUXVGYWYCUXVKIYWYCUXVKY
+      WYDTUVRUDDAYWXJUXVMJKVWEUXPLMPUUWXAUUWXBRKVWEUWUAUVYQSNVWEUXSQZUUWWTUUXVH
+      YWYIUXVQIYWYIUXVQYWYJTUVRUDUDCYWXJUXVMJKVWEUXSLMPUUWWPUUWWQRKVWEUWXMUWXIS
+      NVWEUXLQZUUWWOUUXVIYWYIUXWBIYWYIUXWBYWYJTUVRUDUDBYWXJUXVMJKVWEUXLLMPUUWWK
+      UUWWLRKVWEUXXBUXWQSNVWEUYHQZUUWWJUUXVJYWYMUXVQIYWYMUXVQYWYNTUVRUDUGCYWXJU
+      XVMJKVWEUYHLMPUUWWFUUWWGRKVWEUYWEUYWASNVWEUYLQZUUWWEUUXVKYWYMUXWBIYWYMUXW
+      BYWYNTUVRUDUGBYWXJUXVMJKVWEUYLLMPUUWWAUUWWBRKVWEVUWDVUVTSNVWEUXTQZUUWVTUU
+      XVLYWYMUXWFIYWYMUXWFYWYNTUVRUDUGDYWXJUXVMJKVWEUXTLMPUUWVPUUWVQRKVWEVVVRVV
+      VNSNVWEUWJQZUUWVOUUXVMYWYRUXVQIYWYRUXVQYWYSTUVRUDECYWXJUXVMJKVWEUWJLMPUUW
+      VKUUWVLRKVWEVWVPVWVLSNVWEVUBQZUUWVJUUXVNYWYRUXWFIYWYRUXWFYWYSTUVRUDEDYWXJ
+      UXVMJKVWEVUBLMPUUWVFUUWVGRKVWEVXWOVXWKSNVWEVUGQZUUWVEUUXVOYWYRUXWBIYWYRUX
+      WBYWYSTUVRUDEBYWXJUXVMJKVWEVUGLMPUUWVAUUWVBRKVWEVYXIVYXDSNVWEVULQZUUWUTUU
+      XVPYWYRUXVKIYWYRUXVKYWYSTUVRUDEAYWXJUXVMJKVWEVULLMPUUWUPUUWUQRKVWEWUYEWUY
+      ASNVWEVUOQZUUWUOUUXVQYXUDUXVQIYXUDUXVQYXUETUVRUDUICYWXJUXVMJKVWEVUOLMPUUW
+      UKUUWULRKVWEWWULWWUGSNVWEUYDQZUUWUJUUXVRYXUGUXVQIYXUGUXVQYXUHTUVRUDUHCYWX
+      JUXVMJKVWEUYDLMPUUWUFUUWUGRKVWEWXWOWXWKSNVWEVVBQZUUWUEUUXVSYXUGUXWFIYXUGU
+      XWFYXUHTUVRUDUHDYWXJUXVMJKVWEVVBLMPUUWUAUUWUBRKVWEXUUFXUUBSNVWEVVEQZUUVYT
+      UUXVTYXUKUXVQIYXUKUXVQYXULTUVRUDUOCYWXJUXVMJKVWEVVELMPUUVYPUUVYQRKVWEXVWK
+      XVWFSNVWEVVIQZUUVYOUUXWAYXUKUXWFIYXUKUXWFYXULTUVRUDUODYWXJUXVMJKVWEVVILMP
+      UUVYKUUVYLRKVWEXXUPXXULSNVWEVUPQZUUVYJUUXWBYXUKUXWBIYXUKUXWBYXULTUVRUDUOB
+      YWXJUXVMJKVWEVUPLMPUUVYFUUVYGRKVWEXYXMXYXHSNVWEVVPQZUUVYEUUXWCYYYEUXVQIUX
+      VQYYYEUXVRVOUVRUDUVRCYWXJUXVMJKVWEVVPLMPUUVYAUUVYBRKVWEYVVOYVVJSNVWEVVLQZ
+      UUVXTUUXWDYYYEUXWBIUXWBYYYEUXWCVOUVRUDUVRBYWXJUXVMJKVWEVVLLMPUUVXPUUVXQRK
+      VWEYXUTYXUPSNVWEVWBQZUUVXOUUXWEYYYEUXWFIUXWFYYYEUXWGVOUVRUDUVRDYWXJUXVMJK
+      VWEVWBLMPUUVXKUUVXLRKVWEYYYKYYYGSNVXIUUVXIVWEVXIVXMVXNUCUUVXIVWAVWCWFVXMY
+      YYKVXNYYYGUUVXBYYYIWGVRZVPNVXIVWEVQKVRVWDVWIVSVTVWKVWLUUVXDWYNVWKWYHFZYSV
+      EVWFCUNUNURUSZUUXWGXVMVWLWYKFUUXWHXVOVWKUVTWYHWYJURUSVDVXGVXEVWKUBZULZVIV
+      XFUUXWIVXEVWKVWLVWKUVTVGVHZVJUUXWJVIUMVWKVXEFZHUUXWLVWKUUVXIUUVXEUCZFZUUX
+      WNVWKUUVXIFZVWKUUVXEFZIZUUXWQHUUXWOHZUUXWPHZOUUXWRUUXWSUUXWOVWKYYYKFZVWKY
+      YYGFZIZUUXXBHUUXWTHZUUXXAHZOUUXXCUUXXDUUXWTVWKYXUTFZVWKYXUPFZIZUUXXGHUUXX
+      EHZUUXXFHZOUUXXHUUXXIUUXXEVWKYVVOFZVWKYVVJFZIZUUXXLHUUXXJHZUUXXKHZOUUXXMU
+      UXXNUUXXJVWKXYXMFZVWKXYXHFZIZUUXXQHUUXXOHZUUXXPHZOUUXXRUUXXSUUXXOVWKXXUPF
+      ZVWKXXULFZIZUUXYBHUUXXTHZUUXYAHZOUUXYCUUXYDUUXXTVWKXVWKFZVWKXVWFFZIZUUXYG
+      HUUXYEHZUUXYFHZOUUXYHUUXYIUUXYEVWKXUUFFZVWKXUUBFZIZUUXYLHUUXYJHZUUXYKHZOU
+      UXYMUUXYNUUXYJVWKWXWOFZVWKWXWKFZIZUUXYQHUUXYOHZUUXYPHZOUUXYRUUXYSUUXYOVWK
+      WWULFZVWKWWUGFZIZUUYUBHUUXYTHZUUYUAHZOUUYUCUUYUDUUXYTVWKWUYEFZVWKWUYAFZIZ
+      UUYUGHUUYUEHZUUYUFHZOUUYUHUUYUIUUYUEVWKVYXIFZVWKVYXDFZIZUUYULHUUYUJHZUUYU
+      KHZOUUYUMUUYUNUUYUJVWKVXWOFZVWKVXWKFZIZUUYUQHUUYUOHZUUYUPHZOUUYURUUYUSUUY
+      UOVWKVWVPFZVWKVWVLFZIZUUYVBHUUYUTHZUUYVAHZOUUYVCUUYVDUUYUTVWKVVVRFZVWKVVV
+      NFZIZUUYVGHUUYVEHZUUYVFHZOUUYVHUUYVIUUYVEVWKVUWDFZVWKVUVTFZIZUUYVLHUUYVJH
+      ZUUYVKHZOUUYVMUUYVNUUYVJVWKUYWEFZVWKUYWAFZIZUUYVQHUUYVOHZUUYVPHZOUUYVRUUY
+      VSUUYVOVWKUXXBFZVWKUXWQFZIZUUYWBHUUYVTHZUUYWAHZOUUYWCUUYWDUUYVTVWKUWXMFZV
+      WKUWXIFZIZUUYWGHUUYWEHZUUYWFHZOUUYWHUUYWIUUYWEVWKUWUAFZVWKUVYQFZIZUUYWLHU
+      UYWJHZUUYWKHZOUUYWMUUYWNUUYWJVWKUVVRFZVWKUVVMFZIZUUYWQHUUYWOHZUUYWPHZOUUY
+      WRUUYWSUUYWOVWKUUXQFZVWKUUXMFZIZUUYXBHUUYWTHZUUYXAHZOUUYXCUUYXDUUYWTVWKUU
+      URFZVWKUUUNFZIZUUYXGHUUYXEHZUUYXFHZOUUYXHUUYXIUUYXEVWKYXLFZVWKYXHFZIZUUYX
+      LHUUYXJHZUUYXKHZOUUYXMUUYXNUUYXJVWKYVLFZVWKYVHFZIZUUYXQHUUYXOHZUUYXPHZOUU
+      YXRUUYXSUUYXOVWKXYQFZVWKXYLFZIZUUYYBHUUYXTHZUUYYAHZOUUYYCUUYYDUUYXTVWKXXD
+      FZVWKXWTFZIZUUYYGHUUYYEHZUUYYFHZOUUYYHUUYYIUUYYEVWKXVTFZVWKXVPFZIZUUYYLHU
+      UYYJHZUUYYKHZOUUYYMUUYYNUUYYJVWKXUQFZVWKXUMFZIZUUYYQHUUYYOHZUUYYPHZOUUYYR
+      UUYYSUUYYOVWKXUCFZVWKWYSFZIZUVUUBHUUYYTHZUVUUAHZOUVUUCUVUUDVWKUVEQZUVUUCU
+      VUUEVWFAQZXUGIUVUUFXUGAVWFAVWFVKCCAYGVEUQYHYTVMVNZTVWFCAAVWFUNYSWTZGJKVWK
+      UVELMVWKUVIQZUVUUDUVUUIUVUUFXYCIUVUUFXYCUVUUGTVWFCACUVUUHGJKVWKUVILMPUUYY
+      TUVUUARKVWKXUCWYSSNVWKUVFQZUUYYSUVUUJUVUUFXYEIUVUUFXYEUVUUGTVWFCABUVUUHGJ
+      KVWKUVFLMPUUYYOUUYYPRKVWKXUQXUMSNVWKUVQQZUUYYNUVUUKVWFCQZXUGIUVUULXUGCVWF
+      CVWFWDCCCYGVEVEYIYTVMVNZTVWFCCAUVUUHGJKVWKUVQLMPUUYYJUUYYKRKVWKXVTXVPSNVW
+      KUWDQZUUYYIUVUUNUVUULXYCIUVUULXYCUVUUMTVWFCCCUVUUHGJKVWKUWDLMPUUYYEUUYYFR
+      KVWKXXDXWTSNVWKUWIQZUUYYDUVUUOUVUULXYEIUVUULXYEUVUUMTVWFCCBUVUUHGJKVWKUWI
+      LMPUUYXTUUYYARKVWKXYQXYLSNVWKUWNQZUUYXSUVUUPVWFBQZXYCIUVUUQXYCBVWFBVWFWQC
+      CBYGVEVAYJYTVMVNZTVWFCBCUVUUHGJKVWKUWNLMPUUYXOUUYXPRKVWKYVLYVHSNVWKUWRQZU
+      UYXNUVUUSUVUUQXYEIUVUUQXYEUVUURTVWFCBBUVUUHGJKVWKUWRLMPUUYXJUUYXKRKVWKYXL
+      YXHSNVWKUXCQZUUYXIUVUUTVWFDQZXYCIUVUVAXYCDVWFDVWFXKCCDYGVEWKYKYTVMVNZTVWF
+      CDCUVUUHGJKVWKUXCLMPUUYXEUUYXFRKVWKUUURUUUNSNVWKUXGQZUUYXDUVUVCUVUVAUXWII
+      UVUVAUXWIUVUVBTVWFCDDUVUUHGJKVWKUXGLMPUUYWTUUYXARKVWKUUXQUUXMSNVWKUWSQZUU
+      YWSUVUVDUVUVAXYEIUVUVAXYEUVUVBTVWFCDBUVUUHGJKVWKUWSLMPUUYWOUUYWPRKVWKUVVR
+      UVVMSNVWKUXPQZUUYWNUVUVEUVUVAXUGIUVUVAXUGUVUVBTVWFCDAUVUUHGJKVWKUXPLMPUUY
+      WJUUYWKRKVWKUWUAUVYQSNVWKUXSQZUUYWIUVUVFVWFUDQZXYCIUVUVGXYCUDVWFUDVWFXLCC
+      UDYGVEWAYLYTVMVNZTVWFCUDCUVUUHGJKVWKUXSLMPUUYWEUUYWFRKVWKUWXMUWXISNVWKUXL
+      QZUUYWDUVUVIUVUVGXYEIUVUVGXYEUVUVHTVWFCUDBUVUUHGJKVWKUXLLMPUUYVTUUYWARKVW
+      KUXXBUXWQSNVWKUYHQZUUYVSUVUVJVWFUGQZXYCIUVUVKXYCUGVWFUGVWFXQCCUGYGVEWRYMY
+      TVMVNZTVWFCUGCUVUUHGJKVWKUYHLMPUUYVOUUYVPRKVWKUYWEUYWASNVWKUYLQZUUYVNUVUV
+      MUVUVKXYEIUVUVKXYEUVUVLTVWFCUGBUVUUHGJKVWKUYLLMPUUYVJUUYVKRKVWKVUWDVUVTSN
+      VWKUXTQZUUYVIUVUVNUVUVKUXWIIUVUVKUXWIUVUVLTVWFCUGDUVUUHGJKVWKUXTLMPUUYVEU
+      UYVFRKVWKVVVRVVVNSNVWKUWJQZUUYVDUVUVOVWFEQZXYCIUVUVPXYCEVWFEVWFYDCCEYGVEW
+      LYNYTVMVNZTVWFCECUVUUHGJKVWKUWJLMPUUYUTUUYVARKVWKVWVPVWVLSNVWKVUBQZUUYUSU
+      VUVRUVUVPUXWIIUVUVPUXWIUVUVQTVWFCEDUVUUHGJKVWKVUBLMPUUYUOUUYUPRKVWKVXWOVX
+      WKSNVWKVUGQZUUYUNUVUVSUVUVPXYEIUVUVPXYEUVUVQTVWFCEBUVUUHGJKVWKVUGLMPUUYUJ
+      UUYUKRKVWKVYXIVYXDSNVWKVULQZUUYUIUVUVTUVUVPXUGIUVUVPXUGUVUVQTVWFCEAUVUUHG
+      JKVWKVULLMPUUYUEUUYUFRKVWKWUYEWUYASNVWKVUOQZUUYUDUVUWAVWFUIQZXYCIUVUWBXYC
+      UIVWFUIVWFYECCUIYGVEXSYOYTVMVNZTVWFCUICUVUUHGJKVWKVUOLMPUUXYTUUYUARKVWKWW
+      ULWWUGSNVWKUYDQZUUXYSUVUWDVWFUHQZXYCIUVUWEXYCUHVWFUHVWFYFCCUHYGVEXDYPYTVM
+      VNZTVWFCUHCUVUUHGJKVWKUYDLMPUUXYOUUXYPRKVWKWXWOWXWKSNVWKVVBQZUUXYNUVUWGUV
+      UWEUXWIIUVUWEUXWIUVUWFTVWFCUHDUVUUHGJKVWKVVBLMPUUXYJUUXYKRKVWKXUUFXUUBSNV
+      WKVVEQZUUXYIUVUWHVWFUOQZXYCIUVUWIXYCUOVWFUOVWFYQCCUOYGVEXTYRYTVMVNZTVWFCU
+      OCUVUUHGJKVWKVVELMPUUXYEUUXYFRKVWKXVWKXVWFSNVWKVVIQZUUXYDUVUWKUVUWIUXWIIU
+      VUWIUXWIUVUWJTVWFCUODUVUUHGJKVWKVVILMPUUXXTUUXYARKVWKXXUPXXULSNVWKVUPQZUU
+      XXSUVUWLUVUWIXYEIUVUWIXYEUVUWJTVWFCUOBUVUUHGJKVWKVUPLMPUUXXOUUXXPRKVWKXYX
+      MXYXHSNVWKVVPQZUUXXNUVUWMVWFUVRQZXYCIUVUWNXYCUVRVWFUVRVWFUVRWHUUMCACVEUQY
+      GVLUVCVMVNZTVWFCUVRCUVUUHGJKVWKVVPLMPUUXXJUUXXKRKVWKYVVOYVVJSNVWKVVLQZUUX
+      XIUVUWPUVUWNXYEIUVUWNXYEUVUWOTVWFCUVRBUVUUHGJKVWKVVLLMPUUXXEUUXXFRKVWKYXU
+      TYXUPSNVWKVWBQZUUXXDUVUWQUVUWNUXWIIUVUWNUXWIUVUWOTVWFCUVRDUVUUHGJKVWKVWBL
+      MPUUXWTUUXXARKVWKYYYKYYYGSNVWKVWEQZUUXWSUVUWRUVUWNCUDQZIUVUWNUVUWSUVUWOTV
+      WFCUVRUDUVUUHGJKVWKVWELMPUUXWOUUXWPRKVWKUUVXIUUVXESNVXEUUXWMVWKVXEVXIVXJU
+      CUUXWMVWDVWIWFVXIUUVXIVXJUUVXEUUXWFUUVXGWGVRZVPNVXEVWKVQKVRVWJVWMVSVTVWPV
+      WSUUVXDWYGVWPWYHFYSUQVWFAUNUNURUSVWRWYHFZWYQVWSWYKFVWQUNFWYGUVUXAUVDUQVWQ
+      AUNUNURUSWYRVWRCWYHWYJURUSVDVXCVXAVWPUBZULZVIVXBUVUXBVXAVWPVWSVWRCVGVHVJU
+      VUXCVIUMVWPVXAFZHUVUXDVWPUUXWMUUXWIUCZFZUVUXFVWPUUXWMFZVWPUUXWIFZIZUVUXIH
+      UVUXGHZUVUXHHZOUVUXJUVUXKUVUXGVWPUUVXIFZVWPUUVXEFZIZUVUXNHUVUXLHZUVUXMHZO
+      UVUXOUVUXPUVUXLVWPYYYKFZVWPYYYGFZIZUVUXSHUVUXQHZUVUXRHZOUVUXTUVUYAUVUXQVW
+      PYXUTFZVWPYXUPFZIZUVUYDHUVUYBHZUVUYCHZOUVUYEUVUYFUVUYBVWPYVVOFZVWPYVVJFZI
+      ZUVUYIHUVUYGHZUVUYHHZOUVUYJUVUYKUVUYGVWPXYXMFZVWPXYXHFZIZUVUYNHUVUYLHZUVU
+      YMHZOUVUYOUVUYPUVUYLVWPXXUPFZVWPXXULFZIZUVUYSHUVUYQHZUVUYRHZOUVUYTUVVUAUV
+      UYQVWPXVWKFZVWPXVWFFZIZUVVUDHUVVUBHZUVVUCHZOUVVUEUVVUFUVVUBVWPXUUFFZVWPXU
+      UBFZIZUVVUIHUVVUGHZUVVUHHZOUVVUJUVVUKUVVUGVWPWXWOFZVWPWXWKFZIZUVVUNHUVVUL
+      HZUVVUMHZOUVVUOUVVUPUVVULVWPWWULFZVWPWWUGFZIZUVVUSHUVVUQHZUVVURHZOUVVUTUV
+      VVAUVVUQVWPWUYEFZVWPWUYAFZIZUVVVDHUVVVBHZUVVVCHZOUVVVEUVVVFUVVVBVWPVYXIFZ
+      VWPVYXDFZIZUVVVIHUVVVGHZUVVVHHZOUVVVJUVVVKUVVVGVWPVXWOFZVWPVXWKFZIZUVVVNH
+      UVVVLHZUVVVMHZOUVVVOUVVVPUVVVLVWPVWVPFZVWPVWVLFZIZUVVVSHUVVVQHZUVVVRHZOUV
+      VVTUVVWAUVVVQVWPVVVRFZVWPVVVNFZIZUVVWDHUVVWBHZUVVWCHZOUVVWEUVVWFUVVWBVWPV
+      UWDFZVWPVUVTFZIZUVVWIHUVVWGHZUVVWHHZOUVVWJUVVWKUVVWGVWPUYWEFZVWPUYWAFZIZU
+      VVWNHUVVWLHZUVVWMHZOUVVWOUVVWPUVVWLVWPUXXBFZVWPUXWQFZIZUVVWSHUVVWQHZUVVWR
+      HZOUVVWTUVVXAUVVWQVWPUWXMFZVWPUWXIFZIZUVVXDHUVVXBHZUVVXCHZOUVVXEUVVXFUVVX
+      BVWPUWUAFZVWPUVYQFZIZUVVXIHUVVXGHZUVVXHHZOUVVXJUVVXKUVVXGVWPUVVRFZVWPUVVM
+      FZIZUVVXNHUVVXLHZUVVXMHZOUVVXOUVVXPUVVXLVWPUUXQFZVWPUUXMFZIZUVVXSHUVVXQHZ
+      UVVXRHZOUVVXTUVVYAUVVXQVWPUUURFZVWPUUUNFZIZUVVYDHUVVYBHZUVVYCHZOUVVYEUVVY
+      FUVVYBVWPYXLFZVWPYXHFZIZUVVYIHUVVYGHZUVVYHHZOUVVYJUVVYKUVVYGVWPYVLFZVWPYV
+      HFZIZUVVYNHUVVYLHZUVVYMHZOUVVYOUVVYPUVVYLVWPXYQFZVWPXYLFZIZUVVYSHUVVYQHZU
+      VVYRHZOUVVYTUVWUAUVVYQVWPXXDFZVWPXWTFZIZUVWUDHUVWUBHZUVWUCHZOUVWUEUVWUFUV
+      WUBVWPXVTFZVWPXVPFZIZUVWUIHUVWUGHZUVWUHHZOUVWUJUVWUKUVWUGVWPXUQFZVWPXUMFZ
+      IZUVWUNHUVWULHZUVWUMHZOUVWUOUVWUPUVWULVWPXUCFZVWPWYSFZIZUVWUSHUVWUQHZUVWU
+      RHZOUVWUTUVWVAVWPUVEQZUVWUTUVWVBUVUUFXUFIUVUUFXUFUVUUGTVWFAAAUVUUHVBJKVWP
+      UVELMVWPUVIQZUVWVAUVWVCUVUUFXWNIUVUUFXWNUVUUGTVWFAACUVUUHVBJKVWPUVILMPUVW
+      UQUVWURRKVWPXUCWYSSNVWPUVFQZUVWUPUVWVDUVUUFXWPIUVUUFXWPUVUUGTVWFAABUVUUHV
+      BJKVWPUVFLMPUVWULUVWUMRKVWPXUQXUMSNVWPUVQQZUVWUKUVWVEUVUULXUFIUVUULXUFUVU
+      UMTVWFACAUVUUHVBJKVWPUVQLMPUVWUGUVWUHRKVWPXVTXVPSNVWPUWDQZUVWUFUVWVFUVUUL
+      XWNIUVUULXWNUVUUMTVWFACCUVUUHVBJKVWPUWDLMPUVWUBUVWUCRKVWPXXDXWTSNVWPUWIQZ
+      UVWUAUVWVGUVUULXWPIUVUULXWPUVUUMTVWFACBUVUUHVBJKVWPUWILMPUVVYQUVVYRRKVWPX
+      YQXYLSNVWPUWNQZUVVYPUVWVHUVUUQXWNIUVUUQXWNUVUURTVWFABCUVUUHVBJKVWPUWNLMPU
+      VVYLUVVYMRKVWPYVLYVHSNVWPUWRQZUVVYKUVWVIUVUUQXWPIUVUUQXWPUVUURTVWFABBUVUU
+      HVBJKVWPUWRLMPUVVYGUVVYHRKVWPYXLYXHSNVWPUXCQZUVVYFUVWVJUVUVAXWNIUVUVAXWNU
+      VUVBTVWFADCUVUUHVBJKVWPUXCLMPUVVYBUVVYCRKVWPUUURUUUNSNVWPUXGQZUVVYAUVWVKU
+      VUVAUWXCIUVUVAUWXCUVUVBTVWFADDUVUUHVBJKVWPUXGLMPUVVXQUVVXRRKVWPUUXQUUXMSN
+      VWPUWSQZUVVXPUVWVLUVUVAXWPIUVUVAXWPUVUVBTVWFADBUVUUHVBJKVWPUWSLMPUVVXLUVV
+      XMRKVWPUVVRUVVMSNVWPUXPQZUVVXKUVWVMUVUVAXUFIUVUVAXUFUVUVBTVWFADAUVUUHVBJK
+      VWPUXPLMPUVVXGUVVXHRKVWPUWUAUVYQSNVWPUXSQZUVVXFUVWVNUVUVGXWNIUVUVGXWNUVUV
+      HTVWFAUDCUVUUHVBJKVWPUXSLMPUVVXBUVVXCRKVWPUWXMUWXISNVWPUXLQZUVVXAUVWVOUVU
+      VGXWPIUVUVGXWPUVUVHTVWFAUDBUVUUHVBJKVWPUXLLMPUVVWQUVVWRRKVWPUXXBUXWQSNVWP
+      UYHQZUVVWPUVWVPUVUVKXWNIUVUVKXWNUVUVLTVWFAUGCUVUUHVBJKVWPUYHLMPUVVWLUVVWM
+      RKVWPUYWEUYWASNVWPUYLQZUVVWKUVWVQUVUVKXWPIUVUVKXWPUVUVLTVWFAUGBUVUUHVBJKV
+      WPUYLLMPUVVWGUVVWHRKVWPVUWDVUVTSNVWPUXTQZUVVWFUVWVRUVUVKUWXCIUVUVKUWXCUVU
+      VLTVWFAUGDUVUUHVBJKVWPUXTLMPUVVWBUVVWCRKVWPVVVRVVVNSNVWPUWJQZUVVWAUVWVSUV
+      UVPXWNIUVUVPXWNUVUVQTVWFAECUVUUHVBJKVWPUWJLMPUVVVQUVVVRRKVWPVWVPVWVLSNVWP
+      VUBQZUVVVPUVWVTUVUVPUWXCIUVUVPUWXCUVUVQTVWFAEDUVUUHVBJKVWPVUBLMPUVVVLUVVV
+      MRKVWPVXWOVXWKSNVWPVUGQZUVVVKUVWWAUVUVPXWPIUVUVPXWPUVUVQTVWFAEBUVUUHVBJKV
+      WPVUGLMPUVVVGUVVVHRKVWPVYXIVYXDSNVWPVULQZUVVVFUVWWBUVUVPXUFIUVUVPXUFUVUVQ
+      TVWFAEAUVUUHVBJKVWPVULLMPUVVVBUVVVCRKVWPWUYEWUYASNVWPVUOQZUVVVAUVWWCUVUWB
+      XWNIUVUWBXWNUVUWCTVWFAUICUVUUHVBJKVWPVUOLMPUVVUQUVVURRKVWPWWULWWUGSNVWPUY
+      DQZUVVUPUVWWDUVUWEXWNIUVUWEXWNUVUWFTVWFAUHCUVUUHVBJKVWPUYDLMPUVVULUVVUMRK
+      VWPWXWOWXWKSNVWPVVBQZUVVUKUVWWEUVUWEUWXCIUVUWEUWXCUVUWFTVWFAUHDUVUUHVBJKV
+      WPVVBLMPUVVUGUVVUHRKVWPXUUFXUUBSNVWPVVEQZUVVUFUVWWFUVUWIXWNIUVUWIXWNUVUWJ
+      TVWFAUOCUVUUHVBJKVWPVVELMPUVVUBUVVUCRKVWPXVWKXVWFSNVWPVVIQZUVVUAUVWWGUVUW
+      IUWXCIUVUWIUWXCUVUWJTVWFAUODUVUUHVBJKVWPVVILMPUVUYQUVUYRRKVWPXXUPXXULSNVW
+      PVUPQZUVUYPUVWWHUVUWIXWPIUVUWIXWPUVUWJTVWFAUOBUVUUHVBJKVWPVUPLMPUVUYLUVUY
+      MRKVWPXYXMXYXHSNVWPVVPQZUVUYKUVWWIUVUWNXWNIUVUWNXWNUVUWOTVWFAUVRCUVUUHVBJ
+      KVWPVVPLMPUVUYGUVUYHRKVWPYVVOYVVJSNVWPVVLQZUVUYFUVWWJUVUWNXWPIUVUWNXWPUVU
+      WOTVWFAUVRBUVUUHVBJKVWPVVLLMPUVUYBUVUYCRKVWPYXUTYXUPSNVWPVWBQZUVUYAUVWWKU
+      VUWNUWXCIUVUWNUWXCUVUWOTVWFAUVRDUVUUHVBJKVWPVWBLMPUVUXQUVUXRRKVWPYYYKYYYG
+      SNVWPVWEQZUVUXPUVWWLUVUWNAUDQZIUVUWNUVWWMUVUWOTVWFAUVRUDUVUUHVBJKVWPVWELM
+      PUVUXLUVUXMRKVWPUUVXIUUVXESNVWPVWKQZUVUXKUVWWNVWFVWFQZXWNIXWNUVWWOXUHVOVW
+      FAVWFCUVUUHVBJKVWPVWKLMPUVUXGUVUXHRKVWPUUXWMUUXWISNVXAUVUXEVWPVXAVXEVXFUC
+      UVUXEVWJVWMWFVXEUUXWMVXFUUXWIUVUWTUUXWKWGVRVPNVXAVWPVQKVRVWNVWTVSVT $.
+  $}
+
+  ${
+    $d u v $.
+    tmopsw23lem1.tm $e |- D e. TM $.
+    tmopsw23lem1.d01 $e |- <. 0 , 1 >. e. dom D $.
+    tmopsw23lem1.f01 $e |- ( D ` <. 0 , 1 >. ) = <. <. 0 , 1 >. , 1 >. $.
+    tmopsw23lem1.d02 $e |- <. 0 , 2 >. e. dom D $.
+    tmopsw23lem1.f02 $e |- ( D ` <. 0 , 2 >. ) = <. <. 1 , 4 >. , 1 >. $.
+    tmopsw23lem1.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopsw23lem1.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopsw23lem1.d12 $e |- <. 1 , 2 >. e. dom D $.
+    tmopsw23lem1.f12 $e |- ( D ` <. 1 , 2 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopsw23lem1.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopsw23lem1.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopsw23lem1.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopsw23lem1.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopsw23lem1.d31 $e |- <. 3 , 1 >. e. dom D $.
+    tmopsw23lem1.f31 $e |- ( D ` <. 3 , 1 >. ) = <. <. 3 , 1 >. , 1 >. $.
+    tmopsw23lem1.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopsw23lem1.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopsw23lem1.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopsw23lem1.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopsw23lem1.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopsw23lem1.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopsw23lem1.d41 $e |- <. 4 , 1 >. e. dom D $.
+    tmopsw23lem1.f41 $e |- ( D ` <. 4 , 1 >. ) = <. <. 5 , 3 >. , -u 1 >. $.
+    tmopsw23lem1.d42 $e |- <. 4 , 2 >. e. dom D $.
+    tmopsw23lem1.f42 $e |- ( D ` <. 4 , 2 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopsw23lem1.d51 $e |- <. 5 , 1 >. e. dom D $.
+    tmopsw23lem1.f51 $e |- ( D ` <. 5 , 1 >. ) = <. <. 5 , 1 >. , -u 1 >. $.
+    tmopsw23lem1.d52 $e |- <. 5 , 2 >. e. dom D $.
+    tmopsw23lem1.f52 $e |- ( D ` <. 5 , 2 >. ) = <. <. 5 , 2 >. , -u 1 >. $.
+    tmopsw23lem1.d53 $e |- <. 5 , 3 >. e. dom D $.
+    tmopsw23lem1.f53 $e |- ( D ` <. 5 , 3 >. ) = <. <. 1 , 3 >. , 1 >. $.
+    tmopsw23lem1.d61 $e |- <. 6 , 1 >. e. dom D $.
+    tmopsw23lem1.f61 $e |- ( D ` <. 6 , 1 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopsw23lem1.d63 $e |- <. 6 , 3 >. e. dom D $.
+    tmopsw23lem1.f63 $e |- ( D ` <. 6 , 3 >. ) = <. <. 7 , 3 >. , -u 1 >. $.
+    tmopsw23lem1.d62 $e |- <. 6 , 2 >. e. dom D $.
+    tmopsw23lem1.f62 $e |- ( D ` <. 6 , 2 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopsw23lem1.d60 $e |- <. 6 , 0 >. e. dom D $.
+    tmopsw23lem1.f60 $e |- ( D ` <. 6 , 0 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopsw23lem1.d71 $e |- <. 7 , 1 >. e. dom D $.
+    tmopsw23lem1.f71 $e |- ( D ` <. 7 , 1 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopsw23lem1.d81 $e |- <. 8 , 1 >. e. dom D $.
+    tmopsw23lem1.f81 $e |- ( D ` <. 8 , 1 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopsw23lem1.d83 $e |- <. 8 , 3 >. e. dom D $.
+    tmopsw23lem1.f83 $e |- ( D ` <. 8 , 3 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopsw23lem1.d91 $e |- <. 9 , 1 >. e. dom D $.
+    tmopsw23lem1.f91 $e |- ( D ` <. 9 , 1 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopsw23lem1.d93 $e |- <. 9 , 3 >. e. dom D $.
+    tmopsw23lem1.f93 $e |- ( D ` <. 9 , 3 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopsw23lem1.d92 $e |- <. 9 , 2 >. e. dom D $.
+    tmopsw23lem1.f92 $e |- ( D ` <. 9 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1 >.
+      $.
+    tmopsw23lem1.d101 $e |- <. ; 1 0 , 1 >. e. dom D $.
+    tmopsw23lem1.f101 $e |- ( D ` <. ; 1 0 , 1 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopsw23lem1.d102 $e |- <. ; 1 0 , 2 >. e. dom D $.
+    tmopsw23lem1.f102 $e |- ( D ` <. ; 1 0 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1
+      >. $.
+    tmopsw23lem1.d103 $e |- <. ; 1 0 , 3 >. e. dom D $.
+    tmopsw23lem1.f103 $e |- ( D ` <. ; 1 0 , 3 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopsw23lem1.d104 $e |- <. ; 1 0 , 4 >. e. dom D $.
+    tmopsw23lem1.f104 $e |- ( D ` <. ; 1 0 , 4 >. ) = <. <. ; 1 1 , 2 >. , -u 1
+      >. $.
+    tmopsw23lem1.d111 $e |- <. ; 1 1 , 1 >. e. dom D $.
+    tmopsw23lem1.f111 $e |- ( D ` <. ; 1 1 , 1 >. ) = <. <. ; 1 1 , 1 >. , -u 1
+      >. $.
+    tmopsw23lem1.d110 $e |- <. ; 1 1 , 0 >. e. dom D $.
+    tmopsw23lem1.f110 $e |- ( D ` <. ; 1 1 , 0 >. ) = <. <. ; 1 2 , 0 >. , 1 >.
+      $.
+    $( Lemma for ~ tmopswap23 :  the run of the machine on the tape with the
+       blocks of ` A ` , ` B ` and ` C ` , where the last may be missing (a
+       blank cell, when ` V = 0 ` ).  The machine walks over the first block,
+       writes a 4 over its 2, runs the core ~ tmopswlem6 on the next two
+       blocks, writes the 2 back and walks to the start.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    tmopsw23lem1 $p |- ( ( ( A e. NN0 /\ B e. NN0 /\ C e. NN0 ) /\ ( V e.
+        NN0 /\ R e. NN0 ) /\ ( V = ( 2 NCPair R ) \/ ( V = 0 /\ C = 0 /\ R = 0
+        ) ) ) -> ( <. 0 , ( TMDec ` ( 0 NCPair ( A TMBlk ( B TMBlk ( seq 0 ( (
+        u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { V } ) ) ` C ) ) ) )
+        ) >. = <. ; 1 2 , ( TMDec ` ( 0 NCPair ( A TMBlk ( C TMBlk ( B TMBlk R
+        ) ) ) ) ) >. \/ <. 0 , ( TMDec ` ( 0 NCPair ( A TMBlk ( B TMBlk ( seq 0
+        ( ( u e. _V , v e. _V |-> ( 1 NCPair u ) ) , ( NN0 X. { V } ) ) ` C ) )
+        ) ) ) >. ( t* ` ( TMStep ` D ) ) <. ; 1 2 , ( TMDec ` ( 0 NCPair ( A
+        TMBlk ( C TMBlk ( B TMBlk R ) ) ) ) ) >. ) ) $=
+      ( cn0 wcel w3a wa c2 cncpair co wceq cc0 wo cvv c1 csn cseq ctmblk ctmdec
+      cxp cfv cop cdc wbr cnc2nd cnc1st c4 0nn0 a1i simp1 simp2 1nn0 tmblkrepcl
+      simp3 syl3anc syl2anc ncpaircl 3jca tmopstepr tmreachstep tmblkval oveq2d
+      syl jca fveq2d opeq2d orbi12d mpbid oveq1d eqeq2d breq2d eqtrd cv ctmstep
+      cmpo crtcl 2nn0 simpl tmblkcl tmopwalkr ctm xpeq2d seqeq3d fveq1d eqeq12d
+      sneqd breq12d 4nn0 simpr tmopswlem6 tmreachtr nc2ndpair nc1stpair oveq12d
+      cdm cneg 10nn0 tmopstepl 11nn0 tmopwalkl nc2nd0 nc1st0 ncpair00 mpbird )
+      CWLWMZDWLWMZEWLWMZWNZHWLWMZGWLWMZWOZHWPGWQWRZWSHWTWSEWTWSGWTWSWNXAZWNZWTW
+      TCDEBAXBXBXCBUUAWQWRUUCZWLHXDXHWTXEXIZXFWRZXFWRZWQWRZXGXIZXJZXCWPXKZWTCED
+      GXFWRZXFWRZXFWRZWQWRZXGXIZXJZWSZUWIUWPFUUBXIZUUDXIZXLZXAWTWTCUWCWLWPDUWCW
+      LWPUWDWQWRZXDXHWTXEXIZWQWRZXDZXHZWTXEZXIZWQWRZXGXIZXJZUWJWTCUWCWLWPEUWCWL
+      WPDUWCWLUVTXDXHWTXEXIZWQWRZXDXHWTXEXIZWQWRZXDXHWTXEXIZWQWRZXGXIZXJZWSZUXJ
+      UXRUWSXLZXAZUWBUXJUWJWTWTWQWRZUXOWQWRZXGXIZXJZWSZUXJUYEUWSXLZXAZUYAUWBUXJ
+      XCXCXKZWTUXPWQWRZXGXIZXJZWSZUXJUYLUWSXLZXAZUYLUYEUWRXLZUYHUWBUXJUYIWTXMXI
+      ZWTXNXIZUXOWQWRZWQWRZXGXIZXJZWSZUXJVUBUWSXLZXAZUYOUWBUXJUYICUWCWLWTXDXHWT
+      XEXIZXMXIVUFXNXIUXNWQWRWQWRXGXIXJZWSUXJVUGUWSXLXAZVUGVUBWSVUGVUBUWSXLXAZV
+      UEUWBUXJXCWTXKZVUFXOUXMWQWRZWQWRZXGXIZXJZWSZUXJVUNUWSXLZXAZVUNVUGUWRXLZVU
+      HUWBUXJVUJXOVUFWQWRZXMXIZVUSXNXIZUXMWQWRZWQWRZXGXIZXJZWSZUXJVVEUWSXLZXAZV
+      UQUWBUXJXCVUSUXBWQWRZXGXIZXJZWSZUXJVVKUWSXLZXAZVVKVVEWSVVKVVEUWSXLXAZVVHU
+      WBWTWTCUWCWLWPUWEWQWRZXDZXHZWTXEZXIZWQWRZXGXIZXJZXCVUSUWEWQWRZXGXIZXJZWSZ
+      VWCVWFUWSXLZXAZVVNUWBVWCWTVUFVVPWQWRXGXIXJZWSVWCVWJUWSXLXAZVWJVWFUWRXLZVW
+      IUWBWTWLWMZVVPWLWMZUVMVWKVWMUWBXPXQZUWBWPWLWMZUWEWLWMZVWNVWPUWBUUEXQZUWBU
+      VNUWDWLWMZVWQUWBUVPUVNUVPUVSUWAXRZUVMUVNUVOXSYKZUWBXCWLWMZUVQUVOVWSVXBUWB
+      XTXQZUWBUVSUVQUVPUVSUWAXSZUVQUVRUUFYKZUWBUVPUVOVWTUVMUVNUVOYBYKZABXCEHYAY
+      CZDUWDUUGYDZWPUWEYEYDUWBUVPUVMVWTUVMUVNUVOXRYKZABFWTVVPXCCWTIXPXTJKUUHYCU
+      WBFUUIWMZVWMWOZVUFWLWMZVWPVWQWNZWTWPXJZFUVCZWMZVXNFXIXCXOXJXCXJWSZWOZWNVW
+      LUWBVXKVXMVXRUWBVXJVWMVXJUWBIXQZVWOYLUWBVXLVWPVWQUWBVXBVWMUVMVXLVXCVWOVXI
+      ABXCCWTYAYCZVWRVXHYFUWBVXPVXQVXPUWBLXQVXQUWBMXQYLYFWPFXCWTUWEXOVUFYGYKFVW
+      CVWJVWFYHYDUWBVWGVVLVWHVVMUWBVWCUXJVWFVVKUWBVWBUXIWTUWBVWAUXHXGUWBVVTUXGW
+      TWQUWBCVVSUXFUWBVVRUXEUWCWTUWBVVQUXDWLUWBVVPUXCUWBUWEUXBWPWQUWBUVNVWSUWEU
+      XBWSVXAVXGABDUWDYIYDZYJUUNUUJUUKUULYJYMYNZUWBVWEVVJXCUWBVWDVVIXGUWBUWEUXB
+      VUSWQVYAYJYMYNZUUMUWBVWCUXJVWFVVKUWSVYBVYCUUOYOYPUWBVUSWLWMZUVRUVQWNZUVNU
+      VOWOZUWAWNVVOUWBVYEVYFUWAUWBVYDUVRUVQUWBXOWLWMZVXLVYDVYGUWBUUPXQZVXTXOVUF
+      YEYDUWBUVSUVRVXDUVQUVRUUQYKZVXEYFUWBUVNUVOVXAVXFYLUVPUVSUWAYBYFABDEFGVUSH
+      INOPQRSTUAUBUCUDUEUFUGUHUIUJUKULUMUNUOUPUQURUSUTVAVBVCVDVEVFVGVHVIVJVKVLV
+      MVNVOVPVQVRVSVTWAWBWCWDWEUURYKFUXJVVKVVEUUSYDUWBVVFVUOVVGVUPUWBVVEVUNUXJU
+      WBVVDVUMVUJUWBVVCVULXGUWBVUTVUFVVBVUKWQUWBVYGVXLVUTVUFWSVYHVXTXOVUFUUTYDU
+      WBVVAXOUXMWQUWBVYGVXLVVAXOWSVYHVXTXOVUFUVAYDYQUVBYMYNZYRUWBVVEVUNUXJUWSVY
+      JYSYOYPUWBVXJVUJWLWMZWOZVXLVYGUXMWLWMZWNZVUJXOXJZVXOWMZVYOFXIUYIWPXJXCUVD
+      XJWSZWOZWNVURUWBVYLVYNVYRUWBVXJVYKVXSVYKUWBUVEXQYLUWBVXLVYGVYMVXTVYHUWBVX
+      BUXLWLWMZUVOVYMVXCUWBVWPUXKWLWMZVYSVWRUWBVXBUVTWLWMZUVNVYTVXCUWBVWPUVRWUA
+      VWRVYIWPGYEYDVXAABXCDUVTYAYCZWPUXKYEYDVXFABXCEUXLYAYCZYFUWBVYPVYQVYPUWBWF
+      XQVYQUWBWGXQYLYFXOFUYIVUJUXMWPVUFUVFYKFUXJVUNVUGYHYDUWBVWMUXNWLWMZUVMVUIV
+      WOUWBVWPVYMWUDVWRWUCWPUXMYEYDZVXIABFUYIUXNXCXCCWTIUVGXTXTWHWIUVHYCFUXJVUG
+      VUBUUSYDUWBVUCUYMVUDUYNUWBVUBUYLUXJUWBVUAUYKUYIUWBUYTUYJXGUWBUYQWTUYSUXPW
+      QUYQWTWSUWBUVIXQUWBUYRWTUXOWQUYRWTWSUWBUVJXQYQUVBYMYNZYRUWBVUBUYLUXJUWSWU
+      FYSYOYPUWBVXJUYIWLWMZWOZVWMVWMUXOWLWMZWNZUYIWTXJZVXOWMZWUKFXIUWJWTXJXCXJW
+      SZWOZWNUYPUWBWUHWUJWUNUWBVXJWUGVXSWUGUWBUVGXQYLUWBVWMVWMWUIVWOVWOUWBVXBWU
+      DUVMWUIVXCWUEVXIABXCCUXNYAYCYFUWBWULWUMWULUWBWJXQWUMUWBWKXQYLYFWTFUWJUYIU
+      XOWTWTYGYKFUXJUYLUYEYHYDUWBUYFUXSUYGUXTUWBUYEUXRUXJUWBUYDUXQUWJUWBUYCUXPX
+      GUWBUYBWTUXOWQUYBWTWSUWBUVKXQYQYMYNZYRUWBUYEUXRUXJUWSWUOYSYOYPUWBUWQUXSUW
+      TUXTUWBUWIUXJUWPUXRUWBUWHUXIWTUWBUWGUXHXGUWBUWFUXGWTWQUWBUWFCUXBXFWRZUXGU
+      WBUWEUXBCXFVYAYJUWBUVMUXBWLWMZWUPUXGWSVXIUWBVXBUXAWLWMZUVNWUQVXCUWBVWPVWS
+      WURVWRVXGWPUWDYEYDVXAABXCDUXAYAYCABCUXBYIYDYTYJYMYNZUWBUWOUXQUWJUWBUWNUXP
+      XGUWBUWMUXOWTWQUWBUWMCUXMXFWRZUXOUWBUWLUXMCXFUWBUWLEUXKXFWRZUXMUWBUWKUXKE
+      XFUWBUVNUVRUWKUXKWSVXAVYIABDGYIYDYJUWBUVOVYTWVAUXMWSVXFWUBABEUXKYIYDYTYJU
+      WBUVMVYMWUTUXOWSVXIWUCABCUXMYIYDYTYJYMYNZUUMUWBUWIUXJUWPUXRUWSWUSWVBUUOYO
+      UVL $.
+  $}
+
+  ${
+    $d u v $.
+    tmopsw23lem0.tm $e |- D e. TM $.
+    tmopsw23lem0.d01 $e |- <. 0 , 1 >. e. dom D $.
+    tmopsw23lem0.f01 $e |- ( D ` <. 0 , 1 >. ) = <. <. 0 , 1 >. , 1 >. $.
+    tmopsw23lem0.d02 $e |- <. 0 , 2 >. e. dom D $.
+    tmopsw23lem0.f02 $e |- ( D ` <. 0 , 2 >. ) = <. <. 1 , 4 >. , 1 >. $.
+    tmopsw23lem0.d10 $e |- <. 1 , 0 >. e. dom D $.
+    tmopsw23lem0.f10 $e |- ( D ` <. 1 , 0 >. ) = <. <. ; 1 0 , 0 >. , -u 1 >.
+      $.
+    tmopsw23lem0.d104 $e |- <. ; 1 0 , 4 >. e. dom D $.
+    tmopsw23lem0.f104 $e |- ( D ` <. ; 1 0 , 4 >. ) = <. <. ; 1 1 , 2 >. , -u 1
+      >. $.
+    tmopsw23lem0.d111 $e |- <. ; 1 1 , 1 >. e. dom D $.
+    tmopsw23lem0.f111 $e |- ( D ` <. ; 1 1 , 1 >. ) = <. <. ; 1 1 , 1 >. , -u 1
+      >. $.
+    tmopsw23lem0.d110 $e |- <. ; 1 1 , 0 >. e. dom D $.
+    tmopsw23lem0.f110 $e |- ( D ` <. ; 1 1 , 0 >. ) = <. <. ; 1 2 , 0 >. , 1 >.
+      $.
+    $( Lemma for ~ tmopswap23 :  the run of the machine on the tape with
+       only the top block written.  The machine walks over the block, finds a
+       blank cell, and walks back.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopsw23lem0 $p |- ( A e. NN0 -> ( <. 0 , ( TMDec ` ( 0 NCPair ( A
+        TMBlk 0 ) ) ) >. = <. ; 1 2 , ( TMDec ` ( 0 NCPair ( A TMBlk 0 ) ) ) >.
+        \/ <. 0 , ( TMDec ` ( 0 NCPair ( A TMBlk 0 ) ) ) >. ( t* ` ( TMStep ` D
+        ) ) <. ; 1 2 , ( TMDec ` ( 0 NCPair ( A TMBlk 0 ) ) ) >. ) ) $=
+      ( cc0 co cncpair cfv cop vu vv cn0 wcel ctmblk ctmdec c1 cdc wceq ctmstep
+      c2 crtcl wbr wo cvv cv cmpo csn cxp cseq cnc2nd cnc1st 0nn0 2nn0 ncpaircl
+      c4 a1i syl2anc id 1nn0 tmopwalkr syl3anc ctm w3a cdm tmblkrepcl tmopstepr
+      wa jca 3jca tmreachstep cneg 4nn0 tmopstepl ncpair00 oveq2d fveq2d opeq2d
+      syl breq12d mpbid nc2ndpair nc1stpair oveq1d oveq12d eqeq2d orbi12d 10nn0
+      breq2d 11nn0 tmopwalkl tmreachtr nc2nd0 nc1st0 tmblkval eqeq12d mpbird )
+      AUCUDZPPAPUEQZRQZUFSZTZUGUKUHZXKTZUIZXLXNBUJSZULSZUMZUNPPAUAUBUOUOUGUAUPR
+      QUQZUCUKPRQZURUSPUTSZRQZUFSZTZXMYCTZUIZYDYEXQUMZUNZXHYDXMPPRQZYARQZUFSZTZ
+      UIZYDYLXQUMZUNZYHXHYDUGUGUHZPYBRQZUFSZTZUIZYDYSXQUMZUNZYSYLXPUMZYOXHYDYPP
+      VASZPVBSZYARQZRQZUFSZTZUIZYDUUIXQUMZUNZUUBXHYDYPAXSUCPURUSPUTSZVASUUMVBSX
+      TRQRQUFSTZUIYDUUNXQUMUNZUUNUUIUIUUNUUIXQUMUNZUULXHYDUGPUHZUUMVFPRQZRQZUFS
+      ZTZUIZYDUVAXQUMZUNZUVAUUNXPUMZUUOXHYDUUQVFUUMRQZVASZUVFVBSZPRQZRQZUFSZTZU
+      IZYDUVLXQUMZUNZUVDXHYDUGUVFPRQZUFSZTZUIYDUVRXQUMUNZUVRUVLXPUMZUVOXHYDPUUM
+      XTRQUFSTZUIYDUWAXQUMUNZUWAUVRXPUMZUVSXHPUCUDZXTUCUDZXHUWBUWDXHVCVGZXHUKUC
+      UDZUWDUWEUWGXHVDVGZUWFUKPVEVHZXHVIZUBUABPXTUGAPCVCVJDEVKVLXHBVMUDZUWDVRZU
+      UMUCUDZUWGUWDVNZPUKTZBVOZUDZUWOBSUGVFTUGTUIZVRZVNUWCXHUWLUWNUWSXHUWKUWDUW
+      KXHCVGZUWFVSXHUWMUWGUWDXHUGUCUDZUWDXHUWMUXAXHVJVGZUWFUWJUBUAUGAPVPVLZUWHU
+      WFVTXHUWQUWRUWQXHFVGUWRXHGVGVSVTUKBUGPPVFUUMVQWIBYDUWAUVRWAVHXHUGUVFYIRQZ
+      UFSZTZUUQUVGUVHYIRQZRQZUFSZTZXPUMZUVTXHUWKUXAVRZUVFUCUDZUWDUWDVNZUGPTZUWP
+      UDZUXOBSUUQPTUGWBZTUIZVRZVNUXKXHUXLUXNUXSXHUWKUXAUWTUXBVSXHUXMUWDUWDXHVFU
+      CUDZUWMUXMUXTXHWCVGZUXCVFUUMVEVHUWFUWFVTXHUXPUXRUXPXHHVGUXRXHIVGVSVTPBUUQ
+      UGPPUVFWDWIXHUXFUVRUXJUVLXPXHUXEUVQUGXHUXDUVPUFXHYIPUVFRYIPUIXHWEVGZWFWGW
+      HXHUXIUVKUUQXHUXHUVJUFXHUXGUVIUVGRXHYIPUVHRUYBWFWFWGWHWJWKBYDUVRUVLWAVHXH
+      UVMUVBUVNUVCXHUVLUVAYDXHUVKUUTUUQXHUVJUUSUFXHUVGUUMUVIUURRXHUXTUWMUVGUUMU
+      IUYAUXCVFUUMWLVHXHUVHVFPRXHUXTUWMUVHVFUIUYAUXCVFUUMWMVHWNWOWGWHZWPXHUVLUV
+      AYDXQUYCWSWQWKXHUWKUUQUCUDZVRZUWMUXTUWDVNZUUQVFTZUWPUDZUYGBSYPUKTUXQTUIZV
+      RZVNUVEXHUYEUYFUYJXHUWKUYDUWTUYDXHWRVGVSXHUWMUXTUWDUXCUYAUWFVTXHUYHUYIUYH
+      XHJVGUYIXHKVGVSVTVFBYPUUQPUKUUMWDWIBYDUVAUUNWAVHXHUWDUWEXHUUPUWFUWIUWJUBU
+      ABYPXTUGUGAPCWTVJVJLMXAVLBYDUUNUUIXBVHXHUUJYTUUKUUAXHUUIYSYDXHUUHYRYPXHUU
+      GYQUFXHUUDPUUFYBRUUDPUIXHXCVGXHUUEPYARUUEPUIXHXDVGWNWOWGWHZWPXHUUIYSYDXQU
+      YKWSWQWKXHUWKYPUCUDZVRZUWDUWDYAUCUDZVNZYPPTZUWPUDZUYPBSXMPTUGTUIZVRZVNUUC
+      XHUYMUYOUYSXHUWKUYLUWTUYLXHWTVGVSXHUWDUWDUYNUWFUWFXHUXAUWEXHUYNUXBUWIUWJU
+      BUAUGAXTVPVLVTXHUYQUYRUYQXHNVGUYRXHOVGVSVTPBXMYPYAPPVQWIBYDYSYLWAVHXHYMYF
+      YNYGXHYLYEYDXHYKYCXMXHYJYBUFXHYIPYARUYBWNWGWHZWPXHYLYEYDXQUYTWSWQWKXHXOYF
+      XRYGXHXLYDXNYEXHXKYCPXHXJYBUFXHXIYAPRXHXHUWDXIYAUIUWJUWFUBUAAPXEVHWFWGZWH
+      ZXHXKYCXMVUAWHZXFXHXLYDXNYEXQVUBVUCWJWQXG $.
+  $}
+
+  ${
+    $d D a b $.
+    $d D s $.
+    $d a c b j x $.
+    $d a w b j x $.
+    $d j u v w x $.
+    $d s u v w x $.
+    tmopsw23lem2.tm $e |- D e. TM $.
+    tmopsw23lem2.d00 $e |- <. 0 , 0 >. e. dom D $.
+    tmopsw23lem2.f00 $e |- ( D ` <. 0 , 0 >. ) = <. <. 0 , 2 >. , 0 >. $.
+    tmopsw23lem2.d01 $e |- <. 0 , 1 >. e. dom D $.
+    tmopsw23lem2.f01 $e |- ( D ` <. 0 , 1 >. ) = <. <. 0 , 1 >. , 1 >. $.
+    tmopsw23lem2.d02 $e |- <. 0 , 2 >. e. dom D $.
+    tmopsw23lem2.f02 $e |- ( D ` <. 0 , 2 >. ) = <. <. 1 , 4 >. , 1 >. $.
+    tmopsw23lem2.d10 $e |- <. 1 , 0 >. e. dom D $.
+    tmopsw23lem2.f10 $e |- ( D ` <. 1 , 0 >. ) = <. <. ; 1 0 , 0 >. , -u 1 >.
+      $.
+    tmopsw23lem2.d11 $e |- <. 1 , 1 >. e. dom D $.
+    tmopsw23lem2.f11 $e |- ( D ` <. 1 , 1 >. ) = <. <. 2 , 3 >. , 1 >. $.
+    tmopsw23lem2.d12 $e |- <. 1 , 2 >. e. dom D $.
+    tmopsw23lem2.f12 $e |- ( D ` <. 1 , 2 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopsw23lem2.d21 $e |- <. 2 , 1 >. e. dom D $.
+    tmopsw23lem2.f21 $e |- ( D ` <. 2 , 1 >. ) = <. <. 2 , 1 >. , 1 >. $.
+    tmopsw23lem2.d22 $e |- <. 2 , 2 >. e. dom D $.
+    tmopsw23lem2.f22 $e |- ( D ` <. 2 , 2 >. ) = <. <. 3 , 2 >. , 1 >. $.
+    tmopsw23lem2.d31 $e |- <. 3 , 1 >. e. dom D $.
+    tmopsw23lem2.f31 $e |- ( D ` <. 3 , 1 >. ) = <. <. 3 , 1 >. , 1 >. $.
+    tmopsw23lem2.d33 $e |- <. 3 , 3 >. e. dom D $.
+    tmopsw23lem2.f33 $e |- ( D ` <. 3 , 3 >. ) = <. <. 4 , 3 >. , -u 1 >. $.
+    tmopsw23lem2.d32 $e |- <. 3 , 2 >. e. dom D $.
+    tmopsw23lem2.f32 $e |- ( D ` <. 3 , 2 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopsw23lem2.d30 $e |- <. 3 , 0 >. e. dom D $.
+    tmopsw23lem2.f30 $e |- ( D ` <. 3 , 0 >. ) = <. <. 4 , 2 >. , -u 1 >. $.
+    tmopsw23lem2.d41 $e |- <. 4 , 1 >. e. dom D $.
+    tmopsw23lem2.f41 $e |- ( D ` <. 4 , 1 >. ) = <. <. 5 , 3 >. , -u 1 >. $.
+    tmopsw23lem2.d42 $e |- <. 4 , 2 >. e. dom D $.
+    tmopsw23lem2.f42 $e |- ( D ` <. 4 , 2 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopsw23lem2.d51 $e |- <. 5 , 1 >. e. dom D $.
+    tmopsw23lem2.f51 $e |- ( D ` <. 5 , 1 >. ) = <. <. 5 , 1 >. , -u 1 >. $.
+    tmopsw23lem2.d52 $e |- <. 5 , 2 >. e. dom D $.
+    tmopsw23lem2.f52 $e |- ( D ` <. 5 , 2 >. ) = <. <. 5 , 2 >. , -u 1 >. $.
+    tmopsw23lem2.d53 $e |- <. 5 , 3 >. e. dom D $.
+    tmopsw23lem2.f53 $e |- ( D ` <. 5 , 3 >. ) = <. <. 1 , 3 >. , 1 >. $.
+    tmopsw23lem2.d61 $e |- <. 6 , 1 >. e. dom D $.
+    tmopsw23lem2.f61 $e |- ( D ` <. 6 , 1 >. ) = <. <. 6 , 1 >. , 1 >. $.
+    tmopsw23lem2.d63 $e |- <. 6 , 3 >. e. dom D $.
+    tmopsw23lem2.f63 $e |- ( D ` <. 6 , 3 >. ) = <. <. 7 , 3 >. , -u 1 >. $.
+    tmopsw23lem2.d62 $e |- <. 6 , 2 >. e. dom D $.
+    tmopsw23lem2.f62 $e |- ( D ` <. 6 , 2 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopsw23lem2.d60 $e |- <. 6 , 0 >. e. dom D $.
+    tmopsw23lem2.f60 $e |- ( D ` <. 6 , 0 >. ) = <. <. 7 , 2 >. , -u 1 >. $.
+    tmopsw23lem2.d71 $e |- <. 7 , 1 >. e. dom D $.
+    tmopsw23lem2.f71 $e |- ( D ` <. 7 , 1 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopsw23lem2.d81 $e |- <. 8 , 1 >. e. dom D $.
+    tmopsw23lem2.f81 $e |- ( D ` <. 8 , 1 >. ) = <. <. 8 , 1 >. , -u 1 >. $.
+    tmopsw23lem2.d83 $e |- <. 8 , 3 >. e. dom D $.
+    tmopsw23lem2.f83 $e |- ( D ` <. 8 , 3 >. ) = <. <. 9 , 2 >. , 1 >. $.
+    tmopsw23lem2.d91 $e |- <. 9 , 1 >. e. dom D $.
+    tmopsw23lem2.f91 $e |- ( D ` <. 9 , 1 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopsw23lem2.d93 $e |- <. 9 , 3 >. e. dom D $.
+    tmopsw23lem2.f93 $e |- ( D ` <. 9 , 3 >. ) = <. <. 9 , 1 >. , 1 >. $.
+    tmopsw23lem2.d92 $e |- <. 9 , 2 >. e. dom D $.
+    tmopsw23lem2.f92 $e |- ( D ` <. 9 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1 >.
+      $.
+    tmopsw23lem2.d101 $e |- <. ; 1 0 , 1 >. e. dom D $.
+    tmopsw23lem2.f101 $e |- ( D ` <. ; 1 0 , 1 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopsw23lem2.d102 $e |- <. ; 1 0 , 2 >. e. dom D $.
+    tmopsw23lem2.f102 $e |- ( D ` <. ; 1 0 , 2 >. ) = <. <. ; 1 0 , 2 >. , -u 1
+      >. $.
+    tmopsw23lem2.d103 $e |- <. ; 1 0 , 3 >. e. dom D $.
+    tmopsw23lem2.f103 $e |- ( D ` <. ; 1 0 , 3 >. ) = <. <. ; 1 0 , 1 >. , -u 1
+      >. $.
+    tmopsw23lem2.d104 $e |- <. ; 1 0 , 4 >. e. dom D $.
+    tmopsw23lem2.f104 $e |- ( D ` <. ; 1 0 , 4 >. ) = <. <. ; 1 1 , 2 >. , -u 1
+      >. $.
+    tmopsw23lem2.d111 $e |- <. ; 1 1 , 1 >. e. dom D $.
+    tmopsw23lem2.f111 $e |- ( D ` <. ; 1 1 , 1 >. ) = <. <. ; 1 1 , 1 >. , -u 1
+      >. $.
+    tmopsw23lem2.d110 $e |- <. ; 1 1 , 0 >. e. dom D $.
+    tmopsw23lem2.f110 $e |- ( D ` <. ; 1 1 , 0 >. ) = <. <. ; 1 2 , 0 >. , 1 >.
+      $.
+    tmopsw23lem2.h $e |- A. s e. NN0 -. <. ; 1 2 , s >. e. dom D $.
+    $( Lemma for ~ tmopswap23 :  a machine with these transitions exchanges
+       the second and third entries of stacks with at least one entry written.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopsw23lem2 $p |- A. x e. NN0 A. w e. NN0 ( A. j e. ( ZZ>= ` ( w + 1 )
+        ) ( x NCNth j ) = 0 -> E. a e. NN0 E. b e. NN0 ( A. j e. ( ZZ>= ` b ) (
+        ( ( c e. NN0 |-> ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` ( NC2nd `
+        c ) ) ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( NC2nd ` ( NC2nd ` (
+        NC2nd ` c ) ) ) ) ) ) ) ` x ) NCNth j ) = 0 /\ ( <. 0 , ( x TMStk ( w +
+        1 ) ) >. = <. a , ( ( ( c e. NN0 |-> ( ( NC1st ` c ) NCPair ( ( NC1st `
+        ( NC2nd ` ( NC2nd ` c ) ) ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) ` x ) TMStk b ) >. \/ <. 0
+        , ( x TMStk ( w + 1 ) ) >. ( t* ` ( TMStep ` D ) ) <. a , ( ( ( c e.
+        NN0 |-> ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) )
+        NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd `
+        c ) ) ) ) ) ) ) ` x ) TMStk b ) >. ) /\ -. <. a , ( ( ( c e. NN0 |-> (
+        ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) ) NCPair ( (
+        NC1st ` ( NC2nd ` c ) ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) )
+        ) ) ) ` x ) TMStk b ) >. e. dom ( TMStep ` D ) ) ) $=
+      ( vu vv cncnth cc0 wceq cuz cfv wral cn0 cnc1st cnc2nd cncpair ctmstk cop
+      co c1 wbr wo wcel wn wi a1i syl syl3anc mpd fveq2d oveq12d syl2anc oveq2d
+      mpbid eqeq2d mpbird ctmblk ctmdec cvv cmin oveq1d mpoeq3dv seqeq2d opeq2d
+      cmpo cseq eleq1d notbid cv caddc cmpt ctmstep crtcl cdm w3a wrex wa 12nn0
+      c2 0nn0 1nn0 nn0addcld tmopswz00 simpl nc1stcl tmstkzcons wb id eqid ovex
+      cdc fvmpt nc2ndcl simpr tmstkz2nd raleqdv nc2nd0 nc1st0 ncpair00 tmstkzeq
+      tmopswstkz0 tmopsw23lem0 cres tmstksuc tmstkseq0 eqtrd ncpaircl nc1stpair
+      cid fveq12d nc2ndpair eqeq12d breq12d orbi12d tmblkcl rspcdva tmdecstepdm
+      fveq1d breq2d ctm mtbird 3jca biidd opeq1d 3anbi123d rspc2ev 0p1e1 eqtr4d
+      csn cxp jca eqidd olcd tmopsw23lem1 elexd tmblkrep0 eqeq1d breq1d tmstksq
+      wne cn df-ne sylibr elnnne0 nncnd cc ax-1cn npcand eqcomd nn0cnd subeq0ad
+      nnm1nn0 2nn0 tmstksqcl orcd tmblkval pm2.61dan ex rgen2 ) AUUAZDUUAZWSXKW
+      TXADBUUAZXLUUBXKZXBXCZXDZUYLHXEHUUAZXFXCZUYRXGXCZXGXCZXFXCZUYTXFXCZVUAXGX
+      CZXHXKZXHXKZXHXKZUUCZXCZUYMWSXKWTXAZDGUUAZXBXCZXDZWTUYLUYOXIXKZXJZFUUAZVU
+      IVUKXIXKZXJZXAZVUOVURCUUDXCZUUEXCZXMZXNZVURVUTUUFZXOZXPZUUGZGXEUUHFXEUUHZ
+      XQABXEXEUYLXEXOZUYNXEXOZUUIZUYQVVHVVKUYQUUIZUYNWTXAZVVHVVLVVMUUIZXLUUKUVC
+      ZXEXOZWTXLUUBXKZXEXOZVUJDVVQXBXCZXDZVUOVVOVUIVVQXIXKZXJZXAZVUOVWBVVAXMZXN
+      ZVWBVVDXOZXPZUUGZVVHVVPVVNUUJXRZVVNWTXLWTXEXOZVVNUULXRZXLXEXOZVVNUUMXRUUN
+      VVNVVTVWEVWGVVNVVTUYLXFXCZWTXHXKZUYMWSXKWTXADVVSXDZVVNWTUYMWSXKWTXADWTXBX
+      CZXDZVWOVWQVVNDUUOZXRVVNVWMXEXOZVWJVWJVWQVWOXQVVNVVIVWSVVNVVKVVIVVNVVLVVK
+      VVLVVMUUPZVVKUYQUUPZXSZVVIVVJUUPZXSZUYLUUQZXSZVWKVWKVWMWTDWTUURXTYAVVNVUI
+      VWNXAZVVTVWOUUSVVNVUIVWMWTWTXHXKZXHXKZXAZVXGVVNVUIVWMWTVXHXHXKZXHXKZXAZVX
+      JVVNVUIVWMWTXFXCZWTWTXGXCZXHXKZXHXKZXHXKZXAZVXMVVNVUIVWMVXOXFXCZVXNVXOXGX
+      CZXHXKZXHXKZXHXKZXAZVXSVVNVUIVWMUYLXGXCZXGXCZXFXCZVYFXFXCZVYGXGXCZXHXKZXH
+      XKZXHXKZXAZVYEVVNVVIVYNVXDHUYLVUGVYMXEVUHUYRUYLXAZUYSVWMVUFVYLXHVYOUYRUYL
+      XFVYOUUTZYBVYOVUBVYHVUEVYKXHVYOVUAVYGXFVYOUYTVYFXGVYOUYRUYLXGVYPYBZYBZYBV
+      YOVUCVYIVUDVYJXHVYOUYTVYFXFVYQYBVYOVUAVYGXGVYRYBYCYCYCVUHUVAVWMVYLXHUVBUV
+      DZXSVVNVYMVYDVUIVVNVYLVYCVWMXHVVNVYHVXTVYKVYBXHVVNVYGVXOXFVVNVYFWTXGVVNVY
+      FXEXOZVYFUYMWSXKWTXAZDVWPXDZVYFWTXAVVNVVIVYTVXDUYLUVEZXSVVNWUADUYNXBXCZXD
+      ZWUBVVNUYQWUEVVNVVLUYQVWTVVKUYQUVFZXSVVNVVIVVJUYQWUEXQZVXDVVNVVKVVJVXBVVI
+      VVJUVFZXSZUYLDUYNUVGZYDYAVVNWUADWUDVWPVVNUYNWTXBVVLVVMUVFZYBUVHYFVYFDUVMY
+      DZYBZYBVVNVYIVXNVYJVYAXHVVNVYFWTXFWULYBVVNVYGVXOXGWUMYBYCYCYEYGYFVVNVYDVX
+      RVUIVVNVYCVXQVWMXHVVNVXTVXNVYBVXPXHVVNVXOWTXFVXOWTXAZVVNUVIXRZYBVVNVXNWTV
+      YAVXOXHVXNWTXAZVVNUVJXRZVVNVXOWTXGWUOYBYCYCYEYGYFVVNVXRVXLVUIVVNVXQVXKVWM
+      XHVVNVXNWTVXPVXHXHWUQVVNVXOWTWTXHWUOYEYCYEYGYFVVNVXLVXIVUIVVNVXKVXHVWMXHV
+      VNVXHWTWTXHVXHWTXAVVNUVKXRZYEYEYGYFVVNVXIVWNVUIVVNVXHWTVWMXHWURYEYGYFZVUI
+      VWNDVVQUVLXSYHVVNVWEVUOVVOVWNVVQXIXKZXJZXAZVUOWVAVVAXMZXNZVVNWVDWTWTVWMWT
+      YIXKZXHXKZYJXCZXJZVVOWVGXJZXAZWVHWVIVVAXMZXNZVVNVWSWVLVXFVWMCILMNOPQWJWKW
+      LWMWNWOUVNXSVVNWVBWVJWVCWVKVVNVUOWVHWVAWVIVVNVUNWVGWTVVNVUNWTVWMUYNWQWRYK
+      YKVYFUYNWRUUAZYLXKZWSXKZWQUUAZYIXKZYQZUWAXEUVOZWTYRZXCZYIXKZXHXKZYJXCZWVG
+      VVNVVIVVJVUNWWDXAZVXDWUIWRWQUYLUYNUVPZYDVVNWWCWVFYJVVNWWBWVEWTXHVVNWWAWTV
+      WMYIVVNWWAWTWQWRYKYKVYFWTWVMYLXKZWSXKZWVPYIXKZYQZWVSWTYRZXCZWTVVNUYNWTWVT
+      WWKVVNWVRWWJWVSWTVVNWQWRYKYKWVQWWIVVNWVOWWHWVPYIVVNWVNWWGVYFWSVVNUYNWTWVM
+      YLWUKYMYEYMYNYOWUKUWBWWLWTXAVVNWRWQVYFWTUVQXRUVRYEYEYBUVRYPZVVNWUTWVGVVOV
+      VNWUTWTVWMWTWQWRYKYKWTWWGWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZXHXKZYJXCZXAZWUT
+      WVGXAVVNWUTWTVWNXFXCZWTWQWRYKYKVWNXGXCZWWGWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXK
+      ZXHXKZYJXCZXAZWXBVVNVWNXEXOZVWJWXMVVNVWSVWJWXNVXFVWKVWMWTUVSYDVWKWRWQVWNW
+      TUVPYDVVNWXLWXAWUTVVNWXKWWTYJVVNWXJWWSWTXHVVNWXCVWMWXIWWRYIVVNVWSVWJWXCVW
+      MXAVXFVWKVWMWTUVTYDVVNWTWXHWWQVVNWXGWWPWVSWTVVNWQWRYKYKWXFWWOVVNWXEWWNWVP
+      YIVVNWXDWTWWGWSVVNVWSVWJWXDWTXAVXFVWKVWMWTUWCYDYMYMYNYOUWJYCYEYBYGYFVVNWX
+      AWVGWUTVVNWWTWVFYJVVNWWSWVEWTXHVVNWWRWTVWMYIWWRWTXAZVVNWRWQWTWTUVQZXRYEYE
+      YBYGYFYPZUWDVVNVUOWVHWVAWVIVVAWWMWXQUWEUWFYHVVNVWCWVBVWDWVCVVNVWBWVAVUOVV
+      NVWAWUTVVOVVNVUIVWNVVQXIWUSYMYPZYGVVNVWBWVAVUOVVAWXRUWKUWFYHVVNVWGWVAVVDX
+      OZXPZVVNWXTWVIVVDXOZXPVVNWYAVVOWVFXGXCZXFXCZXJZCUUFZXOZVVNVVOEUUAZXJZWYEX
+      OZXPZWYFXPEXEWYCWYGWYCXAZWYIWYFWYKWYHWYDWYEWYKWYGWYCVVOWYKUUTYPYSYTWYJEXE
+      XDZVVNWPXRVVNWYBXEXOZWYCXEXOVVNWVFXEXOZWYMVVNVWJWVEXEXOZWYNVWKVVNVWSVWJWY
+      OVXFVWKVWMWTUWGYDWTWVEUVSYDZWVFUVEXSWYBUUQXSUWHVVNCUWLXOZVVPWYNWYAWYFUUSW
+      YQVVNIXRVWIWYPWVFCVVOUWIXTUWMVVNWXSWYAVVNWVAWVIVVDWXQYSYTYHVVNVWFWXSVVNVW
+      BWVAVVDWXRYSYTYHUWNVVGVWHVUMVUOVVOVUQXJZXAZVUOWYRVVAXMZXNZWYRVVDXOZXPZUUG
+      ZFGVVOVVQXEXEVUPVVOXAZVUMVUMVVCXUAVVFXUCXUEVUMUWOXUEVUSWYSVVBWYTXUEVURWYR
+      VUOXUEVUPVVOVUQXUEUUTUWPZYGXUEVURWYRVUOVVAXUFUWKUWFXUEVVEXUBXUEVURWYRVVDX
+      UFYSYTUWQZVUKVVQXAZVUMVVTXUAVWEXUCVWGXUHVUJDVULVVSXUHVUKVVQXBXUHUUTZYBUVH
+      XUHWYSVWCWYTVWDXUHWYRVWBVUOXUHVUQVWAVVOXUHVUKVVQVUIXIXUIYEYPZYGXUHWYRVWBV
+      UOVVAXUJUWKUWFXUHXUBVWFXUHWYRVWBVVDXUJYSYTUWQUWRXTVVLVVMXPZUUIZUYNXLXAZVV
+      HXULXUMUUIZVVPVVQXLUUBXKZXLUUBXKZXEXOVUJDXUPXBXCZXDZVUOVVOVUIXUPXIXKZXJZX
+      AZVUOXUTVVAXMZXNZXUTVVDXOZXPZUUGZVVHVVPXUNUUJXRZXUNXUOXLXUNVVQXLXUNWTXLVW
+      JXUNUULXRZVWLXUNUUMXRZUUNZXVIUUNZXVIUUNXUNXURXVCXVEXUNXURVWMWTVYIWTXHXKZX
+      HXKZXHXKZUYMWSXKWTXADXUQXDZXUNXVMUYMWSXKWTXADXUOXBXCXDZXVOXUNXVLUYMWSXKWT
+      XADVVSXDZXVPXUNVWQXVQVWQXUNVWRXRXUNVYIXEXOZVWJVWJVWQXVQXQXUNVYTXVRXUNVVIV
+      YTXUNVVKVVIXUNVVLVVKXUNXULVVLXULXUMUUPVVLXUKUUPZXSZVXAXSZVXCXSZWUCXSZVYFU
+      UQZXSZXVHXVHVYIWTDWTUURXTYAXUNVWJXVLXEXOZVVRXVQXVPXQXVHXUNXVRVWJXWFXWEXVH
+      VYIWTUVSYDZXVJWTXVLDVVQUURXTYAXUNVWSXVMXEXOZXUOXEXOZXVPXVOXQXUNVVIVWSXWBV
+      XEXSZXUNVWJXWFXWHXVHXWGWTXVLUVSYDZXVKVWMXVMDXUOUURXTYAXUNVUIXVNXAZXURXVOU
+      USXUNVUIVWMVXNVYIVXOXHXKZXHXKZXHXKZXAZXWLXUNVYNXWPXUNVVIVYNXWBVYSXSXUNVYM
+      XWOVUIXUNVYLXWNVWMXHXUNVYHVXNVYKXWMXHXUNVYGWTXFXUNVYGXEXOZVYGUYMWSXKWTXAZ
+      DVWPXDZVYGWTXAXUNVYTXWQXWCVYFUVEZXSXUNWUADVVSXDZXWSXUNWUEXXAXUNUYQWUEXUNV
+      VLUYQXVTWUFXSXUNVVIVVJWUGXWBXUNVVKVVJXWAWUHXSZWUJYDYAXUNWUADWUDVVSXUNUYNV
+      VQXBXUNUYNXLVVQXULXUMUVFVVQXLXAXUNUWSXRUWTZYBUVHYFXUNVYTVWJXXAXWSXQXWCXVH
+      VYFDWTUVGYDYAVYGDUVMYDZYBXUNVYJVXOVYIXHXUNVYGWTXGXXDYBYEYCYEYGYFXUNXWOXVN
+      VUIXUNXWNXVMVWMXHXUNVXNWTXWMXVLXHWUPXUNUVJXRXUNVXOWTVYIXHWUNXUNUVIXRYEYCY
+      EYGYFZVUIXVNDXUPUVLXSYHXUNXVCVUOVVOXVNXUPXIXKZXJZXAZVUOXXGVVAXMZXNZXUNXXJ
+      WTWTVWMVYIWTYIXKZYIXKZXHXKZYJXCZXJZVVOWTVWMWTXXKYIXKZYIXKZXHXKZYJXCZXJZXA
+      ZXXOXXTVVAXMZXNZXUNWTWTVWMVYIWTWQWRYKYKXLWVPXHXKYQZXEWTUXAUXBWTYRXCZYIXKZ
+      YIXKZXHXKZYJXCZXJZXXTXAZXYJXXTVVAXMZXNZXYCXUNVWSXVRVWJUUGZVWJVWJUUIZWTUUK
+      WTXHXKXAZWTWTXAZXYQXYQUUGZXNZUUGXYMXUNXYNXYOXYSXUNVWSXVRVWJXWJXWEXVHUWNXU
+      NVWJVWJXVHXVHUXCXUNXYRXYPXUNXYQXYQXYQXUNWTUXDZXYTXYTUWNUXEUWNWRWQVWMVYIWT
+      CWTWTILMNORSTUAUBUCUDUEUFUGUHUIUJUKULUMUNUOUPUQURUSUTVAVBVCVDVEVFVGVHVIVJ
+      VKVLVMVNVOVPVQVRVSVTWAWBWCWDWEWFWGWHWIWJWKWLWMWNWOUXFXSXUNXYKXYAXYLXYBXUN
+      XYJXXOXXTXUNXYIXXNWTXUNXYHXXMYJXUNXYGXXLWTXHXUNXYFXXKVWMYIXUNXYEWTVYIYIXU
+      NWTYKXOXYEWTXAXUNWTXEXVHUXGWRWQXLYKWTUXHXSYEYEYEYBYPZUXIXUNXYJXXOXXTVVAYU
+      AUXJUWFYFXUNXXHXYAXXIXYBXUNVUOXXOXXGXXTXUNVUNXXNWTXUNVUNWWDXXNXUNVVIVVJWW
+      EXWBXXBWWFYDXUNWWCXXMYJXUNWWBXXLWTXHXUNWWAXXKVWMYIXUNWWAVYIWTWQWRYKYKVYGW
+      WGWSXKWVPYIXKYQWVSWTYRXCZYIXKZXXKXUNWWAVVQWQWRYKYKVYFVVQWVMYLXKZWSXKZWVPY
+      IXKZYQZWVSWTYRZXCZYUCXUNUYNVVQWVTYUHXUNWVRYUGWVSWTXUNWQWRYKYKWVQYUFXUNWVO
+      YUEWVPYIXUNWVNYUDVYFWSXUNUYNVVQWVMYLXXCYMYEYMYNYOXXCUWBXUNVYTVWJYUIYUCXAX
+      WCXVHWRWQVYFWTUXKYDUVRXUNYUBWTVYIYIYUBWTXAXUNWRWQVYGWTUVQXRYEUVRYEYEYBUVR
+      YPZXUNXXFXXSVVOXUNXXFWTVWMWTVYIWWRYIXKZYIXKZYIXKZXHXKZYJXCZXAZXXFXXSXAXUN
+      XXFWTVWMWTVVQWQWRYKYKXVLYUDWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZYIXKZXHXKZYJXC
+      ZXAZYUPXUNXXFWTVWMXUOWQWRYKYKXVMXUOWVMYLXKZWSXKZWVPYIXKZYQZWVSWTYRZXCZYIX
+      KZXHXKZYJXCZXAZYVFXUNXXFWTXVNXFXCZXUOWQWRYKYKXVNXGXCZYVGWSXKZWVPYIXKZYQZW
+      VSWTYRZXCZYIXKZXHXKZYJXCZXAZYVPXUNXVNXEXOZXWIYWGXUNVWSXWHYWHXWJXWKVWMXVMU
+      VSYDXVKWRWQXVNXUOUVPYDXUNYWFYVOXXFXUNYWEYVNYJXUNYWDYVMWTXHXUNYVQVWMYWCYVL
+      YIXUNVWSXWHYVQVWMXAXWJXWKVWMXVMUVTYDXUNXUOYWBYVKXUNYWAYVJWVSWTXUNWQWRYKYK
+      YVTYVIXUNYVSYVHWVPYIXUNYVRXVMYVGWSXUNVWSXWHYVRXVMXAXWJXWKVWMXVMUWCYDYMYMY
+      NYOUWJYCYEYBYGYFXUNYVOYVEXXFXUNYVNYVDYJXUNYVMYVCWTXHXUNYVLYVBVWMYIXUNYVLX
+      VMXFXCZVVQWQWRYKYKXVMXGXCZYUDWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZXAZYVLYVBXAX
+      UNXWHVVRYWQXWKXVJWRWQXVMVVQUXKYDXUNYWPYVBYVLXUNYWIWTYWOYVAYIXUNVWJXWFYWIW
+      TXAXVHXWGWTXVLUVTYDXUNVVQYWNYUTXUNYWMYUSWVSWTXUNWQWRYKYKYWLYURXUNYWKYUQWV
+      PYIXUNYWJXVLYUDWSXUNVWJXWFYWJXVLXAXVHXWGWTXVLUWCYDYMYMYNYOUWJYCYGYFYEYEYB
+      YGYFXUNYVEYUOXXFXUNYVDYUNYJXUNYVCYUMWTXHXUNYVBYULVWMYIXUNYVAYUKWTYIXUNYVA
+      XVLXFXCZWTWQWRYKYKXVLXGXCZWWGWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZXAZYVAYUKXAX
+      UNXWFVWJYXFXWGXVHWRWQXVLWTUXKYDXUNYXEYUKYVAXUNYWRVYIYXDWWRYIXUNXVRVWJYWRV
+      YIXAXWEXVHVYIWTUVTYDXUNWTYXCWWQXUNYXBWWPWVSWTXUNWQWRYKYKYXAWWOXUNYWTWWNWV
+      PYIXUNYWSWTWWGWSXUNXVRVWJYWSWTXAXWEXVHVYIWTUWCYDYMYMYNYOUWJYCYGYFYEYEYEYB
+      YGYFXUNYUOXXSXXFXUNYUNXXRYJXUNYUMXXQWTXHXUNYULXXPVWMYIXUNYUKXXKWTYIXUNWWR
+      WTVYIYIWXOXUNWXPXRYEYEYEYEYBYGYFYPZUWDXUNVUOXXOXXGXXTVVAYUJYXGUWEUWFYHXUN
+      XVAXXHXVBXXIXUNXUTXXGVUOXUNXUSXXFVVOXUNVUIXVNXUPXIXXEYMYPZYGXUNXUTXXGVUOV
+      VAYXHUWKUWFYHXUNXVEXXGVVDXOZXPZXUNYXJXXTVVDXOZXPXUNYXKVVOXXRXGXCZXFXCZXJZ
+      WYEXOZXUNWYJYXOXPEXEYXMWYGYXMXAZWYIYXOYXPWYHYXNWYEYXPWYGYXMVVOYXPUUTYPYSY
+      TWYLXUNWPXRXUNYXLXEXOZYXMXEXOXUNXXRXEXOZYXQXUNVWJXXQXEXOZYXRXVHXUNVWSXXPX
+      EXOZYXSXWJXUNVWJXXKXEXOZYXTXVHXUNXVRVWJYYAXWEXVHVYIWTUWGYDWTXXKUWGYDVWMXX
+      PUWGYDWTXXQUVSYDZXXRUVEXSYXLUUQXSUWHXUNWYQVVPYXRYXKYXOUUSWYQXUNIXRXVGYYBX
+      XRCVVOUWIXTUWMXUNYXIYXKXUNXXGXXTVVDYXGYSYTYHXUNXVDYXIXUNXUTXXGVVDYXHYSYTY
+      HUWNVVGXVFXUDFGVVOXUPXEXEXUGVUKXUPXAZVUMXURXUAXVCXUCXVEYYCVUJDVULXUQYYCVU
+      KXUPXBYYCUUTZYBUVHYYCWYSXVAWYTXVBYYCWYRXUTVUOYYCVUQXUSVVOYYCVUKXUPVUIXIYY
+      DYEYPZYGYYCWYRXUTVUOVVAYYEUWKUWFYYCXUBXVDYYCWYRXUTVVDYYEYSYTUWQUWRXTXULXU
+      MXPZUUIZVVPUYOXEXOVUJDUYPXDZVUOVVOVUIUYOXIXKZXJZXAZVUOYYJVVAXMZXNZYYJVVDX
+      OZXPZUUGZVVHVVPYYGUUJXRZYYGUYNXLYYGVVKVVJYYGVVLVVKYYGXULVVLXULYYFUUPZXVSX
+      SZVXAXSZWUHXSZVWLYYGUUMXRZUUNYYGYYHYYMYYOYYGYYHVYMUYMWSXKWTXADUYPXDZYYGVY
+      LUYMWSXKWTXAZDWUDXDZUUUCYYGUUUDDUYNXLYLXKZXLUUBXKZXBXCZXDZUUUEYYGVYKUYMWS
+      XKWTXAZDUUUFXBXCZXDZUUUIYYGUUUJDUUUFXLYLXKZXLUUBXKZXBXCZXDZUUULYYGVYJUYMW
+      SXKWTXADUUUMXBXCXDZUUUPYYGXWRDUUUOXDZUUUQYYGXWRDUUUKXDZUUURYYGWUADUUUHXDZ
+      UUUSYYGWUEUUUTYYGUYQWUEYYGVVLUYQYYSWUFXSYYGVVIVVJWUGYYGVVKVVIYYTVXCXSZUUU
+      AWUJYDYAYYGWUADWUDUUUHYYGUYNUUUGXBYYGUUUGUYNYYGUYNXLYYGUYNYYGVVJUYNWTUXLZ
+      UUIUYNUXMXOZYYGVVJUUVBUUUAYYGXUKUUVBYYGXULXUKYYRVVLXUKUVFXSUYNWTUXNUXOUXC
+      UYNUXPUXOZUXQXLUXRXOYYGUXSXRZUXTZUYAYBUVHYFYYGVYTUUUFXEXOZUUUTUUUSXQYYGVV
+      IVYTUUVAWUCXSZYYGUUVCUUVGUUVDUYNUYDXSZVYFDUUUFUVGYDYAYYGXWRDUUUKUUUOYYGUU
+      UFUUUNXBYYGUUUNUUUFYYGUUUFXLYYGUUUFYYGUUVGUUUFWTUXLZUUIUUUFUXMXOZYYGUUVGU
+      UVJUUVIYYGUUUFWTXAZXPUUVJYYGUUVLXUMXULYYFUVFYYGUYNXLYYGUYNUUUAUYBYYGXLUUU
+      BUYBUYCUWMUUUFWTUXNUXOUXCUUUFUXPUXOZUXQUUVEUXTZUYAYBUVHYFYYGXWQUUUMXEXOZU
+      UURUUUQXQYYGVYTXWQUUVHXWTXSZYYGUUVKUUVOUUVMUUUFUYDXSZVYGDUUUMUVGYDYAYYGXV
+      RVYJXEXOZUUVOUUUQUUUPXQYYGVYTXVRUUVHXWDXSZYYGXWQUUVRUUVPVYGUVEXSZUUVQVYIV
+      YJDUUUMUURXTYAYYGUUUJDUUUOUUUKYYGUUUNUUUFXBUUVNYBUVHYFYYGVYHXEXOZVYKXEXOZ
+      UUVGUUULUUUIXQYYGXWQUUWAUUVPVYGUUQXSZYYGXVRUUVRUUWBUUVSUUVTVYIVYJUVSYDZUU
+      VIVYHVYKDUUUFUURXTYAYYGUUUDDUUUHWUDYYGUUUGUYNXBUUVFYBUVHYFYYGVWSVYLXEXOZV
+      VJUUUEUUUCXQYYGVVIVWSUUVAVXEXSZYYGUUWAUUWBUUWEUUWCUUWDVYHVYKUVSYDZUUUAVWM
+      VYLDUYNUURXTYAYYGVYNYYHUUUCUUSYYGVVIVYNUUVAVYSXSZVUIVYMDUYOUVLXSYHYYGYYMV
+      UOVVOVYMUYOXIXKZXJZXAZVUOUUWJVVAXMZXNZYYGUUWMWTWTVWMVYIVYHXYDXEUUKUUUMWQW
+      RYKYKVYJUUUMWVMYLXKZWSXKZWVPYIXKZYQZWVSWTYRZXCZXHXKZUXAUXBWTYRXCZYIXKZYIX
+      KZXHXKZYJXCZXJZVVOWTVWMVYHVYIUUWSYIXKZYIXKZYIXKZXHXKZYJXCZXJZXAZUUXFUUXLV
+      VAXMZXNZYYGVWSXVRUUWAUUGZUUWTXEXOZUUWSXEXOZUUIZUUWTUUWTXAZUUWTWTXAVYHWTXA
+      UUWSWTXAUUGZXNZUUGUUXOYYGUUXPUUXSUUYBYYGVWSXVRUUWAUUWFUUVSUUWCUWNYYGUUXQU
+      UXRYYGUUKXEXOZUUXRUUXQUUYCYYGUYEXRYYGUUVRUUVOUUXRUUVTUUVQWRWQVYJUUUMUYFYD
+      ZUUKUUWSUVSYDUUYDUXCYYGUUXTUUYAYYGUUWTUXDUYGUWNWRWQVWMVYIVYHCUUWSUUWTILMN
+      ORSTUAUBUCUDUEUFUGUHUIUJUKULUMUNUOUPUQURUSUTVAVBVCVDVEVFVGVHVIVJVKVLVMVNV
+      OVPVQVRVSVTWAWBWCWDWEWFWGWHWIWJWKWLWMWNWOUXFXSYYGUUWKUUXMUUWLUUXNYYGVUOUU
+      XFUUWJUUXLYYGVUNUUXEWTYYGVUNWWDUUXEYYGVVIVVJWWEUUVAUUUAWWFYDYYGWWDWTVWMVY
+      IVYHUUWSYIXKZYIXKZYIXKZXHXKZYJXCZUUXEYYGWWDWTVWMVYIUUUFWQWRYKYKVYGUUUFWVM
+      YLXKZWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZYIXKZXHXKZYJXCUUYIYYGWWCUUYRYJYYGWWB
+      UUYQWTXHYYGWWAUUYPVWMYIYYGUUUGWQWRYKYKVYFUUUGWVMYLXKZWSXKZWVPYIXKZYQZWVSW
+      TYRZXCZUUYPXAZWWAUUYPXAYYGVYTUUVGUVUEUUVHUUVIWRWQVYFUUUFUXKYDYYGUVUDWWAUU
+      YPYYGUUUGUYNUVUCWVTYYGUVUBWVRWVSWTYYGWQWRYKYKUVUAWVQYYGUUYTWVOWVPYIYYGUUY
+      SWVNVYFWSYYGUUUGUYNWVMYLUUVFYMZYEYMYNYOUUVFUWBUXIYFYEYEYBYYGUUYRUUYHYJYYG
+      UUYQUUYGWTXHYYGUUYPUUYFVWMYIYYGUUYOUUYEVYIYIYYGUUUNWQWRYKYKVYGUUUNWVMYLXK
+      ZWSXKZWVPYIXKZYQZWVSWTYRZXCZUUYEXAZUUYOUUYEXAYYGXWQUUVOUVUMUUVPUUVQWRWQVY
+      GUUUMUXKYDYYGUVULUUYOUUYEYYGUUUNUUUFUVUKUUYNYYGUVUJUUYMWVSWTYYGWQWRYKYKUV
+      UIUUYLYYGUVUHUUYKWVPYIYYGUVUGUUYJVYGWSYYGUUUNUUUFWVMYLUUVNYMZYEYMYNYOUUVN
+      UWBUXIYFYEYEYEYBUVRYYGUUYHUUXDYJYYGUUYGUUXCWTXHYYGUUYFUUXBVWMYIYYGUUYEUUX
+      AVYIYIYYGUUWAUUXRUUYEUUXAXAUUWCUUYDWRWQVYHUUWSUYHYDYEYEYEYBUVRUVRYPZYYGUU
+      WIUUXKVVOYYGUUWIWTVWMVYHUUUFWQWRYKYKVYKUUYJWSXKZWVPYIXKZYQZWVSWTYRZXCZYIX
+      KZYIXKZXHXKZYJXCZXAZUUWIUUXKXAYYGUUWIWTVWMUYNWQWRYKYKVYLWVNWSXKZWVPYIXKZY
+      QZWVSWTYRZXCZYIXKZXHXKZYJXCZXAZUVVEYYGUUWIWTVYMXFXCZUYNWQWRYKYKVYMXGXCZWV
+      NWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZXHXKZYJXCZXAZUVVNYYGVYMXEXOZVVJUVWEYYGVW
+      SUUWEUVWFUUWFUUWGVWMVYLUVSYDUUUAWRWQVYMUYNUVPYDYYGUVWDUVVMUUWIYYGUVWCUVVL
+      YJYYGUVWBUVVKWTXHYYGUVVOVWMUVWAUVVJYIYYGVWSUUWEUVVOVWMXAUUWFUUWGVWMVYLUVT
+      YDYYGUYNUVVTUVVIYYGUVVSUVVHWVSWTYYGWQWRYKYKUVVRUVVGYYGUVVQUVVFWVPYIYYGUVV
+      PVYLWVNWSYYGVWSUUWEUVVPVYLXAUUWFUUWGVWMVYLUWCYDYMYMYNYOUWJYCYEYBYGYFYYGUV
+      VMUVVDUUWIYYGUVVLUVVCYJYYGUVVKUVVBWTXHYYGUVVJUVVAVWMYIYYGUUUGWQWRYKYKVYLU
+      UYSWSXKZWVPYIXKZYQZWVSWTYRZXCZUVVAXAZUVVJUVVAXAYYGUVWKVYLXFXCZUUUFWQWRYKY
+      KVYLXGXCZUUYJWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZXAZUVWLYYGUUWEUUVGUVXAUUWGUU
+      VIWRWQVYLUUUFUXKYDYYGUVWTUVVAUVWKYYGUVWMVYHUVWSUVUTYIYYGUUWAUUWBUVWMVYHXA
+      UUWCUUWDVYHVYKUVTYDYYGUUUFUVWRUVUSYYGUVWQUVURWVSWTYYGWQWRYKYKUVWPUVUQYYGU
+      VWOUVUPWVPYIYYGUVWNVYKUUYJWSYYGUUWAUUWBUVWNVYKXAUUWCUUWDVYHVYKUWCYDYMYMYN
+      YOUWJYCYGYFYYGUVWKUVVJUVVAYYGUUUGUYNUVWJUVVIYYGUVWIUVVHWVSWTYYGWQWRYKYKUV
+      WHUVVGYYGUVWGUVVFWVPYIYYGUUYSWVNVYLWSUVUFYEYMYNYOUUVFUWBUXIYFYEYEYBYGYFYY
+      GUVVDUUXKUUWIYYGUVVCUUXJYJYYGUVVBUUXIWTXHYYGUVVAUUXHVWMYIYYGUVUTUUXGVYHYI
+      YYGUUUNWQWRYKYKVYKUVUGWSXKZWVPYIXKZYQZWVSWTYRZXCZUUXGXAZUVUTUUXGXAYYGUVXF
+      VYKXFXCZUUUMWQWRYKYKVYKXGXCZUUWNWSXKZWVPYIXKZYQZWVSWTYRZXCZYIXKZXAZUVXGYY
+      GUUWBUUVOUVXPUUWDUUVQWRWQVYKUUUMUXKYDYYGUVXOUUXGUVXFYYGUVXHVYIUVXNUUWSYIY
+      YGXVRUUVRUVXHVYIXAUUVSUUVTVYIVYJUVTYDYYGUUUMUVXMUUWRYYGUVXLUUWQWVSWTYYGWQ
+      WRYKYKUVXKUUWPYYGUVXJUUWOWVPYIYYGUVXIVYJUUWNWSYYGXVRUUVRUVXIVYJXAUUVSUUVT
+      VYIVYJUWCYDYMYMYNYOUWJYCYGYFYYGUVXFUVUTUUXGYYGUUUNUUUFUVXEUVUSYYGUVXDUVUR
+      WVSWTYYGWQWRYKYKUVXCUVUQYYGUVXBUVUPWVPYIYYGUVUGUUYJVYKWSUVUNYEYMYNYOUUVNU
+      WBUXIYFYEYEYEYBYGYFYPZUWDYYGVUOUUXFUUWJUUXLVVAUVUOUVXQUWEUWFYHYYGYYKUUWKY
+      YLUUWLYYGYYJUUWJVUOYYGYYIUUWIVVOYYGVUIVYMUYOXIUUWHYMYPZYGYYGYYJUUWJVUOVVA
+      UVXRUWKUWFYHYYGYYOUUWJVVDXOZXPZYYGUVXTUUXLVVDXOZXPYYGUVYAVVOUUXJXGXCZXFXC
+      ZXJZWYEXOZYYGWYJUVYEXPEXEUVYCWYGUVYCXAZWYIUVYEUVYFWYHUVYDWYEUVYFWYGUVYCVV
+      OUVYFUUTYPYSYTWYLYYGWPXRYYGUVYBXEXOZUVYCXEXOYYGUUXJXEXOZUVYGYYGVWJUUXIXEX
+      OZUVYHVWJYYGUULXRYYGVWSUUXHXEXOZUVYIUUWFYYGUUWAUUXGXEXOZUVYJUUWCYYGXVRUUX
+      RUVYKUUVSUUYDVYIUUWSUWGYDVYHUUXGUWGYDVWMUUXHUWGYDWTUUXIUVSYDZUUXJUVEXSUVY
+      BUUQXSUWHYYGWYQVVPUVYHUVYAUVYEUUSWYQYYGIXRYYQUVYLUUXJCVVOUWIXTUWMYYGUVXSU
+      VYAYYGUUWJUUXLVVDUVXQYSYTYHYYGYYNUVXSYYGYYJUUWJVVDUVXRYSYTYHUWNVVGYYPXUDF
+      GVVOUYOXEXEXUGVUKUYOXAZVUMYYHXUAYYMXUCYYOUVYMVUJDVULUYPUVYMVUKUYOXBUVYMUU
+      TZYBUVHUVYMWYSYYKWYTYYLUVYMWYRYYJVUOUVYMVUQYYIVVOUVYMVUKUYOVUIXIUVYNYEYPZ
+      YGUVYMWYRYYJVUOVVAUVYOUWKUWFUVYMXUBYYNUVYMWYRYYJVVDUVYOYSYTUWQUWRXTUYIUYI
+      UYJUYK $.
+  $}
+
+  ${
+    $( The exchange of the second and third entries maps stacks to stacks.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopsw23f $p |- ( c e. NN0 |-> ( ( NC1st ` c ) NCPair ( ( NC1st ` (
+        NC2nd ` ( NC2nd ` c ) ) ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) : NN0 --> NN0 $=
+      ( cn0 cv cnc1st cfv cnc2nd cncpair co cmpt eqid wcel nc1stcl syl ncpaircl
+      id nc2ndcl syl2anc fmpti ) ABBACZDEZSFEZFEZDEZUADEZUBFEZGHZGHZGHZABUHIZUI
+      JSBKZTBKZUGBKZUHBKUJUJUKUJOZSLMUJUCBKZUFBKZULUJUBBKZUNUJUABKZUPUJUJUQUMSP
+      MZUAPMZUBLMUJUDBKZUEBKZUOUJUQUTURUALMUJUPVAUSUBPMUDUENQUCUFNQTUGNQR $.
+  $}
+
+  ${
+    $d a b c j w x $.
+    $d c d $.
+    $d s w x $.
+    $( There is a Turing machine that exchanges the second and third entries
+       of a stack.  With ~ tmopswap this gives the operation ROT3 of ~
+       df-stkrec , see ~ tmoprot3co .  The machine is the one of ~ tmopsw23tm ,
+       which runs the core of the machine for SWAP after the top block.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    tmopswap23 $p |- E. d d TMReal ( c e. NN0 |-> ( ( NC1st ` c ) NCPair (
+        ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) ) NCPair ( ( NC1st ` ( NC2nd ` c )
+        ) NCPair ( NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) $=
+      ( cc0 cop c2 csn c1 cun c3 cfv wceq wo cdm wcel wn opex elun1 ax-mp mpbir
+      wne vx vj vw vb va vs c4 cdc cneg c6 c5 c8 c7 c9 cv cnc1st cnc2nd cncpair
+      cn0 co cmpt ctmreal wbr wex cncnth caddc cuz wral ctmstk ctmstep w3a wrex
+      crtcl wi tmopsw23tm snid opeldm wfun ctm tmfun funopfv mp2 elun2 0re 2nn0
+      wa 1nn 0nn0 10pos declti ltneii necomi orci 12nn0 elexi vex opthne pm3.2i
+      nelsn ioran elun mtbir 1re 1nn0 1lt10 2re 2lt10 3re 3nn0 3lt10 4nn0 4lt10
+      4re 5re 5nn0 5lt10 6re 6nn0 6lt10 7re 7nn0 7lt10 8re 8nn0 8lt10 9re 9lt10
+      9nn0 10nn0 nn0rei 2pos declt 11nn0 1lt2 dmun dmsnop uneq12i eqtri eleq2i
+      2nn a1i rgen tmopsw23lem2 tmopsw23f tmopreal id breq1d spcev ) CCDZCEDZCD
+      ZDZFZCGDZUUNGDZDZFZHZUUJGUGDZGDZDZFZHZGCDZGCUHZCDZGUIZDZDZFZHZGGDZEIDZGDZ
+      DZFZHZGEDZUJGDZGDZDZFZHZEGDZUWDGDZDZFZHZEEDZIEDZGDZDZFZHZIGDZUWOGDZDZFZHZ
+      IIDZUGIDZUVGDZDZFZHZUWJUGEDZUVGDZDZFZHZICDZUXGDZFZHZUGGDZUKIDZUVGDZDZFZHZ
+      UXFULGDZUVGDZDZFZHZUKGDZUYFUVGDZDZFZHZUKEDZUYKUVGDZDZFZHZUXPGIDZGDZDZFZHZ
+      UVSUVTDZFZHZUJIDZUMIDZUVGDZDZFZHZUJEDZUMEDZUVGDZDZFZHZUJCDZVULDZFZHZUMGDZ
+      UNEDZGDZDZFZHZUYAUYBDZFZHZULIDZVVBDZFZHZUNGDZVVMGDZDZFZHZUNIDZVVNDZFZHZVV
+      AUVEEDZUVGDZDZFZHZUVEGDZVWGUVGDZDZFZHZVWBVWCDZFZHZUVEIDZVWHDZFZHZUVEUGDZG
+      GUHZEDZUVGDZDZFZHZVWTGDZVXFUVGDZDZFZHZVWTCDZGEUHZCDZGDZDZFZHZAUSAUOZUPJVX
+      RUQJZUQJZUPJVXSUPJVXTUQJURUTURUTURUTVAZVBVCZBUOZVYAVBVCZBVDUAUOZUBUOZVEUT
+      CKUBUCUOGVFUTZVGJVHVYEVYAJZVYFVEUTCKUBUDUOZVGJVHCVYEVYGVIUTDZUEUOVYHVYIVI
+      UTDZKVYJVYKVXQVJJZVMJVCLVYKVYLMNOVKUDUSVLUEUSVLVNUCUSVHUAUSVHVYBUAUCVXQUB
+      UFUEUDAVOUULVXQNZUUIVXQMZNUULVXJNZVYMUULVXENZVYOUULVWRNZVYPUULVWNNZVYQUUL
+      VWKNZVYRUULVWFNZVYSUULVWANZVYTUULVVQNZWUAUULVVLNZWUBUULVVHNZWUCUULVVENZWU
+      DUULVUSNZWUEUULVUONZWUFUULVUINZWUGUULVUCNZWUHUULUYTNZWUIUULUYONZWUJUULUYJ
+      NZWUKUULUYENZWULUULUXTNZWUMUULUXNNZWUNUULUXJNZWUOUULUXENZWUPUULUWSNZWUQUU
+      LUWNNZWURUULUWHNZWUSUULUWCNZWUTUULUVQNZWVAUULUVKNZWVBUULUVCNZWVCUULUURNZW
+      VDUULUUMNWVEUULUUIUUKPVPUULUUMUUQQRUULUURUVBQRUULUVCUVJQRUULUVKUVPQRUULUV
+      QUWBQRUULUWCUWGQRUULUWHUWMQRUULUWNUWRQRUULUWSUXDQRUULUXEUXIQRUULUXJUXMQRU
+      ULUXNUXSQRUULUXTUYDQRUULUYEUYIQRUULUYJUYNQRUULUYOUYSQRUULUYTVUBQRUULVUCVU
+      HQRUULVUIVUNQRUULVUOVURQRUULVUSVVDQRUULVVEVVGQRUULVVHVVKQRUULVVLVVPQRUULV
+      VQVVTQRUULVWAVWEQRUULVWFVWJQRUULVWKVWMQRUULVWNVWQQRUULVWRVXDQRUULVXEVXIQR
+      UULVXJVXPQRZUUIUUKVXQCCPUUJCPZVQRZVXQVRZVYMUUIVXQJUUKKVXQVSNWVIVOVXQVTRZW
+      VFUUIUUKVXQWAWBZUUPVXQNZUUNVYNNUUPVXJNZWVLUUPVXENZWVMUUPVWRNZWVNUUPVWNNZW
+      VOUUPVWKNZWVPUUPVWFNZWVQUUPVWANZWVRUUPVVQNZWVSUUPVVLNZWVTUUPVVHNZWWAUUPVV
+      ENZWWBUUPVUSNZWWCUUPVUONZWWDUUPVUINZWWEUUPVUCNZWWFUUPUYTNZWWGUUPUYONZWWHU
+      UPUYJNZWWIUUPUYENZWWJUUPUXTNZWWKUUPUXNNZWWLUUPUXJNZWWMUUPUXENZWWNUUPUWSNZ
+      WWOUUPUWNNZWWPUUPUWHNZWWQUUPUWCNZWWRUUPUVQNZWWSUUPUVKNZWWTUUPUVCNZWXAUUPU
+      URNZWXBUUPUUQNWXCUUPUUNUUOPVPUUPUUQUUMWCRUUPUURUVBQRUUPUVCUVJQRUUPUVKUVPQ
+      RUUPUVQUWBQRUUPUWCUWGQRUUPUWHUWMQRUUPUWNUWRQRUUPUWSUXDQRUUPUXEUXIQRUUPUXJ
+      UXMQRUUPUXNUXSQRUUPUXTUYDQRUUPUYEUYIQRUUPUYJUYNQRUUPUYOUYSQRUUPUYTVUBQRUU
+      PVUCVUHQRUUPVUIVUNQRUUPVUOVURQRUUPVUSVVDQRUUPVVEVVGQRUUPVVHVVKQRUUPVVLVVP
+      QRUUPVVQVVTQRUUPVWAVWEQRUUPVWFVWJQRUUPVWKVWMQRUUPVWNVWQQRUUPVWRVXDQRUUPVX
+      EVXIQRUUPVXJVXPQRZUUNUUOVXQCGPUUNGPZVQRWVIWVLUUNVXQJUUOKWVJWXDUUNUUOVXQWA
+      WBUVAVXQNZUUJVYNNUVAVXJNZWXFUVAVXENZWXGUVAVWRNZWXHUVAVWNNZWXIUVAVWKNZWXJU
+      VAVWFNZWXKUVAVWANZWXLUVAVVQNZWXMUVAVVLNZWXNUVAVVHNZWXOUVAVVENZWXPUVAVUSNZ
+      WXQUVAVUONZWXRUVAVUINZWXSUVAVUCNZWXTUVAUYTNZWYAUVAUYONZWYBUVAUYJNZWYCUVAU
+      YENZWYDUVAUXTNZWYEUVAUXNNZWYFUVAUXJNZWYGUVAUXENZWYHUVAUWSNZWYIUVAUWNNZWYJ
+      UVAUWHNZWYKUVAUWCNZWYLUVAUVQNZWYMUVAUVKNZWYNUVAUVCNZWYOUVAUVBNWYPUVAUUJUU
+      TPVPUVAUVBUURWCRUVAUVCUVJQRUVAUVKUVPQRUVAUVQUWBQRUVAUWCUWGQRUVAUWHUWMQRUV
+      AUWNUWRQRUVAUWSUXDQRUVAUXEUXIQRUVAUXJUXMQRUVAUXNUXSQRUVAUXTUYDQRUVAUYEUYI
+      QRUVAUYJUYNQRUVAUYOUYSQRUVAUYTVUBQRUVAVUCVUHQRUVAVUIVUNQRUVAVUOVURQRUVAVU
+      SVVDQRUVAVVEVVGQRUVAVVHVVKQRUVAVVLVVPQRUVAVVQVVTQRUVAVWAVWEQRUVAVWFVWJQRU
+      VAVWKVWMQRUVAVWNVWQQRUVAVWRVXDQRUVAVXEVXIQRUVAVXJVXPQRZUUJUUTVXQCEPUUSGPZ
+      VQRWVIWXFUUJVXQJUUTKWVJWYQUUJUUTVXQWAWBUVIVXQNZUVDVYNNUVIVXJNZWYSUVIVXENZ
+      WYTUVIVWRNZXUAUVIVWNNZXUBUVIVWKNZXUCUVIVWFNZXUDUVIVWANZXUEUVIVVQNZXUFUVIV
+      VLNZXUGUVIVVHNZXUHUVIVVENZXUIUVIVUSNZXUJUVIVUONZXUKUVIVUINZXULUVIVUCNZXUM
+      UVIUYTNZXUNUVIUYONZXUOUVIUYJNZXUPUVIUYENZXUQUVIUXTNZXURUVIUXNNZXUSUVIUXJN
+      ZXUTUVIUXENZXVAUVIUWSNZXVBUVIUWNNZXVCUVIUWHNZXVDUVIUWCNZXVEUVIUVQNZXVFUVI
+      UVKNZXVGUVIUVJNXVHUVIUVDUVHPVPUVIUVJUVCWCRUVIUVKUVPQRUVIUVQUWBQRUVIUWCUWG
+      QRUVIUWHUWMQRUVIUWNUWRQRUVIUWSUXDQRUVIUXEUXIQRUVIUXJUXMQRUVIUXNUXSQRUVIUX
+      TUYDQRUVIUYEUYIQRUVIUYJUYNQRUVIUYOUYSQRUVIUYTVUBQRUVIVUCVUHQRUVIVUIVUNQRU
+      VIVUOVURQRUVIVUSVVDQRUVIVVEVVGQRUVIVVHVVKQRUVIVVLVVPQRUVIVVQVVTQRUVIVWAVW
+      EQRUVIVWFVWJQRUVIVWKVWMQRUVIVWNVWQQRUVIVWRVXDQRUVIVXEVXIQRUVIVXJVXPQRZUVD
+      UVHVXQGCPUVFUVGPZVQRWVIWYSUVDVXQJUVHKWVJXVIUVDUVHVXQWAWBUVOVXQNZUVLVYNNUV
+      OVXJNZXVKUVOVXENZXVLUVOVWRNZXVMUVOVWNNZXVNUVOVWKNZXVOUVOVWFNZXVPUVOVWANZX
+      VQUVOVVQNZXVRUVOVVLNZXVSUVOVVHNZXVTUVOVVENZXWAUVOVUSNZXWBUVOVUONZXWCUVOVU
+      INZXWDUVOVUCNZXWEUVOUYTNZXWFUVOUYONZXWGUVOUYJNZXWHUVOUYENZXWIUVOUXTNZXWJU
+      VOUXNNZXWKUVOUXJNZXWLUVOUXENZXWMUVOUWSNZXWNUVOUWNNZXWOUVOUWHNZXWPUVOUWCNZ
+      XWQUVOUVQNZXWRUVOUVPNXWSUVOUVLUVNPVPUVOUVPUVKWCRUVOUVQUWBQRUVOUWCUWGQRUVO
+      UWHUWMQRUVOUWNUWRQRUVOUWSUXDQRUVOUXEUXIQRUVOUXJUXMQRUVOUXNUXSQRUVOUXTUYDQ
+      RUVOUYEUYIQRUVOUYJUYNQRUVOUYOUYSQRUVOUYTVUBQRUVOVUCVUHQRUVOVUIVUNQRUVOVUO
+      VURQRUVOVUSVVDQRUVOVVEVVGQRUVOVVHVVKQRUVOVVLVVPQRUVOVVQVVTQRUVOVWAVWEQRUV
+      OVWFVWJQRUVOVWKVWMQRUVOVWNVWQQRUVOVWRVXDQRUVOVXEVXIQRUVOVXJVXPQRZUVLUVNVX
+      QGGPUVMGPZVQRWVIXVKUVLVXQJUVNKWVJXWTUVLUVNVXQWAWBUWAVXQNZUVRVYNNUWAVXJNZX
+      XBUWAVXENZXXCUWAVWRNZXXDUWAVWNNZXXEUWAVWKNZXXFUWAVWFNZXXGUWAVWANZXXHUWAVV
+      QNZXXIUWAVVLNZXXJUWAVVHNZXXKUWAVVENZXXLUWAVUSNZXXMUWAVUONZXXNUWAVUINZXXOU
+      WAVUCNZXXPUWAUYTNZXXQUWAUYONZXXRUWAUYJNZXXSUWAUYENZXXTUWAUXTNZXYAUWAUXNNZ
+      XYBUWAUXJNZXYCUWAUXENZXYDUWAUWSNZXYEUWAUWNNZXYFUWAUWHNZXYGUWAUWCNZXYHUWAU
+      WBNXYIUWAUVRUVTPVPUWAUWBUVQWCRUWAUWCUWGQRUWAUWHUWMQRUWAUWNUWRQRUWAUWSUXDQ
+      RUWAUXEUXIQRUWAUXJUXMQRUWAUXNUXSQRUWAUXTUYDQRUWAUYEUYIQRUWAUYJUYNQRUWAUYO
+      UYSQRUWAUYTVUBQRUWAVUCVUHQRUWAVUIVUNQRUWAVUOVURQRUWAVUSVVDQRUWAVVEVVGQRUW
+      AVVHVVKQRUWAVVLVVPQRUWAVVQVVTQRUWAVWAVWEQRUWAVWFVWJQRUWAVWKVWMQRUWAVWNVWQ
+      QRUWAVWRVXDQRUWAVXEVXIQRUWAVXJVXPQRZUVRUVTVXQGEPUVSGPZVQRWVIXXBUVRVXQJUVT
+      KWVJXYJUVRUVTVXQWAWBUWFVXQNZUWDVYNNUWFVXJNZXYLUWFVXENZXYMUWFVWRNZXYNUWFVW
+      NNZXYOUWFVWKNZXYPUWFVWFNZXYQUWFVWANZXYRUWFVVQNZXYSUWFVVLNZXYTUWFVVHNZYUAU
+      WFVVENZYUBUWFVUSNZYUCUWFVUONZYUDUWFVUINZYUEUWFVUCNZYUFUWFUYTNZYUGUWFUYONZ
+      YUHUWFUYJNZYUIUWFUYENZYUJUWFUXTNZYUKUWFUXNNZYULUWFUXJNZYUMUWFUXENZYUNUWFU
+      WSNZYUOUWFUWNNZYUPUWFUWHNZYUQUWFUWGNYURUWFUWDUWEPVPUWFUWGUWCWCRUWFUWHUWMQ
+      RUWFUWNUWRQRUWFUWSUXDQRUWFUXEUXIQRUWFUXJUXMQRUWFUXNUXSQRUWFUXTUYDQRUWFUYE
+      UYIQRUWFUYJUYNQRUWFUYOUYSQRUWFUYTVUBQRUWFVUCVUHQRUWFVUIVUNQRUWFVUOVURQRUW
+      FVUSVVDQRUWFVVEVVGQRUWFVVHVVKQRUWFVVLVVPQRUWFVVQVVTQRUWFVWAVWEQRUWFVWFVWJ
+      QRUWFVWKVWMQRUWFVWNVWQQRUWFVWRVXDQRUWFVXEVXIQRUWFVXJVXPQRZUWDUWEVXQEGPUWD
+      GPZVQRWVIXYLUWDVXQJUWEKWVJYUSUWDUWEVXQWAWBUWLVXQNZUWIVYNNUWLVXJNZYVAUWLVX
+      ENZYVBUWLVWRNZYVCUWLVWNNZYVDUWLVWKNZYVEUWLVWFNZYVFUWLVWANZYVGUWLVVQNZYVHU
+      WLVVLNZYVIUWLVVHNZYVJUWLVVENZYVKUWLVUSNZYVLUWLVUONZYVMUWLVUINZYVNUWLVUCNZ
+      YVOUWLUYTNZYVPUWLUYONZYVQUWLUYJNZYVRUWLUYENZYVSUWLUXTNZYVTUWLUXNNZYWAUWLU
+      XJNZYWBUWLUXENZYWCUWLUWSNZYWDUWLUWNNZYWEUWLUWMNYWFUWLUWIUWKPVPUWLUWMUWHWC
+      RUWLUWNUWRQRUWLUWSUXDQRUWLUXEUXIQRUWLUXJUXMQRUWLUXNUXSQRUWLUXTUYDQRUWLUYE
+      UYIQRUWLUYJUYNQRUWLUYOUYSQRUWLUYTVUBQRUWLVUCVUHQRUWLVUIVUNQRUWLVUOVURQRUW
+      LVUSVVDQRUWLVVEVVGQRUWLVVHVVKQRUWLVVLVVPQRUWLVVQVVTQRUWLVWAVWEQRUWLVWFVWJ
+      QRUWLVWKVWMQRUWLVWNVWQQRUWLVWRVXDQRUWLVXEVXIQRUWLVXJVXPQRZUWIUWKVXQEEPUWJ
+      GPZVQRWVIYVAUWIVXQJUWKKWVJYWGUWIUWKVXQWAWBUWQVXQNZUWOVYNNUWQVXJNZYWIUWQVX
+      ENZYWJUWQVWRNZYWKUWQVWNNZYWLUWQVWKNZYWMUWQVWFNZYWNUWQVWANZYWOUWQVVQNZYWPU
+      WQVVLNZYWQUWQVVHNZYWRUWQVVENZYWSUWQVUSNZYWTUWQVUONZYXAUWQVUINZYXBUWQVUCNZ
+      YXCUWQUYTNZYXDUWQUYONZYXEUWQUYJNZYXFUWQUYENZYXGUWQUXTNZYXHUWQUXNNZYXIUWQU
+      XJNZYXJUWQUXENZYXKUWQUWSNZYXLUWQUWRNYXMUWQUWOUWPPVPUWQUWRUWNWCRUWQUWSUXDQ
+      RUWQUXEUXIQRUWQUXJUXMQRUWQUXNUXSQRUWQUXTUYDQRUWQUYEUYIQRUWQUYJUYNQRUWQUYO
+      UYSQRUWQUYTVUBQRUWQVUCVUHQRUWQVUIVUNQRUWQVUOVURQRUWQVUSVVDQRUWQVVEVVGQRUW
+      QVVHVVKQRUWQVVLVVPQRUWQVVQVVTQRUWQVWAVWEQRUWQVWFVWJQRUWQVWKVWMQRUWQVWNVWQ
+      QRUWQVWRVXDQRUWQVXEVXIQRUWQVXJVXPQRZUWOUWPVXQIGPUWOGPZVQRWVIYWIUWOVXQJUWP
+      KWVJYXNUWOUWPVXQWAWBUXCVXQNZUWTVYNNUXCVXJNZYXPUXCVXENZYXQUXCVWRNZYXRUXCVW
+      NNZYXSUXCVWKNZYXTUXCVWFNZYYAUXCVWANZYYBUXCVVQNZYYCUXCVVLNZYYDUXCVVHNZYYEU
+      XCVVENZYYFUXCVUSNZYYGUXCVUONZYYHUXCVUINZYYIUXCVUCNZYYJUXCUYTNZYYKUXCUYONZ
+      YYLUXCUYJNZYYMUXCUYENZYYNUXCUXTNZYYOUXCUXNNZYYPUXCUXJNZYYQUXCUXENZYYRUXCU
+      XDNYYSUXCUWTUXBPVPUXCUXDUWSWCRUXCUXEUXIQRUXCUXJUXMQRUXCUXNUXSQRUXCUXTUYDQ
+      RUXCUYEUYIQRUXCUYJUYNQRUXCUYOUYSQRUXCUYTVUBQRUXCVUCVUHQRUXCVUIVUNQRUXCVUO
+      VURQRUXCVUSVVDQRUXCVVEVVGQRUXCVVHVVKQRUXCVVLVVPQRUXCVVQVVTQRUXCVWAVWEQRUX
+      CVWFVWJQRUXCVWKVWMQRUXCVWNVWQQRUXCVWRVXDQRUXCVXEVXIQRUXCVXJVXPQRZUWTUXBVX
+      QIIPUXAUVGPZVQRWVIYXPUWTVXQJUXBKWVJYYTUWTUXBVXQWAWBUXHVXQNZUWJVYNNUXHVXJN
+      ZUUUBUXHVXENZUUUCUXHVWRNZUUUDUXHVWNNZUUUEUXHVWKNZUUUFUXHVWFNZUUUGUXHVWANZ
+      UUUHUXHVVQNZUUUIUXHVVLNZUUUJUXHVVHNZUUUKUXHVVENZUUULUXHVUSNZUUUMUXHVUONZU
+      UUNUXHVUINZUUUOUXHVUCNZUUUPUXHUYTNZUUUQUXHUYONZUUURUXHUYJNZUUUSUXHUYENZUU
+      UTUXHUXTNZUUVAUXHUXNNZUUVBUXHUXJNZUUVCUXHUXINUUVDUXHUWJUXGPVPUXHUXIUXEWCR
+      UXHUXJUXMQRUXHUXNUXSQRUXHUXTUYDQRUXHUYEUYIQRUXHUYJUYNQRUXHUYOUYSQRUXHUYTV
+      UBQRUXHVUCVUHQRUXHVUIVUNQRUXHVUOVURQRUXHVUSVVDQRUXHVVEVVGQRUXHVVHVVKQRUXH
+      VVLVVPQRUXHVVQVVTQRUXHVWAVWEQRUXHVWFVWJQRUXHVWKVWMQRUXHVWNVWQQRUXHVWRVXDQ
+      RUXHVXEVXIQRUXHVXJVXPQRZUWJUXGVXQIEPUXFUVGPZVQRWVIUUUBUWJVXQJUXGKWVJUUVEU
+      WJUXGVXQWAWBUXLVXQNZUXKVYNNUXLVXJNZUUVGUXLVXENZUUVHUXLVWRNZUUVIUXLVWNNZUU
+      VJUXLVWKNZUUVKUXLVWFNZUUVLUXLVWANZUUVMUXLVVQNZUUVNUXLVVLNZUUVOUXLVVHNZUUV
+      PUXLVVENZUUVQUXLVUSNZUUVRUXLVUONZUUVSUXLVUINZUUVTUXLVUCNZUUWAUXLUYTNZUUWB
+      UXLUYONZUUWCUXLUYJNZUUWDUXLUYENZUUWEUXLUXTNZUUWFUXLUXNNZUUWGUXLUXMNUUWHUX
+      LUXKUXGPVPUXLUXMUXJWCRUXLUXNUXSQRUXLUXTUYDQRUXLUYEUYIQRUXLUYJUYNQRUXLUYOU
+      YSQRUXLUYTVUBQRUXLVUCVUHQRUXLVUIVUNQRUXLVUOVURQRUXLVUSVVDQRUXLVVEVVGQRUXL
+      VVHVVKQRUXLVVLVVPQRUXLVVQVVTQRUXLVWAVWEQRUXLVWFVWJQRUXLVWKVWMQRUXLVWNVWQQ
+      RUXLVWRVXDQRUXLVXEVXIQRUXLVXJVXPQRZUXKUXGVXQICPUUVFVQRWVIUUVGUXKVXQJUXGKW
+      VJUUWIUXKUXGVXQWAWBUXRVXQNZUXOVYNNUXRVXJNZUUWJUXRVXENZUUWKUXRVWRNZUUWLUXR
+      VWNNZUUWMUXRVWKNZUUWNUXRVWFNZUUWOUXRVWANZUUWPUXRVVQNZUUWQUXRVVLNZUUWRUXRV
+      VHNZUUWSUXRVVENZUUWTUXRVUSNZUUXAUXRVUONZUUXBUXRVUINZUUXCUXRVUCNZUUXDUXRUY
+      TNZUUXEUXRUYONZUUXFUXRUYJNZUUXGUXRUYENZUUXHUXRUXTNZUUXIUXRUXSNUUXJUXRUXOU
+      XQPVPUXRUXSUXNWCRUXRUXTUYDQRUXRUYEUYIQRUXRUYJUYNQRUXRUYOUYSQRUXRUYTVUBQRU
+      XRVUCVUHQRUXRVUIVUNQRUXRVUOVURQRUXRVUSVVDQRUXRVVEVVGQRUXRVVHVVKQRUXRVVLVV
+      PQRUXRVVQVVTQRUXRVWAVWEQRUXRVWFVWJQRUXRVWKVWMQRUXRVWNVWQQRUXRVWRVXDQRUXRV
+      XEVXIQRUXRVXJVXPQRZUXOUXQVXQUGGPUXPUVGPZVQRWVIUUWJUXOVXQJUXQKWVJUUXKUXOUX
+      QVXQWAWBUYCVXQNZUXFVYNNUYCVXJNZUUXMUYCVXENZUUXNUYCVWRNZUUXOUYCVWNNZUUXPUY
+      CVWKNZUUXQUYCVWFNZUUXRUYCVWANZUUXSUYCVVQNZUUXTUYCVVLNZUUYAUYCVVHNZUUYBUYC
+      VVENZUUYCUYCVUSNZUUYDUYCVUONZUUYEUYCVUINZUUYFUYCVUCNZUUYGUYCUYTNZUUYHUYCU
+      YONZUUYIUYCUYJNZUUYJUYCUYENZUUYKUYCUYDNUUYLUYCUXFUYBPVPUYCUYDUXTWCRUYCUYE
+      UYIQRUYCUYJUYNQRUYCUYOUYSQRUYCUYTVUBQRUYCVUCVUHQRUYCVUIVUNQRUYCVUOVURQRUY
+      CVUSVVDQRUYCVVEVVGQRUYCVVHVVKQRUYCVVLVVPQRUYCVVQVVTQRUYCVWAVWEQRUYCVWFVWJ
+      QRUYCVWKVWMQRUYCVWNVWQQRUYCVWRVXDQRUYCVXEVXIQRUYCVXJVXPQRZUXFUYBVXQUGEPUY
+      AUVGPZVQRWVIUUXMUXFVXQJUYBKWVJUUYMUXFUYBVXQWAWBUYHVXQNZUYFVYNNUYHVXJNZUUY
+      OUYHVXENZUUYPUYHVWRNZUUYQUYHVWNNZUUYRUYHVWKNZUUYSUYHVWFNZUUYTUYHVWANZUVUA
+      UYHVVQNZUVUBUYHVVLNZUVUCUYHVVHNZUVUDUYHVVENZUVUEUYHVUSNZUVUFUYHVUONZUVUGU
+      YHVUINZUVUHUYHVUCNZUVUIUYHUYTNZUVUJUYHUYONZUVUKUYHUYJNZUVULUYHUYINUVUMUYH
+      UYFUYGPVPUYHUYIUYEWCRUYHUYJUYNQRUYHUYOUYSQRUYHUYTVUBQRUYHVUCVUHQRUYHVUIVU
+      NQRUYHVUOVURQRUYHVUSVVDQRUYHVVEVVGQRUYHVVHVVKQRUYHVVLVVPQRUYHVVQVVTQRUYHV
+      WAVWEQRUYHVWFVWJQRUYHVWKVWMQRUYHVWNVWQQRUYHVWRVXDQRUYHVXEVXIQRUYHVXJVXPQR
+      ZUYFUYGVXQUKGPUYFUVGPZVQRWVIUUYOUYFVXQJUYGKWVJUVUNUYFUYGVXQWAWBUYMVXQNZUY
+      KVYNNUYMVXJNZUVUPUYMVXENZUVUQUYMVWRNZUVURUYMVWNNZUVUSUYMVWKNZUVUTUYMVWFNZ
+      UVVAUYMVWANZUVVBUYMVVQNZUVVCUYMVVLNZUVVDUYMVVHNZUVVEUYMVVENZUVVFUYMVUSNZU
+      VVGUYMVUONZUVVHUYMVUINZUVVIUYMVUCNZUVVJUYMUYTNZUVVKUYMUYONZUVVLUYMUYNNUVV
+      MUYMUYKUYLPVPUYMUYNUYJWCRUYMUYOUYSQRUYMUYTVUBQRUYMVUCVUHQRUYMVUIVUNQRUYMV
+      UOVURQRUYMVUSVVDQRUYMVVEVVGQRUYMVVHVVKQRUYMVVLVVPQRUYMVVQVVTQRUYMVWAVWEQR
+      UYMVWFVWJQRUYMVWKVWMQRUYMVWNVWQQRUYMVWRVXDQRUYMVXEVXIQRUYMVXJVXPQRZUYKUYL
+      VXQUKEPUYKUVGPZVQRWVIUVUPUYKVXQJUYLKWVJUVVNUYKUYLVXQWAWBUYRVXQNZUXPVYNNUY
+      RVXJNZUVVPUYRVXENZUVVQUYRVWRNZUVVRUYRVWNNZUVVSUYRVWKNZUVVTUYRVWFNZUVWAUYR
+      VWANZUVWBUYRVVQNZUVWCUYRVVLNZUVWDUYRVVHNZUVWEUYRVVENZUVWFUYRVUSNZUVWGUYRV
+      UONZUVWHUYRVUINZUVWIUYRVUCNZUVWJUYRUYTNZUVWKUYRUYSNUVWLUYRUXPUYQPVPUYRUYS
+      UYOWCRUYRUYTVUBQRUYRVUCVUHQRUYRVUIVUNQRUYRVUOVURQRUYRVUSVVDQRUYRVVEVVGQRU
+      YRVVHVVKQRUYRVVLVVPQRUYRVVQVVTQRUYRVWAVWEQRUYRVWFVWJQRUYRVWKVWMQRUYRVWNVW
+      QQRUYRVWRVXDQRUYRVXEVXIQRUYRVXJVXPQRZUXPUYQVXQUKIPUYPGPZVQRWVIUVVPUXPVXQJ
+      UYQKWVJUVWMUXPUYQVXQWAWBVUAVXQNZUVSVYNNVUAVXJNZUVWOVUAVXENZUVWPVUAVWRNZUV
+      WQVUAVWNNZUVWRVUAVWKNZUVWSVUAVWFNZUVWTVUAVWANZUVXAVUAVVQNZUVXBVUAVVLNZUVX
+      CVUAVVHNZUVXDVUAVVENZUVXEVUAVUSNZUVXFVUAVUONZUVXGVUAVUINZUVXHVUAVUCNZUVXI
+      VUAVUBNUVXJVUAUVSUVTPVPVUAVUBUYTWCRVUAVUCVUHQRVUAVUIVUNQRVUAVUOVURQRVUAVU
+      SVVDQRVUAVVEVVGQRVUAVVHVVKQRVUAVVLVVPQRVUAVVQVVTQRVUAVWAVWEQRVUAVWFVWJQRV
+      UAVWKVWMQRVUAVWNVWQQRVUAVWRVXDQRVUAVXEVXIQRVUAVXJVXPQRZUVSUVTVXQUJGPXYKVQ
+      RWVIUVWOUVSVXQJUVTKWVJUVXKUVSUVTVXQWAWBVUGVXQNZVUDVYNNVUGVXJNZUVXLVUGVXEN
+      ZUVXMVUGVWRNZUVXNVUGVWNNZUVXOVUGVWKNZUVXPVUGVWFNZUVXQVUGVWANZUVXRVUGVVQNZ
+      UVXSVUGVVLNZUVXTVUGVVHNZUVYAVUGVVENZUVYBVUGVUSNZUVYCVUGVUONZUVYDVUGVUINZU
+      VYEVUGVUHNUVYFVUGVUDVUFPVPVUGVUHVUCWCRVUGVUIVUNQRVUGVUOVURQRVUGVUSVVDQRVU
+      GVVEVVGQRVUGVVHVVKQRVUGVVLVVPQRVUGVVQVVTQRVUGVWAVWEQRVUGVWFVWJQRVUGVWKVWM
+      QRVUGVWNVWQQRVUGVWRVXDQRVUGVXEVXIQRVUGVXJVXPQRZVUDVUFVXQUJIPVUEUVGPZVQRWV
+      IUVXLVUDVXQJVUFKWVJUVYGVUDVUFVXQWAWBVUMVXQNZVUJVYNNVUMVXJNZUVYIVUMVXENZUV
+      YJVUMVWRNZUVYKVUMVWNNZUVYLVUMVWKNZUVYMVUMVWFNZUVYNVUMVWANZUVYOVUMVVQNZUVY
+      PVUMVVLNZUVYQVUMVVHNZUVYRVUMVVENZUVYSVUMVUSNZUVYTVUMVUONZUWUAVUMVUNNUWUBV
+      UMVUJVULPVPVUMVUNVUIWCRVUMVUOVURQRVUMVUSVVDQRVUMVVEVVGQRVUMVVHVVKQRVUMVVL
+      VVPQRVUMVVQVVTQRVUMVWAVWEQRVUMVWFVWJQRVUMVWKVWMQRVUMVWNVWQQRVUMVWRVXDQRVU
+      MVXEVXIQRVUMVXJVXPQRZVUJVULVXQUJEPVUKUVGPZVQRWVIUVYIVUJVXQJVULKWVJUWUCVUJ
+      VULVXQWAWBVUQVXQNZVUPVYNNVUQVXJNZUWUEVUQVXENZUWUFVUQVWRNZUWUGVUQVWNNZUWUH
+      VUQVWKNZUWUIVUQVWFNZUWUJVUQVWANZUWUKVUQVVQNZUWULVUQVVLNZUWUMVUQVVHNZUWUNV
+      UQVVENZUWUOVUQVUSNZUWUPVUQVURNUWUQVUQVUPVULPVPVUQVURVUOWCRVUQVUSVVDQRVUQV
+      VEVVGQRVUQVVHVVKQRVUQVVLVVPQRVUQVVQVVTQRVUQVWAVWEQRVUQVWFVWJQRVUQVWKVWMQR
+      VUQVWNVWQQRVUQVWRVXDQRVUQVXEVXIQRVUQVXJVXPQRZVUPVULVXQUJCPUWUDVQRWVIUWUEV
+      UPVXQJVULKWVJUWURVUPVULVXQWAWBVVCVXQNZVUTVYNNVVCVXJNZUWUSVVCVXENZUWUTVVCV
+      WRNZUWVAVVCVWNNZUWVBVVCVWKNZUWVCVVCVWFNZUWVDVVCVWANZUWVEVVCVVQNZUWVFVVCVV
+      LNZUWVGVVCVVHNZUWVHVVCVVENZUWVIVVCVVDNUWVJVVCVUTVVBPVPVVCVVDVUSWCRVVCVVEV
+      VGQRVVCVVHVVKQRVVCVVLVVPQRVVCVVQVVTQRVVCVWAVWEQRVVCVWFVWJQRVVCVWKVWMQRVVC
+      VWNVWQQRVVCVWRVXDQRVVCVXEVXIQRVVCVXJVXPQRZVUTVVBVXQUMGPVVAGPZVQRWVIUWUSVU
+      TVXQJVVBKWVJUWVKVUTVVBVXQWAWBVVFVXQNZUYAVYNNVVFVXJNZUWVMVVFVXENZUWVNVVFVW
+      RNZUWVOVVFVWNNZUWVPVVFVWKNZUWVQVVFVWFNZUWVRVVFVWANZUWVSVVFVVQNZUWVTVVFVVL
+      NZUWWAVVFVVHNZUWWBVVFVVGNUWWCVVFUYAUYBPVPVVFVVGVVEWCRVVFVVHVVKQRVVFVVLVVP
+      QRVVFVVQVVTQRVVFVWAVWEQRVVFVWFVWJQRVVFVWKVWMQRVVFVWNVWQQRVVFVWRVXDQRVVFVX
+      EVXIQRVVFVXJVXPQRZUYAUYBVXQULGPUUYNVQRWVIUWVMUYAVXQJUYBKWVJUWWDUYAUYBVXQW
+      AWBVVJVXQNZVVIVYNNVVJVXJNZUWWEVVJVXENZUWWFVVJVWRNZUWWGVVJVWNNZUWWHVVJVWKN
+      ZUWWIVVJVWFNZUWWJVVJVWANZUWWKVVJVVQNZUWWLVVJVVLNZUWWMVVJVVKNUWWNVVJVVIVVB
+      PVPVVJVVKVVHWCRVVJVVLVVPQRVVJVVQVVTQRVVJVWAVWEQRVVJVWFVWJQRVVJVWKVWMQRVVJ
+      VWNVWQQRVVJVWRVXDQRVVJVXEVXIQRVVJVXJVXPQRZVVIVVBVXQULIPUWVLVQRWVIUWWEVVIV
+      XQJVVBKWVJUWWOVVIVVBVXQWAWBVVOVXQNZVVMVYNNVVOVXJNZUWWPVVOVXENZUWWQVVOVWRN
+      ZUWWRVVOVWNNZUWWSVVOVWKNZUWWTVVOVWFNZUWXAVVOVWANZUWXBVVOVVQNZUWXCVVOVVPNU
+      WXDVVOVVMVVNPVPVVOVVPVVLWCRVVOVVQVVTQRVVOVWAVWEQRVVOVWFVWJQRVVOVWKVWMQRVV
+      OVWNVWQQRVVOVWRVXDQRVVOVXEVXIQRVVOVXJVXPQRZVVMVVNVXQUNGPVVMGPZVQRWVIUWWPV
+      VMVXQJVVNKWVJUWXEVVMVVNVXQWAWBVVSVXQNZVVRVYNNVVSVXJNZUWXGVVSVXENZUWXHVVSV
+      WRNZUWXIVVSVWNNZUWXJVVSVWKNZUWXKVVSVWFNZUWXLVVSVWANZUWXMVVSVVTNUWXNVVSVVR
+      VVNPVPVVSVVTVVQWCRVVSVWAVWEQRVVSVWFVWJQRVVSVWKVWMQRVVSVWNVWQQRVVSVWRVXDQR
+      VVSVXEVXIQRVVSVXJVXPQRZVVRVVNVXQUNIPUWXFVQRWVIUWXGVVRVXQJVVNKWVJUWXOVVRVV
+      NVXQWAWBVWDVXQNZVVAVYNNVWDVXJNZUWXPVWDVXENZUWXQVWDVWRNZUWXRVWDVWNNZUWXSVW
+      DVWKNZUWXTVWDVWFNZUWYAVWDVWENUWYBVWDVVAVWCPVPVWDVWEVWAWCRVWDVWFVWJQRVWDVW
+      KVWMQRVWDVWNVWQQRVWDVWRVXDQRVWDVXEVXIQRVWDVXJVXPQRZVVAVWCVXQUNEPVWBUVGPZV
+      QRWVIUWXPVVAVXQJVWCKWVJUWYCVVAVWCVXQWAWBVWIVXQNZVWGVYNNVWIVXJNZUWYEVWIVXE
+      NZUWYFVWIVWRNZUWYGVWIVWNNZUWYHVWIVWKNZUWYIVWIVWJNUWYJVWIVWGVWHPVPVWIVWJVW
+      FWCRVWIVWKVWMQRVWIVWNVWQQRVWIVWRVXDQRVWIVXEVXIQRVWIVXJVXPQRZVWGVWHVXQUVEG
+      PVWGUVGPZVQRWVIUWYEVWGVXQJVWHKWVJUWYKVWGVWHVXQWAWBVWLVXQNZVWBVYNNVWLVXJNZ
+      UWYMVWLVXENZUWYNVWLVWRNZUWYOVWLVWNNZUWYPVWLVWMNUWYQVWLVWBVWCPVPVWLVWMVWKW
+      CRVWLVWNVWQQRVWLVWRVXDQRVWLVXEVXIQRVWLVXJVXPQRZVWBVWCVXQUVEEPUWYDVQRWVIUW
+      YMVWBVXQJVWCKWVJUWYRVWBVWCVXQWAWBVWPVXQNZVWOVYNNVWPVXJNZUWYSVWPVXENZUWYTV
+      WPVWRNZUXUAVWPVWQNUXUBVWPVWOVWHPVPVWPVWQVWNWCRVWPVWRVXDQRVWPVXEVXIQRVWPVX
+      JVXPQRZVWOVWHVXQUVEIPUWYLVQRWVIUWYSVWOVXQJVWHKWVJUXUCVWOVWHVXQWAWBVXCVXQN
+      ZVWSVYNNVXCVXJNZUXUDVXCVXENZUXUEVXCVXDNUXUFVXCVWSVXBPVPVXCVXDVWRWCRVXCVXE
+      VXIQRVXCVXJVXPQRZVWSVXBVXQUVEUGPVXAUVGPZVQRWVIUXUDVWSVXQJVXBKWVJUXUGVWSVX
+      BVXQWAWBVXHVXQNZVXFVYNNVXHVXJNZUXUIVXHVXINUXUJVXHVXFVXGPVPVXHVXIVXEWCRVXH
+      VXJVXPQRZVXFVXGVXQVWTGPVXFUVGPZVQRWVIUXUIVXFVXQJVXGKWVJUXUKVXFVXGVXQWAWBV
+      XOVXQNZVXKVYNNVXOVXPNUXUMVXOVXKVXNPVPVXOVXPVXJWCRZVXKVXNVXQVWTCPVXMGPZVQR
+      WVIUXUMVXKVXQJVXNKWVJUXUNVXKVXNVXQWAWBVXLUFUOZDZVYNNZOZUFUSUXUSUXUPUSNUXU
+      RUXUQUUIFZUUNFZHZUUJFZHZUVDFZHZUVLFZHZUVRFZHZUWDFZHZUWIFZHZUWOFZHZUWTFZHZ
+      UWJFZHZUXKFZHZUXOFZHZUXFFZHZUYFFZHZUYKFZHZUXPFZHZUVSFZHZVUDFZHZVUJFZHZVUP
+      FZHZVUTFZHZUYAFZHZVVIFZHZVVMFZHZVVRFZHZVVAFZHZVWGFZHZVWBFZHZVWOFZHZVWSFZH
+      ZVXFFZHZVXKFZHZNZUXYEUXUQUXYBNZUXUQUXYCNZLZUXYHOUXYFOZUXYGOZWFUXYIUXYJUXY
+      FUXUQUXXTNZUXUQUXYANZLZUXYMOUXYKOZUXYLOZWFUXYNUXYOUXYKUXUQUXXRNZUXUQUXXSN
+      ZLZUXYROUXYPOZUXYQOZWFUXYSUXYTUXYPUXUQUXXPNZUXUQUXXQNZLZUYUCOUYUAOZUYUBOZ
+      WFUYUDUYUEUYUAUXUQUXXNNZUXUQUXXONZLZUYUHOUYUFOZUYUGOZWFUYUIUYUJUYUFUXUQUX
+      XLNZUXUQUXXMNZLZUYUMOUYUKOZUYULOZWFUYUNUYUOUYUKUXUQUXXJNZUXUQUXXKNZLZUYUR
+      OUYUPOZUYUQOZWFUYUSUYUTUYUPUXUQUXXHNZUXUQUXXINZLZUYVCOUYVAOZUYVBOZWFUYVDU
+      YVEUYVAUXUQUXXFNZUXUQUXXGNZLZUYVHOUYVFOZUYVGOZWFUYVIUYVJUYVFUXUQUXXDNZUXU
+      QUXXENZLZUYVMOUYVKOZUYVLOZWFUYVNUYVOUYVKUXUQUXXBNZUXUQUXXCNZLZUYVROUYVPOZ
+      UYVQOZWFUYVSUYVTUYVPUXUQUXWTNZUXUQUXXANZLZUYWCOUYWAOZUYWBOZWFUYWDUYWEUYWA
+      UXUQUXWRNZUXUQUXWSNZLZUYWHOUYWFOZUYWGOZWFUYWIUYWJUYWFUXUQUXWPNZUXUQUXWQNZ
+      LZUYWMOUYWKOZUYWLOZWFUYWNUYWOUYWKUXUQUXWNNZUXUQUXWONZLZUYWROUYWPOZUYWQOZW
+      FUYWSUYWTUYWPUXUQUXWLNZUXUQUXWMNZLZUYXCOUYXAOZUYXBOZWFUYXDUYXEUYXAUXUQUXW
+      JNZUXUQUXWKNZLZUYXHOUYXFOZUYXGOZWFUYXIUYXJUYXFUXUQUXWHNZUXUQUXWINZLZUYXMO
+      UYXKOZUYXLOZWFUYXNUYXOUYXKUXUQUXWFNZUXUQUXWGNZLZUYXROUYXPOZUYXQOZWFUYXSUY
+      XTUYXPUXUQUXWDNZUXUQUXWENZLZUYYCOUYYAOZUYYBOZWFUYYDUYYEUYYAUXUQUXWBNZUXUQ
+      UXWCNZLZUYYHOUYYFOZUYYGOZWFUYYIUYYJUYYFUXUQUXVTNZUXUQUXWANZLZUYYMOUYYKOZU
+      YYLOZWFUYYNUYYOUYYKUXUQUXVRNZUXUQUXVSNZLZUYYROUYYPOZUYYQOZWFUYYSUYYTUYYPU
+      XUQUXVPNZUXUQUXVQNZLZVUUCOVUUAOZVUUBOZWFVUUDVUUEVUUAUXUQUXVNNZUXUQUXVONZL
+      ZVUUHOVUUFOZVUUGOZWFVUUIVUUJVUUFUXUQUXVLNZUXUQUXVMNZLZVUUMOVUUKOZVUULOZWF
+      VUUNVUUOVUUKUXUQUXVJNZUXUQUXVKNZLZVUUROVUUPOZVUUQOZWFVUUSVUUTVUUPUXUQUXVH
+      NZUXUQUXVINZLZVUVCOVUVAOZVUVBOZWFVUVDVUVEVUVAUXUQUXVFNZUXUQUXVGNZLZVUVHOV
+      UVFOZVUVGOZWFVUVIVUVJVUVFUXUQUXVDNZUXUQUXVENZLZVUVMOVUVKOZVUVLOZWFVUVNVUV
+      OVUVKUXUQUXVBNZUXUQUXVCNZLZVUVROVUVPOZVUVQOZWFVUVSVUVTVUVPUXUQUXUTNZUXUQU
+      XVANZLZVUWCOVUWAOZVUWBOZWFVUWDVUWEUXUQUUITZVUWDVUWFVXLCTZUXUPCTZLVUWGVUWH
+      CVXLCVXLWDGECWGWEWHWIWJWKWLZWMVXLUXUPCCVXLUSWNWOZUFWPZWQSUXUQUUIWSRUXUQUU
+      NTZVUWEVUWLVUWGUXUPGTZLVUWGVUWMVUWIWMVXLUXUPCGVUWJVUWKWQSUXUQUUNWSRWRVUWA
+      VUWBWTSUXUQUXUTUXVAXAXBUXUQUUJTZVUVTVUWNVUWGUXUPETZLVUWGVUWOVUWIWMVXLUXUP
+      CEVUWJVUWKWQSUXUQUUJWSRWRVUVPVUVQWTSUXUQUXVBUXVCXAXBUXUQUVDTZVUVOVUWPVXLG
+      TZVUWHLVUWQVUWHGVXLGVXLXCGEGWGWEXDXEWJWKWLZWMVXLUXUPGCVUWJVUWKWQSUXUQUVDW
+      SRWRVUVKVUVLWTSUXUQUXVDUXVEXAXBUXUQUVLTZVUVJVUWSVUWQVUWMLVUWQVUWMVUWRWMVX
+      LUXUPGGVUWJVUWKWQSUXUQUVLWSRWRVUVFVUVGWTSUXUQUXVFUXVGXAXBUXUQUVRTZVUVEVUW
+      TVUWQVUWOLVUWQVUWOVUWRWMVXLUXUPGEVUWJVUWKWQSUXUQUVRWSRWRVUVAVUVBWTSUXUQUX
+      VHUXVIXAXBUXUQUWDTZVUUTVUXAVXLETZVUWMLVUXBVUWMEVXLEVXLXFGEEWGWEWEXGWJWKWL
+      ZWMVXLUXUPEGVUWJVUWKWQSUXUQUWDWSRWRVUUPVUUQWTSUXUQUXVJUXVKXAXBUXUQUWITZVU
+      UOVUXDVUXBVUWOLVUXBVUWOVUXCWMVXLUXUPEEVUWJVUWKWQSUXUQUWIWSRWRVUUKVUULWTSU
+      XUQUXVLUXVMXAXBUXUQUWOTZVUUJVUXEVXLITZVUWMLVUXFVUWMIVXLIVXLXHGEIWGWEXIXJW
+      JWKWLZWMVXLUXUPIGVUWJVUWKWQSUXUQUWOWSRWRVUUFVUUGWTSUXUQUXVNUXVOXAXBUXUQUW
+      TTZVUUEVUXHVUXFUXUPITZLVUXFVUXIVUXGWMVXLUXUPIIVUWJVUWKWQSUXUQUWTWSRWRVUUA
+      VUUBWTSUXUQUXVPUXVQXAXBUXUQUWJTZUYYTVUXJVUXFVUWOLVUXFVUWOVUXGWMVXLUXUPIEV
+      UWJVUWKWQSUXUQUWJWSRWRUYYPUYYQWTSUXUQUXVRUXVSXAXBUXUQUXKTZUYYOVUXKVUXFVUW
+      HLVUXFVUWHVUXGWMVXLUXUPICVUWJVUWKWQSUXUQUXKWSRWRUYYKUYYLWTSUXUQUXVTUXWAXA
+      XBUXUQUXOTZUYYJVUXLVXLUGTZVUWMLVUXMVUWMUGVXLUGVXLXMGEUGWGWEXKXLWJWKWLZWMV
+      XLUXUPUGGVUWJVUWKWQSUXUQUXOWSRWRUYYFUYYGWTSUXUQUXWBUXWCXAXBUXUQUXFTZUYYEV
+      UXOVUXMVUWOLVUXMVUWOVUXNWMVXLUXUPUGEVUWJVUWKWQSUXUQUXFWSRWRUYYAUYYBWTSUXU
+      QUXWDUXWEXAXBUXUQUYFTZUYXTVUXPVXLUKTZVUWMLVUXQVUWMUKVXLUKVXLXNGEUKWGWEXOX
+      PWJWKWLZWMVXLUXUPUKGVUWJVUWKWQSUXUQUYFWSRWRUYXPUYXQWTSUXUQUXWFUXWGXAXBUXU
+      QUYKTZUYXOVUXSVUXQVUWOLVUXQVUWOVUXRWMVXLUXUPUKEVUWJVUWKWQSUXUQUYKWSRWRUYX
+      KUYXLWTSUXUQUXWHUXWIXAXBUXUQUXPTZUYXJVUXTVUXQVUXILVUXQVUXIVUXRWMVXLUXUPUK
+      IVUWJVUWKWQSUXUQUXPWSRWRUYXFUYXGWTSUXUQUXWJUXWKXAXBUXUQUVSTZUYXEVUYAVXLUJ
+      TZVUWMLVUYBVUWMUJVXLUJVXLXQGEUJWGWEXRXSWJWKWLZWMVXLUXUPUJGVUWJVUWKWQSUXUQ
+      UVSWSRWRUYXAUYXBWTSUXUQUXWLUXWMXAXBUXUQVUDTZUYWTVUYDVUYBVUXILVUYBVUXIVUYC
+      WMVXLUXUPUJIVUWJVUWKWQSUXUQVUDWSRWRUYWPUYWQWTSUXUQUXWNUXWOXAXBUXUQVUJTZUY
+      WOVUYEVUYBVUWOLVUYBVUWOVUYCWMVXLUXUPUJEVUWJVUWKWQSUXUQVUJWSRWRUYWKUYWLWTS
+      UXUQUXWPUXWQXAXBUXUQVUPTZUYWJVUYFVUYBVUWHLVUYBVUWHVUYCWMVXLUXUPUJCVUWJVUW
+      KWQSUXUQVUPWSRWRUYWFUYWGWTSUXUQUXWRUXWSXAXBUXUQVUTTZUYWEVUYGVXLUMTZVUWMLV
+      UYHVUWMUMVXLUMVXLXTGEUMWGWEYAYBWJWKWLWMVXLUXUPUMGVUWJVUWKWQSUXUQVUTWSRWRU
+      YWAUYWBWTSUXUQUXWTUXXAXAXBUXUQUYATZUYVTVUYIVXLULTZVUWMLVUYJVUWMULVXLULVXL
+      YCGEULWGWEYDYEWJWKWLZWMVXLUXUPULGVUWJVUWKWQSUXUQUYAWSRWRUYVPUYVQWTSUXUQUX
+      XBUXXCXAXBUXUQVVITZUYVOVUYLVUYJVUXILVUYJVUXIVUYKWMVXLUXUPULIVUWJVUWKWQSUX
+      UQVVIWSRWRUYVKUYVLWTSUXUQUXXDUXXEXAXBUXUQVVMTZUYVJVUYMVXLUNTZVUWMLVUYNVUW
+      MUNVXLUNVXLYFGEUNWGWEYHYGWJWKWLZWMVXLUXUPUNGVUWJVUWKWQSUXUQVVMWSRWRUYVFUY
+      VGWTSUXUQUXXFUXXGXAXBUXUQVVRTZUYVEVUYPVUYNVUXILVUYNVUXIVUYOWMVXLUXUPUNIVU
+      WJVUWKWQSUXUQVVRWSRWRUYVAUYVBWTSUXUQUXXHUXXIXAXBUXUQVVATZUYUTVUYQVUYNVUWO
+      LVUYNVUWOVUYOWMVXLUXUPUNEVUWJVUWKWQSUXUQVVAWSRWRUYUPUYUQWTSUXUQUXXJUXXKXA
+      XBUXUQVWGTZUYUOVUYRVXLUVETZVUWMLVUYSVUWMUVEVXLUVEVXLUVEYIYJGCEXDWHYTYKYLW
+      KWLZWMVXLUXUPUVEGVUWJVUWKWQSUXUQVWGWSRWRUYUKUYULWTSUXUQUXXLUXXMXAXBUXUQVW
+      BTZUYUJVVUAVUYSVUWOLVUYSVUWOVUYTWMVXLUXUPUVEEVUWJVUWKWQSUXUQVWBWSRWRUYUFU
+      YUGWTSUXUQUXXNUXXOXAXBUXUQVWOTZUYUEVVUBVUYSVUXILVUYSVUXIVUYTWMVXLUXUPUVEI
+      VUWJVUWKWQSUXUQVWOWSRWRUYUAUYUBWTSUXUQUXXPUXXQXAXBUXUQVWSTZUXYTVVUCVUYSUX
+      UPUGTZLVUYSVVUDVUYTWMVXLUXUPUVEUGVUWJVUWKWQSUXUQVWSWSRWRUXYPUXYQWTSUXUQUX
+      XRUXXSXAXBUXUQVXFTZUXYOVVUEVXLVWTTZVUWMLVVUFVUWMVWTVXLVWTVXLVWTYMYJGGEXDX
+      DYTYNYLWKWLZWMVXLUXUPVWTGVUWJVUWKWQSUXUQVXFWSRWRUXYKUXYLWTSUXUQUXXTUXYAXA
+      XBUXUQVXKTZUXYJVVUHVVUFVUWHLVVUFVUWHVVUGWMVXLUXUPVWTCVUWJVUWKWQSUXUQVXKWS
+      RWRUXYFUXYGWTSUXUQUXYBUXYCXAXBVYNUXYDUXUQVYNVXJMZVXPMZHUXYDVXJVXPYOVVUIUX
+      YBVVUJUXYCVVUIVXEMZVXIMZHUXYBVXEVXIYOVVUKUXXTVVULUXYAVVUKVWRMZVXDMZHUXXTV
+      WRVXDYOVVUMUXXRVVUNUXXSVVUMVWNMZVWQMZHUXXRVWNVWQYOVVUOUXXPVVUPUXXQVVUOVWK
+      MZVWMMZHUXXPVWKVWMYOVVUQUXXNVVURUXXOVVUQVWFMZVWJMZHUXXNVWFVWJYOVVUSUXXLVV
+      UTUXXMVVUSVWAMZVWEMZHUXXLVWAVWEYOVVVAUXXJVVVBUXXKVVVAVVQMZVVTMZHUXXJVVQVV
+      TYOVVVCUXXHVVVDUXXIVVVCVVLMZVVPMZHUXXHVVLVVPYOVVVEUXXFVVVFUXXGVVVEVVHMZVV
+      KMZHUXXFVVHVVKYOVVVGUXXDVVVHUXXEVVVGVVEMZVVGMZHUXXDVVEVVGYOVVVIUXXBVVVJUX
+      XCVVVIVUSMZVVDMZHUXXBVUSVVDYOVVVKUXWTVVVLUXXAVVVKVUOMZVURMZHUXWTVUOVURYOV
+      VVMUXWRVVVNUXWSVVVMVUIMZVUNMZHUXWRVUIVUNYOVVVOUXWPVVVPUXWQVVVOVUCMZVUHMZH
+      UXWPVUCVUHYOVVVQUXWNVVVRUXWOVVVQUYTMZVUBMZHUXWNUYTVUBYOVVVSUXWLVVVTUXWMVV
+      VSUYOMZUYSMZHUXWLUYOUYSYOVVWAUXWJVVWBUXWKVVWAUYJMZUYNMZHUXWJUYJUYNYOVVWCU
+      XWHVVWDUXWIVVWCUYEMZUYIMZHUXWHUYEUYIYOVVWEUXWFVVWFUXWGVVWEUXTMZUYDMZHUXWF
+      UXTUYDYOVVWGUXWDVVWHUXWEVVWGUXNMZUXSMZHUXWDUXNUXSYOVVWIUXWBVVWJUXWCVVWIUX
+      JMZUXMMZHUXWBUXJUXMYOVVWKUXVTVVWLUXWAVVWKUXEMZUXIMZHUXVTUXEUXIYOVVWMUXVRV
+      VWNUXVSVVWMUWSMZUXDMZHUXVRUWSUXDYOVVWOUXVPVVWPUXVQVVWOUWNMZUWRMZHUXVPUWNU
+      WRYOVVWQUXVNVVWRUXVOVVWQUWHMZUWMMZHUXVNUWHUWMYOVVWSUXVLVVWTUXVMVVWSUWCMZU
+      WGMZHUXVLUWCUWGYOVVXAUXVJVVXBUXVKVVXAUVQMZUWBMZHUXVJUVQUWBYOVVXCUXVHVVXDU
+      XVIVVXCUVKMZUVPMZHUXVHUVKUVPYOVVXEUXVFVVXFUXVGVVXEUVCMZUVJMZHUXVFUVCUVJYO
+      VVXGUXVDVVXHUXVEVVXGUURMZUVBMZHUXVDUURUVBYOVVXIUXVBVVXJUXVCVVXIUUMMZUUQMZ
+      HUXVBUUMUUQYOVVXKUXUTVVXLUXVAUUIUUKWVGYPUUNUUOWXEYPYQYRUUJUUTWYRYPYQYRUVD
+      UVHXVJYPYQYRUVLUVNXXAYPYQYRUVRUVTXYKYPYQYRUWDUWEYUTYPYQYRUWIUWKYWHYPYQYRU
+      WOUWPYXOYPYQYRUWTUXBUUUAYPYQYRUWJUXGUUVFYPYQYRUXKUXGUUVFYPYQYRUXOUXQUUXLY
+      PYQYRUXFUYBUUYNYPYQYRUYFUYGUVUOYPYQYRUYKUYLUVVOYPYQYRUXPUYQUVWNYPYQYRUVSU
+      VTXYKYPYQYRVUDVUFUVYHYPYQYRVUJVULUWUDYPYQYRVUPVULUWUDYPYQYRVUTVVBUWVLYPYQ
+      YRUYAUYBUUYNYPYQYRVVIVVBUWVLYPYQYRVVMVVNUWXFYPYQYRVVRVVNUWXFYPYQYRVVAVWCU
+      WYDYPYQYRVWGVWHUWYLYPYQYRVWBVWCUWYDYPYQYRVWOVWHUWYLYPYQYRVWSVXBUXUHYPYQYR
+      VXFVXGUXULYPYQYRVXKVXNUXUOYPYQYRYSXBUUAUUBUUCUAUCVXQUBVYAUEUDVOAUUDWVHWVK
+      UUERVYDVYBBVXQVXQVSVOWOVYCVXQKZVYCVXQVYAVBVVXMUUFUUGUUHR $.
+  $}
+
+  ${
+    $d c y $.
+    $( The operation ROT3 of ~ df-stkrec , which moves the third entry of a
+       stack to the top, is SWAP after the exchange of the second and third
+       entries of ~ tmopswap23 .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    tmoprot3co $p |- ( c e. NN0 |-> ( ( NC1st ` ( NC2nd ` ( NC2nd ` c ) ) )
+        NCPair ( ( NC1st ` c ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) = ( ( c e. NN0 |-> ( (
+        NC1st ` ( NC2nd ` c ) ) NCPair ( ( NC1st ` c ) NCPair ( NC2nd ` ( NC2nd
+        ` c ) ) ) ) ) o. ( c e. NN0 |-> ( ( NC1st ` c ) NCPair ( ( NC1st ` (
+        NC2nd ` ( NC2nd ` c ) ) ) NCPair ( ( NC1st ` ( NC2nd ` c ) ) NCPair (
+        NC2nd ` ( NC2nd ` ( NC2nd ` c ) ) ) ) ) ) ) ) $=
+      ( vy cn0 cnc2nd cfv cnc1st cncpair co cmpt wceq wtru wcel nc1stcl nc2ndcl
+      id syl ncpaircl syl2anc fveq2d oveq12d cv ccom adantl eqid cbvmptv fmptco
+      a1i mptru nc2ndpair nc1stpair oveq2d eqtrd mpteq2ia eqtr2i ) ACAUAZDEZFEZ
+      UOFEZUPDEZGHZGHZIZACURUSFEZUQUSDEZGHZGHZGHZIZUBZACVGDEZFEZVGFEZVJDEZGHZGH
+      ZIZACVCURVEGHZGHZIVIVPJKABCCVGBUAZDEZFEZVSFEZVTDEZGHZGHZVOVHVBUOCLZVGCLZK
+      WFURCLZVFCLZWGWFWFWHWFOZUOMPZWFVCCLZVECLZWIWFUSCLZWLWFUPCLZWNWFWFWOWJUONP
+      ZUPNPZUSMPZWFUQCLZVDCLZWMWFWOWSWPUPMPWFWNWTWQUSNPUQVDQRZVCVEQRZURVFQRUCVH
+      VHJKVHUDUGVBBCWEIJKABCVAWEUOVSJZUQWAUTWDGXCUPVTFXCUOVSDXCOZSZSXCURWBUSWCG
+      XCUOVSFXDSXCUPVTDXESTTUEUGVSVGJZWAVKWDVNGXFVTVJFXFVSVGDXFOZSZSXFWBVLWCVMG
+      XFVSVGFXGSXFVTVJDXHSTTUFUHACVOVRWFVOVFFEZURVFDEZGHZGHVRWFVKXIVNXKGWFVJVFF
+      WFWHWIVJVFJWKXBURVFUIRZSWFVLURVMXJGWFWHWIVLURJWKXBURVFUJRWFVJVFDXLSTTWFXI
+      VCXKVQGWFWLWMXIVCJWRXAVCVEUJRWFXJVEURGWFWLWMXJVEJWRXAVCVEUIRUKTULUMUN $.
+  $}
+
 
 $(
 ###############################################################################

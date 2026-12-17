@@ -277650,6 +277650,40 @@ $)
   $}
 
   ${
+    $d u x y F $.
+    $d u x y G $.
+    $d u x y H $.
+    $d u x y X $.
+    $d u x y Y $.
+    $d u x y .0. $.
+    $d u x y .(+) $.
+    gafaith.b $e |- X = ( Base ` G ) $.
+    gafaith.h $e |- H = ( SymGrp ` Y ) $.
+    gafaith.f $e |- F = ( x e. X |-> ( y e. Y |-> ( x .(+) y ) ) ) $.
+    gafaith.zero $e |- .0. = ( 0g ` G ) $.
+    $( A group action is faithful, which means that its permutation
+       representation ` F ` of ~ galactghm is injective, iff the identity is
+       the only group element fixing every point.  Ported from theorem
+       "faithfulSMul__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Action.Faithful).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    gafaith $p |- ( .(+) e. ( G GrpAct Y ) -> ( F : X -1-1-> ( Base ` H )
+        <-> A. u e. X ( A. y e. Y ( u .(+) y ) = y -> u = .0. ) ) ) $=
+      ( co wcel wceq wral syl cvv cga cbs cfv wf1 cv c0g wi cghm galactghm eqid
+      wb ghmf1 wa cmpt a1i simpr oveq1d mpteq2dv simpl gaset mptexg fvmptd cres
+      cid symgid mptresid eqtr3di eqeq12d ovex rgenw mpteqb ax-mp bitrdi imbi1d
+      ralbidva bitrd ) DFIUAOPZHGUBUCZEUDZCUEZEUCZGUFUCZQZVTJQZUGZCHRZVTBUEZDOZ
+      WGQBIRZWDUGZCHRVQEFGUHOPVSWFUKABDEFGHIKLMUICHVRFGEJWBKVRUJNWBUJULSVQWEWJC
+      HVQVTHPZUMZWCWIWDWLWCBIWHUNZBIWGUNZQZWIWLWAWMWBWNWLAVTBIAUEZWGDOZUNZWMHET
+      EAHWRUNQWLMUOWLWPVTQZUMZBIWQWHWTWPVTWGDWLWSUPUQURVQWKUPWLITPZWMTPWLVQXAVQ
+      WKUSDFIUTSZBIWHTVASVBWLVDIVCZWBWNWLXAXCWBQXBIGTLVESBIVFVGVHWHTPZBIRWOWIUK
+      XDBIVTWGDVIVJBIWHWGTVKVLVMVNVOVP $.
+  $}
+
+  ${
     $d u v x y z F $.  $d u v x y z G $.  $d u v x y z H $.  $d u v z .(+) $.
     $d u v x y X $.  $d u v x y z Y $.
     lactghmga.x $e |- X = ( Base ` G ) $.

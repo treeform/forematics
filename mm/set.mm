@@ -631005,6 +631005,315 @@ $(
   theory is the domain of a partial recursive function.
 $)
 
+  ${
+    $d a f $.
+    $d a T $.
+    $d f T $.
+    $( A theory that is sound for Sigma-1 sentences is consistent:  the
+       sentence ` F.n ` is a Sigma-1 sentence that is false in the standard
+       model, by ~ satnbotb , so it is not provable.  The hypothesis is the
+       soundness of ` T ` for Sigma-1 sentences.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    ginccon $p |- ( A. a ( ( ( 0 Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a
+        ) -> ( CCfld |`s NN0 ) |=n a ) -> -. T |-n F.n ) $=
+      ( vf cc0 csigma1n wbr cfsh cfv wceq wa cn0 cbotn0 wcel a1i adantr syl cvv
+      cprvn eqidd breq12d cv ccnfld cress co cmodn wi wal csn cxp cbs cmap wral
+      csatn wf 0nn0 fconst6g wb nn0ex jca elmapg mpbird eleqtrdi simpr cdelta0n
+      stdnmap delta0nbot sigma1nd0 fshbot csform fveq2d eqeq12d anbi12d imbi12d
+      sformbot id spcgv sylc mpd ex w3a ovex satnimodn0 mpbid rspcv wn satnbotb
+      3jca pm2.65da ) DBUAZEFZWIGHZWIIZJZAWIRFZJZUBKUCUDZWIUEFZUFZBUGZALRFZKDUH
+      UIZXALWPUMHHZFZWSWTJZXAWPUJHKUKUDZMZXACUAZXBFZCXEULZXCXDXAKKUKUDZXEXDXAXJ
+      MZKKXAUNZXDDKMZXLWSXMWTXMWSUONZOKDKUPPXDKQMZXOJXKXLUQXDXOXOXOXDURNZXPUSKK
+      XAQQUTPVAVEVBZXDWPLUEFZXIXDWTXRWSWTVCZWSWTXRUFWTWSWTXRXDDLEFZLGHZLIZJZWTJ
+      ZXRXDYCWTXDXTYBWSXTWTWSDLVDFZXTWSXMYEXNDVFPLDVGPOWSYBWTYBWSVHNOUSXSUSWSYD
+      XRUFZWTWSLDVIHZMZWSYFWSXMYHXNDVNPZWSVOWRYFBLYGWILIZWOYDWQXRYJWMYCWNWTYJWJ
+      XTWLYBYJDDWILEYJDSYJVOZTYJWKYAWILYJWILGYKVJYKVKVLYJAAWILRYJASYKTVLYJWPWPW
+      ILUEYJWPSYKTVMVPVQOVRVSOVRXDWPQMZYHXFVTXRXIUQXDYLYHXFYLXDUBKUCWANZWSYHWTY
+      IOXQWGLXACQWPWBPWCXHXCCXAXEXGXAIZXAXAXGXAXBYNXASYNVOTWDVQXDYLXCWEYMXAXAQW
+      PWFPWH $.
+  $}
+
+  ${
+    $d a A $.
+    $d a T $.
+    $( A theory ` T ` extending Cobham's theory ` R0n ` that is sound for
+       Sigma-1 sentences proves exactly the Sigma-1 sentences that are true in
+       the standard model:  soundness is the hypothesis, completeness is ~
+       rznsgsntt .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincsg1b $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( 0 Sigma1n A /\ ( FSh ` A ) = A ) ) -> ( T |-n A <-> ( CCfld
+        |`s NN0 ) |=n A ) ) $=
+      ( wss cc0 cfv csigma1n wbr cfsh wceq wa cprvn cmodn wi jca wcel syl eqidd
+      breq12d cvv crzn csform cv ccnfld cn0 cress co wal simpr adantr sigma1nsf
+      w3a simpld simprd simpl simp3d id fveq2d eqeq12d anbi12d imbi12d sylc mpd
+      spcgv ex simp1d simp2d fvex a1i ssexg rznsgsntt impbid ) UABDZBEUBFZDZECU
+      CZGHZVPIFZVPJZKZBVPLHZKZUDUEUFUGZVPMHZNZCUHZULZEAGHZAIFZAJZKZKZBALHZWCAMH
+      ZWLWMWNWLWMKZWKWMKZWNWOWKWMWLWKWMWGWKUIZUJWLWMUIOWLWPWNNZWMWLAVNPZWFWRWLE
+      UEPZWSWLWHWTWSKWLWHWJWQUMAEUKQUNWLVMVOWFWGWKUOZUPWEWRCAVNVPAJZWBWPWDWNXBV
+      TWKWAWMXBVQWHVSWJXBEEVPAGXBERXBUQZSXBVRWIVPAXBVPAIXCURXCUSUTXBBBVPALXBBRX
+      CSUTXBWCWCVPAMXBWCRXCSVAVDVBUJVCVEWLVMBTPZKZWKKWNWMNWLXEWKWLVMXDWLVMVOWFX
+      AVFWLVOVNTPZKXDWLVOXFWLVMVOWFXAVGXFWLEUBVHVIOBVNTVJQOWQOABTVKQVL $.
+  $}
+
+  ${
+    $d a f $.
+    $d a A $.
+    $d a K $.
+    $d a T $.
+    $d f A $.
+    $d f K $.
+    $d f T $.
+    $( For a Sigma-1 formula ` A ` of level 1 without free variables and a
+       theory ` T ` extending ` R0n ` that is sound for Sigma-1 sentences, ` T
+       ` proves the instance of ` A ` at the numeral of ` K ` exactly when ` A
+       ` holds in the standard model with ` K ` for its bound variable.
+       Soundness by ~ gincsg1b , completeness by ~ rznsgcomp .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    gincinst $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( 1 Sigma1n A /\ ( FSh ` A ) = A ) /\ K e. NN0 ) -> ( T |-n ( 0
+        ( FSubst ` A ) ( Numn ` K ) ) <-> ( NN0 X. { K } ) ( ( Satn ` ( CCfld
+        |`s NN0 ) ) ` A ) ( NN0 X. { 0 } ) ) ) $=
+      ( crzn cc0 cfv wbr wceq wa cn0 w3a c1 wcel cnumn syl cvv wb jca adantr vf
+      wss csform cv csigma1n cprvn ccnfld cress co cmodn wi wal cfsubst csn cxp
+      cfsh csatn ccom cfrewn cbs cmap wral wf 0nn0 fconst6g nn0ex elmapg mpbird
+      a1i stdnmap eleqtrdi simpr simp1 csterm simp3 rznsnumf simpld sigma1rs1sb
+      simp2 wfn ffn fcoconst fveq2d sigma1nsf simprd numnsterm prvnlefsb eqtr4d
+      numnf breqtrd ctsh rznsnumtsh 3jca sigma1rfsh eqtr3d eqtrd gincsg1b mpbid
+      ovex frewncl eqeltrrd satnimodn0 eqidd breq12d rspcv sylc breqd frewnsnum
+      id ex simp1d simp2d fvex ssexg rznsgcomp mpd prvnss impbid ) EBUBZBFUCGZU
+      BZFDUDZUEHYBUPGYBIJBYBUFHJUGKUHUIZYBUJHUKDULZLZMAUEHZAUPGAIZJZCKNZLZBFCOG
+      ZAUMGUIZUFHZKCUNUOZKFUNUOZAYCUQGZGHZYJYMYQYJYMJZYNYOOYNURZAUSGZGZYPGZHZYQ
+      YRUUCYNYOYLYPGZHZYRYOYCUTGKVAUIZNZYNUAUDZUUDHZUAUUFVBZUUEYJUUGYMYJYOKKVAU
+      IZUUFYJYOUUKNZKKYOVCZYJFKNZUUMUUNYJVDVIZKFKVEPYJKQNZUUPJZUULUUMRYJUUPUUPU
+      UPYJVFVIZUURSZKKYOQQVGPVHZVJVKTYRYCYLUJHZUUJYRYMUVAYJYMVLYJYMUVARZYMYJYEF
+      YLUEHZYLUPGZYLIZJZJUVBYJYEUVFYEYHYIVMZYJUVCUVEYJFUUAYLUEYJKFVNGZYSVCZYFJF
+      UUAUEHYJUVIYFYJKKYNVCZUVIYJYIUVJYEYHYIVOZKCKVEPZYNVPPZYJYFYGYEYHYIVSZVQZS
+      AYSFMVRPYJUUAKYKUNUOZYTGZYLYJYSUVPYTYJOKVTZYIJYSUVPIYJUVRYIYJKKOVCZUVRUVS
+      YJWIVIKKOWAPUVKSOKKCWBPWCYJAMUCGNZYKUVHNZJYLUVQIYJUVTUWAYJMKNZUVTYJYFUWBU
+      VTJUVOAMWDPWEZYJYIUUNJUWAYJYIUUNUVKUUOSFCWFPSAYKWGPWHZWJYJUVDUUAYLYJUUAUP
+      GZUVDUUAYJUUAYLUPUWDWCYJUVTUVIWKYSURYSIZYGJZLUWEUUAIYJUVTUVIUWGUWCUVMYJUW
+      FYGYJUVJUWFUVLYNWLPYJYFYGUVNWEZSWMAYSFMWNPWOUWDWPSSYLBDWQPTWRYRYCQNZYLXTN
+      ZYNUUFNZLUVAUUJRYRUWIUWJUWKYJUWIYMUWIYJUGKUHWSVITYJUWJYMYJUUAYLXTUWDYJUVT
+      UVIJUUAXTNYJUVTUVIUWCUVMSAYSFMWTPXATYJUWKYMYJYNUUKUUFYJYNUUKNZUVJUVLYJUUQ
+      UWLUVJRUUSKKYNQQVGPVHZVJVKTWMYLYNUAQYCXBPWRUUIUUEUAYOUUFUUHYOIZYNYNUUHYOU
+      UDUWNYNXCUWNXIXDXEXFYJUUCUUERYMYJUUBUUDYNYOYJUUAYLYPUWDWCXGTVHYJUUCYQRZYM
+      YJUVJUVTUWLUULJZLUWOYJUVJUVTUWPUVLUWCYJUWLUULUWMUUTSZWMAYNYNYOMXHPTWRXJYJ
+      YQYMYJYQJZXSBQNZEYLUFHZLYMUWRXSUWSUWTYJXSYQYJXSYAYDUVGXKTUWRYAXTQNZJUWSUW
+      RYAUXAYJYAYQYJXSYAYDUVGXLTUXAUWRFUCXMVISBXTQXNPUWREUUAYLUFUWRYQEUUAUFHZYJ
+      YQVLUWRYFYGUWPLYQUXBUKUWRYFYGUWPYJYFYQUVOTYJYGYQUWHTYJUWPYQUWQTWMAYNYOMXO
+      PXPYJUUAYLIYQUWDTWJWMYLEBQXQPXJXR $.
+  $}
+
+  ${
+    $( Renaming both bound variables of a formula ` P ` of level 2 to the
+       bound variable 0 gives a formula of level 1 that holds at the constant
+       assignment ` K ` exactly when ` P ` holds at ` K ` and ` K ` , by ~
+       sigma1rren2 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincdsat $p |- ( ( P e. ( SForm ` 2 ) /\ K e. NN0 /\ F e. ( NN0 ^m NN0
+        ) ) -> ( ( NN0 X. { K } ) ( ( Satn ` ( CCfld |`s NN0 ) ) ` ( ( FRewn `
+        P ) ` ( BVar o. ( 0 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) F <-> (
+        K Consn ( K Consn ( NN0 X. { 0 } ) ) ) ( ( Satn ` ( CCfld |`s NN0 ) ) `
+        P ) F ) ) $=
+      ( cfv wcel cn0 co w3a csn cxp cc0 cconsn wbr c1 wa wb a1i jca syl cvv 1nn
+      c2 csform cmap cbvar ccom cfrewn ccnfld cress csatn simp1 cn lbfzo0 mpbir
+      cfzo wf simp2 fconst6g nn0ex elmapg simp3 3jca sigma1rren2 wceq fvconst2g
+      mpbird 0nn0 oveq1d oveq12d breq1d bitrd ) AUBUCDEZCFEZBFFUDGZEZHZFCIJZBUE
+      KKFKIJZLGLGUFAUGDDUHFUIGUJDZDMZKVQDZWAVRLGZLGZBAVSDZMZCCVRLGZLGZBWDMVPVLK
+      KNUOGEZWHOZVQVNEZVOOZHVTWEPVPVLWIWKVLVMVOUKVPWHWHWHVPWHNULEUANUMUNQZWLRVP
+      WJVOVPWJFFVQUPZVPVMWMVLVMVOUQZFCFURSVPFTEZWOOWJWMPVPWOWOWOVPUSQZWPRFFVQTT
+      UTSVFVLVMVOVARVBVQABKKNVCSVPWCWGBWDVPWACWBWFLVPVMKFEZOWACVDVPVMWQWNWQVPVG
+      QRFCKFVESZVPWACVRLWRVHVIVJVK $.
+  $}
+
+  ${
+    $d a k x y $.
+    $d a P $.
+    $d a S $.
+    $d a T $.
+    $d k P $.
+    $d k S $.
+    $d k T $.
+    $d x P $.
+    $d x S $.
+    $d x T $.
+    $d y P $.
+    $d y S $.
+    $d y T $.
+    $( Weak representability for a given defining formula:  if ` P ` is a
+       Sigma-1 formula of level 2 defining the relation ` ( _I |`` S ) ` , then
+       the formula obtained by renaming both of its bound variables to 0 is a
+       Sigma-1 formula of level 1 whose numeral instances at ` k ` are provable
+       in ` T ` exactly when ` k e. S ` .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    gincrep1 $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( ( 2 Sigma1n P /\ ( FSh ` P ) = P ) /\ A. x e. NN0 A. y e. NN0
+        ( ( x Consn ( y Consn ( NN0 X. { 0 } ) ) ) ( ( Satn ` ( CCfld |`s NN0 )
+        ) ` P ) ( NN0 X. { 0 } ) <-> x ( _I |` S ) y ) ) ) -> ( ( 1 Sigma1n ( (
+        FRewn ` P ) ` ( BVar o. ( 0 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) /\
+        ( FSh ` ( ( FRewn ` P ) ` ( BVar o. ( 0 Consn ( 0 Consn ( NN0 X. { 0 }
+        ) ) ) ) ) ) = ( ( FRewn ` P ) ` ( BVar o. ( 0 Consn ( 0 Consn ( NN0 X.
+        { 0 } ) ) ) ) ) ) /\ A. k e. NN0 ( T |-n ( 0 ( FSubst ` ( ( FRewn ` P )
+        ` ( BVar o. ( 0 Consn ( 0 Consn ( NN0 X. { 0 } ) ) ) ) ) ) ( Numn ` k )
+        ) <-> k e. S ) ) ) $=
+      ( cc0 cfv wbr wceq wa cn0 co cconsn wb c1 wcel syl eqidd crzn cv csigma1n
+      wss csform cfsh cprvn ccnfld cress cmodn wi wal w3a c2 csn cxp csatn cres
+      cid wral cbvar ccom cfrewn cnumn cfsubst wf simpr simpld simprd cn lbfzo0
+      cfzo 1nn mpbir sigma1rrf 3jca sigma1rrens simpl adantr gincinst sigma1nsf
+      a1i jca cmap 0nn0 fconst6g cvv nn0ex elmapg mpbird gincdsat bitrd oveq12d
+      id breq12d bibi12d rspc2v sylc brres ideqg biantrud bitr4d ralrimiva ) UA
+      EUDEHUEIUDHGUBZUCJXDUFIXDKLEXDUGJLUHMUINZXDUJJUKGULUMZUNCUCJZCUFICKZLZAUB
+      ZBUBZMHUOUPZONZONZXLCXEUQIZIZJZXJXKUSDURZJZPZBMUTAMUTZLZLZQVAHHXLONONZVBC
+      VCIIZUCJYEUFIYEKLZEHFUBZVDIYEVEINUGJZYGDRZPZFMUTYCXGXHMHQVLNZYDVFZUMYFYCX
+      GXHYLYCXGXHYCXIYAXFYBVGZVHZVHZYCXGXHYNVIYCHYKRZYPLYLYCYPYPYPYCYPQVJRVMQVK
+      VNWBZYQWCHHQVOSVPCYDQUNVQSZYCYJFMYCYGMRZLZYHYIYGYGUSJZLZYIYTYHYGYGXRJZUUB
+      YTYHYGYGXLONZONZXLXPJZUUCYTYHMYGUOUPXLYEXOIJZUUFYTXFYFYSUMYHUUGPYTXFYFYSY
+      CXFYSXFYBVRVSYCYFYSYRVSYCYSVGZVPYEEYGGVTSYTCUNUEIRZYSXLMMWDNRZUMUUGUUFPYT
+      UUIYSUUJYCUUIYSYCUNMRZUUIYCXGUUKUUILYOCUNWASVIVSUUHYCUUJYSYCUUJMMXLVFZYCH
+      MRZUULUUMYCWEWBMHMWFSYCMWGRZUUNLUUJUULPYCUUNUUNUUNYCWHWBZUUOWCMMXLWGWGWIS
+      WJVSVPCXLYGWKSWLYTYSYSLYAUUFUUCPZYTYSYSUUHUUHWCYCYAYSYCXIYAYMVIVSXTUUPYGX
+      MONZXLXPJZYGXKXRJZPABYGYGMMXJYGKZXQUURXSUUSUUTXNUUQXLXLXPUUTXJYGXMXMOUUTW
+      NZUUTXMTWMUUTXLTWOUUTXJYGXKXKXRUVAUUTXKTWOWPXKYGKZUURUUFUUSUUCUVBUUQUUEXL
+      XLXPUVBYGYGXMUUDOUVBYGTZUVBXKYGXLXLOUVBWNZUVBXLTZWMWMUVEWOUVBYGYGXKYGXRUV
+      CUVDWOWPWQWRWLYTYSUUCUUBPUUHDYGYGUSMWSSWLYTUUAYIYTUUAYGYGKZYTYGTYTYSUUAUV
+      FPUUHYGYGMWTSWJXAXBXCWC $.
+  $}
+
+  ${
+    $d a d k p x y $.
+    $d a S $.
+    $d a T $.
+    $d d S $.
+    $d d T $.
+    $d k S $.
+    $d k T $.
+    $d p S $.
+    $d p T $.
+    $d x S $.
+    $d x T $.
+    $d y S $.
+    $d y T $.
+    $( Weak representability of Sigma-1 definable sets:  if the set ` S ` of
+       natural numbers is Sigma-1 definable (its identity relation is in `
+       Sigma1Rel ` ), then there is a Sigma-1 formula ` d ` of level 1 without
+       free variables such that a theory ` T ` extending ` R0n ` and sound for
+       Sigma-1 sentences proves the instance of ` d ` at the numeral of ` k `
+       exactly when ` k e. S ` .  This corresponds to
+       rePred__weak__representation in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.R0.Representation), where the set is
+       computably enumerable instead of Sigma-1 definable.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    gincrep $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( _I |` S ) e. Sigma1Rel ) -> E. d ( ( 1 Sigma1n d /\ ( FSh ` d
+        ) = d ) /\ A. k e. NN0 ( T |-n ( 0 ( FSubst ` d ) ( Numn ` k ) ) <-> k
+        e. S ) ) ) $=
+      ( vp vx vy cc0 cfv cv csigma1n wbr cfsh wceq wa cprvn cn0 co c1 wss cress
+      crzn csform ccnfld cmodn wi wal w3a cid cres csigma1rel c2 csn cxp cconsn
+      wcel csatn wb wral wex cnumn cfsubst simpr sigma1relel mpbid simprd cbvar
+      a1i ccom cfrewn cvv simpl adantr jca gincrep1 syl eqidd id breq12d fveq2d
+      fvex eqeq12d anbi12d oveq123d biidd bibi12d ralbidv spcegv ex exlimdv mpd
+      sylc ) UCBUABIUDJUAIDKZLMWNNJWNOPBWNQMPUERUBSZWNUFMUGDUHUIZUJAUKZULUQZPZU
+      MFKZLMWTNJWTOPGKZHKZRIUNUOZUPSUPSXCWTWOURJJMXAXBWQMUSHRUTGRUTPZFVAZTEKZLM
+      ZXFNJZXFOZPZBICKZVBJZXFVCJZSZQMZXKAUQZUSZCRUTZPZEVAZWSWQRRUOUAZXEWSWRYAXE
+      PZWPWRVDWRYBUSWSGHWQFVEVIVFVGWSXDXTFWSXDXTWSXDPZVHIIXCUPSUPSVJZWTVKJZJZVL
+      UQZTYFLMZYFNJZYFOZPZBIXLYFVCJZSZQMZXPUSZCRUTZPZXTYGYCYDYEWBVIYCWPXDPYQYCW
+      PXDWSWPXDWPWRVMVNWSXDVDVOGHWTABCDVPVQXSYQEYFVLXFYFOZXJYKXRYPYRXGYHXIYJYRT
+      TXFYFLYRTVRYRVSZVTYRXHYIXFYFYRXFYFNYSWAYSWCWDYRXQYOCRYRXOYNXPXPYRBBXNYMQY
+      RBVRYRIIXLXLXMYLYRXFYFVCYSWAYRIVRYRXLVRWEVTYRXPWFWGWHWDWIWMWJWKWL $.
+  $}
+
+  ${
+    $d a d g k n $.
+    $d a D $.
+    $d a T $.
+    $d d D $.
+    $d d T $.
+    $d g D $.
+    $d g T $.
+    $d k D $.
+    $d k T $.
+    $d n D $.
+    $d n T $.
+    gincfirst.1 $e |- D = { n e. ( SForm ` 1 ) | ( ( FSh ` n ) = n /\ T |-n (
+      FNeg ` ( 0 ( FSubst ` n ) ( Numn ` n ) ) ) ) } $.
+    $( Goedel's first incompleteness theorem:  a theory ` T ` with ` R0n C_
+       T C_ ( SForm `` 0 ) ` that is sound for Sigma-1 sentences, and for which
+       the set ` D ` of formulas ` n ` of level 1 without free variables whose
+       diagonal instance at their own numeral is refuted by ` T ` is Sigma-1
+       definable, has a sentence that it neither proves nor refutes.  The
+       sentence is the diagonal instance of a formula weakly representing ` D `
+       , by ~ gincrep , and ~ ginccon .  In the Lean theorem, ` T ` is Delta-1
+       definable and the definability of the diagonal set is derived from that;
+       here it is a hypothesis.  Ported from theorem "incomplete" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Incompleteness.First).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    gincfirst $p |- ( ( ( R0n C_ T /\ T C_ ( SForm ` 0 ) /\ A. a ( ( ( 0
+        Sigma1n a /\ ( FSh ` a ) = a ) /\ T |-n a ) -> ( CCfld |`s NN0 ) |=n a
+        ) ) /\ ( _I |` D ) e. Sigma1Rel ) -> E. g e. Sentn ( -. T |-n g /\ -. T
+        |-n ( FNeg ` g ) ) ) $=
+      ( cc0 cfv wbr wceq wa cprvn cn0 co wcel c1 syl fveq2d eqidd adantr vd wss
+      vk crzn csform cv csigma1n cfsh ccnfld cress cmodn wal w3a cid csigma1rel
+      wi cres cnumn cfsubst wb wral wex wn cfneg csentn simpl simpr jca gincrep
+      wrex caddc csterm simpld sigma1nsf simprd 0p1e1 a1i eleqtrrd sformss 0nn0
+      sseldd numnsterm sformopsubstlw ctsh 3jca sformopshsubst numntsh oveq123d
+      eqtrd rznsentel mpbird cbotn0 sformbot id oveq12d breq12d eleq12d bibi12d
+      crab rspcv sylc eleq2i bitrd eqeq12d anbi12d elrab3 bitr4d mpbid prvndcon
+      biantrurd simp3d ginccon pm2.65da notbid rspcev syl2anc ex exlimdv mpd )
+      UDBUBZBGUEHZUBZGEUFZUGIYCUHHYCJKBYCLIKUIMUJNYCUKIUPEULZUMZUNAUQUOOZKZPUAU
+      FZUGIZYHUHHZYHJZKZBGUCUFZURHZYHUSHZNZLIZYMAOZUTZUCMVAZKZUAVBZBCUFZLIZVCZB
+      UUCVDHZLIZVCZKZCVEVJZYGYGUUBYGYEYFYEYFVFZYEYFVGVHABUCEUAVIQYGUUAUUJUAYGUU
+      AUUJYGUUAKZGYHURHZYONZVEOZBUUNLIZVCZBUUNVDHZLIZVCZKZUUJUULUUOUUNYAOZUUNUH
+      HZUUNJZKZUULUVBUVDUULYHGPVKNZUEHZOZUUMGVLHOZKUVBUULUVHUVIUULYHPUEHZUVGUUL
+      PMOZYHUVJOZUULYIUVKUVLKUULYIYKUULYLYTYGUUAVGZVMZVMYHPVNQZVOZUULUVFPUEUVFP
+      JUULVPVQRVRUULYHMOZGMOZKUVIUULUVQUVRUULUVJMYHUVJMUBUULPVSVQUVPWAZUVRUULVT
+      VQZVHGYHWBQVHYHUUMGWCQUULUVCGUUMWDHZYJUSHZNZUUNUULUVLUUMPVLHOZUVRUMUVCUWC
+      JUULUVLUWDUVRUVPUULUVQUVKKUWDUULUVQUVKUVSUULUVKUVLUVOVMVHPYHWBQUVTWEYHUUM
+      GPWFQUULGGUWAUUMUWBYOUULYJYHUSUULYIYKUVNVOZRUULGSUULUVQUWAUUMJUVSYHWGQWHW
+      IVHUUOUVEUTUULUUNWJVQWKUULUUQUUTUULUUPBWLLIZUULUUPKZWLYAOZUUPUUSUMZUWFUWG
+      UWHUUPUUSUWGUVRUWHUULUVRUUPUVTTGWMZQUULUUPVGZUWGUUPUUSUWKUULUUPUUSUTZUUPU
+      ULUUPYKUUSKZUUSUULUUPYHDUFZUHHZUWNJZBGUWNURHZUWNUSHZNZVDHZLIZKZDUVJWSZOZU
+      WMUULUUPYHAOZUXDUULUVQYTUUPUXEUTZUVSUULYLYTUVMVOYSUXFUCYHMYMYHJZYQUUPYRUX
+      EUXGBBYPUUNLUXGBSUXGGGYNUUMYOUXGGSUXGYMYHURUXGWNZRWOWPUXGYMYHAAUXHUXGASWQ
+      WRWTXAUXEUXDUTUULAUXCYHFXBVQXCUULUVLUXDUWMUTUVPUXBUWMDYHUVJUWNYHJZUWPYKUX
+      AUUSUXIUWOYJUWNYHUXIUWNYHUHUXIWNZRUXJXDUXIBBUWTUURLUXIBSUXIUWSUUNVDUXIGGU
+      WQUUMUWRYOUXIUWNYHUSUXJRUXIGSUXIUWNYHURUXJRWHRWPXEXFQXCUULYKUUSUWEXJXGZTX
+      HWEUUNWLBXIZQUULUWFVCZUUPUULYDUXMYGYDUUAYGXTYBYDUUKXKTBEXLQZTXMUULUUSUWFU
+      ULUUSKZUWIUWFUXOUWHUUPUUSUXOUVRUWHUULUVRUUSUVTTUWJQUXOUUPUUSUULUUSVGZUULU
+      WLUUSUXKTWKUXPWEUXLQUULUXMUUSUXNTXMVHUUIUVACUUNVEUUCUUNJZUUEUUQUUHUUTUXQU
+      UDUUPUXQBBUUCUUNLUXQBSZUXQWNZWPXNUXQUUGUUSUXQBBUUFUURLUXRUXQUUCUUNVDUXSRW
+      PXNXEXOXPXQXRXS $.
+  $}
+
 
 $( Begin $[ set-guidesetc.mm $] $)
 $(

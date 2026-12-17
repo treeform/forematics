@@ -634833,6 +634833,30 @@ $)
       LMWBVQUQFEVJJDCBVNVKVOURUSUTVAVAVBVCVDVE $.
   $}
 
+  ${
+    $( Every partial recursive function is lambda definable.  It follows
+       from the Kleene normal form theorem ~ partrecssklnf and ~ klnfsslamdef .
+       The converse is ~ lamdefsspartrec .  AI generated: this statement, its
+       proof and this description were written by the Claude Fable 5.2 AI
+       model, not by a human, and the proof was machine checked by Forematics,
+       metamath.exe and mmverify.py.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    partrecsslamdef $p |- PartRec C_ LamDef $=
+      ( cpartrec cklnf clamdef partrecssklnf klnfsslamdef sstri ) ABCDEF $.
+  $}
+
+  ${
+    $( Church's side of the Church-Turing equivalence:  a partial function
+       on the nonnegative integers is lambda definable if and only if it is
+       partial recursive.  See ~ lamdefsspartrec and ~ partrecsslamdef .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Fable 5.2 AI model, not by a human, and the proof was
+       machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    lamdefeq $p |- LamDef = PartRec $=
+      ( clamdef cpartrec lamdefsspartrec partrecsslamdef eqssi ) ABCDE $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

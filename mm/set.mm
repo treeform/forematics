@@ -576778,6 +576778,1021 @@ $)
           /\ ( f prPair g ) e. s /\ ( f prRec g ) e. s ) ) ) } $.
   $}
 
+  ${
+    $d x y $.
+    $( The Cantor pairing function ~ df-ncpair is a set.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prlemncex $p |- NCPair e. _V $=
+      ( vx vy cncpair cn0 cv caddc co c1 cbc cmpo df-ncpair nn0ex mpoex eqeltri
+      c2 cvv ) CABDDAEBEZFGHFGOIGQFGZJPABKABDDRLLMN $.
+  $}
+
+  ${
+    $( The unpairing function ` NC1st ` is a set, see ~ df-nc1st .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemnc1ex $p |- NC1st e. _V $=
+      ( c1st cncpair ccnv ccom cvv df-nc1st wfun wcel wfo fo1st fofun prlemncex
+      cnc1st ax-mp cnvex cofunexg mp2an eqeltri ) MABCZDZEFAGZSEHTEHEEAIUAJEEAK
+      NBLOASEPQR $.
+  $}
+
+  ${
+    $( The unpairing function ` NC2nd ` is a set, see ~ df-nc2nd .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemnc2ex $p |- NC2nd e. _V $=
+      ( c2nd cncpair ccnv ccom cvv df-nc2nd wfun wcel wfo fo2nd fofun prlemncex
+      cnc2nd ax-mp cnvex cofunexg mp2an eqeltri ) MABCZDZEFAGZSEHTEHEEAIUAJEEAK
+      NBLOASEPQR $.
+  $}
+
+  ${
+    $d x y $.
+    $( The Cantor pairing function ~ df-ncpair maps pairs of nonnegative
+       integers to nonnegative integers.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemncf $p |- NCPair : ( NN0 X. NN0 ) --> NN0 $=
+      ( vx vy cv caddc co c1 c2 cbc cn0 wcel wral cxp cncpair wf wa cz nn0addcl
+      peano2nn0 syl syl2anc 2z a1i bccl simpr rgen2 df-ncpair fmpo mpbi ) ACZBC
+      ZDEZFDEZGHEZUJDEZIJZBIKAIKIILIMNUOABIIUIIJZUJIJZOZUMIJZUQUOURULIJZGPJZUSU
+      RUKIJUTUIUJQUKRSVAURUAUBGULUCTUPUQUDUMUJQTUEABIIUNIMABUFUGUH $.
+  $}
+
+  ${
+    $d f g n F $.
+    $d f g n G $.
+    $( Value of the pairing ~ df-prpair of two partial functions.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prpairval $p |- ( ( F e. V /\ G e. W ) -> ( F prPair G ) = ( n e. ( dom
+        F i^i dom G ) |-> ( ( F ` n ) NCPair ( G ` n ) ) ) ) $=
+      ( vf vg wcel cvv cdm cin cv cfv cncpair co cmpt cprpair wceq elexd syl wa
+      simpl simpr inex1g mptexg id ineq1d fveq1d oveq1d mpteq12dv ineq2d oveq2d
+      dmexg dmeqd df-prpair ovmpog syl3anc ) BDHZCEHZUAZBIHCIHABJZCJZKZALZBMZVD
+      CMZNOZPZIHZBCQOVHRUTBDURUSUBZSUTCEURUSUCSUTURVIVJURVCIHZVIURVAIHVKBDUMVAV
+      BIUDTAVCVGIUETTFGBCIIAFLZJZGLZJZKZVDVLMZVDVNMZNOZPVHQAVAVOKZVEVRNOZPIVLBR
+      ZAVPVSVTWAWBVMVAVOWBVLBWBUFZUNUGWBVQVEVRNWBVDVLBWCUHUIUJVNCRZAVTWAVCVGWDV
+      OVBVAWDVNCWDUFZUNUKWDVRVFVENWDVDVNCWEUHULUJFGAUOUPUQ $.
+  $}
+
+  ${
+    $d n F $.
+    $d n G $.
+    $( The pairing ~ df-prpair of two partial functions is a function on the
+       intersection of their domains.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prpairfn $p |- ( ( F e. V /\ G e. W ) -> ( F prPair G ) Fn ( dom F i^i
+        dom G ) ) $=
+      ( vn wcel wa cprpair co cdm cin wfn cv cncpair cmpt ovex fnmpti prpairval
+      cfv eqid fneq1d mpbiri ) ACFBDFGZABHIZAJBJKZLEUEEMZASZUFBSZNIZOZUELEUEUIU
+      JUGUHNPUJTQUCUEUDUJEABCDRUAUB $.
+  $}
+
+  ${
+    $d n F $.
+    $d n G $.
+    $d n N $.
+    $( Value of the pairing ~ df-prpair of two partial functions at a point
+       where both are defined.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prpairfv $p |- ( ( ( F e. V /\ G e. W ) /\ N e. ( dom F i^i dom G ) )
+        -> ( ( F prPair G ) ` N ) = ( ( F ` N ) NCPair ( G ` N ) ) ) $=
+      ( vn wcel wa cdm cin cprpair co cfv cv cncpair cmpt wceq prpairval adantr
+      fveq2 fveq1d oveq12d eqid ovex fvmpt adantl eqtrd ) ADGBEGHZCAIBIJZGZHZCA
+      BKLZMCFUIFNZAMZUMBMZOLZPZMZCAMZCBMZOLZUKCULUQUHULUQQUJFABDERSUAUJURVAQUHF
+      CUPVAUIUQUMCQUNUSUOUTOUMCATUMCBTUBUQUCUSUTOUDUEUFUG $.
+  $}
+
+  ${
+    $d f g i k m n y F $.
+    $d f g i k m n y G $.
+    $( Value of the primitive recursion ~ df-prrec of two partial functions.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prrecval $p |- ( ( F e. V /\ G e. W ) -> ( F prRec G ) = { <. n , m >.
+        | ( ( n e. NN0 /\ m e. NN0 ) /\ m = ( seq 0 ( ( i e. _V , y e. _V |-> (
+        G ` ( ( NC1st ` n ) NCPair ( ( y - 1 ) NCPair i ) ) ) ) , ( k e. NN0
+        |-> if ( k = 0 , ( F ` ( NC1st ` n ) ) , k ) ) ) ` ( NC2nd ` n ) ) ) }
+        ) $=
+      ( vf wcel wa cvv co cv cn0 cfv cc0 wceq fveq1d vg cprrec cnc2nd cnc1st c1
+      cmin cncpair cmpo cif cmpt cseq copab simpl elexd simpr id ifeq1d seqeq3d
+      mpteq2dv eqeq2d opabbidv mpoeq3dv seqeq2d df-prrec cxp wss opabssxp nn0ex
+      anbi2d xpex ssex ax-mp ovmpo syl2anc ) FHKZGIKZLZFMKGMKFGUBNEOZPKDOZPKLZV
+      SVRUCQZBAMMVRUDQZAOUEUFNBOUGNUGNZGQZUHZCPCOZRSZWBFQZWFUIZUJZRUKZQZSZLZEDU
+      LZSVQFHVOVPUMUNVQGIVOVPUOUNJUAFGMMVTVSWABAMMWCUAOZQZUHZCPWGWBJOZQZWFUIZUJ
+      ZRUKZQZSZLZEDULWOUBVTVSWAWRWJRUKZQZSZLZEDULWSFSZXFXJEDXKXEXIVTXKXDXHVSXKW
+      AXCXGXKXBWJWRRXKCPXAWIXKWGWTWHWFXKWBWSFXKUPTUQUSURTUTVIVAWPGSZXJWNEDXLXIW
+      MVTXLXHWLVSXLWAXGWKXLWRWEWJRXLBAMMWQWDXLWCWPGXLUPTVBVCTUTVIVAAJUABCDEVDWO
+      PPVEZVFWOMKWMEDPPVGWOXMPPVHVHVJVKVLVMVN $.
+  $}
+
+  ${
+    $d f g i k m n y F $.
+    $d f g i k m n y G $.
+    $( Primitive recursion ~ df-prrec gives a relation on the nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prrecss $p |- ( F prRec G ) C_ ( NN0 X. NN0 ) $=
+      ( vn vm vi vy vk vf vg cvv wcel wa cprrec co cn0 wss cv cfv cc0 wceq cmin
+      cxp cnc2nd cnc1st c1 cncpair cmpo cif cmpt copab opabssxp prrecval sseq1d
+      cseq mpbiri wn c0 0ss df-prrec reldmmpo ovprc pm2.61i ) AJKBJKLZABMNZOOUB
+      ZPZVCVFCQZOKDQZOKLZVHVGUCRZEFJJVGUDRZFQUEUANEQUFNUFNZBRUGGOGQZSTZVKARVMUH
+      UISUNRTZLCDUJZVEPVOCDOOUKVCVDVPVEFEGDCABJJULUMUOVCUPZVFUQVEPVEURVQVDUQVEA
+      BMHIJJVIVHVJEFJJVLIQRUGGOVNVKHQRVMUHUISUNRTLCDUJMFHIEGDCUSUTVAUMUOVB $.
+  $}
+
+  ${
+    $d f g i k m n y F $.
+    $d f g i k m n y G $.
+    $( Primitive recursion ~ df-prrec gives a function.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prrecfun $p |- Fun ( F prRec G ) $=
+      ( vn vm vi vy vk vf vg cvv wcel wa cprrec co wfun cv cn0 cfv cc0 wceq cif
+      cnc2nd cnc1st c1 cmin cncpair cmpo cmpt cseq copab funopab4 funeqd mpbiri
+      prrecval wn c0 fun0 df-prrec reldmmpo ovprc pm2.61i ) AJKBJKLZABMNZOZVBVD
+      CPZQKDPZQKLZVFVEUBRZEFJJVEUCRZFPUDUENEPUFNUFNZBRUGGQGPZSTZVIARVKUAUHSUIRZ
+      TLCDUJZOVGCDVMUKVBVCVNFEGDCABJJUNULUMVBUOZVDUPOUQVOVCUPABMHIJJVGVFVHEFJJV
+      JIPRUGGQVLVIHPRVKUAUHSUIRTLCDUJMFHIEGDCURUSUTULUMVA $.
+  $}
+
+  ${
+    $( The domain of a primitive recursion ~ df-prrec consists of
+       nonnegative integers.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prrecdmss $p |- dom ( F prRec G ) C_ NN0 $=
+      ( cprrec co cdm cn0 cxp wss prrecss dmss ax-mp dmxpss sstri ) ABCDZEZFFGZ
+      EZFNPHOQHABINPJKFFLM $.
+  $}
+
+  ${
+    $( The range of a primitive recursion ~ df-prrec consists of nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prrecrnss $p |- ran ( F prRec G ) C_ NN0 $=
+      ( cprrec co crn cn0 cxp wss prrecss rnss ax-mp rnxpss sstri ) ABCDZEZFFGZ
+      EZFNPHOQHABINPJKFFLM $.
+  $}
+
+  ${
+    $d f m n x F $.
+    $( Value of the minimization ~ df-prmin of a partial function.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prminval $p |- ( F e. V -> ( prMin ` F ) = { <. x , n >. | ( ( x e. NN0
+        /\ n e. NN0 ) /\ ( ( F ` ( x NCPair n ) ) = 0 /\ A. m e. ( 0 ..^ n ) (
+        F ` ( x NCPair m ) ) e. NN ) ) } ) $=
+      ( vf wcel cvv cprmin cfv cv cn0 wa cncpair co cc0 wceq cn wral copab cfzo
+      elex id fveq1d eqeq1d eleq1d ralbidv anbi12d anbi2d opabbidv df-prmin cxp
+      wss opabssxp nn0ex xpex ssex ax-mp fvmpt syl ) DEGDHGDIJAKZLGCKZLGMZVAVBN
+      OZDJZPQZVABKNOZDJZRGZBPVBUAOZSZMZMZACTZQDEUBFDVCVDFKZJZPQZVGVOJZRGZBVJSZM
+      ZMZACTVNHIVODQZWBVMACWCWAVLVCWCVQVFVTVKWCVPVEPWCVDVODWCUCZUDUEWCVSVIBVJWC
+      VRVHRWCVGVODWDUDUFUGUHUIUJAFBCUKVNLLULZUMVNHGVLACLLUNVNWELLUOUOUPUQURUSUT
+      $.
+  $}
+
+  ${
+    $d f m n x F $.
+    $d k m n x F $.
+    $( Minimization ~ df-prmin gives a relation on the nonnegative integers.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prminss $p |- ( prMin ` F ) C_ ( NN0 X. NN0 ) $=
+      ( vx vn vm cvv wcel cprmin cfv cn0 cxp wss cv wa cncpair co sseq1d mpbiri
+      cc0 wceq c0 cn cfzo wral copab opabssxp prminval wn 0ss fvprc pm2.61i ) A
+      EFZAGHZIIJZKZUKUNBLZIFCLZIFMUOUPNOAHRSUODLNOAHUAFDRUPUBOUCMZMBCUDZUMKUQBC
+      IIUEUKULURUMBDCAEUFPQUKUGZUNTUMKUMUHUSULTUMAGUIPQUJ $.
+  $}
+
+  ${
+    $d k m n x F $.
+    $( Lemma for ~ prminfun :  two candidates for the value of a
+       minimization ~ df-prmin are not in strict order.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prlemmin $p |- ( ( ( ( x e. NN0 /\ n e. NN0 ) /\ ( ( F ` ( x NCPair n )
+        ) = 0 /\ A. m e. ( 0 ..^ n ) ( F ` ( x NCPair m ) ) e. NN ) ) /\ ( ( x
+        e. NN0 /\ k e. NN0 ) /\ ( ( F ` ( x NCPair k ) ) = 0 /\ A. m e. ( 0 ..^
+        k ) ( F ` ( x NCPair m ) ) e. NN ) ) ) -> -. n < k ) $=
+      ( cv cn0 wcel wa cncpair co cfv cc0 wceq cn cfzo wral syl adantr simplr
+      clt wbr simpl simprl cz w3a simpr nn0zd 3jca elfzo0z sylibr simprr fveq2d
+      oveq2 eleq1d rspcva syl2anc eqeltrrd wn 0nnn a1i pm2.65da ) AFZGHZDFZGHZI
+      ZVCVEJKZELZMNZVCCFZJKZELZOHZCMVEPKQZIZIZVDBFZGHZIZVCVRJKELMNZVNCMVRPKZQZI
+      ZIZIZVEVRUAUBZMOHZWFWGIZVIMOWFVJWGWFVQVJVQWEUCZVGVJVOUDRSWIVEWBHZWCVIOHZW
+      IVFVRUEHZWGUFWKWIVFWMWGWFVFWGWFVQVFWJVDVFVPTRSWFWMWGWFVRWFWEVSVQWEUGZVDVS
+      WDTRUHSWFWGUGUIVEVRUJUKWFWCWGWFWEWCWNVTWAWCULRSVNWLCVEWBVKVENZVMVIOWOVLVH
+      EVKVEVCJUNUMUOUPUQURWHUSWIUTVAVB $.
+  $}
+
+  ${
+    $d f m n x F $.
+    $d k m n x F $.
+    $( Minimization ~ df-prmin gives a function:  the least zero is unique.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prminfun $p |- Fun ( prMin ` F ) $=
+      ( vx vn vm vk cvv wcel cprmin cfv wfun cv cn0 wa cncpair co cc0 wceq cfzo
+      wal wn cn copab wmo wi clt wbr prlemmin ancoms jca cr wb simpl simplr syl
+      wral nn0red simpr lttri3 syl2anc mpbird eleq1 anbi2d oveq2 fveq2d raleqdv
+      gen2 eqeq1d anbi12d mo4 mpbir ax-gen funopab prminval funeqd mpbiri fvprc
+      c0 fun0 pm2.61i ) AFGZAHIZJZVTWBBKZLGZCKZLGZMZWCWENOZAIZPQZWCDKNOAIUAGZDP
+      WEROZUOZMZMZBCUBZJZWQWOCUCZBSWRBWRWOWDEKZLGZMZWCWSNOZAIZPQZWKDPWSROZUOZMZ
+      MZMZWEWSQZUDZESCSXKCEXIXJWEWSUEUFTZWSWEUEUFTZMZXIXLXMBEDCAUGXHWOXMBCDEAUG
+      UHUIXIWEUJGWSUJGXJXNUKXIWEXIWOWFWOXHULWDWFWNUMUNUPXIWSXIXHWTWOXHUQWDWTXGU
+      MUNUPWEWSURUSUTVFWOXHCEXJWGXAWNXGXJWFWTWDWEWSLVAVBXJWJXDWMXFXJWIXCPXJWHXB
+      AWEWSWCNVCVDVGXJWKDWLXEWEWSPRVCVEVHVHVIVJVKWOBCVLVJVTWAWPBDCAFVMVNVOVTTZW
+      BVQJVRXOWAVQAHVPVNVOVS $.
+  $}
+
+  ${
+    $( The domain of a minimization ~ df-prmin consists of nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prmindmss $p |- dom ( prMin ` F ) C_ NN0 $=
+      ( cprmin cfv cdm cn0 cxp wss prminss dmss ax-mp dmxpss sstri ) ABCZDZEEFZ
+      DZEMOGNPGAHMOIJEEKL $.
+  $}
+
+  ${
+    $( The range of a minimization ~ df-prmin consists of nonnegative
+       integers.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prminrnss $p |- ran ( prMin ` F ) C_ NN0 $=
+      ( cprmin cfv crn cn0 cxp wss prminss rnss ax-mp rnxpss sstri ) ABCZDZEEFZ
+      DZEMOGNPGAHMOIJEEKL $.
+  $}
+
+  ${
+    $( The pairing ~ df-prpair of two classes is a set.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prpairex $p |- ( F prPair G ) e. _V $=
+      ( cprpair ovex ) ABCD $.
+  $}
+
+  ${
+    $( The primitive recursion ~ df-prrec of two classes is a set.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    prrecex $p |- ( F prRec G ) e. _V $=
+      ( cprrec ovex ) ABCD $.
+  $}
+
+  ${
+    $( The minimization ~ df-prmin of a class is a set.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    prminex $p |- ( prMin ` F ) e. _V $=
+      ( cprmin fvex ) ABC $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d A s $.
+    $d V s $.
+    $( Membership in ` PrimRec ` :  a set belongs to it if and only if it
+       belongs to every class closed as in ~ df-primrec .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    elprimrec $p |- ( A e. V -> ( A e. PrimRec <-> A. s ( ( ( ( NN0 X. { 0
+        } ) e. s /\ ( n e. NN0 |-> ( n + 1 ) ) e. s ) /\ ( NC1st e. s /\ NC2nd
+        e. s ) /\ A. f e. s A. g e. s ( ( f o. g ) e. s /\ ( f prPair g ) e. s
+        /\ ( f prRec g ) e. s ) ) -> A e. s ) ) ) $=
+      ( cprimrec wcel cn0 cc0 csn cxp cv c1 caddc co cmpt wa w3a wral ccom cint
+      cnc1st cnc2nd cprpair cprrec cab wi wal df-primrec eleq2i elintabg bitrid
+      ) AGHAIJKLFMZHDIDMNOPQUNHRUCUNHUDUNHRBMZCMZUAUNHUOUPUEPUNHUOUPUFPUNHSCUNT
+      BUNTSZFUGUBZHAEHUQAUNHUHFUIGURABCDFUJUKUQFAEULUM $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The zero function belongs to ` PrimRec ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrec0 $p |- ( NN0 X. { 0 } ) e. PrimRec $=
+      ( vs vn vf vg cn0 cc0 csn cxp cprimrec wcel cv c1 caddc co cmpt wa cnc1st
+      w3a wral cvv cnc2nd ccom cprpair cprrec wi wal simp1l ax-gen wb snex xpex
+      nn0ex elprimrec ax-mp mpbir ) EFGZHZIJZUQAKZJZBEBKLMNOUSJZPQUSJUAUSJPZCKZ
+      DKZUBUSJVCVDUCNUSJVCVDUDNUSJRDUSSCUSSZRUTUEZAUFZVFAUTVAVBVEUGUHUQTJURVGUI
+      EUPULFUJUKUQCDBTAUMUNUO $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The successor function belongs to ` PrimRec ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecsuc $p |- ( n e. NN0 |-> ( n + 1 ) ) e. PrimRec $=
+      ( vs vf vg cn0 cv c1 caddc cmpt cprimrec wcel cc0 csn cxp cnc1st w3a wral
+      co wa cvv cnc2nd ccom cprpair cprrec wi wal simp1r ax-gen nn0ex elprimrec
+      wb mptex ax-mp mpbir ) AEAFGHRZIZJKZELMNBFZKZUPURKZSOURKUAURKSZCFZDFZUBUR
+      KVBVCUCRURKVBVCUDRURKPDURQCURQZPUTUEZBUFZVEBUSUTVAVDUGUHUPTKUQVFUKAEUOUIU
+      LUPCDATBUJUMUN $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The first unpairing function belongs to ` PrimRec ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrec1st $p |- NC1st e. PrimRec $=
+      ( vs vn vf vg cnc1st cprimrec wcel cn0 cc0 csn cxp cv c1 caddc co cmpt wa
+      w3a wral cvv cnc2nd ccom cprpair cprrec wi wal simp2l ax-gen wb elprimrec
+      prlemnc1ex ax-mp mpbir ) EFGZHIJKALZGBHBLMNOPUOGQZEUOGZUAUOGZQCLZDLZUBUOG
+      USUTUCOUOGUSUTUDOUOGRDUOSCUOSZRUQUEZAUFZVBAUPUQURVAUGUHETGUNVCUIUKECDBTAU
+      JULUM $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The second unpairing function belongs to ` PrimRec ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrec2nd $p |- NC2nd e. PrimRec $=
+      ( vs vn vf vg cnc2nd cprimrec wcel cn0 cc0 csn cxp cv c1 caddc co cmpt wa
+      w3a wral cvv cnc1st ccom cprpair cprrec wi wal simp2r ax-gen wb elprimrec
+      prlemnc2ex ax-mp mpbir ) EFGZHIJKALZGBHBLMNOPUOGQZUAUOGZEUOGZQCLZDLZUBUOG
+      USUTUCOUOGUSUTUDOUOGRDUOSCUOSZRURUEZAUFZVBAUPUQURVAUGUHETGUNVCUIUKECDBTAU
+      JULUM $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( Lemma for the closure of ` PrimRec ` :  a class closed as in its
+       definition contains the composition, pairing and primitive recursion of
+       two members.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecopcl $p |- ( ( F e. PrimRec /\ G e. PrimRec ) -> ( ( ( ( NN0 X.
+        { 0 } ) e. s /\ ( n e. NN0 |-> ( n + 1 ) ) e. s ) /\ ( NC1st e. s /\
+        NC2nd e. s ) /\ A. f e. s A. g e. s ( ( f o. g ) e. s /\ ( f prPair g )
+        e. s /\ ( f prRec g ) e. s ) ) -> ( ( F o. G ) e. s /\ ( F prPair G )
+        e. s /\ ( F prRec G ) e. s ) ) ) $=
+      ( cprimrec wcel wa cn0 cv co ccom cprpair cprrec w3a wral wi wal eleq1d
+      cc0 csn cxp c1 caddc cmpt cnc1st cnc2nd elprimrec ibi 19.21bi imp adantlr
+      adantll jca simp3 adantl wceq coeq1 oveq1 3anbi123d coeq2 rspc2va syl2anc
+      oveq2 ex ) DGHZEGHZIZJUAUBUCFKZHCJCKUDUELUFVJHIZUGVJHUHVJHIZAKZBKZMZVJHZV
+      MVNNLZVJHZVMVNOLZVJHZPZBVJQAVJQZPZDEMZVJHZDENLZVJHZDEOLZVJHZPZVIWCIZDVJHZ
+      EVJHZIWBWJWKWLWMVGWCWLVHVGWCWLVGWCWLRZFVGWNFSDABCGFUIUJUKULUMVHWCWMVGVHWC
+      WMVHWCWMRZFVHWOFSEABCGFUIUJUKULUNUOWCWBVIVKVLWBUPUQWAWJDVNMZVJHZDVNNLZVJH
+      ZDVNOLZVJHZPABDEVJVJVMDURZVPWQVRWSVTXAXBVOWPVJVMDVNUSTXBVQWRVJVMDVNNUTTXB
+      VSWTVJVMDVNOUTTVAVNEURZWQWEWSWGXAWIXCWPWDVJVNEDVBTXCWRWFVJVNEDNVETXCWTWHV
+      JVNEDOVETVAVCVDVF $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( The composition of two members of ` PrimRec ` belongs to it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecco $p |- ( ( F e. PrimRec /\ G e. PrimRec ) -> ( F o. G ) e.
+        PrimRec ) $=
+      ( vs vn vf vg cprimrec wcel wa ccom cn0 cc0 cv co cprpair cprrec w3a wral
+      cvv elexd csn cxp c1 caddc cnc1st cnc2nd wi wal primrecopcl simp1 alrimiv
+      cmpt syl6 wb simpl simpr coexg syl2anc elprimrec syl mpbird ) AGHZBGHZIZA
+      BJZGHZKLUAUBCMZHDKDMUCUDNULVGHIUEVGHUFVGHIEMZFMZJVGHVHVIONVGHVHVIPNVGHQFV
+      GREVGRQZVEVGHZUGZCUHZVDVLCVDVJVKABONVGHZABPNVGHZQVKEFDABCUIVKVNVOUJUMUKVD
+      VESHZVFVMUNVDASHBSHVPVDAGVBVCUOTVDBGVBVCUPTABSSUQURVEEFDSCUSUTVA $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( The pairing ~ df-prpair of two members of ` PrimRec ` belongs to it.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecpair $p |- ( ( F e. PrimRec /\ G e. PrimRec ) -> ( F prPair G )
+        e. PrimRec ) $=
+      ( vs vn vf vg cprimrec wcel wa cn0 cc0 csn cv co ccom cprpair cprrec wral
+      w3a cvv cxp c1 caddc cmpt cnc1st cnc2nd wi primrecopcl simp2 syl6 alrimiv
+      wal wb ovex elprimrec ax-mp sylibr ) AGHBGHIZJKLUACMZHDJDMUBUCNUDUSHIUEUS
+      HUFUSHIEMZFMZOUSHUTVAPNUSHUTVAQNUSHSFUSREUSRSZABPNZUSHZUGZCULZVCGHZURVECU
+      RVBABOUSHZVDABQNUSHZSVDEFDABCUHVHVDVIUIUJUKVCTHVGVFUMABPUNVCEFDTCUOUPUQ
+      $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( The primitive recursion ~ df-prrec of two members of ` PrimRec `
+       belongs to it.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecrec $p |- ( ( F e. PrimRec /\ G e. PrimRec ) -> ( F prRec G ) e.
+        PrimRec ) $=
+      ( vs vn vf vg cprimrec wcel wa cn0 cc0 csn cv co ccom cprpair cprrec wral
+      w3a cvv cxp c1 caddc cmpt cnc1st cnc2nd wi primrecopcl simp3 syl6 alrimiv
+      wal wb ovex elprimrec ax-mp sylibr ) AGHBGHIZJKLUACMZHDJDMUBUCNUDUSHIUEUS
+      HUFUSHIEMZFMZOUSHUTVAPNUSHUTVAQNUSHSFUSREUSRSZABQNZUSHZUGZCULZVCGHZURVECU
+      RVBABOUSHZABPNUSHZVDSVDEFDABCUHVHVIVDUIUJUKVCTHVGVFUMABQUNVCEFDTCUOUPUQ
+      $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s S $.
+    $d s V $.
+    $( Minimality of ` PrimRec ` :  it is contained in every set closed
+       under the operations of ~ df-primrec .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecmin $p |- ( ( S e. V /\ ( ( ( NN0 X. { 0 } ) e. S /\ ( n e. NN0
+        |-> ( n + 1 ) ) e. S ) /\ ( NC1st e. S /\ NC2nd e. S ) /\ A. f e. S A.
+        g e. S ( ( f o. g ) e. S /\ ( f prPair g ) e. S /\ ( f prRec g ) e. S )
+        ) ) -> PrimRec C_ S ) $=
+      ( vs wcel cn0 cc0 cv co wa cnc1st cnc2nd w3a wral eleq2 anbi12d 3anbi123d
+      raleqbidv csn cxp caddc cmpt ccom cprpair cprrec cprimrec cint df-primrec
+      c1 cab wss wceq id elabg biimpar intss1 syl eqsstrid ) AEGZHIUAUBZAGZDHDJ
+      UKUCKUDZAGZLZMAGZNAGZLZBJZCJZUEZAGZVJVKUFKZAGZVJVKUGKZAGZOZCAPZBAPZOZLZUH
+      VBFJZGZVDWCGZLZMWCGZNWCGZLZVLWCGZVNWCGZVPWCGZOZCWCPZBWCPZOZFULZUIZABCDFUJ
+      WBAWQGZWRAUMVAWSWAWPWAFAEWCAUNZWFVFWIVIWOVTWTWDVCWEVEWCAVBQWCAVDQRWTWGVGW
+      HVHWCAMQWCANQRWTWNVSBWCAWTUOZWTWMVRCWCAXAWTWJVMWKVOWLVQWCAVLQWCAVNQWCAVPQ
+      STTSUPUQAWQURUSUT $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d A s $.
+    $d V s $.
+    $( Membership in ` PartRec ` :  a set belongs to it if and only if it
+       belongs to every class closed as in ~ df-partrec .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    elpartrec $p |- ( A e. V -> ( A e. PartRec <-> A. s ( ( ( ( NN0 X. { 0
+        } ) e. s /\ ( n e. NN0 |-> ( n + 1 ) ) e. s ) /\ ( NC1st e. s /\ NC2nd
+        e. s ) /\ A. f e. s ( ( prMin ` f ) e. s /\ A. g e. s ( ( f o. g ) e. s
+        /\ ( f prPair g ) e. s /\ ( f prRec g ) e. s ) ) ) -> A e. s ) ) ) $=
+      ( cpartrec wcel cn0 cc0 csn cxp cv c1 caddc co cmpt wa w3a wral ccom cint
+      cnc1st cnc2nd cprmin cfv cprpair cprrec cab wi df-partrec eleq2i elintabg
+      wal bitrid ) AGHAIJKLFMZHDIDMNOPQUPHRUCUPHUDUPHRBMZUEUFUPHUQCMZUAUPHUQURU
+      GPUPHUQURUHPUPHSCUPTRBUPTSZFUIUBZHAEHUSAUPHUJFUNGUTABCDFUKULUSFAEUMUO $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The zero function belongs to ` PartRec ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    partrec0 $p |- ( NN0 X. { 0 } ) e. PartRec $=
+      ( vs vn vf vg cn0 cc0 csn cxp cpartrec wcel cv c1 caddc co cmpt wa cnc1st
+      w3a wral cvv cnc2nd cprmin cfv ccom cprpair cprrec wi simp1l ax-gen nn0ex
+      wal wb snex xpex elpartrec ax-mp mpbir ) EFGZHZIJZUSAKZJZBEBKLMNOVAJZPQVA
+      JUAVAJPZCKZUBUCVAJVEDKZUDVAJVEVFUENVAJVEVFUFNVAJRDVASPCVASZRVBUGZAUKZVHAV
+      BVCVDVGUHUIUSTJUTVIULEURUJFUMUNUSCDBTAUOUPUQ $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The successor function belongs to ` PartRec ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    partrecsuc $p |- ( n e. NN0 |-> ( n + 1 ) ) e. PartRec $=
+      ( vs vf vg cn0 cv c1 caddc cmpt cpartrec wcel cc0 csn cxp cnc1st w3a wral
+      co wa cvv cnc2nd cprmin cfv ccom cprpair cprrec wi simp1r ax-gen wb nn0ex
+      wal mptex elpartrec ax-mp mpbir ) AEAFGHRZIZJKZELMNBFZKZURUTKZSOUTKUAUTKS
+      ZCFZUBUCUTKVDDFZUDUTKVDVEUERUTKVDVEUFRUTKPDUTQSCUTQZPVBUGZBULZVGBVAVBVCVF
+      UHUIURTKUSVHUJAEUQUKUMURCDATBUNUOUP $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The first unpairing function belongs to ` PartRec ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    partrec1st $p |- NC1st e. PartRec $=
+      ( vs vn vf vg cnc1st cpartrec wcel cn0 cc0 csn cxp cv c1 caddc co cmpt wa
+      w3a wral cvv cnc2nd cprmin cfv cprpair cprrec wi simp2l ax-gen prlemnc1ex
+      ccom wal wb elpartrec ax-mp mpbir ) EFGZHIJKALZGBHBLMNOPUQGQZEUQGZUAUQGZQ
+      CLZUBUCUQGVADLZUJUQGVAVBUDOUQGVAVBUEOUQGRDUQSQCUQSZRUSUFZAUKZVDAURUSUTVCU
+      GUHETGUPVEULUIECDBTAUMUNUO $.
+  $}
+
+  ${
+    $d f g n s $.
+    $( The second unpairing function belongs to ` PartRec ` .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    partrec2nd $p |- NC2nd e. PartRec $=
+      ( vs vn vf vg cnc2nd cpartrec wcel cn0 cc0 csn cxp cv c1 caddc co cmpt wa
+      w3a wral cvv cnc1st cprmin cfv cprpair cprrec wi simp2r ax-gen prlemnc2ex
+      ccom wal wb elpartrec ax-mp mpbir ) EFGZHIJKALZGBHBLMNOPUQGQZUAUQGZEUQGZQ
+      CLZUBUCUQGVADLZUJUQGVAVBUDOUQGVAVBUEOUQGRDUQSQCUQSZRUTUFZAUKZVDAURUSUTVCU
+      GUHETGUPVEULUIECDBTAUMUNUO $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( Lemma for the closure of ` PartRec ` :  a class closed as in its
+       definition contains the composition, pairing and primitive recursion of
+       two members.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecopcl $p |- ( ( F e. PartRec /\ G e. PartRec ) -> ( ( ( ( NN0 X.
+        { 0 } ) e. s /\ ( n e. NN0 |-> ( n + 1 ) ) e. s ) /\ ( NC1st e. s /\
+        NC2nd e. s ) /\ A. f e. s ( ( prMin ` f ) e. s /\ A. g e. s ( ( f o. g
+        ) e. s /\ ( f prPair g ) e. s /\ ( f prRec g ) e. s ) ) ) -> ( ( F o. G
+        ) e. s /\ ( F prPair G ) e. s /\ ( F prRec G ) e. s ) ) ) $=
+      ( cpartrec wcel wa cn0 cv cprmin cfv ccom cprpair cprrec w3a wral eleq1d
+      co cc0 csn cxp caddc cmpt cnc1st cnc2nd wal elpartrec ibi 19.21bi adantll
+      c1 wi imp adantlr simp3 adantl wceq fveq2 coeq1 3anbi123d ralbidv anbi12d
+      oveq1 rspcva syl2anc simprd coeq2 oveq2 ex ) DGHZEGHZIZJUAUBUCFKZHCJCKUMU
+      DTUEVOHIZUFVOHUGVOHIZAKZLMZVOHZVRBKZNZVOHZVRWAOTZVOHZVRWAPTZVOHZQZBVORZIZ
+      AVORZQZDENZVOHZDEOTZVOHZDEPTZVOHZQZVNWLIZEVOHZDWANZVOHZDWAOTZVOHZDWAPTZVO
+      HZQZBVORZWSVMWLXAVLVMWLXAVMWLXAUNZFVMXJFUHEABCGFUIUJUKUOULWTDLMZVOHZXIWTD
+      VOHZWKXLXIIZVLWLXMVMVLWLXMVLWLXMUNZFVLXOFUHDABCGFUIUJUKUOUPWLWKVNVPVQWKUQ
+      URWJXNADVOVRDUSZVTXLWIXIXPVSXKVOVRDLUTSXPWHXHBVOXPWCXCWEXEWGXGXPWBXBVOVRD
+      WAVASXPWDXDVOVRDWAOVESXPWFXFVOVRDWAPVESVBVCVDVFVGVHXHWSBEVOWAEUSZXCWNXEWP
+      XGWRXQXBWMVOWAEDVISXQXDWOVOWAEDOVJSXQXFWQVOWAEDPVJSVBVFVGVK $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( The composition of two members of ` PartRec ` belongs to it.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecco $p |- ( ( F e. PartRec /\ G e. PartRec ) -> ( F o. G ) e.
+        PartRec ) $=
+      ( vs vn vf vg cpartrec wcel wa ccom cn0 cc0 cv co cprpair cprrec w3a wral
+      cvv elexd csn cxp c1 caddc cmpt cnc1st cnc2nd cprmin wi partrecopcl simp1
+      cfv wal syl6 alrimiv wb simpl simpr coexg syl2anc elpartrec syl mpbird )
+      AGHZBGHZIZABJZGHZKLUAUBCMZHDKDMUCUDNUEVIHIUFVIHUGVIHIEMZUHULVIHVJFMZJVIHV
+      JVKONVIHVJVKPNVIHQFVIRIEVIRQZVGVIHZUIZCUMZVFVNCVFVLVMABONVIHZABPNVIHZQVME
+      FDABCUJVMVPVQUKUNUOVFVGSHZVHVOUPVFASHBSHVRVFAGVDVEUQTVFBGVDVEURTABSSUSUTV
+      GEFDSCVAVBVC $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( The pairing ~ df-prpair of two members of ` PartRec ` belongs to it.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecpair $p |- ( ( F e. PartRec /\ G e. PartRec ) -> ( F prPair G )
+        e. PartRec ) $=
+      ( vs vn vf vg cpartrec wcel wa cn0 cc0 csn cv co ccom cprpair cprrec wral
+      w3a cvv cxp c1 caddc cmpt cnc1st cnc2nd cprmin cfv partrecopcl simp2 syl6
+      wi wal alrimiv wb ovex elpartrec ax-mp sylibr ) AGHBGHIZJKLUACMZHDJDMUBUC
+      NUDVAHIUEVAHUFVAHIEMZUGUHVAHVBFMZOVAHVBVCPNVAHVBVCQNVAHSFVARIEVARSZABPNZV
+      AHZULZCUMZVEGHZUTVGCUTVDABOVAHZVFABQNVAHZSVFEFDABCUIVJVFVKUJUKUNVETHVIVHU
+      OABPUPVEEFDTCUQURUS $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $d f g s G $.
+    $( The primitive recursion ~ df-prrec of two members of ` PartRec `
+       belongs to it.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecrec $p |- ( ( F e. PartRec /\ G e. PartRec ) -> ( F prRec G ) e.
+        PartRec ) $=
+      ( vs vn vf vg cpartrec wcel wa cn0 cc0 csn cv co ccom cprpair cprrec wral
+      w3a cvv cxp c1 caddc cmpt cnc1st cnc2nd cprmin cfv partrecopcl simp3 syl6
+      wi wal alrimiv wb ovex elpartrec ax-mp sylibr ) AGHBGHIZJKLUACMZHDJDMUBUC
+      NUDVAHIUEVAHUFVAHIEMZUGUHVAHVBFMZOVAHVBVCPNVAHVBVCQNVAHSFVARIEVARSZABQNZV
+      AHZULZCUMZVEGHZUTVGCUTVDABOVAHZABPNVAHZVFSVFEFDABCUIVJVKVFUJUKUNVETHVIVHU
+      OABQUPVEEFDTCUQURUS $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s F $.
+    $( The minimization ~ df-prmin of a member of ` PartRec ` belongs to it.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecmin1 $p |- ( F e. PartRec -> ( prMin ` F ) e. PartRec ) $=
+      ( vs vn vf vg cpartrec wcel cn0 cv co cprmin cfv ccom cprpair cprrec wral
+      wa w3a wi eleq1d cc0 csn cxp c1 caddc cnc1st cnc2nd wal elpartrec 19.21bi
+      cmpt ibi imp simp3 adantl wceq fveq2 coeq1 oveq1 3anbi123d ralbidv rspcva
+      anbi12d syl2anc simpld ex alrimiv cvv wb fvex ax-mp sylibr ) AFGZHUAUBUCB
+      IZGCHCIUDUEJUKVNGQZUFVNGUGVNGQZDIZKLZVNGZVQEIZMZVNGZVQVTNJZVNGZVQVTOJZVNG
+      ZRZEVNPZQZDVNPZRZAKLZVNGZSZBUHZWLFGZVMWNBVMWKWMVMWKQZWMAVTMZVNGZAVTNJZVNG
+      ZAVTOJZVNGZRZEVNPZWQAVNGZWJWMXEQZVMWKXFVMWKXFSZBVMXHBUHADECFBUIULUJUMWKWJ
+      VMVOVPWJUNUOWIXGDAVNVQAUPZVSWMWHXEXIVRWLVNVQAKUQTXIWGXDEVNXIWBWSWDXAWFXCX
+      IWAWRVNVQAVTURTXIWCWTVNVQAVTNUSTXIWEXBVNVQAVTOUSTUTVAVCVBVDVEVFVGWLVHGWPW
+      OVIAKVJWLDECVHBUIVKVL $.
+  $}
+
+  ${
+    $d f g n s $.
+    $d f g s S $.
+    $d s V $.
+    $( Minimality of ` PartRec ` :  it is contained in every set closed
+       under the operations of ~ df-partrec .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecmin $p |- ( ( S e. V /\ ( ( ( NN0 X. { 0 } ) e. S /\ ( n e. NN0
+        |-> ( n + 1 ) ) e. S ) /\ ( NC1st e. S /\ NC2nd e. S ) /\ A. f e. S ( (
+        prMin ` f ) e. S /\ A. g e. S ( ( f o. g ) e. S /\ ( f prPair g ) e. S
+        /\ ( f prRec g ) e. S ) ) ) ) -> PartRec C_ S ) $=
+      ( vs wcel cn0 cc0 cv co wa cnc1st cnc2nd w3a wral eleq2 anbi12d 3anbi123d
+      raleqbidv csn cxp caddc cmpt cprmin cfv ccom cprpair cprrec cpartrec cint
+      c1 cab df-partrec wss wceq id elabg biimpar intss1 syl eqsstrid ) AEGZHIU
+      AUBZAGZDHDJULUCKUDZAGZLZMAGZNAGZLZBJZUEUFZAGZVLCJZUGZAGZVLVOUHKZAGZVLVOUI
+      KZAGZOZCAPZLZBAPZOZLZUJVDFJZGZVFWHGZLZMWHGZNWHGZLZVMWHGZVPWHGZVRWHGZVTWHG
+      ZOZCWHPZLZBWHPZOZFUMZUKZABCDFUNWGAXDGZXEAUOVCXFWFXCWFFAEWHAUPZWKVHWNVKXBW
+      EXGWIVEWJVGWHAVDQWHAVFQRXGWLVIWMVJWHAMQWHANQRXGXAWDBWHAXGUQZXGWOVNWTWCWHA
+      VMQXGWSWBCWHAXHXGWPVQWQVSWRWAWHAVPQWHAVRQWHAVTQSTRTSURUSAXDUTVAVB $.
+  $}
+
+  ${
+    $( The unpairing function ` NC1st ` is a relation on the nonnegative
+       integers, see ~ df-nc1st .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlem1stss $p |- NC1st C_ ( NN0 X. NN0 ) $=
+      ( c1st cncpair ccnv ccom cn0 cxp df-nc1st cdm crn wrel wss ax-mp prlemncf
+      cnc1st wf frn eqsstri sstri cima eqtri relco relssdmrn dmcoss eqcomi cres
+      df-rn rnco2 dfdm4 wceq fdm eqtr3i imaeq2i df-ima f1stres xpss12 mp2an ) N
+      ABCZDZEEFZGURURHZURIZFZUSURJURVBKAUQUAURUBLUTEKVAEKVBUSKUTUQHZEAUQUCVCBIZ
+      EVDVCBUFUDUSEBOZVDEKMUSEBPLQRVAAUSUEZIZEVAAUSSZVGVAAUQIZSVHAUQUGVIUSABHZV
+      IUSBUHVEVJUSUIMUSEBUJLUKULTAUSUMTUSEVFOVGEKEEUNUSEVFPLQUTEVAEUOUPRQ $.
+  $}
+
+  ${
+    $( The unpairing function ` NC2nd ` is a relation on the nonnegative
+       integers, see ~ df-nc2nd .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlem2ndss $p |- NC2nd C_ ( NN0 X. NN0 ) $=
+      ( c2nd cncpair ccnv ccom cn0 cxp df-nc2nd cdm crn wrel wss ax-mp prlemncf
+      cnc2nd wf frn eqsstri sstri cima eqtri relco relssdmrn dmcoss eqcomi cres
+      df-rn rnco2 dfdm4 wceq fdm eqtr3i imaeq2i df-ima f2ndres xpss12 mp2an ) N
+      ABCZDZEEFZGURURHZURIZFZUSURJURVBKAUQUAURUBLUTEKVAEKVBUSKUTUQHZEAUQUCVCBIZ
+      EVDVCBUFUDUSEBOZVDEKMUSEBPLQRVAAUSUEZIZEVAAUSSZVGVAAUQIZSVHAUQUGVIUSABHZV
+      IUSBUHVEVJUSUIMUSEBUJLUKULTAUSUMTUSEVFOVGEKEEUNUSEVFPLQUTEVAEUOUPRQ $.
+  $}
+
+  ${
+    $( A value of the Cantor pairing function ~ df-ncpair is a nonnegative
+       integer or the empty set.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlemovcl $p |- ( A NCPair B ) e. ( NN0 u. { (/) } ) $=
+      ( cncpair co crn c0 csn cun wcel cn0 cop cfv df-ov fvrn0 eqeltri prlemncf
+      wss cxp wf ax-mp frn unss1 sseli ) ABCDZCEZFGZHZIUDJUFHZIUDABKZCLUGABCMCU
+      INOUGUHUDUEJQZUGUHQJJRZJCSUJPUKJCUATUEJUFUBTUCT $.
+  $}
+
+  ${
+    $d f g n $.
+    $( Lemma for ~ partrecex :  the set of relations from the nonnegative
+       integers to the nonnegative integers and the empty set is closed as in ~
+       df-partrec .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    prlembnd $p |- ( ( ( NN0 X. { 0 } ) e. ~P ( NN0 X. ( NN0 u. { (/) } ) )
+        /\ ( n e. NN0 |-> ( n + 1 ) ) e. ~P ( NN0 X. ( NN0 u. { (/) } ) ) ) /\
+        ( NC1st e. ~P ( NN0 X. ( NN0 u. { (/) } ) ) /\ NC2nd e. ~P ( NN0 X. (
+        NN0 u. { (/) } ) ) ) /\ A. f e. ~P ( NN0 X. ( NN0 u. { (/) } ) ) ( (
+        prMin ` f ) e. ~P ( NN0 X. ( NN0 u. { (/) } ) ) /\ A. g e. ~P ( NN0 X.
+        ( NN0 u. { (/) } ) ) ( ( f o. g ) e. ~P ( NN0 X. ( NN0 u. { (/) } ) )
+        /\ ( f prPair g ) e. ~P ( NN0 X. ( NN0 u. { (/) } ) ) /\ ( f prRec g )
+        e. ~P ( NN0 X. ( NN0 u. { (/) } ) ) ) ) ) $=
+      ( cn0 cc0 cxp wcel cv co cnc1st cnc2nd cfv wss ax-mp elpw mpbir sstri syl
+      wa cvv csn c0 cun cpw caddc cmpt cprmin ccom cprpair cprrec w3a wral 0nn0
+      c1 elun1 snssi xpss2 nn0ex snex xpex wf peano2nn0 fmpti fssxp ssun1 mptex
+      eqid prlem1stss prlemnc1ex prlem2ndss prlemnc2ex prminss fvex a1i cdm crn
+      pm3.2i cossxp simpr vex sylib dmss dmxpss sstrdi simpl rnss rnxpss xpss12
+      syl2anc sstrid coex sylibr cncpair wceq prpairval mp2an prlemovcl ssinss1
+      cin xpss1 eqsstrid ovex prrecss 3jca ralrimiva jca rgen 3pm3.2i ) DEUAZFZ
+      DDUBUAZUCZFZUDZGZCDCHZUNUEIZUFZXNGZSJXNGZKXNGZSAHZUGLZXNGZYBBHZUHZXNGZYBY
+      EUIIZXNGZYBYEUJIZXNGZUKZBXNULZSZAXNULXOXSXOXJXMMZXIXLMZYOEXLGZYPEDGYQUMED
+      XKUONEXLUPNXIXLDUQNXJXMDXIUREUSUTOPXSXRXMMXRDDFZXMDDXRVAXRYRMCDDXQXRXRVGX
+      PVBVCDDXRVDNDXLMYRXMMDXKVEDXLDUQNZQXRXMCDXQURVFOPVQXTYAXTJXMMJYRXMVHYSQJX
+      MVIOPYAKXMMKYRXMVJYSQKXMVKOPVQYNAXNYBXNGZYDYMYDYTYDYCXMMYCYRXMYBVLYSQYCXM
+      YBUGVMOPVNYTYLBXNYTYEXNGZSZYGYIYKUUBYFXMMYGUUBYFYEVOZYBVPZFZXMYBYEVRUUBUU
+      CDMUUDXLMUUEXMMUUBUUCXMVOZDUUBYEXMMZUUCUUFMUUBUUAUUGYTUUAVSYEXMBVTZOWAYEX
+      MWBRDXLWCZWDUUBUUDXMVPZXLUUBYBXMMZUUDUUJMUUBYTUUKYTUUAWEYBXMAVTZOWAZYBXMW
+      FRDXLWGWDUUCDUUDXLWHWIWJYFXMYBYEUULUUHWKOWLUUBYHXMMYIUUBYHCYBVOZUUCWSZXPY
+      BLZXPYELZWMIZUFZXMYBTGYETGYHUUSWNUULUUHCYBYETTWOWPUUBUUSUUOXLFZXMUUOXLUUS
+      VAUUSUUTMCUUOXLUURUUSUUSVGUURXLGXPUUOGUUPUUQWQVNVCUUOXLUUSVDNUUBUUODMZUUT
+      XMMUUBUUNDMUVAUUBUUNUUFDUUBUUKUUNUUFMUUMYBXMWBRUUIWDUUNUUCDWRRUUODXLWTRWJ
+      XAYHXMYBYEUIXBOWLYKUUBYKYJXMMYJYRXMYBYEXCYSQYJXMYBYEUJXBOPVNXDXEXFXGXH $.
+  $}
+
+  ${
+    $d f g n $.
+    $( The class of partial recursive functions ~ df-partrec is a set.  Its
+       members are relations from the nonnegative integers to the nonnegative
+       integers and the empty set, see ~ prlembnd .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    partrecex $p |- PartRec e. _V $=
+      ( vn vf vg cpartrec cn0 c0 csn cun cxp cpw wss cvv wcel cc0 cv co wa wral
+      w3a nn0ex c1 caddc cmpt cnc1st cnc2nd cprmin cfv ccom cprpair cprrec snex
+      unex xpex pwex prlembnd partrecmin mp2an ssex ax-mp ) DEEFGZHZIZJZKZDLMVC
+      LMENGIVCMAEAOUAUBPUCVCMQUDVCMUEVCMQBOZUFUGVCMVECOZUHVCMVEVFUIPVCMVEVFUJPV
+      CMSCVCRQBVCRSVDVBEVATEUTTFUKULUMUNZBCAUOVCBCALUPUQDVCVGURUS $.
+  $}
+
+  ${
+    $d f g n $.
+    $( Every primitive recursive function is partial recursive.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecsspartrec $p |- PrimRec C_ PartRec $=
+      ( vn vf vg cpartrec cvv wcel cn0 cc0 csn cxp cv c1 caddc co wa cnc1st w3a
+      cmpt wral pm3.2i cnc2nd ccom cprpair cprrec cprimrec partrecex partrecsuc
+      wss partrec0 partrec1st partrec2nd partrecco partrecpair partrecrec rgen2
+      3jca 3pm3.2i primrecmin mp2an ) DEFGHIJDFZAGAKLMNRDFZOZPDFZUADFZOZBKZCKZU
+      BDFZVFVGUCNDFZVFVGUDNDFZQZCDSBDSZQUEDUHUFVBVEVLUTVAUIAUGTVCVDUJUKTVKBCDDV
+      FDFVGDFOVHVIVJVFVGULVFVGUMVFVGUNUPUOUQDBCAEURUS $.
+  $}
+
+  ${
+    $( A primitive recursive function is partial recursive.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    primrecpartrec $p |- ( F e. PrimRec -> F e. PartRec ) $=
+      ( cprimrec cpartrec primrecsspartrec sseli ) BCADE $.
+  $}
+
+  ${
+    $( The class of primitive recursive functions ~ df-primrec is a set.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecex $p |- PrimRec e. _V $=
+      ( cprimrec cpartrec wss cvv wcel primrecsspartrec partrecex ssex ax-mp )
+      ABCADEFABGHI $.
+  $}
+
+  ${
+    $d f g n x $.
+    $d f g ph $.
+    $d x F $.
+    $d x ps $.
+    $d x ch $.
+    $d x th $.
+    $d x ta $.
+    $d x et $.
+    $d x ze $.
+    $d x si $.
+    $d x rh $.
+    $d x mu $.
+    $d x la $.
+    primrecind.1 $e |- ( x = ( NN0 X. { 0 } ) -> ( ph <-> ps ) ) $.
+    primrecind.2 $e |- ( x = ( n e. NN0 |-> ( n + 1 ) ) -> ( ph <-> ch ) ) $.
+    primrecind.3 $e |- ( x = NC1st -> ( ph <-> th ) ) $.
+    primrecind.4 $e |- ( x = NC2nd -> ( ph <-> ta ) ) $.
+    primrecind.5 $e |- ( x = f -> ( ph <-> et ) ) $.
+    primrecind.6 $e |- ( x = g -> ( ph <-> ze ) ) $.
+    primrecind.7 $e |- ( x = ( f o. g ) -> ( ph <-> si ) ) $.
+    primrecind.8 $e |- ( x = ( f prPair g ) -> ( ph <-> rh ) ) $.
+    primrecind.9 $e |- ( x = ( f prRec g ) -> ( ph <-> mu ) ) $.
+    primrecind.11 $e |- ( x = F -> ( ph <-> la ) ) $.
+    primrecind.12 $e |- ps $.
+    primrecind.13 $e |- ch $.
+    primrecind.14 $e |- th $.
+    primrecind.15 $e |- ta $.
+    primrecind.16 $e |- ( ( ( f e. PrimRec /\ g e. PrimRec ) /\ ( et /\ ze ) )
+      -> si ) $.
+    primrecind.17 $e |- ( ( ( f e. PrimRec /\ g e. PrimRec ) /\ ( et /\ ze ) )
+      -> rh ) $.
+    primrecind.18 $e |- ( ( ( f e. PrimRec /\ g e. PrimRec ) /\ ( et /\ ze ) )
+      -> mu ) $.
+    $( Induction on ` PrimRec ` :  a property that holds for the basic
+       functions and is preserved by the operations of ~ df-primrec holds for
+       every member.  Compare ~ nn0ind .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    primrecind $p |- ( F e. PrimRec -> la ) $=
+      ( cprimrec wcel crab wa cvv cn0 cc0 csn cv c1 caddc co cmpt cnc1st cnc2nd
+      cxp ccom cprpair cprrec w3a wss primrecex rabex primrec0 elrab primrecsuc
+      wral mpbir2an pm3.2i primrec1st primrec2nd simpl simpld jca primrecco syl
+      sylib simpr simprd syl2anc sylibr primrecpair primrecrec rgen2 primrecmin
+      3jca 3pm3.2i mp2an sseli ) PUNUOZXCKXCPALUNUPZUOXCKUQUNXDPXDURUOUSUTVAVIZ
+      XDUOZOUSOVBVCVDVEVFZXDUOZUQZVGXDUOZVHXDUOZUQZMVBZNVBZVJZXDUOZXMXNVKVEZXDU
+      OZXMXNVLVEZXDUOZVMZNXDVTMXDVTZVMUNXDVNALUNVOVPXIXLYBXFXHXFXEUNUOBVQUGABLX
+      EUNQVRWAXHXGUNUOCOVSUHACLXGUNRVRWAWBXJXKXJVGUNUODWCUIADLVGUNSVRWAXKVHUNUO
+      EWDUJAELVHUNTVRWAWBYAMNXDXDXMXDUOZXNXDUOZUQZXPXRXTYEXOUNUOZHUQXPYEYFHYEXM
+      UNUOZXNUNUOZUQZYFYEYGYHYEYGFYEYCYGFUQYCYDWEAFLXMUNUAVRWJZWFYEYHGYEYDYHGUQ
+      YCYDWKAGLXNUNUBVRWJZWFWGZXMXNWHWIYEYIFGUQZHYLYEFGYEYGFYJWLYEYHGYKWLWGZUKW
+      MWGAHLXOUNUCVRWNYEXQUNUOZIUQXRYEYOIYEYIYOYLXMXNWOWIYEYIYMIYLYNULWMWGAILXQ
+      UNUDVRWNYEXSUNUOZJUQXTYEYPJYEYIYPYLXMXNWPWIYEYIYMJYLYNUMWMWGAJLXSUNUEVRWN
+      WSWQWTXDMNOURWRXAXBAKLPUNUFVRWJWL $.
+  $}
+
+  ${
+    $d f g n x $.
+    $d f g ph $.
+    $d x F $.
+    $d x ps $.
+    $d x ch $.
+    $d x th $.
+    $d x ta $.
+    $d x et $.
+    $d x ze $.
+    $d x si $.
+    $d x rh $.
+    $d x mu $.
+    $d x la $.
+    $d x ka $.
+    partrecind.1 $e |- ( x = ( NN0 X. { 0 } ) -> ( ph <-> ps ) ) $.
+    partrecind.2 $e |- ( x = ( n e. NN0 |-> ( n + 1 ) ) -> ( ph <-> ch ) ) $.
+    partrecind.3 $e |- ( x = NC1st -> ( ph <-> th ) ) $.
+    partrecind.4 $e |- ( x = NC2nd -> ( ph <-> ta ) ) $.
+    partrecind.5 $e |- ( x = f -> ( ph <-> et ) ) $.
+    partrecind.6 $e |- ( x = g -> ( ph <-> ze ) ) $.
+    partrecind.7 $e |- ( x = ( f o. g ) -> ( ph <-> si ) ) $.
+    partrecind.8 $e |- ( x = ( f prPair g ) -> ( ph <-> rh ) ) $.
+    partrecind.9 $e |- ( x = ( f prRec g ) -> ( ph <-> mu ) ) $.
+    partrecind.10 $e |- ( x = ( prMin ` f ) -> ( ph <-> ka ) ) $.
+    partrecind.11 $e |- ( x = F -> ( ph <-> la ) ) $.
+    partrecind.12 $e |- ps $.
+    partrecind.13 $e |- ch $.
+    partrecind.14 $e |- th $.
+    partrecind.15 $e |- ta $.
+    partrecind.16 $e |- ( ( ( f e. PartRec /\ g e. PartRec ) /\ ( et /\ ze ) )
+      -> si ) $.
+    partrecind.17 $e |- ( ( ( f e. PartRec /\ g e. PartRec ) /\ ( et /\ ze ) )
+      -> rh ) $.
+    partrecind.18 $e |- ( ( ( f e. PartRec /\ g e. PartRec ) /\ ( et /\ ze ) )
+      -> mu ) $.
+    partrecind.19 $e |- ( ( f e. PartRec /\ et ) -> ka ) $.
+    $( Induction on ` PartRec ` :  a property that holds for the basic
+       functions and is preserved by the operations of ~ df-partrec holds for
+       every member.  Compare ~ nn0ind .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    partrecind $p |- ( F e. PartRec -> la ) $=
+      ( cpartrec wcel crab wa cvv cn0 cc0 csn cv c1 caddc co cmpt cnc1st cnc2nd
+      cxp cprmin cfv ccom cprpair cprrec w3a wss partrecex rabex partrec0 elrab
+      mpbir2an partrecsuc pm3.2i partrec1st partrec2nd biimpi simpl partrecmin1
+      syl jca sylibr sylib simpld simpr partrecco simprd partrecpair partrecrec
+      wral syl2anc 3jca ralrimiva rgen 3pm3.2i partrecmin mp2an sseli ) QUQURZX
+      KKXKQAMUQUSZURXKKUTUQXLQXLVAURVBVCVDVLZXLURZPVBPVEVFVGVHVIZXLURZUTZVJXLUR
+      ZVKXLURZUTZNVEZVMVNZXLURZYAOVEZVOZXLURZYAYDVPVHZXLURZYAYDVQVHZXLURZVRZOXL
+      XBZUTZNXLXBZVRUQXLVSAMUQVTWAXQXTYNXNXPXNXMUQURBWBUIABMXMUQRWCWDXPXOUQURCP
+      WEUJACMXOUQSWCWDWFXRXSXRVJUQURDWGUKADMVJUQTWCWDXSVKUQUREWHULAEMVKUQUAWCWD
+      WFYMNXLYAXLURZYCYLYOYAUQURZFUTZYCYOYQAFMYAUQUBWCZWIYQYBUQURZLUTYCYQYSLYQY
+      PYSYPFWJYAWKWLUPWMALMYBUQUGWCWNWLYOYKOXLYOYDXLURZUTZYFYHYJUUAYEUQURZHUTYF
+      UUAUUBHUUAYPYDUQURZUTZUUBUUAYPUUCUUAYPFUUAYOYQYOYTWJYRWOZWPUUAUUCGUUAYTUU
+      CGUTYOYTWQAGMYDUQUCWCWOZWPWMZYAYDWRWLUUAUUDFGUTZHUUGUUAFGUUAYPFUUEWSUUAUU
+      CGUUFWSWMZUMXCWMAHMYEUQUDWCWNUUAYGUQURZIUTYHUUAUUJIUUAUUDUUJUUGYAYDWTWLUU
+      AUUDUUHIUUGUUIUNXCWMAIMYGUQUEWCWNUUAYIUQURZJUTYJUUAUUKJUUAUUDUUKUUGYAYDXA
+      WLUUAUUDUUHJUUGUUIUOXCWMAJMYIUQUFWCWNXDXEWMXFXGXLNOPVAXHXIXJAKMQUQUHWCWOW
+      S $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

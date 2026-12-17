@@ -301056,6 +301056,106 @@ $)
       FUGUIQABCFEHIRSUKUFUJTUEUFUGUIUABCDEGHUCUBUD $.
   $}
 
+  ${
+    unitexpb.b $e |- B = ( Base ` R ) $.
+    unitexpb.un $e |- U = ( Unit ` R ) $.
+    unitexpb.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    $( In a commutative ring, a positive power of an element is a unit iff
+       the element is a unit.  Mathlib states it for monoids.  Compare ~
+       unitexpne0 .  Ported from theorem "isUnit__pow__iff" in Lean's Mathlib
+       (Mathlib.Algebra.Group.Commute.Units).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    unitexpb $p |- ( ( R e. CRing /\ X e. B /\ N e. NN ) -> ( ( N .^ X ) e.
+        U <-> X e. U ) ) $=
+      ( wcel co c1 wa cfv wceq syl cn0 eqid syl3anc simpr ccrg cmin cmulr caddc
+      cn w3a cc simp3 nncnd npcan1 oveq1d cmgp cmnd crg simp1 crngringd ringmgp
+      nnm1nn0 simp2 mgpbas mgpplusg mulgnn0p1 eqtr3d eleq1d wb unitmulclb bitrd
+      mulgnn0cl biimpd syl6 csubmnd unitsubm adantr nnnn0d submmulgcl ex impbid
+      ) BUAJZFAJZEUEJZUFZEFDKZCJZFCJZWAWCELUBKZFDKZCJZWDMZWDWAWCWHWAWCWFFBUCNZK
+      ZCJZWHWAWBWJCWAWELUDKZFDKZWBWJWAWLEFDWAEUGJWLEOWAEVRVSVTUHZUIEUJPUKWABULN
+      ZUMJZWEQJZVSWMWJOWABUNJZWPWABVRVSVTUOZUPZBWOWORZUQPZWAVTWQWNEURPZVRVSVTUS
+      ZAWIDWOWEFABWOXAGUTZIBWIWOXAWIRZVAVBSVCVDWAVRWFAJZVSWKWHVEWSWAWPWQVSXGXBX
+      CXDADWOWEFXEIVHSXDABWICWFFHXFGVFSVGVIWGWDTVJWAWDWCWAWDMCWOVKNJZEQJZWDWCWA
+      XHWDWAWRXHWTBCWOHXAVLPVMWAXIWDWAEWNVNVMWAWDTCDWOEFIVOSVPVQ $.
+  $}
+
+  ${
+    irredexp.i $e |- I = ( Irred ` R ) $.
+    irredexp.b $e |- B = ( Base ` R ) $.
+    irredexp.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
+    irredexp.r $e |- ( ph -> R e. CRing ) $.
+    irredexp.x $e |- ( ph -> X e. B ) $.
+    irredexp.n0 $e |- ( ph -> N e. NN0 ) $.
+    irredexp.n1 $e |- ( ph -> N =/= 1 ) $.
+    $( In a commutative ring, a power of an element with an exponent other
+       than one is not irreducible.  Mathlib states it for monoids.  Compare ~
+       irrednsq .  Ported from theorem "not__irreducible__pow" in Lean's
+       Mathlib (Mathlib.Algebra.Group.Irreducible.Lemmas).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    irredexp $p |- ( ph -> -. ( N .^ X ) e. I ) $=
+      ( wcel co wceq c1 adantr syl cn wn cc0 wa cui cfv cmin wo cmulr cmgp cmnd
+      cn0 crg crngringd ringmgp simpr nnm1nn0 mgpbas mulgnn0cl syl3anc caddc cc
+      eqid nncnd npcan1 oveq1d mgpplusg mulgnn0p1 eqtr3d eqeltrrd irredmul ccrg
+      wb wne neneqd nn1m1nn ord mpd unitexpb biimpd idd mpbird irrednu pm2.65da
+      jaod cur irred1 ringidval mulg0 eqtrd eleq1d mtbird elnn0 sylib mpjaodan
+      ) AFUAOZFGDPZEOZUBFUCQZAWPUDZWRWQCUEUFZOZWTWRUDZXBGXAOZXCFRUGPZGDPZXAOZXD
+      UHZXDXCXFBOZGBOZXFGCUIUFZPZEOXHWTXIWRWTCUJUFZUKOZXEULOZXJXIWTCUMOZXNAXPWP
+      ACKUNZSCXMXMVCZUOTZWTWPXOAWPUPZFUQTZAXJWPLSZBDXMXEGBCXMXRIURZJUSUTSWTXJWR
+      YBSZXCWQXLEWTWQXLQWRWTXERVAPZGDPZWQXLWTYEFGDWTFVBOYEFQWTFXTVDFVETVFWTXNXO
+      XJYFXLQXSYAYBBXKDXMXEGYCJCXKXMXRXKVCZVGVHUTVISWTWRUPZVJBCXKXAEXFGHIXAVCZY
+      GVKUTXCXGXDXDXCXGXDXCCVLOZXJXEUAOZXGXDVMWTYJWRAYJWPKSSZYDWTYKWRWTFRQZUBYK
+      WTFRAFRVNWPNSVOWTYMYKWTWPYMYKUHXTFVPTVQVRSBCXADXEGIYIJVSUTVTXCXDWAWEVRXCY
+      JXJWPXBXDVMYLYDWTWPWRXTSBCXADFGIYIJVSUTWBXCWRXBUBYHCXAEWQHYIWCTWDAWSUDZWR
+      CWFUFZEOZAYPUBZWSAXPYQXQCYOEHYOVCZWGTSYNWQYOEYNWQUCGDPZYOYNFUCGDAWSUPVFYN
+      XJYSYOQAXJWSLSBDXMGYOYCCYOXMXRYRWHJWITWJWKWLAFULOWPWSUHMFWMWNWO $.
+  $}
+
+  ${
+    $d z B $.
+    $d z I $.
+    $d z R $.
+    $d z U $.
+    $d z X $.
+    $d z Y $.
+    $d z ph $.
+    $d z .x. $.
+    $d z .|| $.
+    irredsqdvds.i $e |- I = ( Irred ` R ) $.
+    irredsqdvds.b $e |- B = ( Base ` R ) $.
+    irredsqdvds.un $e |- U = ( Unit ` R ) $.
+    irredsqdvds.t $e |- .x. = ( .r ` R ) $.
+    irredsqdvds.d $e |- .|| = ( ||r ` R ) $.
+    irredsqdvds.r $e |- ( ph -> R e. CRing ) $.
+    irredsqdvds.xi $e |- ( ph -> X e. I ) $.
+    irredsqdvds.y $e |- ( ph -> Y e. B ) $.
+    irredsqdvds.dv $e |- ( ph -> ( Y .x. Y ) .|| X ) $.
+    $( In a commutative ring, an element whose square divides an irreducible
+       element is a unit.  Compare ~ irrednsq .  Ported from theorem
+       "Irreducible.isUnit__of__mul__self__dvd" in Lean's Mathlib
+       (Mathlib.Algebra.Prime.Defs).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    irredsqdvds $p |- ( ph -> Y e. U ) $=
+      ( co wcel vz cv wceq wrex wbr wa dvdsr sylib simprd wo ad2antrr crngringd
+      ccrg simplr ringcld crngcomd ringassd eqtr3d simpr eqtrd eqeltrd irredmul
+      syl3anc idd wb unitmulclb biimpd syl6 jaod mpd ex rexlimdva ) AUAUBZIIESZ
+      ESZHUCZUABUDZIFTZAVNBTZVQAVNHCUEVSVQUFRUABCDEVNHKNMUGUHUIAVPVRUABAVMBTZUF
+      ZVPVRWAVPUFZVRVMIESZFTZUJZVRWBIBTZWCBTIWCESZGTWEAWFVTVPQUKZWBBDEVMIKMWBDA
+      DUMTZVTVPOUKZULZAVTVPUNZWHUOZWBWGHGWBWGVOHWBWCIESWGVOWBBDEWCIKMWJWMWHUPWB
+      BDEVMIIKMWKWLWHWHUQURWAVPUSUTAHGTVTVPPUKVABDEFGIWCJKLMVBVCWBVRVRWDWBVRVDW
+      BWDVMFTZVRUFZVRWBWDWOWBWIVTWFWDWOVEWJWLWHBDEFVMILMKVFVCVGWNVRUSVHVIVJVKVL
+      VJ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

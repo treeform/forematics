@@ -2,7 +2,7 @@
 
 Forematics started with the [14 December 2026 edition of set.mm](https://github.com/metamath/set.mm/blob/e731dd2f4a0ef7c8832721de78656c9a12c0b9d2/set.mm).
 The first table records contributions imported before the foundation split.
-The [first imports after the split](#additional-proofs-after-the-foundation-split) and [later public proofs](#further-proofs-from-public-metamath-databases) are listed separately.
+See the [first batch after the split](#additional-proofs-after-the-foundation-split), [second batch](#further-proofs-from-public-metamath-databases) and [third batch](#public-proofs-of-order-arithmetic-algebra-and-logic) for subsequent imports.
 Each revision links to the source used for the port. The counts cover 7,421
 new `$p` entries, including supporting lemmas. They exclude existing proofs
 moved to the main library so that other contributors can use them.
@@ -189,3 +189,55 @@ The 154 historical proofs include results that appeared in several editions. For
 To keep contributor mathboxes independent, some proofs expand steps by Alan Sare (`ad5ant12`), Norman Megill (`nf-syl6reqr`, `nf-syl5reqr`, `nf-syl6rbbr`), Richard Penner (`onnoxp`, `onnoxpg`) and Rohan Ridenour (`rr-elrnmpt3d`). Steven Nguyen’s least-positive-real hypothesis stays local to the results that use it.
 
 Forematics, Metamath and mmverify.py verified the resulting 61,560 proofs. Metamath also checked markup and mathbox independence. A separate comparison against the core, optional extensions and quarantine checked for repeated statements up to variable renaming.
+
+## Public proofs of order, arithmetic, algebra and logic
+
+This batch adds 327 proofs, including supporting lemmas, to [the core at 5474b49](https://github.com/treeform/forematics/commit/5474b49faf4b5a0bfabee3f2e3d139335b940e15). The linked revisions identify the source of each group. Individual statements retain their contributor and revision credits.
+
+### Results from iset.mm
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Order and limits (`rebtwn2z`, `recvguniq`), finite sums (`seqf1og`), ring modules, polynomials, roots (`rpcxproot`), the zero product principle (`dichmul0or`) and “all some” quantifiers (`ralsmd`) | Mario Carneiro, Jim Kingdon, Stefan O’Rear, Matthew House, Peter Mazsa, Alexander van der Vekens, Thierry Arnoux and David A. Wheeler | 96 | [iset.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/iset.mm) |
+| Existence of conditional classes (`iset-ifelpwund`, `iset-ifexd`) | Benoit Jubin | 2 | [iset.mm · fea6a5e](https://github.com/metamath/set.mm/blob/fea6a5e1e41b212f959e2c1c7586a09d705fb59c/iset.mm) |
+| Bounding a rational number by consecutive integers and taking suprema of integer sets (`qbtwnzlemex`, `zsssupcl`) | Jim Kingdon | 4 | [iset.mm · 3122344](https://github.com/metamath/set.mm/blob/31223447224f1faa385b97a04aa8b00ee8c76c8e/iset.mm) |
+| Operations on equivalence classes of ordered pairs (`ovec`) | Norman Megill, with revisions by David Abernethy and Mario Carneiro | 1 | [iset.mm · e299e79](https://github.com/metamath/set.mm/blob/e299e79ae43678279574f843ebedf5827afdf2ec/iset.mm) |
+| Restricted quantification, indexed intersections and ordered pairs (`iset-iinconstm`, `opexv`) | Jim Kingdon, Norman Megill and Mario Carneiro | 8 | [iset.mm · 9f23d3c](https://github.com/metamath/set.mm/blob/9f23d3c6785de5e28c6fdf42e67d18a2044d6eb0/iset.mm) |
+| Predicate calculus, existential uniqueness (`eu3`) and conditional derivations in the study of `ax-12` | Norman Megill, Raph Levien, Gérard Lang and Andrew Salmon | 36 | [iset.mm · e15d99c](https://github.com/metamath/set.mm/blob/e15d99c7e7da9d98a43de0005a21fb37fd0ff71f/iset.mm) |
+| Quantifier inferences (`iset-19.9d`, `iset-exdistrf`) | Norman Megill and Mario Carneiro | 2 | [iset.mm · 968e44b](https://github.com/metamath/set.mm/blob/968e44b1b11c4c2c87d25507fc971ea06745ac0d/iset.mm) |
+
+All 149 ports from the [Intuitionistic Logic Explorer](https://us.metamath.org/ileuni/mmil.html) preserve the conclusions, hypotheses and mandatory distinct-variable conditions in the source. In early revisions the typecode for set variables was `set`. Here it is `setvar`. Thirty labels received the `iset-` prefix to avoid collisions. For instance, Jim Kingdon’s `iset-ressbasid` concerns the base of a restriction. Alexander van der Vekens’ `ressbasid` concerns the structure itself.
+
+The proofs run in the classical core. The port uses existing results such as `lttri2` and `lelttr` for real order, `ressbas` for structure restrictions and `cxpefd` for complex powers. It expands source abbreviations for stability and decidability, and uses verified inequality arguments for intermediate steps involving apartness. The three `a12study` results are conditional statements about formulas from the 2018 edition. Their hypotheses are local to the proofs.
+
+### Archived set.mm results
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Structure restriction, matrix entries and matrix–vector products (`mamuvecfv`) | Alexander van der Vekens | 4 | [set.mm 24-Dec-2018 · 5d25fb8](https://github.com/metamath/set.mm/blob/5d25fb808227a4f43e424dbbd564b04433a1680d/set.mm) |
+| Explicit finite support in internal direct products (`dprdffi`), implication and universal quantification (`bj-alrimh`) | Mario Carneiro and Benoit Jubin | 9 | [set.mm 5-May-2019 · 7662640](https://github.com/metamath/set.mm/blob/7662640e11b0a0b344e986aed7ff852094b6f85a/set.mm) |
+| Word lengths (`ccatws1lenrev`) and one-based simplex coordinates (`hist-k0004ss2`) | Richard Penner, Alexander van der Vekens and Stefan O'Rear | 6 | [set.mm 14-Oct-2021 · c14e61c](https://github.com/metamath/set.mm/blob/c14e61c9b7dffa24619f7a6471fa09af7e237afb/set.mm) |
+| Ordered pairs, paths and cycles in simple graphs (`fvmptopab1`, `constr3cycllem1`) | Alexander van der Vekens | 44 | [set.mm · c8211c9](https://github.com/metamath/set.mm/blob/c8211c92c8f7bb98225a43e53883e0e835221887/set.mm) |
+| Order, restrictions and bounds of surreal numbers (`sltgtso`, `nosino`) | Scott Fenton | 11 | [set.mm · 2bbfecc](https://github.com/metamath/set.mm/blob/2bbfecc047a10df1618f3c3dc2cfef6afd0f0732/set.mm) |
+| Equality of subwords and closed walks grouped by starting vertex (`swrdeq`, `clwwlksnun`) | Alexander van der Vekens | 16 | [set.mm · 51b7db1](https://github.com/metamath/set.mm/blob/51b7db1f8009a24609adab5e772352c4016bc331/set.mm) |
+| Bijections between representations of closed walks (`clwwlknonclwlknonf1olem`, `dlwwlknonclwlknonf1olem2`) | Alexander van der Vekens | 2 | [set.mm · 08f50ed](https://github.com/metamath/set.mm/blob/08f50edabeecf89248d5919002721837afd1daee/set.mm) |
+| Interchanging variables in a formula (`wl-ich`) | Wolf Lammen | 6 | [set.mm · 94d3908](https://github.com/metamath/set.mm/blob/94d3908299847bf9cee0c84a9af7fc5274e21cc4/set.mm) |
+| Subalgebras and substitution in multivariate polynomial rings (`selvval2lem3`) | Steven Nguyen | 3 | [set.mm · 2abb346](https://github.com/metamath/set.mm/blob/2abb346dd3329350893d71c1ad94702e9c24a0f3/set.mm) |
+| A sufficient condition for a left ideal (`dflidl2lem`) and complex multiplication (`ovmul`) | Alexander van der Vekens and Gino Giotto | 2 | [set.mm · 7dabe6a](https://github.com/metamath/set.mm/blob/7dabe6af25be264575dab13d3e80cb21dbe8f495/set.mm) |
+| Lemmas on well-ordering indexed unions (`weiunlem1`, `weiunfrlem2`) | Matthew House | 4 | [set.mm · 8d5e180](https://github.com/metamath/set.mm/blob/8d5e1809ef1ec938e92a9f8f8157e4ae66febe9a/set.mm) |
+| Justifying definitions and substitution (`just2-df`, `just3-df`, `stdpc4lem`) | Wolf Lammen, drawing on Benoit Jubin’s proof for `stdpc4lem` | 3 | [set.mm · 2ac6b82](https://github.com/metamath/set.mm/blob/2ac6b82e58da865e01bc16fa397db9896508d75d/set.mm) |
+
+### Contributor forks and other databases
+
+| Selected results | Contributors | Proofs | CC0 source |
+| --- | --- | ---: | --- |
+| Natural ordinal sums and products, order bounds and ordinal transitivity (`nadd12d`, `nmuladdel3rd`, `ontr1d`) | Scott Fenton | 19 | [SiddharthSivasubramaniyam/set.mm · 2c15812](https://github.com/SiddharthSivasubramaniyam/set.mm/blob/2c1581250a61f36592e565bcee3296116334e351/set.mm) · [CC0](https://github.com/SiddharthSivasubramaniyam/set.mm/blob/2c1581250a61f36592e565bcee3296116334e351/LICENSE) |
+| Dyadic fractions and real numbers in the surreals (`ltpw2s`, `z12reno`, `elreno3`, `recut2`) | Scott Fenton | 9 | [lukemurphy147/set.mm · 9e019fc](https://github.com/lukemurphy147/set.mm/blob/9e019fc7ba4e4c59fb3fe443de91e40e0a340e95/set.mm) · [CC0](https://github.com/lukemurphy147/set.mm/blob/9e019fc7ba4e4c59fb3fe443de91e40e0a340e95/LICENSE) |
+| Bounds and converse formulas for transitive closure (`ttrclub`, `brttrcl3`, `brcnvttrclcnv`) | Scott Fenton | 4 | [lukemurphy147/set.mm · 37cd8c8](https://github.com/lukemurphy147/set.mm/blob/37cd8c81737aa2e794282399837b77096f2b8486/set.mm) · [CC0](https://github.com/lukemurphy147/set.mm/blob/37cd8c81737aa2e794282399837b77096f2b8486/LICENSE) |
+| Weak deduction, symmetric difference, ordered pairs and relations (`nf-dedt`, `nf-symdifeq12`, `nf-brssetsn`) | Scott Fenton, Norman Megill and set.mm contributors, with proof shortenings by Eric Schmidt and Andrew Salmon | 28 | [nf.mm · 1bc863b](https://github.com/metamath/set.mm/blob/1bc863b01ac1731c577ee98cfc82cd588c8a24f6/nf.mm) |
+| Representing functions and operations by their values (`nf-dffn5`, `nf-fov`) and restricting relations (`nf-coires1`) | Frédéric Liné, Scott Fenton and set.mm contributors | 7 | [nf.mm · e94e36e](https://github.com/metamath/set.mm/blob/e94e36ea62e1f731378f7dfecd9c11f6a167c4f4/nf.mm) |
+| Disjunction elimination with implication and negation (`bspr30`) | Boris Shminke, using Giovanni Mascellani’s `contrd` | 1 | [free-for-metamath · 510e4e9](https://github.com/inpefess/free-for-metamath/blob/510e4e995680a88630e37b542773f730e07e87ab/classical/propositional-theorems.mm) |
+
+The 35 New Foundations proofs use the core’s definitions of symmetric difference, ordered pairs, Cartesian products and composition. The ports expand helper proofs by Norman Megill (`nf-syl5rbbr`, `nf-syl6reqr` and `nf-syl6rbbr`) and Giovanni Mascellani (`contrd`) to keep contributor mathboxes independent.
+
+Forematics, Metamath and mmverify.py verified all 61,951 proofs in this revision. Metamath checked the markup and mathbox independence. The comparison against the prior core, optional editions and quarantine found no duplicate statements up to variable renaming. The batch adds no axioms, definitions or symbols.

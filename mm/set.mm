@@ -279216,6 +279216,318 @@ $)
   $}
 
   ${
+    $( The identity permutation moves no point.  Ported from theorem
+       "Equiv.Perm.supportFinset__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mvdresi $p |- dom ( ( _I |` A ) \ _I ) = (/) $=
+      ( cid cres cdif cdm c0 wceq eqid wfn wb fnresi fnnfpeq0 ax-mp mpbir ) BAC
+      ZBDEFGZOOGZOHOAIPQJAKAOLMN $.
+  $}
+
+  ${
+    $( A permutation moves the image of a point if and only if it moves the
+       point.  Compare ~ f1omvdmvd .  Ported from theorem
+       "Equiv.Perm.apply__mem__supportFinset" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1omvdfvb $p |- ( ( F : A -1-1-onto-> A /\ X e. A ) -> ( ( F ` X ) e.
+        dom ( F \ _I ) <-> X e. dom ( F \ _I ) ) ) $=
+      ( wf1o wcel wa cfv cid cdif cdm wne wfn wb simpl f1ofn wf syl2anc fnelnfp
+      syl wceq f1of simpr ffvelcdm f1of1 f1fveq syl12anc necon3bid bitrd bitr4d
+      wf1 ) AABDZCAEZFZCBGZBHIJZEZUNCKZCUOEZUMUPUNBGZUNKZUQUMBALZUNAEZUPUTMUMUK
+      VAUKULNZAABOSZUMAABPZULVBUMUKVEVCAABUASUKULUBZAACBUCQZABUNRQUMUSUNUNCUMAA
+      BUJZVBULUSUNTUNCTMUMUKVHVCAABUDSVGVFAAUNCBUEUFUGUHUMVAULURUQMVDVFABCRQUI
+      $.
+  $}
+
+  ${
+    $( If the points moved by ` F ` are disjoint from those moved by ` G `
+       and from those moved by ` H ` , then they are disjoint from those moved
+       by the composite ` ( G o. H ) ` .  Mathlib's disjointness of
+       permutations is disjointness of these sets.  Ported from theorem
+       "Equiv.Perm.Disjoint.mul__right" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Disjoint).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mvdcodisj2 $p |- ( ( ( dom ( F \ _I ) i^i dom ( G \ _I ) ) = (/) /\ (
+        dom ( F \ _I ) i^i dom ( H \ _I ) ) = (/) ) -> ( dom ( F \ _I ) i^i dom
+        ( ( G o. H ) \ _I ) ) = (/) ) $=
+      ( cid cdif cdm cin c0 wceq wa cun ccom un00 indi eqeq1i bitr4i biimpi wss
+      mvdco sslin ax-mp sseq0 mpan syl ) ADEFZBDEFZGZHIUECDEFZGZHIJZUEUFUHKZGZH
+      IZUEBCLDEFZGZHIZUJUMUJUGUIKZHIUMUGUIMULUQHUEUFUHNOPQUOULRZUMUPUNUKRURBCSU
+      NUKUETUAUOULUBUCUD $.
+  $}
+
+  ${
+    $( If the points moved by ` F ` and those moved by ` G ` are both
+       disjoint from those moved by ` H ` , then so are those moved by ` ( F o.
+       G ) ` .  Compare ~ mvdcodisj2 .  Ported from theorem
+       "Equiv.Perm.Disjoint.mul__left" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Disjoint).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mvdcodisj1 $p |- ( ( ( dom ( F \ _I ) i^i dom ( H \ _I ) ) = (/) /\ (
+        dom ( G \ _I ) i^i dom ( H \ _I ) ) = (/) ) -> ( dom ( ( F o. G ) \ _I
+        ) i^i dom ( H \ _I ) ) = (/) ) $=
+      ( cid cdif cdm cin c0 wceq wa ccom incom eqeq1i mvdcodisj2 syl2anb eqtrid
+      ) ADEFZCDEFZGZHIZBDEFZRGZHIZJABKDEFZRGRUDGZHUDRLTRQGZHIRUAGZHIUEHIUCSUFHQ
+      RLMUBUGHUARLMCABNOP $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x G $.
+    $( The points moved by a composite of two permutations with disjoint
+       sets of moved points are the points moved by either.  Compare ~ mvdco .
+       Ported from theorem "Equiv.Perm.Disjoint.supportFinset__mul" in Lean's
+       Mathlib (Mathlib.GroupTheory.Perm.Support.Finset.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mvdcodisj $p |- ( ( F : A -1-1-onto-> A /\ G : A -1-1-onto-> A /\ ( dom
+        ( F \ _I ) i^i dom ( G \ _I ) ) = (/) ) -> dom ( ( F o. G ) \ _I ) = (
+        dom ( F \ _I ) u. dom ( G \ _I ) ) ) $=
+      ( vx wf1o cid cdif cdm cin c0 wceq w3a ccom cun wss wcel wa wn sylib ex
+      mvdco a1i cv wxo simpl1 simpl2 wo simpr elun simpl3 disjel imnan syl xor2
+      wi sylanbrc f1omvdco3 syl3anc ssrdv eqssd ) AABEZAACEZBFGHZCFGHZIJKZLZBCM
+      FGHZVCVDNZVGVHOVFBCUAUBVFDVHVGVFDUCZVHPZVIVGPZVFVJQZVAVBVIVCPZVIVDPZUDZVK
+      VAVBVEVJUEVAVBVEVJUFVLVMVNUGZVMVNQRZVOVLVJVPVFVJUHVIVCVDUISVLVEVQVAVBVEVJ
+      UJVEVMVNRZUOVQVEVMVRVCVDVIUKTVMVNULSUMVMVNUNUPABCVIUQURTUSUT $.
+  $}
+
+  ${
+    $( A composite of two permutations with disjoint sets of moved points
+       fixes a point if and only if both permutations fix it.  Ported from
+       theorem "Equiv.Perm.Disjoint.mul__apply__eq__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Disjoint).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1ofvcodisj $p |- ( ( ( F : A -1-1-onto-> A /\ G : A -1-1-onto-> A /\ (
+        dom ( F \ _I ) i^i dom ( G \ _I ) ) = (/) ) /\ X e. A ) -> ( ( ( F o. G
+        ) ` X ) = X <-> ( ( F ` X ) = X /\ ( G ` X ) = X ) ) ) $=
+      ( wf1o cid cdif cdm wceq wcel wa cfv wn wfn wne syl2anc f1ofn syl fnelnfp
+      wb cin c0 w3a simpl1 simpl2 f1oco simpr necon2bbid wo cun simpl mvdcodisj
+      ccom eleq2d elun bitrdi notbid ioran bitrd anbi12d bitr4d ) AABEZAACEZBFG
+      HZCFGHZUAUBIZUCZDAJZKZDBCUMZLZDIZDVDJZMZDVEJZMZKZDBLZDIZDCLZDIZKVIVLDVJFG
+      HZJZMZVQVIWCVKDVIVJANZVHWCVKDOTVIAAVJEZWEVIVBVCWFVBVCVFVHUDZVBVCVFVHUEZAA
+      ABCUFPAAVJQRVGVHUGZAVJDSPUHVIWDVMVOUIZMVQVIWCWJVIWCDVDVEUJZJWJVIWBWKDVIVG
+      WBWKIVGVHUKABCULRUNDVDVEUOUPUQVMVOURUPUSVIVSVNWAVPVIVMVRDVIBANZVHVMVRDOTV
+      IVBWLWGAABQRWIABDSPUHVIVOVTDVICANZVHVOVTDOTVIVCWMWHAACQRWIACDSPUHUTVA $.
+  $}
+
+  ${
+    $( A composite of two permutations with disjoint sets of moved points is
+       the identity if and only if both permutations are.  Ported from theorem
+       "Equiv.Perm.Disjoint.mul__eq__one__iff" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Disjoint).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1ocodisjid $p |- ( ( F : A -1-1-onto-> A /\ G : A -1-1-onto-> A /\ (
+        dom ( F \ _I ) i^i dom ( G \ _I ) ) = (/) ) -> ( ( F o. G ) = ( _I |` A
+        ) <-> ( F = ( _I |` A ) /\ G = ( _I |` A ) ) ) ) $=
+      ( wf1o cid cdif cdm cin c0 wceq w3a ccom cres wa wfn simp1 f1ofn fnnfpeq0
+      wb syl simp2 f1oco syl2anc cun mvdcodisj eqeq1d un00 bitr4di bitr3d bitrd
+      anbi12d ) AABDZAACDZBEFGZCEFGZHIJZKZBCLZEAMZJZUNIJZUOIJZNZBUSJZCUSJZNUQUR
+      EFGZIJZUTVCUQURAOZVGUTSUQAAURDZVHUQULUMVIULUMUPPZULUMUPUAZAAABCUBUCAAURQT
+      AURRTUQVGUNUOUDZIJVCUQVFVLIABCUEUFUNUOUGUHUIUQVAVDVBVEUQBAOZVAVDSUQULVMVJ
+      AABQTABRTUQCAOZVBVESUQUMVNVKAACQTACRTUKUJ $.
+  $}
+
+  ${
+    $( The number of points moved by a composite of two permutations of a
+       finite set with disjoint sets of moved points is the sum of the numbers
+       of points moved by each.  Ported from theorem
+       "Equiv.Perm.Disjoint.card__supportFinset__mul" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashmvdcodisj $p |- ( ( ( A e. Fin /\ F : A -1-1-onto-> A /\ G : A
+        -1-1-onto-> A ) /\ ( dom ( F \ _I ) i^i dom ( G \ _I ) ) = (/) ) -> ( #
+        ` dom ( ( F o. G ) \ _I ) ) = ( ( # ` dom ( F \ _I ) ) + ( # ` dom ( G
+        \ _I ) ) ) ) $=
+      ( cfn wcel wf1o w3a cid cdif cdm wceq chash cfv syl wss difss ax-mp f1odm
+      dmss sseqtrid cin c0 wa ccom cun caddc simpl2 simpl3 simpr 3jca mvdcodisj
+      co fveq2d simpl1 ssfi syl2anc hashun syl3anc eqtrd ) ADEZAABFZAACFZGZBHIZ
+      JZCHIZJZUAUBKZUCZBCUDHIJZLMVEVGUEZLMZVELMVGLMUFULZVIVJVKLVIVAVBVHGVJVKKVI
+      VAVBVHUTVAVBVHUGZUTVAVBVHUHZVCVHUIZUJABCUKNUMVIVEDEZVGDEZVHVLVMKVIUTVEAOV
+      QUTVAVBVHUNZVIBJZVEAVDBOVEVTOBHPVDBSQVIVAVTAKVNAABRNTAVEUOUPVIUTVGAOVRVSV
+      ICJZVGAVFCOVGWAOCHPVFCSQVIVBWAAKVOAACRNTAVGUOUPVPVEVGUQURUS $.
+  $}
+
+  ${
+    $( A permutation moves no point if and only if it is the identity.
+       Compare ~ fnnfpeq0 .  Ported from theorem
+       "Equiv.Perm.card__supportFinset__eq__zero" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashmvd0 $p |- ( ( A e. V /\ F : A -1-1-onto-> A ) -> ( ( # ` dom ( F \
+        _I ) ) = 0 <-> F = ( _I |` A ) ) ) $=
+      ( wcel wf1o wa cid cdif cdm chash cfv cc0 wceq c0 cres cvv wss difss syl
+      wb dmss ax-mp simpr f1odm sseqtrid simpl ssexg syl2anc wfn f1ofn fnnfpeq0
+      hasheq0 bitrd ) ACDZAABEZFZBGHZIZJKLMZURNMZBGAOMZUPURPDZUSUTTUPURAQUNVBUP
+      BIZURAUQBQURVCQBGRUQBUAUBUPUOVCAMUNUOUCZAABUDSUEUNUOUFURACUGUHURPULSUPBAU
+      IZUTVATUPUOVEVDAABUJSABUKSUM $.
+  $}
+
+  ${
+    $( A permutation moves at most one point if and only if it is the
+       identity.  Compare ~ f1omvd2le .  Ported from theorem
+       "Equiv.Perm.card__supportFinset__le__one" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashmvdle1 $p |- ( ( A e. V /\ F : A -1-1-onto-> A ) -> ( ( # ` dom ( F
+        \ _I ) ) <_ 1 <-> F = ( _I |` A ) ) ) $=
+      ( wcel wa cid cdm c1 cle wbr wceq clt cxr c2 cvv wss syl 1xr ex cc0 chash
+      wf1o cdif cfv cres wn difss dmss ax-mp simpr f1odm sseqtrid simpl syl2anc
+      wne ssexg hashxrcl adantr f1omvd2le 3expa 1lt2 jctil wi 2re rexri mp3an12
+      xrltletr sylc wb xrltnle mpan mpbid necon4ad hashmvd0 biimpar 0le1 impbid
+      eqbrtrdi ) ACDZAABUBZEZBFUCZGZUAUDZHIJZBFAUEZKZWAWEBWFWABWFUOZWEUFZWAWHEZ
+      HWDLJZWIWJWDMDZHNLJZNWDIJZEZWKWAWLWHWAWCODZWLWAWCAPVSWPWABGZWCAWBBPWCWQPB
+      FUGWBBUHUIWAVTWQAKVSVTUJAABUKQULVSVTUMWCACUPUNWCOUQQURZWJWNWMVSVTWHWNABCU
+      SUTVAVBHMDZNMDWLWOWKVCRNVDVEHNWDVGVFVHWJWLWKWIVIZWRWSWLWTRHWDVJVKQVLSVMWA
+      WGWEWAWGEWDTHIWAWDTKWGABCVNVOVPVRSVQ $.
+  $}
+
+  ${
+    hashmvd2.t $e |- T = ( pmTrsp ` D ) $.
+    hashmvd2.r $e |- R = ran T $.
+    $( A permutation of a finite set moves exactly two points if and only if
+       it is a transposition.  Compare ~ pmtrfb .  Ported from theorem
+       "Equiv.Perm.card__supportFinset__eq__two" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Finset.Card).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    hashmvd2 $p |- ( ( D e. Fin /\ F : D -1-1-onto-> D ) -> ( ( # ` dom ( F
+        \ _I ) ) = 2 <-> F e. R ) ) $=
+      ( cfn wcel wa cid cdm chash cfv c2 wceq c2o wss ax-mp syl syl2anc cvv cen
+      wf1o cdif wbr hash2 eqeq2i simpl difss dmss simpr f1odm sseqtrid ssfi com
+      wb 2onn nnfi a1i hashen bitr3id elex jca biantrurd bitrd w3a pmtrfb bitri
+      df-3an bitr4di ) AGHZAADUCZIZDJUDZKZLMZNOZAUAHZVLIZVOPUBUEZIZDBHZVMVQVTWA
+      VQVPPLMZOZVMVTWCNVPUFUGVMVOGHZPGHZWDVTUPVMVKVOAQWEVKVLUHZVMDKZVOAVNDQVOWH
+      QDJUIVNDUJRVMVLWHAOVKVLUKZAADULSUMAVOUNTWFVMPUOHWFUQPURRUSVOPUTTVAVMVSVTV
+      MVRVLVMVKVRWGAGVBSWIVCVDVEWBVRVLVTVFWAABCDEFVGVRVLVTVIVHVJ $.
+  $}
+
+  ${
+    $( Two permutations move disjoint sets of points if and only if their
+       conjugates by the same permutation do.  Compare ~ f1omvdconj .  Ported
+       from theorem "Equiv.Perm.disjoint__conj" in Lean's Mathlib
+       (Mathlib.GroupTheory.Perm.Support.Disjoint).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    f1omvdconjdisj $p |- ( ( F : A --> A /\ H : A --> A /\ G : A
+        -1-1-onto-> A ) -> ( ( dom ( ( ( G o. F ) o. `' G ) \ _I ) i^i dom ( (
+        ( G o. H ) o. `' G ) \ _I ) ) = (/) <-> ( dom ( F \ _I ) i^i dom ( H \
+        _I ) ) = (/) ) ) $=
+      ( wf wf1o w3a ccom ccnv cid cdif cdm cin wceq cima f1omvdconj syl2anc syl
+      c0 wss simp1 simp3 simp2 ineq12d f1ocnv f1ofun imain eqtr4d eqeq1d wfn wb
+      wfun f1ofn inss1 difss dmss ax-mp fdm sseqtrid sstrid fnimaeq0 bitrd ) AA
+      BEZAADEZAACFZGZCBHCIZHJKLZCDHVGHJKLZMZSNCBJKZLZDJKLZMZOZSNZVNSNZVFVJVOSVF
+      VJCVLOZCVMOZMZVOVFVHVRVIVSVFVCVEVHVRNVCVDVEUAZVCVDVEUBZABCPQVFVDVEVIVSNVC
+      VDVEUCWBADCPQUDVFVGULZVOVTNVFAAVGFZWCVFVEWDWBAACUERAAVGUFRVLVMCUGRUHUIVFC
+      AUJZVNATVPVQUKVFVEWEWBAACUMRVFVNVLAVLVMUNVFBLZVLAVKBTVLWFTBJUOVKBUPUQVFVC
+      WFANWAAABURRUSUTAVNCVAQVB $.
+  $}
+
+  ${
+    pmtrffvfv.t $e |- T = ( pmTrsp ` D ) $.
+    pmtrffvfv.r $e |- R = ran T $.
+    $( Applying a transposition twice to a point gives the point back.
+       Pointwise form of ~ pmtrfinv .  Ported from theorem
+       "Equiv.swap__apply__self" in Lean's Mathlib (Mathlib.Logic.Equiv.Basic).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrffvfv $p |- ( ( F e. R /\ Z e. D ) -> ( F ` ( F ` Z ) ) = Z ) $=
+      ( wcel cfv ccnv wceq pmtrfcnv fveq1d adantr wf1o pmtrff1o f1ocnvfv1 sylan
+      wa eqtr3d ) DBHZEAHZSEDIZDJZIZUCDIZEUAUEUFKUBUAUCUDDABCDFGLMNUAAADOUBUEEK
+      ABCDFGPAAEDQRT $.
+  $}
+
+  ${
+    pmtrffveqb.t $e |- T = ( pmTrsp ` D ) $.
+    pmtrffveqb.r $e |- R = ran T $.
+    $( A transposition maps ` Z ` to ` W ` if and only if it maps ` W ` to `
+       Z ` .  Compare ~ nvofveqb .  Ported from theorem
+       "Equiv.swap__apply__eq__iff" in Lean's Mathlib
+       (Mathlib.Logic.Equiv.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrffveqb $p |- ( ( F e. R /\ Z e. D /\ W e. D ) -> ( ( F ` Z ) = W
+        <-> Z = ( F ` W ) ) ) $=
+      ( wcel w3a cfv wceq ccnv wf1o pmtrff1o f1ocnvfvb syl3an1 pmtrfcnv fveq1d
+      wb 3ad2ant1 eqeq1d bitrd eqcom bitrdi ) DBIZFAIZEAIZJZFDKELZEDKZFLZFUKLUI
+      UJEDMZKZFLZULUFAADNUGUHUJUOTABCDGHOAAFEDPQUIUNUKFUFUGUNUKLUHUFEUMDABCDGHR
+      SUAUBUCUKFUDUE $.
+  $}
+
+  ${
+    pmtrprfvne.t $e |- T = ( pmTrsp ` D ) $.
+    $( The transposition of two distinct points moves exactly those two
+       points.  Pointwise form of ~ pmtrmvd .  Ported from theorem
+       "Equiv.swap__apply__ne__self__iff" in Lean's Mathlib
+       (Mathlib.Logic.Equiv.Basic).  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    pmtrprfvne $p |- ( ( D e. V /\ ( X e. D /\ Y e. D /\ X =/= Y ) /\ Z e.
+        D ) -> ( ( ( T ` { X , Y } ) ` Z ) =/= Z <-> ( Z = X \/ Z = Y ) ) ) $=
+      ( wcel wne w3a cpr cfv wceq wo cid cdif wb syl2anc syl syl3anc cdm wfn wf
+      wss c2o cen wbr simp1 simp2 simp1d simp2d prssi enpr2 pmtrf simp3 fnelnfp
+      ffn pmtrmvd eleq2d bitr3d elprg bitrd ) ACHZDAHZEAHZDEIZJZFAHZJZFDEKZBLZL
+      FIZFVJHZFDMFEMNZVIFVKOPUAZHZVLVMVIVKAUBZVHVPVLQVIAAVKUCZVQVIVCVJAUDZVJUEU
+      FUGZVRVCVGVHUHZVIVDVEVSVIVDVEVFVCVGVHUIZUJVIVDVEVFWBUKDEAULRZVIVGVTWBDEAA
+      UMSZAVJBCGUNTAAVKUQSVCVGVHUOZAVKFUPRVIVOVJFVIVCVSVTVOVJMWAWCWDAVJBCGURTUS
+      UTVIVHVMVNQWEFDEAVASVB $.
+  $}
+
+  ${
     pmtrdifel.t $e |- T = ran ( pmTrsp ` ( N \ { K } ) ) $.
     pmtrdifel.r $e |- R = ran ( pmTrsp ` N ) $.
     ${

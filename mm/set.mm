@@ -683521,6 +683521,938 @@ $)
   $}
 
 
+$( Begin $[ set-algorithm-tools.mm $] $)
+
+$(
+###############################################################################
+  SEQUENCES, PRODUCTS AND ALGORITHMS
+###############################################################################
+$)
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Sequences and finite products for algorithm analysis
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+$( Begin $[ set-ta-fibonacci.mm $] $)
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Sequences defined by strong recursion
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c seqstr $.
+
+  $( Sequences defined by strong recursion. $)
+  csseq $a class seqstr $.
+
+  ${
+    $d m f x y $.
+    $( Define a builder for sequences by strong recursion, i.e., by computing
+       the value of the n-th element of the sequence from all preceding
+       elements and not just the previous one.  (Contributed by Thierry Arnoux,
+       21-Apr-2019.) $)
+    df-sseq $a |- seqstr = ( m e. _V , f e. _V |-> ( m u. ( lastS o.
+      seq ( # ` m ) ( ( x e. _V , y e. _V |-> ( x ++ <" ( f ` x ) "> ) ) ,
+      ( NN0 X. { ( m ++ <" ( f ` m ) "> ) } ) ) ) ) ) $.
+  $}
+
+  ${
+    iwrdsplit.s $e |- ( ph -> S e. _V ) $.
+    iwrdsplit.f $e |- ( ph -> F : NN0 --> S ) $.
+    iwrdsplit.n $e |- ( ph -> N e. NN0 ) $.
+    $( Lemma for ~ sseqp1 .  (Contributed by Thierry Arnoux, 25-Apr-2019.) $)
+    subiwrd $p |- ( ph -> ( F |` ( 0 ..^ N ) ) e. Word S ) $=
+      ( cc0 cfzo co cres wf cword wcel cn0 wss fzo0ssnn0 fssres sylancl iswrdi
+      syl ) AHDIJZBCUBKZLZUCBMNAOBCLUBOPUDFDQOBUBCRSBDUCTUA $.
+
+    $( Length of a subword of an infinite word.  (Contributed by Thierry
+       Arnoux, 25-Apr-2019.) $)
+    subiwrdlen $p |- ( ph -> ( # ` ( F |` ( 0 ..^ N ) ) ) = N ) $=
+      ( cc0 cfzo co cres chash cfv wfn wceq cn0 wss ffnd fzo0ssnn0 syl hashfzo0
+      fnssres sylancl hashfn wcel eqtrd ) ACHDIJZKZLMZUGLMZDAUHUGNZUIUJOACPNUGP
+      QUKAPBCFRDSPUGCUBUCUGUHUDTADPUEUJDOGDUATUF $.
+
+    $( Lemma for ~ sseqp1 .  (Contributed by Thierry Arnoux, 25-Apr-2019.)
+       (Proof shortened by AV, 14-Oct-2022.) $)
+    iwrdsplit $p |- ( ph -> ( F |` ( 0 ..^ ( N + 1 ) ) )
+      = ( ( F |` ( 0 ..^ N ) ) ++ <" ( F ` N ) "> ) ) $=
+      ( cc0 c1 co cfzo cres cfv cpfx cs1 cconcat wcel wceq cle cfz cmin clsw c0
+      caddc chash cword wne cn0 1nn0 a1i nn0addcld subiwrd wbr cr 1re nn0addge2
+      sylancr subiwrdlen breqtrrd wb wrdlenge1n0 mpbird pfxlswccat syl2anc 1cnd
+      syl nn0cnd mvrraddd oveq2d nn0fz0 sylib wa elfz0add imp syl21anc eleqtrrd
+      pfxres wss fzossfzop1 resabs1 3syl 3eqtrd lsw fveq2d fzonn0p1 fvres s1eqd
+      oveq12d eqtr3d ) ACHDIUDJZKJZLZWLUEMZIUAJZNJZWLUBMZOZPJZWLCHDKJZLZDCMZOZP
+      JAWLBUFZQZWLUCUGZWRWLRABCWJEFADIGIUHQZAUIUJZUKZULZAXEIWMSUMZAIWJWMSAIUNQD
+      UHQZIWJSUMUOGIDUPUQABCWJEFXHURZUSAXDXEXJUTXIBWLVAVFVBBWLVCVDAWOWTWQXBPAWO
+      WLDNJZWLWSLZWTAWNDWLNAWMDIADGVGAVEXLVHZVIAXDDHWMTJZQXMXNRXIADHWJTJZXPAXKX
+      FDHDTJQZDXQQZGXGAXKXRGDVJVKXKXFVLXRXSDIDVMVNVOAWMWJHTXLVIVPBWLDVQVDAXKWSW
+      KVRXNWTRGDVSCWSWKVTWAWBAWPXAAWPWNWLMZDWLMZXAAXDWPXTRXIWLXCWCVFAWNDWLXOWDA
+      XKDWKQYAXARGDWEDWKCWFWAWBWGWHWI $.
+  $}
+
+  ${
+    $d f m x y F $.  $d f m x y M $.  $d f m x y ph $.
+    sseqval.1 $e |- ( ph -> S e. _V ) $.
+    sseqval.2 $e |- ( ph -> M e. Word S ) $.
+    sseqval.3 $e |- W = ( Word S i^i ( `' # " ( ZZ>= ` ( # ` M ) ) ) ) $.
+    sseqval.4 $e |- ( ph -> F : W --> S ) $.
+    $( Value of the strong sequence builder function.  The set ` W ` represents
+       here the words of length greater than or equal to the lenght of the
+       initial sequence ` M ` .  (Contributed by Thierry Arnoux,
+       21-Apr-2019.) $)
+    sseqval $p |- ( ph -> ( M seqstr F ) = ( M u. ( lastS o. seq ( # ` M ) ( (
+      x e. _V , y e. _V |-> ( x ++ <" ( F ` x ) "> ) ) ,
+      ( NN0 X. { ( M ++ <" ( F ` M ) "> ) } ) ) ) ) ) $=
+      ( vm vf cvv clsw cfv cconcat co chash wcel cs1 cmpo cn0 csn cxp cseq ccom
+      cv cun csseq df-sseq a1i wa simprl fveq2d w3a simp1rr fveq1d s1eqd oveq2d
+      wceq mpoeq3dva simprr fveq12d oveq12d sneqd xpeq2d seqeq123d coeq2d cword
+      uneq12d elex syl ccnv cuz cima wrdexg inex1g 3syl eqeltrid fexd wfun cmin
+      cin c1 df-lsw funmpt2 seqex cofunexg syl2anc unexg ovmpod ) ALMFENNLUHZOB
+      CNNBUHZWNMUHZPZUAZQRZUBZUCWMWMWOPZUAZQRZUDZUEZWMSPZUFZUGZUIZFOBCNNWNWNEPZ
+      UAZQRZUBZUCFFEPZUAZQRZUDZUEZFSPZUFZUGZUIZUJNUJLMNNXHUBVAABCMLUKULAWMFVAZW
+      OEVAZUMUMZWMFXGXTAYBYCUNZYDXFXSOYDWSXLXDXQXEXRYDWMFSYEUOYDBCNNWRXKYDWNNTZ
+      CUHNTZUPZWQXJWNQYHWPXIYHWNWOEYBYCAYFYGUQURUSUTVBYDXCXPUCYDXBXOYDWMFXAXNQY
+      EYDWTXMYDWMFWOEAYBYCVCYEVDUSVEVFVGVHVIVKAFDVJZTFNTZIFYIVLVMZAGDNEKAGYISVN
+      XRVOPVPZWDZNJADNTYINTYMNTHDNVQYIYLNVRVSVTWAAYJXTNTZYANTYKAOWBZXSNTZYNYOAB
+      NWNSPWEWCRWNPOBWFWGULYPAXLXQXRWHULOXSNWIWJFXTNNWKWJWL $.
+
+    ${
+      sseqfv1.4 $e |- ( ph -> N e. ( 0 ..^ ( # ` M ) ) ) $.
+      $( Value of the strong sequence builder function at one of its initial
+         values.  (Contributed by Thierry Arnoux, 21-Apr-2019.) $)
+      sseqfv1 $p |- ( ph -> ( ( M seqstr F ) ` N ) = ( M ` N ) ) $=
+        ( vx co cfv clsw cvv wfn wcel syl a1i vy csseq cs1 cconcat cmpo cn0 csn
+        cv cxp chash cseq ccom cun sseqval fveq1d cc0 cfzo cuz wceq cword wrdfn
+        cin c0 crn wss c1 cmin fvex df-lsw fnmpti cz lencl nn0zd seqfn ssv fnco
+        syl3anc fzouzdisj fvun1 syl112anc eqtrd ) AEDCUBMZNEDOLUAPPLUHZWCCNUCUD
+        MUEZUFDDCNUCUDMUGUIZDUJNZUKZULZUMZNZEDNZAEWBWIALUABCDFGHIJUNUOADUPWFUQM
+        ZQZWHWFURNZQZWLWNVBVCUSZEWLRWJWKUSADBUTRZWMHBDVASAOPQZWGWNQZWGVDZPVEZWO
+        WRALPWCUJNVFVGMZWCNOXBWCVHLVIVJTAWFVKRWSAWFAWQWFUFRHBDVLSVMWDWEWFVNSXAA
+        WTVOTPWNOWGVPVQWPAUPWFVRTKWLWNDWHEVSVTWA $.
+    $}
+
+    $( A strong recursive sequence is a function over the nonnegative integers.
+       (Contributed by Thierry Arnoux, 23-Apr-2019.) $)
+    sseqfn $p |- ( ph -> ( M seqstr F ) Fn NN0 ) $=
+      ( vx vy co cn0 wfn clsw cvv cfv cc0 wcel a1i csseq cv cs1 cconcat csn cxp
+      cmpo chash cseq ccom cun cfzo cuz cword wrdfn syl crn c1 cmin fvex df-lsw
+      wss fnmpti cz lencl nn0zd seqfn 3syl ssv fnco syl3anc cin fzouzdisj fnund
+      c0 wceq sseqval nn0uz elnn0uz fzouzsplit sylbi eqtrid fneq12d mpbird ) AD
+      CUALZMNDOJKPPJUBZWFCQUCUDLUGZMDDCQUCUDLUEUFZDUHQZUIZUJZUKZRWIULLZWIUMQZUK
+      ZNAWMWNDWKADBUNSZDWMNGBDUOUPAOPNZWJWNNZWJUQZPVBZWKWNNWQAJPWFUHQURUSLZWFQO
+      XAWFUTJVAVCTAWPWIVDSWRGWPWIBDVEZVFWGWHWIVGVHWTAWSVITPWNOWJVJVKWMWNVLVOVPA
+      RWIVMTVNAMWOWEWLAJKBCDEFGHIVQAMRUMQZWOVRAWPWIMSZXCWOVPZGXBXDWIXCSXEWIVSRW
+      IVTWAVHWBWCWD $.
+
+    $( Lemma for ~ sseqf amd ~ sseqp1 .  (Contributed by Thierry Arnoux,
+       25-Apr-2019.) $)
+    sseqmw $p |- ( ph -> M e. W ) $=
+      ( cword chash ccnv cfv cuz cima cin cvv wcel elex syl cz lencl nn0zd uzid
+      3syl cn0 cpnf csn cun wf wfn wa wb hashf ffn elpreima mp2b sylanbrc elind
+      eleqtrrdi ) ADBJZKLDKMZNMZOZPEAVAVDDGADQRZVBVCRZDVDRZADVARZVEGDVASTAVHVBU
+      ARVFGVHVBBDUBUCVBUDUEQUFUGUHUIZKUJKQUKVGVEVFULUMUNQVIKUOQDVCKUPUQURUSHUT
+      $.
+
+    $d a b x y F $.  $d a b x y M $.  $d w S $.  $d a b w x y W $.
+    $d a b w x y ph $.
+    $( A strong recursive sequence is a function over the nonnegative integers.
+       (Contributed by Thierry Arnoux, 23-Apr-2019.)  (Proof shortened by AV,
+       7-Mar-2022.) $)
+    sseqf $p |- ( ph -> ( M seqstr F ) : NN0 --> S ) $=
+      ( cn0 co wf chash cfv clsw cvv c0 wceq wcel wa vx vy vw va csseq cc0 cfzo
+      vb cuz cun cv cs1 cconcat cmpo csn cxp cseq ccom cin cword wrdf cdif cres
+      syl cdm wral vex a1i cmin fvex df-lsw dmmpti eleqtrrdi eldifsn ccnv inss1
+      c1 wne cima eqsstri sseli lswcl sylan sylbi adantl jca ralrimiva wfn wfun
+      wb fnmpti fnfun ffvresb mp2b sylibr eqid cz lencl nn0zd ovex simpr adantr
+      elnn0uz sylib uztrn syl2anc nn0uz fvconst2g sseqmw ffvelcdmd s1cld ccatcl
+      sylancr caddc ccatws1len uzid peano2uz 3syl eqeltrd ffn elpreima sylanbrc
+      cpnf hashf elind eqidd simprl fveq2d s1eqd oveq12d ovmpod eldifi ad2antrl
+      ccatws1n0 sselid eleqtrdi elin2d simpl2im seqf fco2 fzouzdisj fun sseqval
+      syl21anc fzouzsplit eqtrid unidm eqcomd feq123d mpbird ) AJBDCUEKZLUFDMNZ
+      UGKZUULUINZUJZBBUJZDOUAUBPPUAUKZUUQCNZULZUMKZUNZJDDCNZULZUMKZUOUPZUULUQZU
+      RZUJZLZAUUMBDLZUUNBUVGLZUUMUUNUSQRZUVIADBUTZSZUVJGBDVAVDAEQUOZVBZBOUVPVCL
+      ZUUNUVPUVFLUVKAUCUKZOVEZSZUVRONBSZTZUCUVPVFZUVQAUWBUCUVPAUVRUVPSZTZUVTUWA
+      UWEUVRPUVSUVRPSUWEUCVGVHUAPUUQMNVQVIKZUUQNZOUWFUUQVJZUAVKZVLVMUWDUWAAUWDU
+      VRESZUVRQVRZTUWAUVREQVNUWJUVRUVMSUWKUWAEUVMUVREUVMMVOUUNVSZUSZUVMHUVMUWLV
+      PVTZWABUVRWBWCWDWEWFWGOPWHOWIUVQUWCWJUAPUWGOUWHUWIWKPOWLUCUVPBOWMWNWOAUDU
+      HUVAUVPUVEUULUUNUUNWPAUVNUULWQSZGUVNUULBDWRZWSVDZAUDUKZUUNSZTZUWRUVENZUVD
+      UVPUWTUVDPSZUWRJSUXAUVDRDUVCUMWTZUWTUWRUFUINZJUWTUWSUULUXDSZUWRUXDSAUWSXA
+      UWTUULJSZUXEAUXFUWSAUVNUXFGUWPVDXBUULXCZXDUULUWRUFXEXFXGVMJUVDUWRPXHXMUWT
+      UVDESZUVDQVRZUVDUVPSAUXHUWSAUVDUWMEAUVMUWLUVDAUVNUVCUVMSUVDUVMSGAUVBBAEBD
+      CIABCDEFGHIXIXJXKBDUVCXLXFAUXBUVDMNZUUNSZUVDUWLSZUXBAUXCVHAUXJUULVQXNKZUU
+      NAUVNUXJUXMRGBDUVBXOVDAUWOUULUUNSUXMUUNSUWQUULXPUULUULXQXRXSPJYCUOUJZMLZM
+      PWHZUXLUXBUXKTWJYDPUXNMXTZPUVDUUNMYAWNYBYEHVMXBAUXIUWSAUVNUXIGBDUVBYNVDXB
+      UVDEQVNYBXSAUWRUVPSZUHUKZUVPSZTZTZUWRUXSUVAKUWRUWRCNZULZUMKZUVPUYBUAUBUWR
+      UXSPPUUTUYEUVAPUYBUVAYFUYBUUQUWRRZUBUKUXSRZTTZUUQUWRUUSUYDUMUYBUYFUYGYGZU
+      YHUURUYCUYHUUQUWRCUYIYHYIYJUWRPSZUYBUDVGVHUXSPSUYBUHVGVHUYEPSZUYBUWRUYDUM
+      WTVHZYKUYBUYEESUYEQVRZUYEUVPSUYBUYEUWMEUYBUVMUWLUYEUYBUWRUVMSZUYDUVMSUYEU
+      VMSUYBEUVMUWRUWNUXRUWRESAUXTUWREUVOYLZYMZYOUYBUYCBUYBEBUWRCAEBCLUYAIXBUYP
+      XJXKBUWRUYDXLXFUYBUYKUYEMNZUUNSZUYEUWLSZUYLUYBUYQUWRMNZVQXNKZUUNUYBUYNUYQ
+      VUARUXRUYNAUXTUXREUVMUWRUWNUYOYOYMZBUWRUYCXOVDUYBUYJUYTUUNSZVUAUUNSUYBUWR
+      UWLSZUYJVUCTZUYBUVMUWLUWRUYBUWREUWMUYPHYPYQUXOUXPVUDVUEWJYDUXQPUWRUUNMYAW
+      NXDUULUYTXQYRXSUXOUXPUYSUYKUYRTWJYDUXQPUYEUUNMYAWNYBYEHVMUYBUYNUYMVUBBUWR
+      UYCYNVDUYEEQVNYBXSYSUUNUVPBOUVFYTXFUVLAUFUULUUAVHUUMUUNBBDUVGUUBUUDAJUUOB
+      UUPUUKUVHAUAUBBCDEFGHIUUCAJUXDUUOXGAUVNUXFUXDUUORZGUWPUXFUXEVUFUXGUFUULUU
+      EWDXRUUFAUUPBUUPBRABUUGVHUUHUUIUUJ $.
+
+    $d i F $.  $d i M $.  $d i S $.  $d i ph $.
+    $( The first elements in the strong recursive sequence are the sequence
+       initializer.  (Contributed by Thierry Arnoux, 23-Apr-2019.) $)
+    sseqfres $p |- ( ph -> ( ( M seqstr F ) |` ( 0 ..^ ( # ` M ) ) ) = M ) $=
+      ( vi csseq co cc0 chash cfv wceq wcel adantr cn0 wfn cfzo cres cv wral wa
+      cvv cword wf simpr sseqfv1 ralrimiva wss wb sseqfn syl fzo0ssnn0 fvreseq1
+      wrdfn a1i syl21anc mpbird ) ADCKLZMDNOZUALZUBDPZJUCZVBOVFDOPZJVDUDZAVGJVD
+      AVFVDQZUEBCDVFEABUFQVIFRADBUGQZVIGRHAEBCUHVIIRAVIUIUJUKAVBSTDVDTZVDSULZVE
+      VHUMABCDEFGHIUNAVJVKGBDURUOVLAVCUPUSJSVDVBDUQUTVA $.
+
+    ${
+      $d a b x y F $.  $d a b x y M $.  $d a b x y ph $.
+      sseqfv2.4 $e |- ( ph -> N e. ( ZZ>= ` ( # ` M ) ) ) $.
+      $( Value of the strong sequence builder function.  (Contributed by
+         Thierry Arnoux, 21-Apr-2019.) $)
+      sseqfv2 $p |- ( ph -> ( ( M seqstr F ) ` N ) = ( lastS ` ( seq ( # ` M )
+        ( ( x e. _V , y e. _V |-> ( x ++ <" ( F ` x ) "> ) ) ,
+        ( NN0 X. { ( M ++ <" ( F ` M ) "> ) } ) ) ` N ) ) ) $=
+        ( co cfv clsw cvv wfn wcel syl va vb csseq cs1 cconcat cmpo cn0 csn cxp
+        cv chash cseq ccom cun sseqval fveq1d cc0 cfzo cuz cin wceq cword wrdfn
+        c0 crn wss c1 cmin fvex df-lsw fnmpti a1i cz lencl nn0zd seqfn ssv fnco
+        syl3anc fzouzdisj fvun2 syl112anc wfun cdm fnfun fvexd ovexd eqid caddc
+        wa seqf2 fdmd eleqtrrd fvco syl2anc 3eqtrd ) AGFEUCNZOGFPBCQQBUJZWREOUD
+        UENUFZUGFFEOUDUENUHUIZFUKOZULZUMZUNZOZGXCOZGXBOPOZAGWQXDABCDEFHIJKLUOUP
+        AFUQXAURNZRZXCXAUSOZRZXHXJUTVDVAZGXJSXEXFVAAFDVBSZXIJDFVCTAPQRZXBXJRZXB
+        VEZQVFZXKXNABQWRUKOVGVHNZWROPXRWRVIBVJVKVLAXAVMSXOAXAAXMXAUGSJDFVNTVOZW
+        SWTXAVPTZXQAXPVQVLQXJPXBVRVSXLAUQXAVTVLMXHXJFXCGWAWBAXBWCZGXBWDZSXFXGVA
+        AXOYAXTXJXBWETAGXJYBMAXJQXBAUAUBQQWSWTXAXJAXAWTWFAUAUJZQSUBUJZQSWJWJYCY
+        DWSWGXJWHXSAYCXAVGWINUSOSWJYCWTWFWKWLWMGPXBWNWOWP $.
+
+      $d i n x y F $.  $d i n x y M $.  $d i N $.  $d a b i n x y ph $.
+      $( Value of the strong sequence builder function at a successor.
+         (Contributed by Thierry Arnoux, 24-Apr-2019.) $)
+      sseqp1 $p |- ( ph -> ( ( M seqstr F ) ` N ) =
+        ( F ` ( ( M seqstr F ) |` ( 0 ..^ N ) ) ) ) $=
+        ( co cfv cvv cs1 cconcat cn0 chash wcel wceq vx vy vi vn va vb csseq cv
+        cmpo csn cxp cseq clsw cc0 cfzo cres sseqfv2 cuz wi caddc fveq2 reseq2d
+        c1 oveq2 fveq2d s1eqd oveq12d eqeq12d imbi2d ovex cword lencl fvconst2g
+        cz syl sylancr nn0zd seq1 sseqfres 3eqtr4d a1i wa seqp1 adantl id eqidd
+        3syl cbvmpov simprl fvexd ovmpod eqtrd adantr simpr wss sseqf fzo0ssnn0
+        wf fssres sylancl iswrdi ccnv cima cin eluznn0 sylan subiwrdlen eqeltrd
+        elex cpnf cun wfn hashf ffn elpreima sylanbrc elind eleqtrrdi ffvelcdmd
+        wb mp2b lswccats1 syl2anc 3eqtrrd oveq2d iwrdsplit ex expcom a2d uzind4
+        mpcom 3eqtrd ) AEDCUGLZMEUAUBNNUAUHZYNCMZOZPLZUIZQDDCMZOZPLZUJUKZDRMZUL
+        ZMZUMMYMUNEUOLZUPZUUGCMZOZPLZUMMZUUHAUAUBBCDEFGHIJKUQAUUEUUJUMEUUCURMZS
+        ZAUUEUUJTZKAUCUHZUUDMZYMUNUUOUOLZUPZUURCMZOZPLZTZUSAUUCUUDMZYMUNUUCUOLZ
+        UPZUVECMZOZPLZTZUSZAUDUHZUUDMZYMUNUVKUOLZUPZUVNCMZOZPLZTZUSAUVKVCUTLZUU
+        DMZYMUNUVSUOLZUPZUWBCMZOZPLZTZUSAUUNUSUCUDUUCEUUOUUCTZUVBUVIAUWGUUPUVCU
+        VAUVHUUOUUCUUDVAUWGUURUVEUUTUVGPUWGUUQUVDYMUUOUUCUNUOVDVBZUWGUUSUVFUWGU
+        URUVECUWHVEVFVGVHVIUUOUVKTZUVBUVRAUWIUUPUVLUVAUVQUUOUVKUUDVAUWIUURUVNUU
+        TUVPPUWIUUQUVMYMUUOUVKUNUOVDVBZUWIUUSUVOUWIUURUVNCUWJVEVFVGVHVIUUOUVSTZ
+        UVBUWFAUWKUUPUVTUVAUWEUUOUVSUUDVAUWKUURUWBUUTUWDPUWKUUQUWAYMUUOUVSUNUOV
+        DVBZUWKUUSUWCUWKUURUWBCUWLVEVFVGVHVIUUOETZUVBUUNAUWMUUPUUEUVAUUJUUOEUUD
+        VAUWMUURUUGUUTUUIPUWMUUQUUFYMUUOEUNUOVDVBZUWMUUSUUHUWMUURUUGCUWNVEVFVGV
+        HVIUVJUUCVNSZAUUCUUBMZUUAUVCUVHAUUANSUUCQSZUWPUUATDYTPVJADBVKZSZUWQHBDV
+        LZVOZQUUAUUCNVMVPAUWSUWOUVCUWPTHUWSUUCUWTVQYRUUBUUCVRWGAUVEDUVGYTPABCDF
+        GHIJVSZAUVFYSAUVEDCUXBVEVFVGVTWAUVKUULSZAUVRUWFAUXCUVRUWFUSAUXCWBZUVRUW
+        FUXDUVRWBZUVTUVLUVLCMZOZPLZUWEUXDUVTUXHTUVRUXDUVTUVLUVSUUBMZYRLZUXHUXCU
+        VTUXJTAYRUUBUUCUVKWCWDUXDUEUFUVLUXINNUEUHZUXKCMZOZPLZUXHYRNYRUEUFNNUXNU
+        ITUXDUAUBUEUFNNYQUXNUXNYNUXKTZYNUXKYPUXMPUXOWEUXOYOUXLYNUXKCVAVFVGUBUHU
+        FUHZTUXNWFWHWAUXDUXKUVLTZUXPUXITZWBWBZUXKUVLUXMUXGPUXDUXQUXRWIZUXSUXLUX
+        FUXSUXKUVLCUXTVEVFVGUXDUVKUUDWJUXDUVSUUBWJUXHNSUXDUVLUXGPVJWAWKWLWMUXEU
+        VLUWBUXGUWDPUXEUVQUVNUVKYMMZOZPLZUVLUWBUXEUVPUYBUVNPUXEUVOUYAUXEUYAUVLU
+        MMZUVQUMMZUVOUXDUYAUYDTUVRUXDUAUBBCDUVKFABNSUXCGWMZAUWSUXCHWMIAFBCWRUXC
+        JWMZAUXCWNZUQWMUXEUVLUVQUMUXDUVRWNZVEUXDUYEUVOTZUVRUXDUVNUWRSZUVOBSUYJA
+        UYKUXCAUVMBUVNWRZUYKAQBYMWRZUVMQWOUYLABCDFGHIJWPZUVKWQQBUVMYMWSWTBUVKUV
+        NXAVOWMZUXDFBUVNCUYGUXDUVNUWRRXBUULXCZXDZFUXDUWRUYPUVNUYOUXDUVNNSZUVNRM
+        ZUULSZUVNUYPSZUXDUYKUYRUYOUVNUWRXIVOUXDUYSUVKUULUXDBYMUVKUYFAUYMUXCUYNW
+        MZAUWQUXCUVKQSUXAUVKUUCXEXFZXGUYHXHNQXJUJXKZRWRZRNXLZVUAUYRUYTWBXTXMNVU
+        DRXNZNUVNUULRXOYAXPXQIXRXSUVOBUVNYBYCWMYDVFYEUYIUXDUWBUYCTUVRUXDBYMUVKU
+        YFVUBVUCYFWMVTZUXEUXFUWCUXEUVLUWBCVUHVEVFVGWLYGYHYIYJYKVEAUUGUWRSZUUHBS
+        UUKUUHTAUUFBUUGWRZVUIAUYMUUFQWOVUJUYNEWQQBUUFYMWSWTBEUUGXAVOZAFBUUGCJAU
+        UGUYQFAUWRUYPUUGVUKAUUGNSZUUGRMZUULSZUUGUYPSZAVUIVULVUKUUGUWRXIVOAVUMEU
+        ULABYMEGUYNAUWQUUMEQSUXAKEUUCXEYCXGKXHVUEVUFVUOVULVUNWBXTXMVUGNUUGUULRX
+        OYAXPXQIXRXSUUHBUUGYBYCYL $.
+    $}
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Fibonacci Numbers
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c Fibci $.
+
+  $( The Fibonacci sequence. $)
+  cfib $a class Fibci $.
+
+  $( Define the Fibonacci sequence, where that each element is the sum of the
+     two preceding ones, starting from 0 and 1.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  df-fib $a |- Fibci = ( <" 0 1 "> seqstr (
+      w e. ( Word NN0 i^i ( `' # " ( ZZ>= ` 2 ) ) )
+    |-> ( ( w ` ( ( # ` w ) - 2 ) ) + ( w ` ( ( # ` w ) - 1 ) ) ) ) ) $.
+
+  $( Lemma for ~ fib0 , ~ fib1 and ~ fibp1 .  (Contributed by Thierry Arnoux,
+     25-Apr-2019.) $)
+  fiblem $p |- ( w e. ( Word NN0 i^i ( `' # " ( ZZ>= ` 2 ) ) )
+    |-> ( ( w ` ( ( # ` w ) - 2 ) ) + ( w ` ( ( # ` w ) - 1 ) ) ) ) :
+    ( Word NN0 i^i ( `' # " ( ZZ>= ` ( # ` <" 0 1 "> ) ) ) ) --> NN0 $=
+    ( cn0 chash cc0 c1 cfv cuz cima cin c2 cmin co caddc fveq2i wcel wf syl cvv
+    cn eleqtrrdi cword ccnv cs2 cv cmpt s2len eqcomi imaeq2i eqid mpteq12i cfzo
+    ineq2i elin simplbi wrdf clt wbr wa simprbi cpnf csn cun wfn hashf elpreima
+    wb ffn mp2b sylib simprd uznn0sub cz 1zzd 1p1e2 peano2uzr syl2anc nnred crp
+    nnuz 2rp a1i ltsubrpd elfzo0 syl3anbrc ffvelcdmd fzo0end nn0addcld fmpti )
+    ABUAZCUBZDEUCCFZGFZHZIZBAUDZCFZJKLZWOFZWPEKLZWOFZMLZAWIWJJGFZHZIZXAUEAXDXAW
+    NXAXCWMWIXBWLWJJWKGWKJDEUFUGNZUHULXAUIUJWOWNOZWRWTXFDWPUKLZBWQWOXFWOWIOZXGB
+    WOPXFXHWOWMOZWOWIWMUMZUNBWOUOQZXFWQBOZWPSOZWQWPUPUQWQXGOXFWPXBOXLXFWPWLXBXF
+    WOROZWPWLOZXFXIXNXOURZXFXHXIXJUSRBUTVAVBZCPCRVCXIXPVFVDRXQCVGRWOWLCVEVHVIVJ
+    XETZJWPVKQXFWPEGFZSXFEVLOWPEEMLZGFZOWPXSOXFVMXFWPXBYAXRXTJGVNNTEWPVOVPVSTZX
+    FWPJXFWPYBVQJVROXFVTWAWBWQWPWCWDWEXFXGBWSWOXKXFXMWSXGOYBWPWFQWEWGWH $.
+
+  $( Value of the Fibonacci sequence at index 0.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  fib0 $p |- ( Fibci ` 0 ) = 0 $=
+    ( vw cc0 cfib cfv c1 cs2 cn0 chash c2 cuz cima cin cmin wceq wtru wcel 0nn0
+    co a1i cfzo cword ccnv caddc cmpt csseq df-fib fveq1i nn0ex 1nn0 s2cld eqid
+    cv cvv wf fiblem 2nn lbfzo0 mpbir s2len oveq2i eleqtrri sseqfv1 mptru s2fv0
+    cn ax-mp 3eqtri ) BCDBBEFZAGUAZHUBZIJDKLAULZHDZIMRVKDVLEMRVKDUCRUDZUERZDZBV
+    HDZBBCVNAUFUGVOVPNOGVMVHBVIVJVHHDZJDKLZGUMPOUHSOBEGBGPZOQSEGPOUISUJVRUKVRGV
+    MUNOAUOSBBVQTRZPOBBITRZVTBWAPIVEPUPIUQURVQIBTBEUSUTVASVBVCVSVPBNQBEGVDVFVG
+    $.
+
+  $( Value of the Fibonacci sequence at index 1.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  fib1 $p |- ( Fibci ` 1 ) = 1 $=
+    ( vw c1 cfib cfv cc0 cs2 cn0 chash c2 cuz cima cin cmin wceq wtru wcel 1nn0
+    co a1i cfzo cword ccnv caddc cmpt csseq df-fib fveq1i nn0ex 0nn0 s2cld eqid
+    cv cvv wf fiblem cn clt wbr 2nn 1lt2 elfzo0 mpbir3an s2len eleqtrri sseqfv1
+    oveq2i mptru s2fv1 ax-mp 3eqtri ) BCDBEBFZAGUAZHUBZIJDKLAULZHDZIMRVNDVOBMRV
+    NDUCRUDZUERZDZBVKDZBBCVQAUFUGVRVSNOGVPVKBVLVMVKHDZJDKLZGUMPOUHSOEBGEGPOUISB
+    GPZOQSUJWAUKWAGVPUNOAUOSBEVTTRZPOBEITRZWCBWDPWBIUPPBIUQURQUSUTBIVAVBVTIETEB
+    VCVFVDSVEVGWBVSBNQEBGVHVIVJ $.
+
+  ${
+    $d t w $.  $d t N $.
+    $( Value of the Fibonacci sequence at higher indices.  (Contributed by
+       Thierry Arnoux, 25-Apr-2019.) $)
+    fibp1 $p |- ( N e. NN -> ( Fibci ` ( N + 1 ) ) = ( ( Fibci ` ( N - 1 ) )
+      + ( Fibci ` N ) ) ) $=
+      ( vw vt wcel c1 caddc cfib cfv cc0 cn0 chash cuz cmin wceq a1i cvv oveq1d
+      co c2 wf cn cs2 cword ccnv cima cin cv cmpt csseq cfzo cres df-fib fveq1i
+      nn0ex 0nn0 1nn0 s2cld eqid fiblem eluzp1p1 nnuz eleq2s s2len 1p1e2 eqtr4i
+      fveq2i eleqtrrdi sseqp1 id fveq2 fveq12d oveq12d cbvmptv wa simpr reseq1d
+      eqtr4d fveq2d sseqf feq1d nnnn0 nn0addcld subiwrdlen eqtrd nncn 1cnd 2cnd
+      mpbird adantr addsubassd subsub2d 2m1e1 oveq2i 3eqtr2d fveq1d clt nnm1nn0
+      wbr peano2nn nnre cr 2re readdcld crp 2rp ltaddrpd ltsub1dd eqtrdi elfzo0
+      breqtrd syl3anbrc fvres syl 3eqtrd simpl nncnd pncand cfz nn0fz0 sylib cz
+      1red nnz fzval3 eleqtrd syldan subiwrd ovex eqeltri eleqtrdi eqeltrd cpnf
+      resex csn cun wfn wb hashf ffn elpreima sylanbrc elind eqeltrrd fvmptd
+      mp2b ) AUADZAEFRZGHZUUGIEUBZBJUCZKUDZSLHZUEZUFZBUGZKHZSMRZUUOHZUUPEMRZUUO
+      HZFRZUHZUIRZHZUVCIUUGUJRZUKZUVBHAEMRZGHZAGHZFRZUUHUVDNUUFUUGGUVCBULZUMOUU
+      FJUVBUUIUUGUUJUUKUUIKHZLHZUEUFZJPDUUFUNOZUUFIEJIJDUUFUOOEJDUUFUPOZUQZUVNU
+      RZUVNJUVBTUUFBUSOZUUFUUGEEFRZLHZUVMUUGUWADAELHUAEAUTVAVBZUVLUVTLUVLSUVTIE
+      VCVDVEVFVGVHUUFCUVFCUGZKHZSMRZUWCHZUWDEMRZUWCHZFRZUVJUUNUVBPUVBCUUNUWIUHN
+      UUFBCUUNUVAUWIUUOUWCNZUURUWFUUTUWHFUWJUUQUWEUUOUWCUWJVIZUWJUUPUWDSMUUOUWC
+      KVJZQVKUWJUUSUWGUUOUWCUWKUWJUUPUWDEMUWLQVKVLVMOUUFUWCUVFNZUWCGUVEUKZNZUWI
+      UVJNUUFUWMVNZUWCUVFUWNUUFUWMVOUWPGUVCUVEGUVCNZUWPUVKOVPVQUUFUWOVNZUWFUVHU
+      WHUVIFUWRUWFUVGUWCHUVGUWNHZUVHUWRUWEUVGUWCUWRUWEUUGSMRZUVGUWRUWDUUGSMUWRU
+      WDUWNKHZUUGUWRUWCUWNKUUFUWOVOZVRUUFUXAUUGNUWOUUFJGUUGUVOUUFJJGTJJUVCTUUFJ
+      UVBUUIUVNUVOUVQUVRUVSVSUUFJJGUVCUWQUUFUVKOZVTWHZUUFAEAWAZUVPWBZWCZWIWDZQU
+      UFUWTUVGNUWOUUFUWTAESMRFRASEMRZMRZUVGUUFAESAWEZUUFWFZUUFWGZWJUUFASEUXKUXM
+      UXLWKUXJUVGNUUFUXIEAMWLWMOWNWIWDVRUWRUVGUWCUWNUXBWOUWRUVGUVEDZUWSUVHNUUFU
+      XNUWOUUFUVGJDUUGUADUVGUUGWPWRUXNAWQAWSUUFUVGASFRZEMRZUUGWPUUFAUXOEAWTZUUF
+      ASUXQSXADUUFXBOXCUUFYBUUFASUXQSXDDUUFXEOXFXGUUFUXPAUXIFRUUGUUFASEUXKUXMUX
+      LWJUXIEAFWLWMXHXJUVGUUGXIXKWIUVGUVEGXLXMXNUWRUWHAUWCHAUWNHZUVIUWRUWGAUWCU
+      WRUWGUUGEMRAUWRUWDUUGEMUXHQUWRAEUWRAUUFUWOXOXPUWRWFXQWDVRUWRAUWCUWNUXBWOU
+      WRAUVEDZUXRUVINUUFUXSUWOUUFAIAXRRZUVEUUFAJDAUXTDUXEAXSXTUUFAYADUXTUVENAYC
+      IAYDXMYEWIAUVEGXLXMXNVLYFUUFUWNUVFUUNUUFGUVCUVEUXCVPUUFUUJUUMUWNUUFJGUUGU
+      VOUXDUXFYGUUFUWNPDZUXAUULDZUWNUUMDZUYAUUFGUVEGUVCPUVKUUIUVBUIYHYIYMOUUFUX
+      AUUGUULUXGUUFUUGUWAUULUWBUVTSLVDVFYJYKPJYLYNYOZKTKPYPUYCUYAUYBVNYQYRPUYDK
+      YSPUWNUULKYTUUEUUAUUBUUCUVJPDUUFUVHUVIFYHOUUDXN $.
+  $}
+
+  $( Value of the Fibonacci sequence at index 2.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  fib2 $p |- ( Fibci ` 2 ) = 1 $=
+    ( c1 caddc co cfib cfv c2 1p1e2 fveq2i cmin cc0 wcel wceq fibp1 ax-mp 1m1e0
+    cn 1nn fib0 eqtri fib1 oveq12i 0p1e1 3eqtri eqtr3i ) AABCZDEZFDEAUEFDGHUFAA
+    ICZDEZADEZBCZJABCAAPKUFUJLQAMNUHJUIABUHJDEJUGJDOHRSTUAUBUCUD $.
+
+  $( Value of the Fibonacci sequence at index 3.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  fib3 $p |- ( Fibci ` 3 ) = 2 $=
+    ( c2 c1 caddc co cfib cfv c3 2p1e3 fveq2i cmin cn wcel wceq 2nn fibp1 ax-mp
+    2m1e1 fib1 eqtri fib2 oveq12i 1p1e2 3eqtri eqtr3i ) ABCDZEFZGEFAUEGEHIUFABJ
+    DZEFZAEFZCDZBBCDAAKLUFUJMNAOPUHBUIBCUHBEFBUGBEQIRSTUAUBUCUD $.
+
+  $( Value of the Fibonacci sequence at index 4.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  fib4 $p |- ( Fibci ` 4 ) = 3 $=
+    ( c3 c1 caddc co cfib cfv c4 3p1e4 fveq2i cmin c2 wcel wceq 3nn fibp1 ax-mp
+    cn 3m1e2 fib2 eqtri fib3 oveq12i 1p2e3 3eqtri eqtr3i ) ABCDZEFZGEFAUFGEHIUG
+    ABJDZEFZAEFZCDZBKCDAAQLUGUKMNAOPUIBUJKCUIKEFBUHKERISTUAUBUCUDUE $.
+
+  $( Value of the Fibonacci sequence at index 5.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  fib5 $p |- ( Fibci ` 5 ) = 5 $=
+    ( c4 c1 caddc co cfib cfv c5 4p1e5 fveq2i cmin c2 c3 cn wcel wceq 4nn fibp1
+    ax-1cn 3cn addcomli ax-mp 4cn 3p1e4 subaddrii fib3 eqtri fib4 oveq12i 3p2e5
+    2cn 3eqtri eqtr3i ) ABCDZEFZGEFGUMGEHIUNABJDZEFZAEFZCDZKLCDGAMNUNUROPAQUAUP
+    KUQLCUPLEFKUOLEABLUBRSLBASRUCTUDIUEUFUGUHLKGSUJUITUKUL $.
+
+  $( Value of the Fibonacci sequence at index 6.  (Contributed by Thierry
+     Arnoux, 25-Apr-2019.) $)
+  fib6 $p |- ( Fibci ` 6 ) = 8 $=
+    ( c5 c1 caddc co cfib cfv c6 c8 5p1e6 fveq2i cmin c3 cn wcel wceq c4 ax-1cn
+    5cn 4cn addcomli fibp1 ax-mp 4p1e5 subaddrii fib4 eqtri fib5 oveq12i 3eqtri
+    5nn 3cn 5p3e8 eqtr3i ) ABCDZEFZGEFHUNGEIJUOABKDZEFZAEFZCDZLACDHAMNUOUSOUJAU
+    AUBUQLURACUQPEFLUPPEABPRQSPBASQUCTUDJUEUFUGUHALHRUKULTUIUM $.
+
+$( End $[ set-ta-fibonacci.mm $] $)
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Generalized sums over products and the number of choice functions
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    $d A u x y z $.  $d I u x y z $.  $d T x y z $.  $d ph x y z $.
+    ixpunf1o.f $e |- F = ( x e. X_ u e. A T , y e. X_ u e. ( I \ A ) T |-> ( x
+      u. y ) ) $.
+    ixpunf1o.a $e |- ( ph -> A C_ I ) $.
+    $( Splitting the index set into a subset and its complement factors an
+       indexed Cartesian product.  Union gives the bijection, with the two
+       restrictions as its inverse.  Neither the index sets nor the fibers need
+       be finite or nonempty.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    ixpunf1o $p |- ( ph -> F : ( X_ u e. A T X. X_ u e. ( I \ A ) T )
+      -1-1-onto-> X_ u e. I T ) $=
+      ( cixp cv cun cres wcel wa syl3anc wceq wfn syl vz cdif wss simprl simprr
+      adantr undifixp simpr resixp syl2anc difss a1i uneq12d simpll simplrr jca
+      resundi undif sylib reseq2d ixpfn fnresdm eqtrd eqtr3id eqtr2d reseq1d c0
+      cin simpl simprll simprlr disjdif fnunres1 fnunres2 impbida mpof1o2d ) AB
+      CUADEFKZDHEUBZFKZBLZCLZMZDHFKZGUALZENZWDVRNZIAVTVQOZWAVSOZPZPWGWHEHUCZWBW
+      COAWGWHUDAWGWHUEAWJWIJUFDHEFVTWAUGQAWDWCOZPZWJWKWEVQOAWJWKJUFZAWKUHZDHEFW
+      DUIUJWLVRHUCZWKWFVSOWOWLHEUKULWNDHVRFWDUIUJAWIWKPZPZVTWERZWAWFRZPZWDWBRZW
+      QWTPZWBWEWFMZWDXBVTWEWAWFWQWRWSUDWQWRWSUEUMXBWLXCWDRXBAWKAWPWTUNAWIWKWTUO
+      UPWLXCWDEVRMZNZWDWDEVRUQWLXEWDHNZWDWLXDHWDWLWJXDHRWMEHURUSUTWLWDHSZXFWDRW
+      LWKXGWNDHFWDVATHWDVBTVCVDTVEWQXAPZWRWSXHWEWBENZVTXHWDWBEWQXAUHZVFXHVTESZW
+      AVRSZEVRVHVGRZXIVTRXHWGXKXHWQWGWQXAVIZAWGWHWKVJTDEFVTVATZXHWHXLXHWQWHXNAW
+      GWHWKVKTDVRFWAVATZXMXHEHVLULZEVRVTWAVMQVEXHWFWBVRNZWAXHWDWBVRXJVFXHXKXLXM
+      XRWARXOXPXQEVRVTWAVNQVEUPVOVP $.
+  $}
+
+  ${
+    $d .0. x y $.  $d A a b i x y $.  $d B x y $.  $d F x y $.  $d G x y $.
+    $d I a b i x y $.  $d T a b x y $.  $d W x $.  $d a b ph x y $.
+    gsumixpun.b $e |- B = ( Base ` G ) $.
+    gsumixpun.z $e |- .0. = ( 0g ` G ) $.
+    gsumixpun.g $e |- ( ph -> G e. CMnd ) $.
+    gsumixpun.a $e |- ( ph -> A C_ I ) $.
+    gsumixpun.d $e |- ( ph -> X_ i e. I T e. S ) $.
+    gsumixpun.u $e |- ( ph -> X_ i e. A T e. W ) $.
+    gsumixpun.v $e |- ( ph -> X_ i e. ( I \ A ) T e. Y ) $.
+    gsumixpun.f $e |- ( ph -> F : X_ i e. I T --> B ) $.
+    gsumixpun.s $e |- ( ph -> F finSupp .0. ) $.
+    $( A finitely supported sum on an indexed Cartesian product can be
+       evaluated by first fixing the coordinates on any subset and then summing
+       over the complementary coordinates.  Infinite products and empty fibers
+       are allowed.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    gsumixpun $p |- ( ph -> ( G gsum F ) = ( G gsum ( x e. X_ i e. A T |-> ( G
+      gsum ( y e. X_ i e. ( I \ A ) T |-> ( F ` ( x u. y ) ) ) ) ) ) ) $=
+      ( va vb cgsu co cixp cdif cv cun cmpo ccom cmpt cfv eqid ixpunf1o gsumf1o
+      cxp wf wf1o f1of syl fco syl2anc cvv wf1 f1of1 c0g fvexd eqeltrid fsuppco
+      fexd gsumxp wcel wa cop df-ov ad2antrr simplr simpr opelxpi fvco3d eqtrid
+      wceq uneq1 uneq2 unex ovmpo eqtr3id fveq2d eqtrd mpteq2dva oveq2d 3eqtrd
+      vex ) AJIUFUGJIUDUEHDGUHZHKDUIGUHZUDUJZUEUJZUKZULZUMZUFUGJBWQJCWRBUJZCUJZ
+      XCUGZUNZUFUGZUNZUFUGJBWQJCWRXDXEUKZIUOZUNZUFUGZUNZUFUGAHKGUHZEWQWRUSZIJXB
+      FNOPQSUBUCAUDUEHDGXBKXBUPZRUQZURAWQEWRBCXCJLMNOPQTUAAXOEIUTXPXOXBUTZXPEXC
+      UTUBAXPXOXBVAZXSXRXPXOXBVBVCZXPXOEIXBVDVEAIXBVFVFXPXONUCAXTXPXOXBVGXRXPXO
+      XBVHVCANJVIUOVFPAJVIVJVKAXOEFIUBSVMVLVNAXIXNJUFABWQXHXMAXDWQVOZVPZXGXLJUF
+      YCCWRXFXKYCXEWRVOZVPZXFXDXEVQZXBUOZIUOZXKYEXFYFXCUOYHXDXEXCVRYEXPXOYFIXBA
+      XSYBYDYAVSYEYBYDYFXPVOAYBYDVTZYCYDWAZXDXEWQWRWBVEWCWDYEYGXJIYEYGXDXEXBUGZ
+      XJXDXEXBVRYEYBYDYKXJWEYIYJUDUEXDXEWQWRXAXJXBXDWTUKWSXDWTWFWTXEXDWGXQXDXEB
+      WPCWPWHWIVEWJWKWLWMWNWMWNWO $.
+  $}
+
+  ${
+    $d A i v x y $.  $d B x y $.  $d F v x y $.  $d G x y $.  $d I i k v $.
+    $d I i v x y $.  $d K i k v $.  $d K i v x y $.  $d W i k $.
+    $d i ph v x y $.
+    gsumixpsn.b $e |- B = ( Base ` G ) $.
+    gsumixpsn.g $e |- ( ph -> G e. CMnd ) $.
+    gsumixpsn.k $e |- ( ph -> K e. W ) $.
+    gsumixpsn.a $e |- ( ph -> -. K e. A ) $.
+    gsumixpsn.i $e |- ( ph -> ( I ` K ) e. Fin ) $.
+    gsumixpsn.f $e |- ( ph -> F : X_ i e. ( { K } u. A ) ( I ` i ) --> B ) $.
+    gsumixpsn.s $e |- ( ph -> F finSupp ( 0g ` G ) ) $.
+    $( Sum first over all choices on an index set, then over the possible
+       values of a new coordinate.  Only the new coordinate has to have
+       finitely many possible values.  The summand on full assignments can have
+       any finite support.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    gsumixpsn $p |- ( ph -> ( G gsum F ) = ( G gsum ( x e. X_ i e. A ( I ` i )
+      |-> ( G gsum ( v e. ( I ` K ) |-> ( F ` ( x u. { <. K , v >. } ) ) ) ) )
+      ) ) $=
+      ( cvv wcel vy vk cgsu co cv cfv cixp csn cun cdif cmpt cop c0g eqid ssun2
+      wss a1i wral wa fvexd ralrimiva ixpexg syl gsumixpun cxp ccom ccmn adantr
+      cfn cen wbr wb wf1o ixpsnf1o c0 wceq incom wn disjsn sylibr eqtrid undif5
+      cin ixpeq1d simpr elsnd fveq2d ixpeq2dva eqtrd f1oeq3d mpbird f1oeng enfi
+      syl2anc mpbid ad2antrr simplr undifixp syl3anc ffvelcdmd gsummptfif1o wfn
+      wf fmpttd f1of ffnd dffn5 biimpi fvco3d sneq xpeq2d snex xpex fvmpt xpsng
+      fco eqeltrrd uneq2 fvex 3eqtrd mpteq2dva oveq2d ) AHGUCUDHBFDFUEZIUFZUGZH
+      UAFJUHZDUIZDUJZYDUGZBUEZUAUEZUIZGUFZUKZUCUDZUKZUCUDHBYEHCJIUFZYJJCUEZULUH
+      ZUIZGUFZUKZUCUDZUKZUCUDABUADESYDFGHYGSSHUMUFZLUUEUNMDYGUPZADYFUOZUQAYDSTZ
+      FYGURFYGYDUGZSTAUUHFYGAYCYGTUSYCIUTVAFYGYDSVBVCAUUHFDURYESTAUUHFDAYCDTUSY
+      CIUTVAFDYDSVBVCAUUHFYHURYISTAUUHFYHAYCYHTUSYCIUTVAFYHYDSVBVCQRVDAYPUUDHUC
+      ABYEYOUUCAYJYETZUSZYOHYNUBYQYFUBUEZUHZVEZUKZVFZUCUDUUCUUKEYQUAYNHUUOYIYML
+      AHVGTUUJMVHAYIVITZUUJAYQVITZUUQPAYQYIVJVKZUURUUQVLAUURYQYIUUOVMZUUSPAUUTY
+      QFYFYQUGZUUOVMZAJKTZUVBNUBFYQUUOJKUUOUNZVNVCAYIUVAYQUUOAYIFYFYDUGUVAAFYHY
+      FYDAYFDWCZVOVPYHYFVPAUVEDYFWCZVOYFDVQAJDTVRUVFVOVPODJVSVTWAYFDWBVCWDAFYFY
+      DYQAYCYFTZUSZYCJIUVHYCJAUVGWEWFWGWHWIWJWKZYQYIVIUUOWLWNYQYIWMVCWOVHUUKYME
+      TUAYIUUKYKYITZUSZUUIEYLGAUUIEGXCUUJUVJQWPUVKUUJUVJUUFYLUUITAUUJUVJWQUUKUV
+      JWEUUFUVKUUGUQFYGDYDYJYKWRWSWTZVAYNUNZAUUTUUJUVIVHXAUUKUUPUUBHUCUUKUUPCYQ
+      YRUUPUFZUKZUUBUUKUUPYQXBZUUPUVOVPZUUKYQEUUPUUKYIEYNXCYQYIUUOXCZYQEUUPXCUU
+      KUAYIYMEUVLXDAUVRUUJAUUTUVRUVIYQYIUUOXEVCZVHYQYIEYNUUOXPWNXFUVPUVQCYQUUPX
+      GXHVCUUKCYQUVNUUAUUKYRYQTZUSZUVNYRUUOUFZYNUFYSYNUFZUUAUWAYQYIYRYNUUOAUVRU
+      UJUVTUVSWPZUUKUVTWEZXIUWAUWBYSYNUWAUWBYFYRUHZVEZYSUWAUVTUWBUWGVPUWEUBYRUU
+      NUWGYQUUOUULYRVPUUMUWFYFUULYRXJXKUVDYFUWFJXLYRXLXMXNVCUWAUVCUVTUWGYSVPAUV
+      CUUJUVTNWPUWEJYRKYQXOWNWIZWGUWAYSYITUWCUUAVPUWAUWBYSYIUWHUWAYQYIYRUUOUWDU
+      WEWTXQUAYSYMUUAYIYNYKYSVPYLYTGYKYSYJXRWGUVMYTGXSXNVCXTYAWIYBWIYAYBWI $.
+  $}
+
+  ${
+    $d B b $.  $d B f $.  $d G a f k $.  $d G a k z $.  $d I b j $.
+    $d I f j v $.  $d I j z $.  $d J a b j k $.  $d J a f j k v $.
+    $d J a j k z $.  $d K a b k $.  $d K a f k v $.  $d K a k z $.
+    $d a b j k ph $.  $d f j k ph v $.  $d ph z $.
+    gsumixprec.b $e |- B = ( Base ` G ) $.
+    gsumixprec.g $e |- ( ph -> G e. CMnd ) $.
+    gsumixprec.j $e |- ( ph -> J e. Fin ) $.
+    gsumixprec.i $e |- ( ( ph /\ j e. J ) -> ( I ` j ) e. Fin ) $.
+    gsumixprec.f $e |- ( ( ph /\ b e. ~P J ) -> ( K ` b ) : X_ j e. b ( I ` j )
+      --> B ) $.
+    gsumixprec.step $e |- ( ( ph /\ ( a C_ J /\ k e. ( J \ a ) ) /\ f e. X_ j
+      e. a ( I ` j ) ) -> ( ( K ` a ) ` f ) = ( G gsum ( v e. ( I ` k ) |-> ( (
+      K ` ( { k } u. a ) ) ` ( f u. { <. k , v >. } ) ) ) ) ) $.
+    $( If the value of each partial assignment is the sum of the values of its
+       one-coordinate extensions, its value at the empty assignment is the sum
+       over all complete assignments.  The coordinates and their finite choice
+       sets are arbitrary, and the values belong to any commutative monoid.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    gsumixprec $p |- ( ph -> ( ( K ` (/) ) ` (/) ) = ( G gsum ( K ` J ) ) ) $=
+      ( c0 cgsu vz cfv cv co wceq csn cun id fveq2d oveq2d eqeq2d cmpt cixp wfn
+      wf cpw fveq2 ixpeq1 feq12d ralrimiva wss 0ss a1i cfn wb elpw2g syl mpbird
+      wcel rspcdva ffnd dffn5 sylib ixp0x mpteq1i eqtrdi cvv ccmn cmnmnd 0elixp
+      cmnd 0ex ffvelcdmd simpr gsumsnd eqtr2d cdif cop wral adantr simprl 3expa
+      wa mpteq2dva eqtrd simprr eldifad eldifbd eleq1d snssd unssd ssfid simpll
+      c0g sseld mpd jca ixpfi syl2anc fdmfifsupp gsumixpsn eqtr4d fveq2i oveq2i
+      fvexd uncom biimpd findcard2d ) ASSJUBZUBZGUAUCZJUBZTUDZUEXTGXSTUDZUEXTGK
+      UCZJUBZTUDZUEZXTGYEFUCZUFZUGZJUBZTUDZUEZXTGIJUBZTUDZUEUAKFIYASUEZYCYDXTYQ
+      YBXSGTYQYASJYQUHUIUJUKYAYEUEZYCYGXTYRYBYFGTYRYAYEJYRUHUIUJUKYAYKUEZYCYMXT
+      YSYBYLGTYSYAYKJYSUHUIUJUKYAIUEZYCYPXTYTYBYOGTYTYAIJYTUHUIUJUKAYDGUASUFZYA
+      XSUBZULZTUDXTAXSUUCGTAXSUAESEUCZHUBZUMZUUBULZUUCAXSUUFUNXSUUGUEAUUFCXSAEL
+      UCZUUEUMZCUUHJUBZUOZUUFCXSUOLIUPZSUUHSUEUUIUUFCUUJXSUUHSJUQEUUHSUUEURUSAU
+      UKLUULQUTZASUULVIZSIVAZUUOAIVBVCAIVDVIZUUNUUOVEOSIVDVFVGVHVJZVKUAUUFXSVLV
+      MUAUUFUUAUUBEUUEVNVOVPUJAUUBCXTUAGSVQMAGVRVIZGWAVINGVSVGSVQVIAWBVCAUUFCSX
+      SUUQSUUFVIAEUUEVTVCWCAYQWMYASXSAYQWDUIWEWFAYEIVAZYIIYEWGVIZWMZWMZYHYNUVBY
+      GYMXTUVBYGGYJYEUGZJUBZTUDZYMUVBYGGDEYEUUEUMZGBYIHUBZDUCZYIBUCWHUFUGUVDUBU
+      LTUDZULZTUDUVEUVBYFUVJGTUVBYFDUVFUVHYFUBZULZUVJUVBYFUVFUNYFUVLUEUVBUVFCYF
+      UVBUUKUVFCYFUOLUULYEUUHYEUEUUIUVFCUUJYFUUHYEJUQEUUHYEUUEURUSAUUKLUULWIUVA
+      UUMWJZUVBYEUULVIZUUSAUUSUUTWKZUVBUUPUVNUUSVEAUUPUVAOWJZYEIVDVFVGVHVJVKDUV
+      FYFVLVMUVBDUVFUVKUVIAUVAUVHUVFVIUVKUVIUERWLWNWOUJUVBDBYECEUVDGHYIIMAUURUV
+      ANWJUVBYIIYEAUUSUUTWPZWQZUVBYIIYEUVQWRUVBUUEVDVIZUVGVDVIEIYIUUDYIUEUUEUVG
+      VDUUDYIHUQWSAUVSEIWIUVAAUVSEIPUTWJUVRVJUVBUUKEUVCUUEUMZCUVDUOLUULUVCUUHUV
+      CUEUUIUVTCUUJUVDUUHUVCJUQEUUHUVCUUEURUSUVMUVBUVCUULVIZUVCIVAZUVBYJYEIUVBY
+      IIUVRWTUVOXAZUVBUUPUWAUWBVEUVPUVCIVDVFVGVHVJZUVBUVTCUVDVQGXDUBUWDUVBUVCVD
+      VIUVSEUVCWIUVTVDVIUVBIUVCUVPUWCXBUVBUVSEUVCUVBUUDUVCVIZWMZAUUDIVIZWMUVSUW
+      FAUWGAUVAUWEXCUWFUWEUWGUVBUWEWDUWFUVCIUUDUVBUWBUWEUWCWJXEXFXGPVGUTEUVCUUE
+      XHXIUVBGXDXOXJXKXLUVDYLGTUVCYKJYJYEXPXMXNVPUKXQOXR $.
+  $}
+
+  ${
+    fninsif.f $e |- ( ph -> F Fn A ) $.
+    fninsif.k $e |- ( ph -> K e. U ) $.
+    fninsif.y $e |- ( ph -> Y e. V ) $.
+    fninsif.n $e |- ( ph -> -. K e. A ) $.
+    $( Extending a partial assignment at a fresh coordinate commutes with
+       applying any coordinatewise operation and supplying defaults elsewhere.
+       The observation point and default may be arbitrary classes.
+       (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    fninsif $p |- ( ph -> if ( X e. ( { K } u. A ) , ( X T ( ( F u. { <. K , Y
+      >. } ) ` X ) ) , D ) = if ( X = K , ( K T Y ) , if ( X e. A , ( X T ( F `
+      X ) ) , D ) ) ) $=
+      ( wceq wcel cfv wa syl wn co cif csn cun simpr snidg adantr eqeltrd elun1
+      cop iftrued fveq2d cdm eleq2d mtbird fsnunfv syl3anc eqtrd oveq12d eqtr2d
+      wfn fndm cres fvres fsnunres syl2anc ad2antrr fveq1d eqtr3d eqcomd oveq2d
+      elun2 3eqtr4d iffalsed wo elsni con3i jca pm4.56 sylib elun biimpi eqtr4d
+      pm2.61dan ifeqda ) AIGOZGJDUAZIBPZIIFQZDUAZCUBZUBIGUCZBUDPZIIFGJUJUCUDZQZ
+      DUAZCUBZAWFWGWKWQAWFRZWQWPWGWRWMWPCWRIWLPZWMWRIGWLAWFUEZAGWLPZWFAGEPZXALG
+      EUFSUGUHIWLBUISUKWRIGWOJDWTWRWOGWNQZJWRIGWNWTULAXCJOZWFAXBJHPGFUMZPZTXDLM
+      AXFGBPZNAXEBGAFBVAZXEBOKBFVBSUNUOFEHGJUPUQUGURUSUTAWFTZRZWHWKWQOXJWHRZWJW
+      PWKWQXKWIWOIDXKWOWIXKIWNBVCZQZWOWIXKWHXMWOOXJWHUEZIBWNVDSXKIXLFAXLFOZXIWH
+      AXHXGTXOKNBFGJVEVFVGVHVIVJVKXKWHWJCXNUKXKWMWPCXKWHWMXNIBWLVLSUKVMXJWHTZRZ
+      WKCWQXQWHWJCXJXPUEZVNXQWMWPCXQWSWHVOZTZWMTXQWSTZXPRXTXQYAXPXJYAXPXJXIYAAX
+      IUEWSWFIGVPVQSUGXRVRWSWHVSVTWMXSWMXSIWLBWAWBVQSVNWCWDWEVJ $.
+  $}
+
+  ${
+    $d B y $.  $d F i $.  $d F y $.  $d I i $.  $d I y $.  $d J x y $.
+    $d S i $.  $d T y $.  $d i x $.  $d ph x y $.
+    ixpselmap.j $e |- ( ph -> J e. V ) $.
+    ixpselmap.f $e |- ( ph -> F e. X_ i e. S ( I ` i ) ) $.
+    ixpselmap.d $e |- ( ( ( ph /\ x e. J ) /\ -. x e. S ) -> D e. B ) $.
+    ixpselmap.t $e |- ( ( ph /\ x e. J /\ y e. ( I ` x ) ) -> ( x T y ) e. B )
+      $.
+    $( Coordinatewise maps send any partial assignment into a target indexed
+       product when the remaining coordinates are filled by admissible
+       defaults.  The two index sets may overlap arbitrarily.  Only default
+       values away from their overlap need be admissible.  (Contributed by Zhi
+       Wang, 1-Dec-2026.) $)
+    ixpselmap $p |- ( ph -> ( x e. J |-> if ( x e. S , ( x T ( F ` x ) ) , D )
+      ) e. X_ x e. J B ) $=
+      ( cv wcel cfv co cif cmpt cixp wral wa wceq oveq2 eleq1d ralrimiva adantr
+      3expa ad2antrr simpr fveq2 syl2anc rspcdva ifclda wb mptelixpg syl mpbird
+      fvixp ) ABKBQZFRZVCVCISZGTZEUAZUBBKDUCRZVGDRZBKUDZAVIBKAVCKRZUEZVDVFEDVLV
+      DUEZVCCQZGTZDRZVFDRCVCJSZVEVNVEUFVOVFDVNVEVCGUGUHVLVPCVQUDVDVLVPCVQAVKVNV
+      QRVPPUKUIUJVMIHFHQZJSZUCRZVDVEVQRAVTVKVDNULVLVDUMHFVSVCVQIVRVCJUNVBUOUPOU
+      QUIAKLRVHVJURMBKVGDLUSUTVA $.
+  $}
+
+  ${
+    $d F i $.  $d I i x $.  $d J i $.  $d K i x $.  $d U i x $.  $d Y i x $.
+    $d i ph $.
+    ixpunsn.k $e |- ( ph -> K e. U ) $.
+    ixpunsn.n $e |- ( ph -> -. K e. J ) $.
+    ixpunsn.f $e |- ( ph -> F e. X_ i e. J ( I ` i ) ) $.
+    ixpunsn.y $e |- ( ph -> Y e. ( I ` K ) ) $.
+    $( Adjoining a single permissible value at a fresh coordinate extends any
+       member of an indexed Cartesian product.  No finiteness or inhabitedness
+       assumption on the other fibers is required.  (Contributed by Zhi Wang,
+       1-Dec-2026.) $)
+    ixpunsn $p |- ( ph -> ( F u. { <. K , Y >. } ) e. X_ i e. ( { K } u. J ) (
+      I ` i ) ) $=
+      ( vx cfv cixp wcel csn wceq syl c0 cv cop cun cdif wss cxp cmpt sneq eqid
+      xpeq2d snex xpex fvmpt xpsng syl2anc eqtrd wf1o wf ixpsnf1o f1of eqeltrrd
+      ffvelcdmd cin incom wn disjsn sylibr eqtrid undif5 ixpeq1d wa simpr elsnd
+      fveq2d ixpeq2dva eleqtrrd ssun2 a1i undifixp syl3anc ) ADCFCUAZENZOPGHUBQ
+      ZCGQZFUCZFUDZWBOZPFWEUEZDWCUCCWEWBOPKAWCCWDGENZOZWGAHMWIWDMUAZQZUFZUGZNZW
+      CWJAWOWDHQZUFZWCAHWIPZWOWQRLMHWMWQWIWNWKHRWLWPWDWKHUHUJWNUIZWDWPGUKHUKULU
+      MSAGBPZWRWQWCRILGHBWIUNUOUPAWIWJHWNAWIWJWNUQZWIWJWNURAWTXAIMCWIWNGBWSUSSW
+      IWJWNUTSLVBVAAWGCWDWBOWJACWFWDWBAWDFVCZTRWFWDRAXBFWDVCZTWDFVDAGFPVEXCTRJF
+      GVFVGVHWDFVISVJACWDWBWIAWAWDPZVKZWAGEXEWAGAXDVLVMVNVOUPVPWHAFWDVQVRCWEFWB
+      DWCVSVT $.
+  $}
+
+  ${
+    $d C a b d g h r $.  $d C a d e g h q r $.  $d C a d e o q r w $.
+    $d C r z $.  $d D o $.  $d F a b d g h $.  $d F a d e g h q $.  $d F f g $.
+    $d F a d e o q $.  $d I a b c d g h r $.  $d I a c d e g h q r $.
+    $d I f g j $.  $d I i j r $.  $d I a b c d g l r $.  $d I a d e o q r w $.
+    $d I a c d e q s $.  $d J a b c d g h r $.  $d J a c d e g h q r $.
+    $d J f g j $.  $d J i j r $.  $d J a b c d g l r $.  $d J a d e o q r w $.
+    $d J a c d e q s $.  $d J r z $.  $d N a b d g $.  $d N a d e g $.
+    $d N a d e o $.  $d T a b d g h r $.  $d T a d e g h q r $.  $d T f g j $.
+    $d T i j r $.  $d T a b d g l r $.  $d T a d e o q r w $.  $d V i j r $.
+    $d V i l r $.  $d V r z $.  $d a b c d g l ph r $.  $d c g j ph r $.
+    $d c d e ph q r w $.  $d e g l ph r $.  $d i j ph r $.  $d o ph q r w $.
+    $d ph q s $.
+    gsumixpquad.d $e |- D = X_ z e. J ( V ` z ) $.
+    gsumixpquad.n $e |- ( ph -> N e. CMnd ) $.
+    gsumixpquad.j $e |- ( ph -> J e. Fin ) $.
+    gsumixpquad.i $e |- ( ( ph /\ j e. J ) -> ( I ` j ) e. Fin ) $.
+    gsumixpquad.c $e |- ( ph -> C e. D ) $.
+    gsumixpquad.f $e |- ( ph -> F : D --> ( Base ` N ) ) $.
+    gsumixpquad.t $e |- ( ( ph /\ j e. J /\ i e. ( I ` j ) ) -> ( j T i ) e. (
+      V ` j ) ) $.
+    gsumixpquad.law $e |- ( ( ph /\ d e. J /\ o e. D ) -> ( ( o ` d ) = ( C ` d
+      ) -> ( F ` o ) = ( N gsum ( q e. ( I ` d ) |-> ( F ` ( w e. J |-> if ( w
+      = d , ( d T q ) , ( o ` w ) ) ) ) ) ) ) ) $.
+    $( A coordinatewise summation rule at a distinguished point gives a product
+       rule on all independent choices.  Fibers are arbitrary sets and the
+       output is any commutative monoid.  The one-coordinate identity is needed
+       only when the coordinate of the input agrees with the distinguished
+       point.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
+    gsumixpquad $p |- ( ph -> ( F ` C ) = ( N gsum ( f e. X_ j e. J ( I ` j )
+      |-> ( F ` ( j e. J |-> ( j T ( f ` j ) ) ) ) ) ) ) $=
+      ( vh vg vc vr ve va vb vl vs c0 cpw cv cfv cixp wcel co cif cmpt cgsu cbs
+      eqid wa wceq fveq2 eleq1d wral ralrimiva adantr simpr rspcdva wf ad2antrr
+      wn eleqtrdi ad3antrrr fvixp syl2anc oveq2 oveq1 eleq12d raleqbidv simp-4l
+      cfn 3expb ralrimivva syl simplr 3impa ixpselmap eqtri eleqtrrdi ffvelcdmd
+      cbvixpv fmpttd ixpeq1 eleq2 ifbid mpteq2dv fveq2d mpteq12dv cvv fvex rgen
+      a1i ixpexg ax-mp mptex fvmpt mpbird wss csn wb elpw2g fveq1d fveq1 oveq2d
+      cun ifeq1d eqtrd eleq1 id oveq12d ifbieq12d ovex ifex wi ifeq2d wfn ixpfn
+      eqtr4d mpteq2dva cbvmptv eqtrdi mpteq2i fveq2i feq1d cdif simplrl simplrr
+      cop eldifad eldifbd iffalsed eqeq1d eqeq12d imbi12d jca 3expa mpd fninsif
+      simpll snssd unssd ixpunsn gsumixprec 0ss 0elixp noel iffalsei dffn5 ssid
+      sylib iftrue mpteq2ia mpteq1i 3eqtri oveq2i 3eqtr3d ) AUOUOUFMUPZUGUHUFUQ
+      ZUHUQZLURZUSZUIMUIUQZUVOUTZUVSUVSUGUQZURZFVAZUVSDURZVBZVCZKURZVCZVCZURZUR
+      ZNMUWIURZVDVAZDKURZNGIMIUQZLURZUSZIMUWOUWOGUQZURZFVAZVCZKURZVCZVDVAZAPNVE
+      URZUJUHQNLMUWIUKULUXEVFSTAUVPMUTZVGUWPWHUTZUVQWHUTIMUVPUWOUVPVHUWPUVQWHUW
+      OUVPLVIVJAUXGIMVKUXFAUXGIMUAVLVMAUXFVNVOAULUQZUVNUTZVGZUHUXHUVQUSZUXEUXHU
+      WIURZVPUXKUXEUGUXKUIMUVSUXHUTZUWCUWDVBZVCZKURZVCZVPUXJUGUXKUXPUXEUXJUWAUX
+      KUTZVGZEUXEUXOKAEUXEKVPUXIUXRUCVQUXSUXOUIMUVSOURZUSZEUXSUIUMUXTUWDUXHFUHU
+      WALMWHAMWHUTZUXIUXRTVQUXJUXRVNUXSUVSMUTZVGZUWDUXTUTZUXMVRUYDDBMBUQZOURZUS
+      ZUTZUYCUYEAUYIUXIUXRUYCADEUYHUBRVSZVTUXSUYCVNBMUYGUVSUXTDUYFUVSOVIZWAZWBV
+      MUXSUYCUMUQZUVSLURZUTZUVSUYMFVAZUXTUTZUYDUYOVGZUVSHUQZFVAZUXTUTZUYQHUYNUY
+      MUYSUYMVHUYTUYPUXTUYSUYMUVSFWCVJZUYRUWOUYSFVAZUWOOURZUTZHUWPVKZVUAHUYNVKZ
+      IMUVSUWOUVSVHZVUEVUAHUWPUYNUWOUVSLVIVUHVUCUYTVUDUXTUWOUVSUYSFWDUWOUVSOVIW
+      EWFZUYRAVUFIMVKZAUXIUXRUYCUYOWGAVUEIHMUWPAUWOMUTUYSUWPUTVUEUDWIWJZWKUXSUY
+      CUYOWLVOUYDUYOVNVOWMWNEUYHUYARBUIMUYGUXTUYKWRWOZWPWQWSUXJUXKUXEUXLUXQUXJU
+      XIUXLUXQVHAUXIVNUFUXHUWHUXQUVNUWIUVOUXHVHZUGUVRUWGUXKUXPUHUVOUXHUVQWTVUMU
+      WFUXOKVUMUIMUWEUXNVUMUVTUXMUWCUWDUVOUXHUVSXAXBXCXDXEUWIVFZUGUXKUXPUVQXFUT
+      ZUHUXHVKUXKXFUTVUOUHUXHVUOUVPUXHUTUVPLXGZXIXHUHUXHUVQXFXJXKXLXMWKUUAXNAUK
+      UQZMXOZQUQZMVUQUUBUTZVGZUJUQZUHVUQUVQUSZUTZVVBVUQUWIURZURZNPVUSLURZVVBVUS
+      PUQZUUEXPYBZVUSXPZVUQYBZUWIURZURZVCZVDVAZVHAVVAVGZVVDVGZVVFNPVVGCMCUQZVUS
+      VHZVUSVVHFVAZVVRUIMUVSVUQUTZUVSUVSVVBURZFVAZUWDVBZVCZURZVBZVCZKURZVCZVDVA
+      ZVVOVVQVVFVWEKURZVWKVVQVVFVVBUGVVCUIMVWAUWCUWDVBZVCZKURZVCZURZVWLVVQVVBVV
+      EVWPVVQVUQUVNUTZVVEVWPVHVVQVWRVURAVURVUTVVDUUCZVVQUYBVWRVURXQAUYBVVAVVDTV
+      QZVUQMWHXRWKXNUFVUQUWHVWPUVNUWIUVOVUQVHZUGUVRUWGVVCVWOUHUVOVUQUVQWTVXAUWF
+      VWNKVXAUIMUWEVWMVXAUVTVWAUWCUWDUVOVUQUVSXAXBXCXDXEVUNUGVVCVWOVUOUHVUQVKVV
+      CXFUTVUOUHVUQVUOUVPVUQUTVUPXIXHUHVUQUVQXFXJXKXLXMWKXSVVQVVDVWQVWLVHVVPVVD
+      VNZUGVVBVWOVWLVVCVWPUWAVVBVHZVWNVWEKVXCUIMVWMVWDVXCVWAUWCVWCUWDVXCUWBVWBU
+      VSFUVSUWAVVBXTYAYCXCXDVWPVFVWEKXGXMWKYDVVQVUSVWEURZVUSDURZVHZVWLVWKVHZVVQ
+      VXDVUSVUQUTZVUSVUSVVBURZFVAZVXEVBZVXEVVQVUSMUTZVXDVXKVHVVQVUSMVUQAVURVUTV
+      VDUUDZUUFZUIVUSVWDVXKMVWEUVSVUSVHZVWAVXHVWCUWDVXJVXEUVSVUSVUQYEVXOUVSVUSV
+      WBVXIFVXOYFUVSVUSVVBVIYGUVSVUSDVIYHVWEVFZVXHVXJVXEVUSVXIFYIVUSDXGYJXMWKVV
+      QVXHVXJVXEVVQVUSMVUQVXMUUGZUUHYDVVQVUSJUQZURZVXEVHZVXRKURZNPVVGCMVVSVVTVV
+      RVXRURZVBZVCZKURZVCZVDVAZVHZYKZVXFVXGYKJEVWEVXRVWEVHZVXTVXFVYHVXGVYJVXSVX
+      DVXEVUSVXRVWEXTUUIVYJVYAVWLVYGVWKVXRVWEKVIVYJVYFVWJNVDVYJPVVGVYEVWIVYJVYD
+      VWHKVYJCMVYCVWGVYJVVSVYBVWFVVTVVRVXRVWEXTYLXCXDXCYAUUJUUKVVQAVXLVGZVYIJEV
+      KVVQAVXLAVVAVVDUUPVXNUULVYKVYIJEAVXLVXREUTVYIUEUUMVLWKVVQVWEUYAEVVQUIUMUX
+      TUWDVUQFUHVVBLMWHVWTVXBVVQUYCVGZUYEVWAVRVYLUYIUYCUYEAUYIVVAVVDUYCUYJVTVVQ
+      UYCVNUYLWBVMVVQUYCUYOUYQVYLUYOVGZVUAUYQHUYNUYMVUBVYMVUFVUGIMUVSVUIVYMAVUJ
+      AVVAVVDUYCUYOWGVUKWKVVQUYCUYOWLVOVYLUYOVNVOWMWNVULWPVOUUNYDVVQVWJVVNNVDVV
+      QPVVGVWIVVMVVQVVHVVGUTZVGZVWIUIMUVSVVKUTZUVSUVSVVIURZFVAZUWDVBZVCZKURZVVM
+      VYOVWHVYTKVYOVWHCMVVRVVKUTZVVRVVRVVIURZFVAZVVRDURZVBZVCVYTVYOCMVWGWUFVYOV
+      VRMUTZVGZVWGVVSVVTVVRVUQUTZVVRVVRVVBURZFVAZWUEVBZVBWUFWUHVVSVWFWULVVTWUHW
+      UGVWFWULVHVYOWUGVNUIVVRVWDWULMVWEUVSVVRVHZVWAWUIVWCUWDWUKWUEUVSVVRVUQYEWU
+      MUVSVVRVWBWUJFWUMYFUVSVVRVVBVIYGUVSVVRDVIYHVXPWUIWUKWUEVVRWUJFYIVVRDXGYJX
+      MWKYLWUHVUQWUEFMVVBVUSVVGVVRVVHVVQVVBVUQYMZVYNWUGVVQVVDWUNVXBUHVUQUVQVVBY
+      NWKVQVVQVXLVYNWUGVXNVQVVQVYNWUGWLVVQVXHVRZVYNWUGVXQVQUUOYOYPCUIMWUFVYSVVR
+      UVSVHZWUBVYPWUDWUEVYRUWDVVRUVSVVKYEWUPVVRUVSWUCVYQFWUPYFVVRUVSVVIVIYGVVRU
+      VSDVIYHYQYRXDVYOVVMVVIUGUHVVKUVQUSZUIMVYPUWCUWDVBZVCZKURZVCZURZWUAVYOVVIV
+      VLWVAVYOVVKUVNUTZVVLWVAVHVVQWVCVYNVVQWVCVVKMXOZVVQVVJVUQMVVQVUSMVXNUUQVWS
+      UURVVQUYBWVCWVDXQVWTVVKMWHXRWKXNVMUFVVKUWHWVAUVNUWIUVOVVKVHZUGUVRUWGWUQWU
+      TUHUVOVVKUVQWTWVEUWFWUSKWVEUIMUWEWURWVEUVTVYPUWCUWDUVOVVKUVSXAXBXCXDXEVUN
+      UGWUQWUTVUOUHVVKVKWUQXFUTVUOUHVVKVUOUVPVVKUTVUPXIXHUHVVKUVQXFXJXKXLXMWKXS
+      VYOVVIWUQUTWVBWUAVHVYOVVIUNVVKUNUQZLURZUSWUQVYOMUNVVBLVUQVUSVVHVVQVXLVYNV
+      XNVMVVQWUOVYNVXQVMVYOVVBVVCUNVUQWVGUSVVPVVDVYNWLUHUNVUQUVQWVGUVPWVFLVIZWR
+      VSVVQVYNVNUUSUHUNVVKUVQWVGWVHWRWPUGVVIWUTWUAWUQWVAUWAVVIVHZWUSVYTKWVIUIMW
+      URVYSWVIVYPUWCVYRUWDWVIUWBVYQUVSFUVSUWAVVIXTYAYCXCXDWVAVFVYTKXGXMWKYDYOYP
+      YAYDWMUUTAUWKUIMUWDVCZKURZUWNAUWKUIMUVSUOUTZUVSUVSUOURZFVAZUWDVBZVCZKURZW
+      VKAUWKUOUGUHUOUVQUSZUIMWVLUWCUWDVBZVCZKURZVCZURZWVQAUOUWJWWBAUOUVNUTZUWJW
+      WBVHAWWDUOMXOZWWEAMUVAXIAUYBWWDWWEXQTUOMWHXRWKXNUFUOUWHWWBUVNUWIUVOUOVHZU
+      GUVRUWGWVRWWAUHUVOUOUVQWTWWFUWFWVTKWWFUIMUWEWVSWWFUVTWVLUWCUWDUVOUOUVSXAX
+      BXCXDXEVUNUGWVRWWAVUOUHUOVKWVRXFUTVUOUHUOVUOUVPUOUTVUPXIXHUHUOUVQXFXJXKXL
+      XMWKXSAUOWVRUTZWWCWVQVHWWGAUHUVQUVBXIUGUOWWAWVQWVRWWBUWAUOVHZWVTWVPKWWHUI
+      MWVSWVOWWHWVLUWCWVNUWDWWHUWBWVMUVSFUVSUWAUOXTYAYCXCXDWWBVFWVPKXGXMWKYDWVP
+      WVJKUIMWVOUWDWVLWVNUWDUVSUVCUVDYSYTYRADWVJKADMYMZDWVJVHAUYIWWIUYJBMUYGDYN
+      WKUIMDUVEUVGXDYOAUWMNUGUHMUVQUSZUIMUYCUWCUWDVBZVCZKURZVCZVDVAUXDAUWLWWNNV
+      DAMUVNUTZUWLWWNVHAWWOMMXOZWWPAMUVFXIAUYBWWOWWPXQTMMWHXRWKXNUFMUWHWWNUVNUW
+      IUVOMVHZUGUVRUWGWWJWWMUHUVOMUVQWTWWQUWFWWLKWWQUIMUWEWWKWWQUVTUYCUWCUWDUVO
+      MUVSXAXBXCXDXEVUNUGWWJWWMVUOUHMVKWWJXFUTVUOUHMVUOUXFVUPXIXHUHMUVQXFXJXKXL
+      XMWKYAWWNUXCNVDWWNUGWWJIMUWOUWOUWAURZFVAZVCZKURZVCUGUWQWXAVCUXCUGWWJWWMWX
+      AWWLWWTKWWLUIMUWCVCWWTUIMWWKUWCUYCUWCUWDUVHUVIUIIMUWCWWSUVSUWOVHZUVSUWOUW
+      BWWRFWXBYFUVSUWOUWAVIYGYQWOYTYSUGWWJUWQWXAUHIMUVQUWPUVPUWOLVIWRUVJUGGUWQW
+      XAUXBUWAUWRVHZWWTUXAKWXCIMWWSUWTWXCWWRUWSUWOFUWOUWAUWRXTYAXCXDYQUVKUVLYRU
+      VM $.
+  $}
+
+  ${
+    $d A f k n x $.  $d B f n x $.  $d f k n ph x $.
+    gsumfprod.a $e |- ( ph -> A e. Fin ) $.
+    gsumfprod.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    $( An indexed finite complex product is the monoid sum in the
+       multiplicative monoid of the complex field.  This permits finite-product
+       identities and multiplicative homomorphisms to be used with either
+       notation.  (Contributed by Zhi Wang, 3-Dec-2026.) $)
+    gsumfprod $p |- ( ph -> ( ( mulGrp ` CCfld ) gsum ( k e. A |-> B ) ) =
+      prod_ k e. A B ) $=
+      ( vf vx c0 wceq ccnfld cfv cgsu co cprod wcel c1 cv wa cc cmgp cmpt chash
+      vn cn cfz wf1o wex mpteq1 mpt0 eqtrdi oveq2d cnfld1 ringidval gsum0 prod0
+      wi eqid eqtr4i prodeq1 eqtr4d a1i cmul ccom cseq cfn csupp ccntz cnfldbas
+      mgpbas cnfldmul mgpplusg crg cmnd cnring ringmgp mp1i adantr wf ccrg ccmn
+      fmpttd cncrng crngmgp cntzcmnf simprl wf1 simprr f1of1 syl suppssdm fssdm
+      crn f1ofo forn 3syl sseqtrrd gsumval3 prodfc fveq2 ffvelcdmda fvco3 sylan
+      wfo f1of fprod eqtr3id expr exlimdv expimpd wo fz1f1o mpjaod ) ABIJZKUALZ
+      DBCUBZMNZBCDOZJZBUCLZUEPZQXTUFNZBGRZUGZGUHZSZXNXSUQAXNXQICDOZXRXNXQXOIMNZ
+      YGXNXPIXOMXNXPDICUBIDBICUIDCUJUKULYHQYGXOQKQXOXOURZUMUNZUOCDUPUSUKBICDUTV
+      AVBAYAYEXSAYASYDXSGAYAYDXSAYAYDSZSZXQXTVCXPYCVDZQVELZXRYLBTVCXPXOYCXTVFYM
+      QVGNZQXOVHLZTKXOYIVIVJZYJKVCXOYIVKVLYPURZKVMPXOVNPYLVOKXOYIVPVQABVFPZYKEV
+      RABTXPVSYKADBCTFWBVRZYLBTXPXOYPYQYRKVTPXOWAPYLWCKXOYIWDVQYTWEAYAYDWFZYLYD
+      YBBYCWGAYAYDWHZYBBYCWIWJYLXPQVGNZBYCWMZYLBTUUCXPXPQWKYTWLYLYDYBBYCXDUUDBJ
+      UUBYBBYCWNYBBYCWOWPWQYOURWRYLXRBHRZXPLZHOYNBCHDWSYLBUUFUDRZYCLZXPLZHUDYCY
+      MXTUUEUUHXPWTUUAUUBYLBTUUEXPYTXAYLYBBYCVSZUUGYBPUUGYMLUUIJYLYDUUJUUBYBBYC
+      XEWJYBBUUGXPYCXBXCXFXGVAXHXIXJAYSXNYFXKEBGXLWJXM $.
+  $}
+
+  ${
+    $d B a e w x y $.  $d B e f g h k w y z $.  $d D a e w x y $.
+    $d D e f g h k w y z $.  $d D e i y $.  $d D e j t $.  $d D u v y $.
+    $d I a e w x y $.  $d I e f g h k w y z $.  $d I e i y $.  $d I e j t $.
+    $d I e l t $.  $d I u y $.  $d M e f h k z $.  $d M e t $.
+    $d R e f h k w y z $.  $d R u y $.  $d T a e w x y $.
+    $d T e f g h k w y z $.  $d T e l t $.  $d T u v y $.  $d a e ph w x y $.
+    $d f g h k ph w y z $.  $d g v y $.  $d g h ph w x y $.  $d i ph y $.
+    $d j y $.  $d l w $.
+    gsumixpprod.b $e |- B = ( Base ` R ) $.
+    gsumixpprod.m $e |- M = ( mulGrp ` R ) $.
+    gsumixpprod.r $e |- ( ph -> R e. CRing ) $.
+    gsumixpprod.i $e |- ( ph -> I e. Fin ) $.
+    gsumixpprod.f $e |- ( ( ph /\ i e. I ) -> ( D ` i ) e. Fin ) $.
+    gsumixpprod.t $e |- ( ( ( ph /\ a e. I ) /\ x e. ( D ` a ) ) -> ( a T x )
+      e. B ) $.
+    $( Expand a finite product of sums in a commutative ring.  Apply
+       ~ gsumixpquad to the product map, factoring out the unchanged
+       coordinates by ~ gsumdifsnd .  (Contributed by Zhi Wang,
+       15-Dec-2026.) $)
+    gsumixpprod $p |- ( ph -> ( R gsum ( t e. X_ j e. I ( D ` j ) |-> ( M gsum
+      ( l e. I |-> ( l T ( t ` l ) ) ) ) ) ) = ( M gsum ( u e. I |-> ( R gsum (
+      v e. ( D ` u ) |-> ( u T v ) ) ) ) ) ) $=
+      ( vy vg ve vw vz vk vf vh cv cfv cixp co cmpt cgsu wceq csn cxp eqid wcel
+      crg ccmn ccrg crngring syl ringcmn wa cfn id fveq2d eleq1d wral ralrimiva
+      adantr simpr rspcdva wf oveq2d oveq1d raleqbidv ad2antrr simplr gsummptcl
+      cmap fmpttd cvv wb cbs fvexi a1i elmapg syl2anc mpbird fvconst2 ixpeq2dva
+      ixpconstg eqtrd eleqtrrd c0g mgpbas crngmgp mpbid fvexd fdmfifsupp gsumcl
+      eleqtrd eleqtrdi 3impa cif wi cdif cmulr ovexd ad3antrrr feqmptd mgpplusg
+      fvmptg ffvelcdmd adantl gsumdifsnd 3eqtrd mpteq12dv cbvmptv oveq2i eqeq2i
+      fveq2 sylib diffi eldifad ad4antr gsummulc2 eqcomd ifcld iftrue mpteq2dva
+      wn eldifsnneq oveq12d mpteq2i eqeq1i eqtr4d ex gsumixpquad fveq2i eleq12d
+      iffalsed wfn w3a elixp2 simp3 eqtr3d cbvixpv mpteq1i fveq1d mpteq2dv ) AH
+      EKLKUJZGUKZULZMOLOUJZUUSEUJZUKZIUMZUNZUOUMZUNZUOUMZMUBLHCUBUJZGUKZUVGCUJZ
+      IUMZUNZUOUMZUNZUOUMZUPZUVFMDLHCDUJZGUKZUVPUVIIUMZUNZUOUMZUNZUOUMZUPAUVFMU
+      BLHUCUVHUVGUCUJZIUMZUNZUOUMZUNZUOUMZUPZUVOAHUDUURMOLUUSUUSUDUJZUKZIUMZUNZ
+      UOUMZUNZUOUMZUWHUPZUWIAHUDUBLUVHULZUWNUNZUOUMZUWHUPZUWQAHUDUWRMUELUEUJZUX
+      BUWJUKZIUMZUNZUOUMZUNZUOUMZUWHUPUXAAUWGUFUELUXBLFUQURZUKZULZMUFUJZUOUMZUN
+      ZUKZUXHUWHAUXOHUDUWRUXEUXNUKZUNZUOUMZUXHAUXOHUDUWRUBLUVGUVGUWJUKZIUMZUNZU
+      XNUKZUNZUOUMZUPUXOUXRUPAUEUGUWGUXKIUDUCUBUHUXNGLHUXIUIUDUXKUSAHVAUTZHVBUT
+      ZAHVCUTZUYERHVDVEZHVFVEZSAUVGLUTZVGZJUJZGUKZVHUTZUVHVHUTJLUVGUYLUVGUPZUYM
+      UVHVHUYOUYLUVGGUYOVIVJVKAUYNJLVLZUYJAUYNJLTVMZVNAUYJVOZVPZAUWGFLWDUMZUXKA
+      UWGUYTUTZLFUWGVQZAUBLUWFFUYKFUCHUVHUWDPAUYFUYJUYIVNUYSUYKUWDFUTZUCUVHUYKU
+      WCUVHUTZVGZUVGBUJZIUMZFUTZVUCBUVHUWCVUFUWCUPZVUGUWDFVUIVUFUWCUVGIVUIVIVRV
+      KVUENUJZVUFIUMZFUTZBVUJGUKZVLZVUHBUVHVLNLUVGVUJUVGUPZVULVUHBVUMUVHVUOVUJU
+      VGGVUOVIZVJVUOVUKVUGFVUOVUJUVGVUFIVUPVSVKVTAVUNNLVLZUYJVUDAVUNNLAVUJLUTVG
+      VULBVUMUAVMVMZWAAUYJVUDWBVPUYKVUDVOVPZVMWCWEAFWFUTZLVHUTZVUAVUBWGVUTAFHWH
+      PWIZWJZSFLUWGWFVHWKWLWMAUXKUELFULZUYTAUELUXJFAUXBLUTZVGVVEUXJFUPAVVEVOLFU
+      XBVVBWNVEWOAVVAVUTVVDUYTUPSVVCUELFVHWFWPWLWQZWRZAUFUXKUXMHWHUKZAUXLUXKUTZ
+      VGZUXMFVVHVVJLFUXLMVHMWSUKZFHMQPWTZVVKUSAMVBUTZVVIAUYGVVMRHMQXAVEZVNAVVAV
+      VISVNZVVJUXLUYTUTZLFUXLVQZVVJUXLUXKUYTAVVIVOAUXKUYTUPZVVIVVFVNXFVVJVUTVVA
+      VVPVVQWGVUTVVJVVBWJVVOFLUXLWFVHWKWLXBZVVJLFUXLWFVVKVVSVVOVVJMWSXCXDXEPXGW
+      EAUYJVUDUWDUVGUXIUKZUTVUEUWDFVVTVUSUYKVVTFUPZVUDUYKUYJVWAUYRLFUVGVVBWNVEV
+      NWRXHAUWJLUTZUHUJZUXKUTZUWJVWCUKZUWJUWGUKZUPZVWCUXNUKZHUIUWJGUKZUGLUGUJZU
+      WJUPZUWJUIUJZIUMZVWJVWCUKZXIZUNZUXNUKZUNZUOUMZUPZXJAVWBVGZVWDVGZVWGVWTVXB
+      VWGVGZVWHHUIVWIMUGLUWJUQZXKZVWNUNZUOUMZVWMHXLUKZUMZUNZUOUMZVWSVXCVWHVXGVW
+      EVXHUMZVXGHUIVWIVWMUNZUOUMZVXHUMZVXKVXCVWHMVWCUOUMZMUGLVWNUNZUOUMVXLVXCVW
+      DVXPWFUTVWHVXPUPVXAVWDVWGWBZVXCMVWCUOXMUFVWCUXMVXPUXKWFUXNUXLVWCUPZUXLVWC
+      MUOVXSVIVRUXNUSZXQWLVXCVWCVXQMUOVXCUGLFVWCVXCVWCUYTUTZLFVWCVQZVXCVWCUXKUY
+      TVXRAVVRVWBVWDVWGVVFXNXFVXCVUTVVAVYAVYBWGVUTVXCVVBWJAVVAVWBVWDVWGSXNZFLVW
+      CWFVHWKWLXBZXOVRVXCLFVXHUGMUWJVHVWNVWEVVLHVXHMQVXHUSZXPZAVVMVWBVWDVWGVVNX
+      NZVYCVXCLFVXQWFVVKVXCUGLVWNFVXCVWJLUTZVGLFVWJVWCVXCVYBVYHVYDVNVXCVYHVOXRZ
+      WEVYCVXCMWSXCXDVYIVXAVWBVWDVWGAVWBVOZWAZVXCLFUWJVWCVYDVYKXRVWKVWNVWEUPVXC
+      VWJUWJVWCYFXSXTYAVXCVWEVXNVXGVXHVXCVWEVWFVXNVXBVWGVOVXCVWFHUCVWIUWJUWCIUM
+      ZUNZUOUMZUPZVWFVXNUPVXCVWBVYNWFUTVYOVYKVXCHVYMUOXMUBUWJUWFVYNLWFUWGUVGUWJ
+      UPZUWEVYMHUOVYPUCUVHUWDVWIVYLVYPUVGUWJGVYPVIZVJVYPUVGUWJUWCIVYQVSYBVRUWGU
+      SXQWLVYNVXNVWFVYMVXMHUOUCUIVWIVYLVWMUWCVWLUPZUWCVWLUWJIVYRVIVRYCYDYEYGWQV
+      RVXCVXKVXOVXCVWIFHVXHUIVHVWMVXGHWSUKZPVYSUSVYEAUYEVWBVWDVWGUYHXNVXAVWIVHU
+      TZVWDVWGVXAUYNVYTJLUWJUYLUWJUPZUYMVWIVHWUAUYLUWJGWUAVIVJVKAUYPVWBUYQVNVYJ
+      VPWAZVXCFUGMVXEVWNVVLVYGVXCVVAVXEVHUTVYCLVXDYHVEVXCVWNFUTUGVXEVXCVWJVXEUT
+      ZVGZLFVWJVWCVXCVYBWUCVYDVNWUDVWJLVXDVXCWUCVOYIXRVMWCVXCVWLVWIUTZVGZUWJVUF
+      IUMZFUTZVWMFUTZBVWIVWLVUFVWLUPZWUGVWMFWUJVUFVWLUWJIWUJVIVRVKWUFVUNWUHBVWI
+      VLNLUWJVUJUWJUPZVULWUHBVUMVWIWUKVUJUWJGWUKVIZVJWUKVUKWUGFWUKVUJUWJVUFIWUL
+      VSVKVTAVUQVWBVWDVWGWUEVURYJVXAVWBVWDVWGWUEVYJXNZVPVXCWUEVOVPZVXCVWIFVXMWF
+      VYSVXCUIVWIVWMFWUNWEWUBVXCHWSXCXDYKYLYAVXCVWRVXJHUOVXCUIVWIVWQVXIWUFVWQMV
+      WPUOUMZMUGVXEVWOUNZUOUMZVWMVXHUMVXIWUFVWPUXKUTWUOWFUTVWQWUOUPWUFVWPUYTUXK
+      WUFVWPUYTUTZLFVWPVQZWUFUGLVWOFWUFVYHVGZVWKVWMVWNFWUFWUIVYHWUNVNWUTLFVWJVW
+      CVXCVYBWUEVYHVYDWAWUFVYHVOXRYMZWEZWUFVUTVVAWURWUSWGVUTWUFVVBWJAVVAVWBVWDV
+      WGWUESYJZFLVWPWFVHWKWLWMAVVRVWBVWDVWGWUEVVFYJWRWUFMVWPUOXMUFVWPUXMWUOUXKW
+      FUXNUXLVWPUPZUXLVWPMUOWVDVIVRVXTXQWLWUFLFVXHUGMUWJVHVWOVWMVVLVYFAVVMVWBVW
+      DVWGWUEVVNYJWVCWUFLFVWPWFVVKWVBWVCWUFMWSXCXDWVAWUMWUNVWKVWOVWMUPWUFVWKVWM
+      VWNYNXSXTWUFWUQVXGVWMVXHWUFWUPVXFMUOWUFUGVXEVWOVWNWUFWUCVGZVWKVWMVWNWVEWU
+      CVWKYPWUFWUCVOVWJLUWJYQVEUUFYOVRVSYAYOVRUUAUUBXHUUCUYDUXRUXOUYCUXQHUOUDUW
+      RUYBUXPUYAUXEUXNUBUELUXTUXDUVGUXBUPZUVGUXBUXSUXCIWVFVIZWVFUVGUXBUWJWVGVJZ
+      YRYCUUDYSYDYEYGAUXQUXGHUOAUDUWRUXPUXFAUWJUWRUTZVGZUXEUXKUTUXFWFUTUXPUXFUP
+      WVJUXEUYTUXKWVJUXEUYTUTZLFUXEVQZWVJUELUXDFWVJVVEVGZUXBVUFIUMZFUTZUXDFUTBU
+      XBGUKZUXCVUFUXCUPZWVNUXDFWVQVUFUXCUXBIWVQVIVRVKWVMVUNWVOBWVPVLNLUXBVUJUXB
+      UPZVULWVOBVUMWVPWVRVUJUXBGWVRVIZVJWVRVUKWVNFWVRVUJUXBVUFIWVSVSVKVTAVUQWVI
+      VVEVURWAWVJVVEVOZVPWVMUXSUVHUTZUXCWVPUTUBLUXBWVFUXSUXCUVHWVPWVHWVFUVGUXBG
+      WVGVJUUEWVJWWAUBLVLZVVEWVJUWJWFUTZUWJLUUGZWWBUUHZWWBWVJWVIWWEAWVIVOWVIWWE
+      WGWVJUBLUVHUWJUUIWJXBWWCWWDWWBUUJVEVNWVTVPVPWEWVJVUTVVAWVKWVLWGVUTWVJVVBW
+      JAVVAWVISVNFLUXEWFVHWKWLWMAVVRWVIVVFVNWRWVJMUXEUOXMUFUXEUXMUXFUXKWFUXNUXL
+      UXEUPZUXLUXEMUOWWFVIVRVXTXQWLYOVRWQAUWGUXKUTUWHWFUTUXOUWHUPVVGAMUWGUOXMUF
+      UWGUXMUWHUXKWFUXNUXLUWGUPZUXLUWGMUOWWGVIVRVXTXQWLUUKUXHUWTUWHUXGUWSHUOUDU
+      WRUXFUWNUXEUWMMUOUEOLUXDUWLUXBUUSUPZUXBUUSUXCUWKIWWHVIZWWHUXBUUSUWJWWIVJY
+      RYCYDYSYDYTYGUWTUWPUWHUWSUWOHUOUDUWRUURUWNUBKLUVHUUQUVGUUPUPZUVGUUPGWWJVI
+      VJUULUUMYDYTYGUWPUVFUWHUWOUVEHUOUDEUURUWNUVDUWJUUTUPZUWMUVCMUOWWKOLUWLUVB
+      WWKUWKUVAUUSIWWKUUSUWJUUTWWKVIUUNVRUUOVRYCYDYTYGUWHUVNUVFUWGUVMMUOUBLUWFU
+      VLUWEUVKHUOUCCUVHUWDUVJUWCUVIUPZUWCUVIUVGIWWLVIVRYCYDYSYDYEYGUVNUWBUVFUVM
+      UWAMUOUBDLUVLUVTUVGUVPUPZUVKUVSHUOWWMCUVHUVJUVQUVRWWMUVGUVPGWWMVIZVJWWMUV
+      GUVPUVIIWWNVSYBVRYCYDYEYG $.
+  $}
+
+  ${
+    $d D i x $.  $d D j x $.  $d D k x $.  $d D x y z $.  $d I i x $.
+    $d I j x $.  $d I k x $.  $d I x y z $.  $d i ph x $.  $d ph x y z $.
+    hashixp.i $e |- ( ph -> I e. Fin ) $.
+    hashixp.f $e |- ( ( ph /\ i e. I ) -> ( D ` i ) e. Fin ) $.
+    $( The size of a finite Cartesian product of finite sets is the product of
+       their sizes.  Give every choice weight one in ~ gsumixpprod and count
+       the choices by ~ fsumconst1 .  (Contributed by Zhi Wang,
+       15-Dec-2026.) $)
+    hashixp $p |- ( ph -> ( # ` X_ j e. I ( D ` j ) ) = prod_ k e. I ( # ` ( D
+      ` k ) ) ) $=
+      ( vx vz vy cv cfv ccnfld cvv c1 co cmpt cgsu wcel cixp chash cprod fveq2i
+      fveq2 cbvixpv cmgp cxp csn csu wa wceq simpr elexd fvexd ovconst2 syl2anc
+      1ex mpteq2dva oveq2d cfn adantr cc ax-1cn a1i gsumfprod cc0 cuz wss prod1
+      wo olcd syl 3eqtrd wral wi eleq1d anbi2d fveq2d imbi12d chvarvv ralrimiva
+      ixpfi gsumfsum fsumconst1 eqcomd cnfldbas eqid ccrg cncrng simplr eqeltrd
+      id gsumixpprod cn0 hashcl nn0cnd eqtrd eqtr3id 2fveq3 cbvprodv eqtrdi ) A
+      DFDLZBMZUAZUBMZFILZBMZUBMZIUCZFELZBMUBMZEUCAXFIFXHUAZUBMZXJXMXEUBIDFXHXDX
+      GXCBUEUFUDAXNNJXMNUGMZKFKLZXPJLZMZOOUHPUIUHZQZRZSQZRZSQZXOIFNKXHXGXPXSQZR
+      ZSQZRZSQZXJAYDXNAYDNJXMPRZSQXMPJUJZXNAYCYJNSAJXMYBPAXQXMTZUKZYBXOKFPRZSQF
+      PKUCZPYMYAYNXOSYMKFXTPYMXPFTZUKZXPOTZXROTXTPULYQXPFYMYPUMUNYQXPXQUOOOPXPX
+      RURUPUQUSUTYMFPKAFVATZYLGVBZPVCTZYQVDVEVFYMFVGVHMVIZYSVKYOPULYMYSUUBYTVLF
+      KVGVJVMVNUSUTAXMPJAYSXHVATZIFVOXMVATZGAUUCIFACLZFTZUKZUUEBMZVATZVPAXGFTZU
+      KZUUCVPCIUUEXGULZUUGUUKUUIUUCUULUUFUUJAUULUUEXGFUULWMZVQVRUULUUHXHVAUULUU
+      EXGBUUMVSVQVTHWAZWBIFXHWCUQZUUAYMVDVEWDAUUDYKXNULUUOXMJWEVMVNWFAKKIJVCBNX
+      SCIFXOIKWGXOWHNWITAWJVEGHUUKXPXHTZUKZYEPVCUUQXGOTYRYEPULUUQXGFAUUJUUPWKUN
+      UUQXPXHUUKUUPUMUNOOPXGXPURUPUQZUUAUUQVDVEZWLWNAYIXOIFXIRZSQXJAYHUUTXOSAIF
+      YGXIUUKYGNKXHPRZSQXHPKUJZXIUUKYFUVANSUUKKXHYEPUURUSUTUUKXHPKUUNUUSWDUUKUU
+      CUVBXIULUUNXHKWEVMVNUSUTAFXIIGUUKXIUUKUUCXIWOTUUNXHWPVMWQVFWRVNWSFXIXLIEX
+      GXKUBBWTXAXB $.
+  $}
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  A bound from the exponential series
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    $d A j k $.  $d N j $.  $d j ph $.
+    eftle.a $e |- ( ph -> A e. RR ) $.
+    eftle.z $e |- ( ph -> 0 <_ A ) $.
+    eftle.n $e |- ( ph -> N e. NN0 ) $.
+    $( Each term in the exponential series at a nonnegative real argument is at
+       most the full exponential.  Apply ~ isumless to the singleton containing
+       the chosen index and use ~ efval .  (Contributed by Zhi Wang,
+       30-Nov-2026.) $)
+    eftle $p |- ( ph -> ( ( A ^ N ) / ( ! ` N ) ) <_ ( exp ` A ) ) $=
+      ( vj vk cexp co cfa cfv cdiv cn0 cle wcel wceq cr syl2anc cc0 csu reeftcl
+      cv ce csn cc recnd oveq2 fveq2 oveq12d sumsn cmpt nn0uz 0zd cfn a1i snssd
+      snfi wa simpr eftval syl adantr reexpcld faccld nnrpd wbr expge0d divge0d
+      eqid caddc cseq cli cdm efcllem isumless eqbrtrrd efval breqtrrd ) ABCIJZ
+      CKLZMJZNBGUCZIJZWCKLZMJZGUAZBUDLZOACUEZWFGUAZWBWGOACNPZWBUFPWJWBQFAWBABRP
+      ZWKWBRPDFBCUBSUGWFWBGCNWCCQWDVTWEWAMWCCBIUHWCCKUIUJUKSAWIWFGHNBHUCZIJWMKL
+      MJULZTNUMAUNWIUOPACURUPACNFUQAWCNPZUSZWOWCWNLWFQAWOUTZBHWNWCWNVJZVAVBWPWL
+      WOWFRPAWLWODVCZWQBWCUBSWPWDWEWPBWCWSWQVDWPWEWPWCWQVEVFWPBWCWSWQATBOVGWOEV
+      CVHVIABUFPZVKWNTVLVMVNPABDUGZBHWNWRVOVBVPVQAWTWHWGQXABGVRVBVS $.
+  $}
+
+$( End $[ set-algorithm-tools.mm $] $)
+
+
 $( Begin $[ set-guidesetc.mm $] $)
 $(
 ###############################################################################
@@ -761519,384 +762451,6 @@ $)
   $}
 
 $( End $[ set-mbox-ta-eulerpart.mm $] $)
-
-
-$( Begin $[ set-mbox-ta-fibonacci.mm $] $)
-$(
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-  Sequences defined by strong recursion
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-$)
-
-  $c seqstr $.
-
-  $( Sequences defined by strong recursion. $)
-  csseq $a class seqstr $.
-
-  ${
-    $d m f x y $.
-    $( Define a builder for sequences by strong recursion, i.e., by computing
-       the value of the n-th element of the sequence from all preceding
-       elements and not just the previous one.  (Contributed by Thierry Arnoux,
-       21-Apr-2019.) $)
-    df-sseq $a |- seqstr = ( m e. _V , f e. _V |-> ( m u. ( lastS o.
-      seq ( # ` m ) ( ( x e. _V , y e. _V |-> ( x ++ <" ( f ` x ) "> ) ) ,
-      ( NN0 X. { ( m ++ <" ( f ` m ) "> ) } ) ) ) ) ) $.
-  $}
-
-  ${
-    iwrdsplit.s $e |- ( ph -> S e. _V ) $.
-    iwrdsplit.f $e |- ( ph -> F : NN0 --> S ) $.
-    iwrdsplit.n $e |- ( ph -> N e. NN0 ) $.
-    $( Lemma for ~ sseqp1 .  (Contributed by Thierry Arnoux, 25-Apr-2019.) $)
-    subiwrd $p |- ( ph -> ( F |` ( 0 ..^ N ) ) e. Word S ) $=
-      ( cc0 cfzo co cres wf cword wcel cn0 wss fzo0ssnn0 fssres sylancl iswrdi
-      syl ) AHDIJZBCUBKZLZUCBMNAOBCLUBOPUDFDQOBUBCRSBDUCTUA $.
-
-    $( Length of a subword of an infinite word.  (Contributed by Thierry
-       Arnoux, 25-Apr-2019.) $)
-    subiwrdlen $p |- ( ph -> ( # ` ( F |` ( 0 ..^ N ) ) ) = N ) $=
-      ( cc0 cfzo co cres chash cfv wfn wceq cn0 wss ffnd fzo0ssnn0 syl hashfzo0
-      fnssres sylancl hashfn wcel eqtrd ) ACHDIJZKZLMZUGLMZDAUHUGNZUIUJOACPNUGP
-      QUKAPBCFRDSPUGCUBUCUGUHUDTADPUEUJDOGDUATUF $.
-
-    $( Lemma for ~ sseqp1 .  (Contributed by Thierry Arnoux, 25-Apr-2019.)
-       (Proof shortened by AV, 14-Oct-2022.) $)
-    iwrdsplit $p |- ( ph -> ( F |` ( 0 ..^ ( N + 1 ) ) )
-      = ( ( F |` ( 0 ..^ N ) ) ++ <" ( F ` N ) "> ) ) $=
-      ( cc0 c1 co cfzo cres cfv cpfx cs1 cconcat wcel wceq cle cfz cmin clsw c0
-      caddc chash cword wne cn0 1nn0 a1i nn0addcld subiwrd wbr cr 1re nn0addge2
-      sylancr subiwrdlen breqtrrd wb wrdlenge1n0 mpbird pfxlswccat syl2anc 1cnd
-      syl nn0cnd mvrraddd oveq2d nn0fz0 sylib wa elfz0add imp syl21anc eleqtrrd
-      pfxres wss fzossfzop1 resabs1 3syl 3eqtrd lsw fveq2d fzonn0p1 fvres s1eqd
-      oveq12d eqtr3d ) ACHDIUDJZKJZLZWLUEMZIUAJZNJZWLUBMZOZPJZWLCHDKJZLZDCMZOZP
-      JAWLBUFZQZWLUCUGZWRWLRABCWJEFADIGIUHQZAUIUJZUKZULZAXEIWMSUMZAIWJWMSAIUNQD
-      UHQZIWJSUMUOGIDUPUQABCWJEFXHURZUSAXDXEXJUTXIBWLVAVFVBBWLVCVDAWOWTWQXBPAWO
-      WLDNJZWLWSLZWTAWNDWLNAWMDIADGVGAVEXLVHZVIAXDDHWMTJZQXMXNRXIADHWJTJZXPAXKX
-      FDHDTJQZDXQQZGXGAXKXRGDVJVKXKXFVLXRXSDIDVMVNVOAWMWJHTXLVIVPBWLDVQVDAXKWSW
-      KVRXNWTRGDVSCWSWKVTWAWBAWPXAAWPWNWLMZDWLMZXAAXDWPXTRXIWLXCWCVFAWNDWLXOWDA
-      XKDWKQYAXARGDWEDWKCWFWAWBWGWHWI $.
-  $}
-
-  ${
-    $d f m x y F $.  $d f m x y M $.  $d f m x y ph $.
-    sseqval.1 $e |- ( ph -> S e. _V ) $.
-    sseqval.2 $e |- ( ph -> M e. Word S ) $.
-    sseqval.3 $e |- W = ( Word S i^i ( `' # " ( ZZ>= ` ( # ` M ) ) ) ) $.
-    sseqval.4 $e |- ( ph -> F : W --> S ) $.
-    $( Value of the strong sequence builder function.  The set ` W ` represents
-       here the words of length greater than or equal to the lenght of the
-       initial sequence ` M ` .  (Contributed by Thierry Arnoux,
-       21-Apr-2019.) $)
-    sseqval $p |- ( ph -> ( M seqstr F ) = ( M u. ( lastS o. seq ( # ` M ) ( (
-      x e. _V , y e. _V |-> ( x ++ <" ( F ` x ) "> ) ) ,
-      ( NN0 X. { ( M ++ <" ( F ` M ) "> ) } ) ) ) ) ) $=
-      ( vm vf cvv clsw cfv cconcat co chash wcel cs1 cmpo cn0 csn cxp cseq ccom
-      cv cun csseq df-sseq a1i wa simprl fveq2d w3a simp1rr fveq1d s1eqd oveq2d
-      wceq mpoeq3dva simprr fveq12d oveq12d sneqd xpeq2d seqeq123d coeq2d cword
-      uneq12d elex syl ccnv cuz cima wrdexg inex1g 3syl eqeltrid fexd wfun cmin
-      cin c1 df-lsw funmpt2 seqex cofunexg syl2anc unexg ovmpod ) ALMFENNLUHZOB
-      CNNBUHZWNMUHZPZUAZQRZUBZUCWMWMWOPZUAZQRZUDZUEZWMSPZUFZUGZUIZFOBCNNWNWNEPZ
-      UAZQRZUBZUCFFEPZUAZQRZUDZUEZFSPZUFZUGZUIZUJNUJLMNNXHUBVAABCMLUKULAWMFVAZW
-      OEVAZUMUMZWMFXGXTAYBYCUNZYDXFXSOYDWSXLXDXQXEXRYDWMFSYEUOYDBCNNWRXKYDWNNTZ
-      CUHNTZUPZWQXJWNQYHWPXIYHWNWOEYBYCAYFYGUQURUSUTVBYDXCXPUCYDXBXOYDWMFXAXNQY
-      EYDWTXMYDWMFWOEAYBYCVCYEVDUSVEVFVGVHVIVKAFDVJZTFNTZIFYIVLVMZAGDNEKAGYISVN
-      XRVOPVPZWDZNJADNTYINTYMNTHDNVQYIYLNVRVSVTWAAYJXTNTZYANTYKAOWBZXSNTZYNYOAB
-      NWNSPWEWCRWNPOBWFWGULYPAXLXQXRWHULOXSNWIWJFXTNNWKWJWL $.
-
-    ${
-      sseqfv1.4 $e |- ( ph -> N e. ( 0 ..^ ( # ` M ) ) ) $.
-      $( Value of the strong sequence builder function at one of its initial
-         values.  (Contributed by Thierry Arnoux, 21-Apr-2019.) $)
-      sseqfv1 $p |- ( ph -> ( ( M seqstr F ) ` N ) = ( M ` N ) ) $=
-        ( vx co cfv clsw cvv wfn wcel syl a1i vy csseq cs1 cconcat cmpo cn0 csn
-        cv cxp chash cseq ccom cun sseqval fveq1d cc0 cfzo cuz wceq cword wrdfn
-        cin c0 crn wss c1 cmin fvex df-lsw fnmpti cz lencl nn0zd seqfn ssv fnco
-        syl3anc fzouzdisj fvun1 syl112anc eqtrd ) AEDCUBMZNEDOLUAPPLUHZWCCNUCUD
-        MUEZUFDDCNUCUDMUGUIZDUJNZUKZULZUMZNZEDNZAEWBWIALUABCDFGHIJUNUOADUPWFUQM
-        ZQZWHWFURNZQZWLWNVBVCUSZEWLRWJWKUSADBUTRZWMHBDVASAOPQZWGWNQZWGVDZPVEZWO
-        WRALPWCUJNVFVGMZWCNOXBWCVHLVIVJTAWFVKRWSAWFAWQWFUFRHBDVLSVMWDWEWFVNSXAA
-        WTVOTPWNOWGVPVQWPAUPWFVRTKWLWNDWHEVSVTWA $.
-    $}
-
-    $( A strong recursive sequence is a function over the nonnegative integers.
-       (Contributed by Thierry Arnoux, 23-Apr-2019.) $)
-    sseqfn $p |- ( ph -> ( M seqstr F ) Fn NN0 ) $=
-      ( vx vy co cn0 wfn clsw cvv cfv cc0 wcel a1i csseq cv cs1 cconcat csn cxp
-      cmpo chash cseq ccom cun cfzo cuz cword wrdfn syl crn c1 cmin fvex df-lsw
-      wss fnmpti cz lencl nn0zd seqfn 3syl ssv fnco syl3anc cin fzouzdisj fnund
-      c0 wceq sseqval nn0uz elnn0uz fzouzsplit sylbi eqtrid fneq12d mpbird ) AD
-      CUALZMNDOJKPPJUBZWFCQUCUDLUGZMDDCQUCUDLUEUFZDUHQZUIZUJZUKZRWIULLZWIUMQZUK
-      ZNAWMWNDWKADBUNSZDWMNGBDUOUPAOPNZWJWNNZWJUQZPVBZWKWNNWQAJPWFUHQURUSLZWFQO
-      XAWFUTJVAVCTAWPWIVDSWRGWPWIBDVEZVFWGWHWIVGVHWTAWSVITPWNOWJVJVKWMWNVLVOVPA
-      RWIVMTVNAMWOWEWLAJKBCDEFGHIVQAMRUMQZWOVRAWPWIMSZXCWOVPZGXBXDWIXCSXEWIVSRW
-      IVTWAVHWBWCWD $.
-
-    $( Lemma for ~ sseqf amd ~ sseqp1 .  (Contributed by Thierry Arnoux,
-       25-Apr-2019.) $)
-    sseqmw $p |- ( ph -> M e. W ) $=
-      ( cword chash ccnv cfv cuz cima cin cvv wcel elex syl cz lencl nn0zd uzid
-      3syl cn0 cpnf csn cun wf wfn wa wb hashf ffn elpreima mp2b sylanbrc elind
-      eleqtrrdi ) ADBJZKLDKMZNMZOZPEAVAVDDGADQRZVBVCRZDVDRZADVARZVEGDVASTAVHVBU
-      ARVFGVHVBBDUBUCVBUDUEQUFUGUHUIZKUJKQUKVGVEVFULUMUNQVIKUOQDVCKUPUQURUSHUT
-      $.
-
-    $d a b x y F $.  $d a b x y M $.  $d w S $.  $d a b w x y W $.
-    $d a b w x y ph $.
-    $( A strong recursive sequence is a function over the nonnegative integers.
-       (Contributed by Thierry Arnoux, 23-Apr-2019.)  (Proof shortened by AV,
-       7-Mar-2022.) $)
-    sseqf $p |- ( ph -> ( M seqstr F ) : NN0 --> S ) $=
-      ( cn0 co wf chash cfv clsw cvv c0 wceq wcel wa vx vy vw va csseq cc0 cfzo
-      vb cuz cun cv cs1 cconcat cmpo csn cxp cseq ccom cin cword wrdf cdif cres
-      syl cdm wral vex a1i cmin fvex df-lsw dmmpti eleqtrrdi eldifsn ccnv inss1
-      c1 wne cima eqsstri sseli lswcl sylan sylbi adantl jca ralrimiva wfn wfun
-      wb fnmpti fnfun ffvresb mp2b sylibr eqid cz lencl nn0zd ovex simpr adantr
-      elnn0uz sylib uztrn syl2anc nn0uz fvconst2g sseqmw ffvelcdmd s1cld ccatcl
-      sylancr caddc ccatws1len uzid peano2uz 3syl eqeltrd ffn elpreima sylanbrc
-      cpnf hashf elind eqidd simprl fveq2d s1eqd oveq12d ovmpod eldifi ad2antrl
-      ccatws1n0 sselid eleqtrdi elin2d simpl2im seqf fco2 fzouzdisj fun sseqval
-      syl21anc fzouzsplit eqtrid unidm eqcomd feq123d mpbird ) AJBDCUEKZLUFDMNZ
-      UGKZUULUINZUJZBBUJZDOUAUBPPUAUKZUUQCNZULZUMKZUNZJDDCNZULZUMKZUOUPZUULUQZU
-      RZUJZLZAUUMBDLZUUNBUVGLZUUMUUNUSQRZUVIADBUTZSZUVJGBDVAVDAEQUOZVBZBOUVPVCL
-      ZUUNUVPUVFLUVKAUCUKZOVEZSZUVRONBSZTZUCUVPVFZUVQAUWBUCUVPAUVRUVPSZTZUVTUWA
-      UWEUVRPUVSUVRPSUWEUCVGVHUAPUUQMNVQVIKZUUQNZOUWFUUQVJZUAVKZVLVMUWDUWAAUWDU
-      VRESZUVRQVRZTUWAUVREQVNUWJUVRUVMSUWKUWAEUVMUVREUVMMVOUUNVSZUSZUVMHUVMUWLV
-      PVTZWABUVRWBWCWDWEWFWGOPWHOWIUVQUWCWJUAPUWGOUWHUWIWKPOWLUCUVPBOWMWNWOAUDU
-      HUVAUVPUVEUULUUNUUNWPAUVNUULWQSZGUVNUULBDWRZWSVDZAUDUKZUUNSZTZUWRUVENZUVD
-      UVPUWTUVDPSZUWRJSUXAUVDRDUVCUMWTZUWTUWRUFUINZJUWTUWSUULUXDSZUWRUXDSAUWSXA
-      UWTUULJSZUXEAUXFUWSAUVNUXFGUWPVDXBUULXCZXDUULUWRUFXEXFXGVMJUVDUWRPXHXMUWT
-      UVDESZUVDQVRZUVDUVPSAUXHUWSAUVDUWMEAUVMUWLUVDAUVNUVCUVMSUVDUVMSGAUVBBAEBD
-      CIABCDEFGHIXIXJXKBDUVCXLXFAUXBUVDMNZUUNSZUVDUWLSZUXBAUXCVHAUXJUULVQXNKZUU
-      NAUVNUXJUXMRGBDUVBXOVDAUWOUULUUNSUXMUUNSUWQUULXPUULUULXQXRXSPJYCUOUJZMLZM
-      PWHZUXLUXBUXKTWJYDPUXNMXTZPUVDUUNMYAWNYBYEHVMXBAUXIUWSAUVNUXIGBDUVBYNVDXB
-      UVDEQVNYBXSAUWRUVPSZUHUKZUVPSZTZTZUWRUXSUVAKUWRUWRCNZULZUMKZUVPUYBUAUBUWR
-      UXSPPUUTUYEUVAPUYBUVAYFUYBUUQUWRRZUBUKUXSRZTTZUUQUWRUUSUYDUMUYBUYFUYGYGZU
-      YHUURUYCUYHUUQUWRCUYIYHYIYJUWRPSZUYBUDVGVHUXSPSUYBUHVGVHUYEPSZUYBUWRUYDUM
-      WTVHZYKUYBUYEESUYEQVRZUYEUVPSUYBUYEUWMEUYBUVMUWLUYEUYBUWRUVMSZUYDUVMSUYEU
-      VMSUYBEUVMUWRUWNUXRUWRESAUXTUWREUVOYLZYMZYOUYBUYCBUYBEBUWRCAEBCLUYAIXBUYP
-      XJXKBUWRUYDXLXFUYBUYKUYEMNZUUNSZUYEUWLSZUYLUYBUYQUWRMNZVQXNKZUUNUYBUYNUYQ
-      VUARUXRUYNAUXTUXREUVMUWRUWNUYOYOYMZBUWRUYCXOVDUYBUYJUYTUUNSZVUAUUNSUYBUWR
-      UWLSZUYJVUCTZUYBUVMUWLUWRUYBUWREUWMUYPHYPYQUXOUXPVUDVUEWJYDUXQPUWRUUNMYAW
-      NXDUULUYTXQYRXSUXOUXPUYSUYKUYRTWJYDUXQPUYEUUNMYAWNYBYEHVMUYBUYNUYMVUBBUWR
-      UYCYNVDUYEEQVNYBXSYSUUNUVPBOUVFYTXFUVLAUFUULUUAVHUUMUUNBBDUVGUUBUUDAJUUOB
-      UUPUUKUVHAUAUBBCDEFGHIUUCAJUXDUUOXGAUVNUXFUXDUUORZGUWPUXFUXEVUFUXGUFUULUU
-      EWDXRUUFAUUPBUUPBRABUUGVHUUHUUIUUJ $.
-
-    $d i F $.  $d i M $.  $d i S $.  $d i ph $.
-    $( The first elements in the strong recursive sequence are the sequence
-       initializer.  (Contributed by Thierry Arnoux, 23-Apr-2019.) $)
-    sseqfres $p |- ( ph -> ( ( M seqstr F ) |` ( 0 ..^ ( # ` M ) ) ) = M ) $=
-      ( vi csseq co cc0 chash cfv wceq wcel adantr cn0 wfn cfzo cres cv wral wa
-      cvv cword wf simpr sseqfv1 ralrimiva wss wb sseqfn syl fzo0ssnn0 fvreseq1
-      wrdfn a1i syl21anc mpbird ) ADCKLZMDNOZUALZUBDPZJUCZVBOVFDOPZJVDUDZAVGJVD
-      AVFVDQZUEBCDVFEABUFQVIFRADBUGQZVIGRHAEBCUHVIIRAVIUIUJUKAVBSTDVDTZVDSULZVE
-      VHUMABCDEFGHIUNAVJVKGBDURUOVLAVCUPUSJSVDVBDUQUTVA $.
-
-    ${
-      $d a b x y F $.  $d a b x y M $.  $d a b x y ph $.
-      sseqfv2.4 $e |- ( ph -> N e. ( ZZ>= ` ( # ` M ) ) ) $.
-      $( Value of the strong sequence builder function.  (Contributed by
-         Thierry Arnoux, 21-Apr-2019.) $)
-      sseqfv2 $p |- ( ph -> ( ( M seqstr F ) ` N ) = ( lastS ` ( seq ( # ` M )
-        ( ( x e. _V , y e. _V |-> ( x ++ <" ( F ` x ) "> ) ) ,
-        ( NN0 X. { ( M ++ <" ( F ` M ) "> ) } ) ) ` N ) ) ) $=
-        ( co cfv clsw cvv wfn wcel syl va vb csseq cs1 cconcat cmpo cn0 csn cxp
-        cv chash cseq ccom cun sseqval fveq1d cc0 cfzo cuz cin wceq cword wrdfn
-        c0 crn wss c1 cmin fvex df-lsw fnmpti a1i cz lencl nn0zd seqfn ssv fnco
-        syl3anc fzouzdisj fvun2 syl112anc wfun cdm fnfun fvexd ovexd eqid caddc
-        wa seqf2 fdmd eleqtrrd fvco syl2anc 3eqtrd ) AGFEUCNZOGFPBCQQBUJZWREOUD
-        UENUFZUGFFEOUDUENUHUIZFUKOZULZUMZUNZOZGXCOZGXBOPOZAGWQXDABCDEFHIJKLUOUP
-        AFUQXAURNZRZXCXAUSOZRZXHXJUTVDVAZGXJSXEXFVAAFDVBSZXIJDFVCTAPQRZXBXJRZXB
-        VEZQVFZXKXNABQWRUKOVGVHNZWROPXRWRVIBVJVKVLAXAVMSXOAXAAXMXAUGSJDFVNTVOZW
-        SWTXAVPTZXQAXPVQVLQXJPXBVRVSXLAUQXAVTVLMXHXJFXCGWAWBAXBWCZGXBWDZSXFXGVA
-        AXOYAXTXJXBWETAGXJYBMAXJQXBAUAUBQQWSWTXAXJAXAWTWFAUAUJZQSUBUJZQSWJWJYCY
-        DWSWGXJWHXSAYCXAVGWINUSOSWJYCWTWFWKWLWMGPXBWNWOWP $.
-
-      $d i n x y F $.  $d i n x y M $.  $d i N $.  $d a b i n x y ph $.
-      $( Value of the strong sequence builder function at a successor.
-         (Contributed by Thierry Arnoux, 24-Apr-2019.) $)
-      sseqp1 $p |- ( ph -> ( ( M seqstr F ) ` N ) =
-        ( F ` ( ( M seqstr F ) |` ( 0 ..^ N ) ) ) ) $=
-        ( co cfv cvv cs1 cconcat cn0 chash wcel wceq vx vy vi vn va vb csseq cv
-        cmpo csn cxp cseq clsw cc0 cfzo cres sseqfv2 cuz wi caddc fveq2 reseq2d
-        c1 oveq2 fveq2d s1eqd oveq12d eqeq12d imbi2d ovex cword lencl fvconst2g
-        cz syl sylancr nn0zd seq1 sseqfres 3eqtr4d a1i wa seqp1 adantl id eqidd
-        3syl cbvmpov simprl fvexd ovmpod eqtrd adantr simpr wss sseqf fzo0ssnn0
-        wf fssres sylancl iswrdi ccnv cima cin eluznn0 sylan subiwrdlen eqeltrd
-        elex cpnf cun wfn hashf ffn elpreima sylanbrc elind eleqtrrdi ffvelcdmd
-        wb mp2b lswccats1 syl2anc 3eqtrrd oveq2d iwrdsplit ex expcom a2d uzind4
-        mpcom 3eqtrd ) AEDCUGLZMEUAUBNNUAUHZYNCMZOZPLZUIZQDDCMZOZPLZUJUKZDRMZUL
-        ZMZUMMYMUNEUOLZUPZUUGCMZOZPLZUMMZUUHAUAUBBCDEFGHIJKUQAUUEUUJUMEUUCURMZS
-        ZAUUEUUJTZKAUCUHZUUDMZYMUNUUOUOLZUPZUURCMZOZPLZTZUSAUUCUUDMZYMUNUUCUOLZ
-        UPZUVECMZOZPLZTZUSZAUDUHZUUDMZYMUNUVKUOLZUPZUVNCMZOZPLZTZUSAUVKVCUTLZUU
-        DMZYMUNUVSUOLZUPZUWBCMZOZPLZTZUSAUUNUSUCUDUUCEUUOUUCTZUVBUVIAUWGUUPUVCU
-        VAUVHUUOUUCUUDVAUWGUURUVEUUTUVGPUWGUUQUVDYMUUOUUCUNUOVDVBZUWGUUSUVFUWGU
-        URUVECUWHVEVFVGVHVIUUOUVKTZUVBUVRAUWIUUPUVLUVAUVQUUOUVKUUDVAUWIUURUVNUU
-        TUVPPUWIUUQUVMYMUUOUVKUNUOVDVBZUWIUUSUVOUWIUURUVNCUWJVEVFVGVHVIUUOUVSTZ
-        UVBUWFAUWKUUPUVTUVAUWEUUOUVSUUDVAUWKUURUWBUUTUWDPUWKUUQUWAYMUUOUVSUNUOV
-        DVBZUWKUUSUWCUWKUURUWBCUWLVEVFVGVHVIUUOETZUVBUUNAUWMUUPUUEUVAUUJUUOEUUD
-        VAUWMUURUUGUUTUUIPUWMUUQUUFYMUUOEUNUOVDVBZUWMUUSUUHUWMUURUUGCUWNVEVFVGV
-        HVIUVJUUCVNSZAUUCUUBMZUUAUVCUVHAUUANSUUCQSZUWPUUATDYTPVJADBVKZSZUWQHBDV
-        LZVOZQUUAUUCNVMVPAUWSUWOUVCUWPTHUWSUUCUWTVQYRUUBUUCVRWGAUVEDUVGYTPABCDF
-        GHIJVSZAUVFYSAUVEDCUXBVEVFVGVTWAUVKUULSZAUVRUWFAUXCUVRUWFUSAUXCWBZUVRUW
-        FUXDUVRWBZUVTUVLUVLCMZOZPLZUWEUXDUVTUXHTUVRUXDUVTUVLUVSUUBMZYRLZUXHUXCU
-        VTUXJTAYRUUBUUCUVKWCWDUXDUEUFUVLUXINNUEUHZUXKCMZOZPLZUXHYRNYRUEUFNNUXNU
-        ITUXDUAUBUEUFNNYQUXNUXNYNUXKTZYNUXKYPUXMPUXOWEUXOYOUXLYNUXKCVAVFVGUBUHU
-        FUHZTUXNWFWHWAUXDUXKUVLTZUXPUXITZWBWBZUXKUVLUXMUXGPUXDUXQUXRWIZUXSUXLUX
-        FUXSUXKUVLCUXTVEVFVGUXDUVKUUDWJUXDUVSUUBWJUXHNSUXDUVLUXGPVJWAWKWLWMUXEU
-        VLUWBUXGUWDPUXEUVQUVNUVKYMMZOZPLZUVLUWBUXEUVPUYBUVNPUXEUVOUYAUXEUYAUVLU
-        MMZUVQUMMZUVOUXDUYAUYDTUVRUXDUAUBBCDUVKFABNSUXCGWMZAUWSUXCHWMIAFBCWRUXC
-        JWMZAUXCWNZUQWMUXEUVLUVQUMUXDUVRWNZVEUXDUYEUVOTZUVRUXDUVNUWRSZUVOBSUYJA
-        UYKUXCAUVMBUVNWRZUYKAQBYMWRZUVMQWOUYLABCDFGHIJWPZUVKWQQBUVMYMWSWTBUVKUV
-        NXAVOWMZUXDFBUVNCUYGUXDUVNUWRRXBUULXCZXDZFUXDUWRUYPUVNUYOUXDUVNNSZUVNRM
-        ZUULSZUVNUYPSZUXDUYKUYRUYOUVNUWRXIVOUXDUYSUVKUULUXDBYMUVKUYFAUYMUXCUYNW
-        MZAUWQUXCUVKQSUXAUVKUUCXEXFZXGUYHXHNQXJUJXKZRWRZRNXLZVUAUYRUYTWBXTXMNVU
-        DRXNZNUVNUULRXOYAXPXQIXRXSUVOBUVNYBYCWMYDVFYEUYIUXDUWBUYCTUVRUXDBYMUVKU
-        YFVUBVUCYFWMVTZUXEUXFUWCUXEUVLUWBCVUHVEVFVGWLYGYHYIYJYKVEAUUGUWRSZUUHBS
-        UUKUUHTAUUFBUUGWRZVUIAUYMUUFQWOVUJUYNEWQQBUUFYMWSWTBEUUGXAVOZAFBUUGCJAU
-        UGUYQFAUWRUYPUUGVUKAUUGNSZUUGRMZUULSZUUGUYPSZAVUIVULVUKUUGUWRXIVOAVUMEU
-        ULABYMEGUYNAUWQUUMEQSUXAKEUUCXEYCXGKXHVUEVUFVUOVULVUNWBXTXMVUGNUUGUULRX
-        OYAXPXQIXRXSUUHBUUGYBYCYL $.
-    $}
-  $}
-
-
-$(
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-  Fibonacci Numbers
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-$)
-
-  $c Fibci $.
-
-  $( The Fibonacci sequence. $)
-  cfib $a class Fibci $.
-
-  $( Define the Fibonacci sequence, where that each element is the sum of the
-     two preceding ones, starting from 0 and 1.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  df-fib $a |- Fibci = ( <" 0 1 "> seqstr (
-      w e. ( Word NN0 i^i ( `' # " ( ZZ>= ` 2 ) ) )
-    |-> ( ( w ` ( ( # ` w ) - 2 ) ) + ( w ` ( ( # ` w ) - 1 ) ) ) ) ) $.
-
-  $( Lemma for ~ fib0 , ~ fib1 and ~ fibp1 .  (Contributed by Thierry Arnoux,
-     25-Apr-2019.) $)
-  fiblem $p |- ( w e. ( Word NN0 i^i ( `' # " ( ZZ>= ` 2 ) ) )
-    |-> ( ( w ` ( ( # ` w ) - 2 ) ) + ( w ` ( ( # ` w ) - 1 ) ) ) ) :
-    ( Word NN0 i^i ( `' # " ( ZZ>= ` ( # ` <" 0 1 "> ) ) ) ) --> NN0 $=
-    ( cn0 chash cc0 c1 cfv cuz cima cin c2 cmin co caddc fveq2i wcel wf syl cvv
-    cn eleqtrrdi cword ccnv cs2 cv cmpt s2len eqcomi imaeq2i eqid mpteq12i cfzo
-    ineq2i elin simplbi wrdf clt wbr wa simprbi cpnf csn cun wfn hashf elpreima
-    wb ffn mp2b sylib simprd uznn0sub cz 1zzd 1p1e2 peano2uzr syl2anc nnred crp
-    nnuz 2rp a1i ltsubrpd elfzo0 syl3anbrc ffvelcdmd fzo0end nn0addcld fmpti )
-    ABUAZCUBZDEUCCFZGFZHZIZBAUDZCFZJKLZWOFZWPEKLZWOFZMLZAWIWJJGFZHZIZXAUEAXDXAW
-    NXAXCWMWIXBWLWJJWKGWKJDEUFUGNZUHULXAUIUJWOWNOZWRWTXFDWPUKLZBWQWOXFWOWIOZXGB
-    WOPXFXHWOWMOZWOWIWMUMZUNBWOUOQZXFWQBOZWPSOZWQWPUPUQWQXGOXFWPXBOXLXFWPWLXBXF
-    WOROZWPWLOZXFXIXNXOURZXFXHXIXJUSRBUTVAVBZCPCRVCXIXPVFVDRXQCVGRWOWLCVEVHVIVJ
-    XETZJWPVKQXFWPEGFZSXFEVLOWPEEMLZGFZOWPXSOXFVMXFWPXBYAXRXTJGVNNTEWPVOVPVSTZX
-    FWPJXFWPYBVQJVROXFVTWAWBWQWPWCWDWEXFXGBWSWOXKXFXMWSXGOYBWPWFQWEWGWH $.
-
-  $( Value of the Fibonacci sequence at index 0.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  fib0 $p |- ( Fibci ` 0 ) = 0 $=
-    ( vw cc0 cfib cfv c1 cs2 cn0 chash c2 cuz cima cin cmin wceq wtru wcel 0nn0
-    co a1i cfzo cword ccnv caddc cmpt csseq df-fib fveq1i nn0ex 1nn0 s2cld eqid
-    cv cvv wf fiblem 2nn lbfzo0 mpbir s2len oveq2i eleqtrri sseqfv1 mptru s2fv0
-    cn ax-mp 3eqtri ) BCDBBEFZAGUAZHUBZIJDKLAULZHDZIMRVKDVLEMRVKDUCRUDZUERZDZBV
-    HDZBBCVNAUFUGVOVPNOGVMVHBVIVJVHHDZJDKLZGUMPOUHSOBEGBGPZOQSEGPOUISUJVRUKVRGV
-    MUNOAUOSBBVQTRZPOBBITRZVTBWAPIVEPUPIUQURVQIBTBEUSUTVASVBVCVSVPBNQBEGVDVFVG
-    $.
-
-  $( Value of the Fibonacci sequence at index 1.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  fib1 $p |- ( Fibci ` 1 ) = 1 $=
-    ( vw c1 cfib cfv cc0 cs2 cn0 chash c2 cuz cima cin cmin wceq wtru wcel 1nn0
-    co a1i cfzo cword ccnv caddc cmpt csseq df-fib fveq1i nn0ex 0nn0 s2cld eqid
-    cv cvv wf fiblem cn clt wbr 2nn 1lt2 elfzo0 mpbir3an s2len eleqtrri sseqfv1
-    oveq2i mptru s2fv1 ax-mp 3eqtri ) BCDBEBFZAGUAZHUBZIJDKLAULZHDZIMRVNDVOBMRV
-    NDUCRUDZUERZDZBVKDZBBCVQAUFUGVRVSNOGVPVKBVLVMVKHDZJDKLZGUMPOUHSOEBGEGPOUISB
-    GPZOQSUJWAUKWAGVPUNOAUOSBEVTTRZPOBEITRZWCBWDPWBIUPPBIUQURQUSUTBIVAVBVTIETEB
-    VCVFVDSVEVGWBVSBNQEBGVHVIVJ $.
-
-  ${
-    $d t w $.  $d t N $.
-    $( Value of the Fibonacci sequence at higher indices.  (Contributed by
-       Thierry Arnoux, 25-Apr-2019.) $)
-    fibp1 $p |- ( N e. NN -> ( Fibci ` ( N + 1 ) ) = ( ( Fibci ` ( N - 1 ) )
-      + ( Fibci ` N ) ) ) $=
-      ( vw vt wcel c1 caddc cfib cfv cc0 cn0 chash cuz cmin wceq a1i cvv oveq1d
-      co c2 wf cn cs2 cword ccnv cima cin cv cmpt csseq cfzo cres df-fib fveq1i
-      nn0ex 0nn0 1nn0 s2cld eqid fiblem eluzp1p1 nnuz eleq2s s2len 1p1e2 eqtr4i
-      fveq2i eleqtrrdi sseqp1 id fveq2 fveq12d oveq12d cbvmptv wa simpr reseq1d
-      eqtr4d fveq2d sseqf feq1d nnnn0 nn0addcld subiwrdlen eqtrd nncn 1cnd 2cnd
-      mpbird adantr addsubassd subsub2d 2m1e1 oveq2i 3eqtr2d fveq1d clt nnm1nn0
-      wbr peano2nn nnre cr 2re readdcld crp 2rp ltaddrpd ltsub1dd eqtrdi elfzo0
-      breqtrd syl3anbrc fvres syl 3eqtrd simpl nncnd pncand cfz nn0fz0 sylib cz
-      1red nnz fzval3 eleqtrd syldan subiwrd ovex eqeltri eleqtrdi eqeltrd cpnf
-      resex csn cun wfn wb hashf ffn elpreima sylanbrc elind eqeltrrd fvmptd
-      mp2b ) AUADZAEFRZGHZUUGIEUBZBJUCZKUDZSLHZUEZUFZBUGZKHZSMRZUUOHZUUPEMRZUUO
-      HZFRZUHZUIRZHZUVCIUUGUJRZUKZUVBHAEMRZGHZAGHZFRZUUHUVDNUUFUUGGUVCBULZUMOUU
-      FJUVBUUIUUGUUJUUKUUIKHZLHZUEUFZJPDUUFUNOZUUFIEJIJDUUFUOOEJDUUFUPOZUQZUVNU
-      RZUVNJUVBTUUFBUSOZUUFUUGEEFRZLHZUVMUUGUWADAELHUAEAUTVAVBZUVLUVTLUVLSUVTIE
-      VCVDVEVFVGVHUUFCUVFCUGZKHZSMRZUWCHZUWDEMRZUWCHZFRZUVJUUNUVBPUVBCUUNUWIUHN
-      UUFBCUUNUVAUWIUUOUWCNZUURUWFUUTUWHFUWJUUQUWEUUOUWCUWJVIZUWJUUPUWDSMUUOUWC
-      KVJZQVKUWJUUSUWGUUOUWCUWKUWJUUPUWDEMUWLQVKVLVMOUUFUWCUVFNZUWCGUVEUKZNZUWI
-      UVJNUUFUWMVNZUWCUVFUWNUUFUWMVOUWPGUVCUVEGUVCNZUWPUVKOVPVQUUFUWOVNZUWFUVHU
-      WHUVIFUWRUWFUVGUWCHUVGUWNHZUVHUWRUWEUVGUWCUWRUWEUUGSMRZUVGUWRUWDUUGSMUWRU
-      WDUWNKHZUUGUWRUWCUWNKUUFUWOVOZVRUUFUXAUUGNUWOUUFJGUUGUVOUUFJJGTJJUVCTUUFJ
-      UVBUUIUVNUVOUVQUVRUVSVSUUFJJGUVCUWQUUFUVKOZVTWHZUUFAEAWAZUVPWBZWCZWIWDZQU
-      UFUWTUVGNUWOUUFUWTAESMRFRASEMRZMRZUVGUUFAESAWEZUUFWFZUUFWGZWJUUFASEUXKUXM
-      UXLWKUXJUVGNUUFUXIEAMWLWMOWNWIWDVRUWRUVGUWCUWNUXBWOUWRUVGUVEDZUWSUVHNUUFU
-      XNUWOUUFUVGJDUUGUADUVGUUGWPWRUXNAWQAWSUUFUVGASFRZEMRZUUGWPUUFAUXOEAWTZUUF
-      ASUXQSXADUUFXBOXCUUFYBUUFASUXQSXDDUUFXEOXFXGUUFUXPAUXIFRUUGUUFASEUXKUXMUX
-      LWJUXIEAFWLWMXHXJUVGUUGXIXKWIUVGUVEGXLXMXNUWRUWHAUWCHAUWNHZUVIUWRUWGAUWCU
-      WRUWGUUGEMRAUWRUWDUUGEMUXHQUWRAEUWRAUUFUWOXOXPUWRWFXQWDVRUWRAUWCUWNUXBWOU
-      WRAUVEDZUXRUVINUUFUXSUWOUUFAIAXRRZUVEUUFAJDAUXTDUXEAXSXTUUFAYADUXTUVENAYC
-      IAYDXMYEWIAUVEGXLXMXNVLYFUUFUWNUVFUUNUUFGUVCUVEUXCVPUUFUUJUUMUWNUUFJGUUGU
-      VOUXDUXFYGUUFUWNPDZUXAUULDZUWNUUMDZUYAUUFGUVEGUVCPUVKUUIUVBUIYHYIYMOUUFUX
-      AUUGUULUXGUUFUUGUWAUULUWBUVTSLVDVFYJYKPJYLYNYOZKTKPYPUYCUYAUYBVNYQYRPUYDK
-      YSPUWNUULKYTUUEUUAUUBUUCUVJPDUUFUVHUVIFYHOUUDXN $.
-  $}
-
-  $( Value of the Fibonacci sequence at index 2.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  fib2 $p |- ( Fibci ` 2 ) = 1 $=
-    ( c1 caddc co cfib cfv c2 1p1e2 fveq2i cmin cc0 wcel wceq fibp1 ax-mp 1m1e0
-    cn 1nn fib0 eqtri fib1 oveq12i 0p1e1 3eqtri eqtr3i ) AABCZDEZFDEAUEFDGHUFAA
-    ICZDEZADEZBCZJABCAAPKUFUJLQAMNUHJUIABUHJDEJUGJDOHRSTUAUBUCUD $.
-
-  $( Value of the Fibonacci sequence at index 3.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  fib3 $p |- ( Fibci ` 3 ) = 2 $=
-    ( c2 c1 caddc co cfib cfv c3 2p1e3 fveq2i cmin cn wcel wceq 2nn fibp1 ax-mp
-    2m1e1 fib1 eqtri fib2 oveq12i 1p1e2 3eqtri eqtr3i ) ABCDZEFZGEFAUEGEHIUFABJ
-    DZEFZAEFZCDZBBCDAAKLUFUJMNAOPUHBUIBCUHBEFBUGBEQIRSTUAUBUCUD $.
-
-  $( Value of the Fibonacci sequence at index 4.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  fib4 $p |- ( Fibci ` 4 ) = 3 $=
-    ( c3 c1 caddc co cfib cfv c4 3p1e4 fveq2i cmin c2 wcel wceq 3nn fibp1 ax-mp
-    cn 3m1e2 fib2 eqtri fib3 oveq12i 1p2e3 3eqtri eqtr3i ) ABCDZEFZGEFAUFGEHIUG
-    ABJDZEFZAEFZCDZBKCDAAQLUGUKMNAOPUIBUJKCUIKEFBUHKERISTUAUBUCUDUE $.
-
-  $( Value of the Fibonacci sequence at index 5.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  fib5 $p |- ( Fibci ` 5 ) = 5 $=
-    ( c4 c1 caddc co cfib cfv c5 4p1e5 fveq2i cmin c2 c3 cn wcel wceq 4nn fibp1
-    ax-1cn 3cn addcomli ax-mp 4cn 3p1e4 subaddrii fib3 eqtri fib4 oveq12i 3p2e5
-    2cn 3eqtri eqtr3i ) ABCDZEFZGEFGUMGEHIUNABJDZEFZAEFZCDZKLCDGAMNUNUROPAQUAUP
-    KUQLCUPLEFKUOLEABLUBRSLBASRUCTUDIUEUFUGUHLKGSUJUITUKUL $.
-
-  $( Value of the Fibonacci sequence at index 6.  (Contributed by Thierry
-     Arnoux, 25-Apr-2019.) $)
-  fib6 $p |- ( Fibci ` 6 ) = 8 $=
-    ( c5 c1 caddc co cfib cfv c6 c8 5p1e6 fveq2i cmin c3 cn wcel wceq c4 ax-1cn
-    5cn 4cn addcomli fibp1 ax-mp 4p1e5 subaddrii fib4 eqtri fib5 oveq12i 3eqtri
-    5nn 3cn 5p3e8 eqtr3i ) ABCDZEFZGEFHUNGEIJUOABKDZEFZAEFZCDZLACDHAMNUOUSOUJAU
-    AUBUQLURACUQPEFLUPPEABPRQSPBASQUCTUDJUEUFUGUHALHRUKULTUIUM $.
-
-$( End $[ set-mbox-ta-fibonacci.mm $] $)
 
 
 $( Begin $[ set-mbox-ta-proba.mm $] $)
@@ -1130883,27 +1131437,6 @@ $(
 $)
 
   ${
-    $d A j k $.  $d N j $.  $d j ph $.
-    eftle.a $e |- ( ph -> A e. RR ) $.
-    eftle.z $e |- ( ph -> 0 <_ A ) $.
-    eftle.n $e |- ( ph -> N e. NN0 ) $.
-    $( Each term in the exponential series at a nonnegative real argument is at
-       most the full exponential.  Apply ~ isumless to the singleton containing
-       the chosen index and use ~ efval .  (Contributed by Zhi Wang,
-       30-Nov-2026.) $)
-    eftle $p |- ( ph -> ( ( A ^ N ) / ( ! ` N ) ) <_ ( exp ` A ) ) $=
-      ( vj vk cexp co cfa cfv cdiv cn0 cle wcel wceq cr syl2anc cc0 csu reeftcl
-      cv ce csn cc recnd oveq2 fveq2 oveq12d sumsn cmpt nn0uz 0zd cfn a1i snssd
-      snfi wa simpr eftval syl adantr reexpcld faccld nnrpd wbr expge0d divge0d
-      eqid caddc cseq cli cdm efcllem isumless eqbrtrrd efval breqtrrd ) ABCIJZ
-      CKLZMJZNBGUCZIJZWCKLZMJZGUAZBUDLZOACUEZWFGUAZWBWGOACNPZWBUFPWJWBQFAWBABRP
-      ZWKWBRPDFBCUBSUGWFWBGCNWCCQWDVTWEWAMWCCBIUHWCCKUIUJUKSAWIWFGHNBHUCZIJWMKL
-      MJULZTNUMAUNWIUOPACURUPACNFUQAWCNPZUSZWOWCWNLWFQAWOUTZBHWNWCWNVJZVAVBWPWL
-      WOWFRPAWLWODVCZWQBWCUBSWPWDWEWPBWCWSWQVDWPWEWPWCWQVEVFWPBWCWSWQATBOVGWOEV
-      CVHVIABUFPZVKWNTVLVMVNPABDUGZBHWNWRVOVBVPVQAWTWHWGQXABGVRVBVS $.
-  $}
-
-  ${
     expabsefbnd.z $e |- ( ph -> Z e. CC ) $.
     expabsefbnd.n $e |- ( ph -> N e. NN0 ) $.
     expabsefbnd.u $e |- ( ph -> U e. RR+ ) $.
@@ -1156188,348 +1156721,6 @@ $)
   $}
 
   ${
-    $d A u x y z $.  $d I u x y z $.  $d T x y z $.  $d ph x y z $.
-    ixpunf1o.f $e |- F = ( x e. X_ u e. A T , y e. X_ u e. ( I \ A ) T |-> ( x
-      u. y ) ) $.
-    ixpunf1o.a $e |- ( ph -> A C_ I ) $.
-    $( Splitting the index set into a subset and its complement factors an
-       indexed Cartesian product.  Union gives the bijection, with the two
-       restrictions as its inverse.  Neither the index sets nor the fibers need
-       be finite or nonempty.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    ixpunf1o $p |- ( ph -> F : ( X_ u e. A T X. X_ u e. ( I \ A ) T )
-      -1-1-onto-> X_ u e. I T ) $=
-      ( cixp cv cun cres wcel wa syl3anc wceq wfn syl vz cdif wss simprl simprr
-      adantr undifixp simpr resixp syl2anc difss a1i uneq12d simpll simplrr jca
-      resundi undif sylib reseq2d ixpfn fnresdm eqtrd eqtr3id eqtr2d reseq1d c0
-      cin simpl simprll simprlr disjdif fnunres1 fnunres2 impbida mpof1o2d ) AB
-      CUADEFKZDHEUBZFKZBLZCLZMZDHFKZGUALZENZWDVRNZIAVTVQOZWAVSOZPZPWGWHEHUCZWBW
-      COAWGWHUDAWGWHUEAWJWIJUFDHEFVTWAUGQAWDWCOZPZWJWKWEVQOAWJWKJUFZAWKUHZDHEFW
-      DUIUJWLVRHUCZWKWFVSOWOWLHEUKULWNDHVRFWDUIUJAWIWKPZPZVTWERZWAWFRZPZWDWBRZW
-      QWTPZWBWEWFMZWDXBVTWEWAWFWQWRWSUDWQWRWSUEUMXBWLXCWDRXBAWKAWPWTUNAWIWKWTUO
-      UPWLXCWDEVRMZNZWDWDEVRUQWLXEWDHNZWDWLXDHWDWLWJXDHRWMEHURUSUTWLWDHSZXFWDRW
-      LWKXGWNDHFWDVATHWDVBTVCVDTVEWQXAPZWRWSXHWEWBENZVTXHWDWBEWQXAUHZVFXHVTESZW
-      AVRSZEVRVHVGRZXIVTRXHWGXKXHWQWGWQXAVIZAWGWHWKVJTDEFVTVATZXHWHXLXHWQWHXNAW
-      GWHWKVKTDVRFWAVATZXMXHEHVLULZEVRVTWAVMQVEXHWFWBVRNZWAXHWDWBVRXJVFXHXKXLXM
-      XRWARXOXPXQEVRVTWAVNQVEUPVOVP $.
-  $}
-
-  ${
-    $d .0. x y $.  $d A a b i x y $.  $d B x y $.  $d F x y $.  $d G x y $.
-    $d I a b i x y $.  $d T a b x y $.  $d W x $.  $d a b ph x y $.
-    gsumixpun.b $e |- B = ( Base ` G ) $.
-    gsumixpun.z $e |- .0. = ( 0g ` G ) $.
-    gsumixpun.g $e |- ( ph -> G e. CMnd ) $.
-    gsumixpun.a $e |- ( ph -> A C_ I ) $.
-    gsumixpun.d $e |- ( ph -> X_ i e. I T e. S ) $.
-    gsumixpun.u $e |- ( ph -> X_ i e. A T e. W ) $.
-    gsumixpun.v $e |- ( ph -> X_ i e. ( I \ A ) T e. Y ) $.
-    gsumixpun.f $e |- ( ph -> F : X_ i e. I T --> B ) $.
-    gsumixpun.s $e |- ( ph -> F finSupp .0. ) $.
-    $( A finitely supported sum on an indexed Cartesian product can be
-       evaluated by first fixing the coordinates on any subset and then summing
-       over the complementary coordinates.  Infinite products and empty fibers
-       are allowed.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    gsumixpun $p |- ( ph -> ( G gsum F ) = ( G gsum ( x e. X_ i e. A T |-> ( G
-      gsum ( y e. X_ i e. ( I \ A ) T |-> ( F ` ( x u. y ) ) ) ) ) ) ) $=
-      ( va vb cgsu co cixp cdif cv cun cmpo ccom cmpt cfv eqid ixpunf1o gsumf1o
-      cxp wf wf1o f1of syl fco syl2anc cvv wf1 f1of1 c0g fvexd eqeltrid fsuppco
-      fexd gsumxp wcel wa cop df-ov ad2antrr simplr simpr opelxpi fvco3d eqtrid
-      wceq uneq1 uneq2 unex ovmpo eqtr3id fveq2d eqtrd mpteq2dva oveq2d 3eqtrd
-      vex ) AJIUFUGJIUDUEHDGUHZHKDUIGUHZUDUJZUEUJZUKZULZUMZUFUGJBWQJCWRBUJZCUJZ
-      XCUGZUNZUFUGZUNZUFUGJBWQJCWRXDXEUKZIUOZUNZUFUGZUNZUFUGAHKGUHZEWQWRUSZIJXB
-      FNOPQSUBUCAUDUEHDGXBKXBUPZRUQZURAWQEWRBCXCJLMNOPQTUAAXOEIUTXPXOXBUTZXPEXC
-      UTUBAXPXOXBVAZXSXRXPXOXBVBVCZXPXOEIXBVDVEAIXBVFVFXPXONUCAXTXPXOXBVGXRXPXO
-      XBVHVCANJVIUOVFPAJVIVJVKAXOEFIUBSVMVLVNAXIXNJUFABWQXHXMAXDWQVOZVPZXGXLJUF
-      YCCWRXFXKYCXEWRVOZVPZXFXDXEVQZXBUOZIUOZXKYEXFYFXCUOYHXDXEXCVRYEXPXOYFIXBA
-      XSYBYDYAVSYEYBYDYFXPVOAYBYDVTZYCYDWAZXDXEWQWRWBVEWCWDYEYGXJIYEYGXDXEXBUGZ
-      XJXDXEXBVRYEYBYDYKXJWEYIYJUDUEXDXEWQWRXAXJXBXDWTUKWSXDWTWFWTXEXDWGXQXDXEB
-      WPCWPWHWIVEWJWKWLWMWNWMWNWO $.
-  $}
-
-  ${
-    $d A i v x y $.  $d B x y $.  $d F v x y $.  $d G x y $.  $d I i k v $.
-    $d I i v x y $.  $d K i k v $.  $d K i v x y $.  $d W i k $.
-    $d i ph v x y $.
-    gsumixpsn.b $e |- B = ( Base ` G ) $.
-    gsumixpsn.g $e |- ( ph -> G e. CMnd ) $.
-    gsumixpsn.k $e |- ( ph -> K e. W ) $.
-    gsumixpsn.a $e |- ( ph -> -. K e. A ) $.
-    gsumixpsn.i $e |- ( ph -> ( I ` K ) e. Fin ) $.
-    gsumixpsn.f $e |- ( ph -> F : X_ i e. ( { K } u. A ) ( I ` i ) --> B ) $.
-    gsumixpsn.s $e |- ( ph -> F finSupp ( 0g ` G ) ) $.
-    $( Sum first over all choices on an index set, then over the possible
-       values of a new coordinate.  Only the new coordinate has to have
-       finitely many possible values.  The summand on full assignments can have
-       any finite support.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    gsumixpsn $p |- ( ph -> ( G gsum F ) = ( G gsum ( x e. X_ i e. A ( I ` i )
-      |-> ( G gsum ( v e. ( I ` K ) |-> ( F ` ( x u. { <. K , v >. } ) ) ) ) )
-      ) ) $=
-      ( cvv wcel vy vk cgsu co cv cfv cixp csn cun cdif cmpt cop c0g eqid ssun2
-      wss a1i wral wa fvexd ralrimiva ixpexg syl gsumixpun cxp ccom ccmn adantr
-      cfn cen wbr wb wf1o ixpsnf1o c0 wceq incom wn disjsn sylibr eqtrid undif5
-      cin ixpeq1d simpr elsnd fveq2d ixpeq2dva eqtrd f1oeq3d mpbird f1oeng enfi
-      syl2anc mpbid ad2antrr simplr undifixp syl3anc ffvelcdmd gsummptfif1o wfn
-      wf fmpttd f1of ffnd dffn5 biimpi fvco3d sneq xpeq2d snex xpex fvmpt xpsng
-      fco eqeltrrd uneq2 fvex 3eqtrd mpteq2dva oveq2d ) AHGUCUDHBFDFUEZIUFZUGZH
-      UAFJUHZDUIZDUJZYDUGZBUEZUAUEZUIZGUFZUKZUCUDZUKZUCUDHBYEHCJIUFZYJJCUEZULUH
-      ZUIZGUFZUKZUCUDZUKZUCUDABUADESYDFGHYGSSHUMUFZLUUEUNMDYGUPZADYFUOZUQAYDSTZ
-      FYGURFYGYDUGZSTAUUHFYGAYCYGTUSYCIUTVAFYGYDSVBVCAUUHFDURYESTAUUHFDAYCDTUSY
-      CIUTVAFDYDSVBVCAUUHFYHURYISTAUUHFYHAYCYHTUSYCIUTVAFYHYDSVBVCQRVDAYPUUDHUC
-      ABYEYOUUCAYJYETZUSZYOHYNUBYQYFUBUEZUHZVEZUKZVFZUCUDUUCUUKEYQUAYNHUUOYIYML
-      AHVGTUUJMVHAYIVITZUUJAYQVITZUUQPAYQYIVJVKZUURUUQVLAUURYQYIUUOVMZUUSPAUUTY
-      QFYFYQUGZUUOVMZAJKTZUVBNUBFYQUUOJKUUOUNZVNVCAYIUVAYQUUOAYIFYFYDUGUVAAFYHY
-      FYDAYFDWCZVOVPYHYFVPAUVEDYFWCZVOYFDVQAJDTVRUVFVOVPODJVSVTWAYFDWBVCWDAFYFY
-      DYQAYCYFTZUSZYCJIUVHYCJAUVGWEWFWGWHWIWJWKZYQYIVIUUOWLWNYQYIWMVCWOVHUUKYME
-      TUAYIUUKYKYITZUSZUUIEYLGAUUIEGXCUUJUVJQWPUVKUUJUVJUUFYLUUITAUUJUVJWQUUKUV
-      JWEUUFUVKUUGUQFYGDYDYJYKWRWSWTZVAYNUNZAUUTUUJUVIVHXAUUKUUPUUBHUCUUKUUPCYQ
-      YRUUPUFZUKZUUBUUKUUPYQXBZUUPUVOVPZUUKYQEUUPUUKYIEYNXCYQYIUUOXCZYQEUUPXCUU
-      KUAYIYMEUVLXDAUVRUUJAUUTUVRUVIYQYIUUOXEVCZVHYQYIEYNUUOXPWNXFUVPUVQCYQUUPX
-      GXHVCUUKCYQUVNUUAUUKYRYQTZUSZUVNYRUUOUFZYNUFYSYNUFZUUAUWAYQYIYRYNUUOAUVRU
-      UJUVTUVSWPZUUKUVTWEZXIUWAUWBYSYNUWAUWBYFYRUHZVEZYSUWAUVTUWBUWGVPUWEUBYRUU
-      NUWGYQUUOUULYRVPUUMUWFYFUULYRXJXKUVDYFUWFJXLYRXLXMXNVCUWAUVCUVTUWGYSVPAUV
-      CUUJUVTNWPUWEJYRKYQXOWNWIZWGUWAYSYITUWCUUAVPUWAUWBYSYIUWHUWAYQYIYRUUOUWDU
-      WEWTXQUAYSYMUUAYIYNYKYSVPYLYTGYKYSYJXRWGUVMYTGXSXNVCXTYAWIYBWIYAYBWI $.
-  $}
-
-  ${
-    $d B b $.  $d B f $.  $d G a f k $.  $d G a k z $.  $d I b j $.
-    $d I f j v $.  $d I j z $.  $d J a b j k $.  $d J a f j k v $.
-    $d J a j k z $.  $d K a b k $.  $d K a f k v $.  $d K a k z $.
-    $d a b j k ph $.  $d f j k ph v $.  $d ph z $.
-    gsumixprec.b $e |- B = ( Base ` G ) $.
-    gsumixprec.g $e |- ( ph -> G e. CMnd ) $.
-    gsumixprec.j $e |- ( ph -> J e. Fin ) $.
-    gsumixprec.i $e |- ( ( ph /\ j e. J ) -> ( I ` j ) e. Fin ) $.
-    gsumixprec.f $e |- ( ( ph /\ b e. ~P J ) -> ( K ` b ) : X_ j e. b ( I ` j )
-      --> B ) $.
-    gsumixprec.step $e |- ( ( ph /\ ( a C_ J /\ k e. ( J \ a ) ) /\ f e. X_ j
-      e. a ( I ` j ) ) -> ( ( K ` a ) ` f ) = ( G gsum ( v e. ( I ` k ) |-> ( (
-      K ` ( { k } u. a ) ) ` ( f u. { <. k , v >. } ) ) ) ) ) $.
-    $( If the value of each partial assignment is the sum of the values of its
-       one-coordinate extensions, its value at the empty assignment is the sum
-       over all complete assignments.  The coordinates and their finite choice
-       sets are arbitrary, and the values belong to any commutative monoid.
-       (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    gsumixprec $p |- ( ph -> ( ( K ` (/) ) ` (/) ) = ( G gsum ( K ` J ) ) ) $=
-      ( c0 cgsu vz cfv cv co wceq csn cun id fveq2d oveq2d eqeq2d cmpt cixp wfn
-      wf cpw fveq2 ixpeq1 feq12d ralrimiva wss 0ss a1i cfn wb elpw2g syl mpbird
-      wcel rspcdva ffnd dffn5 sylib ixp0x mpteq1i eqtrdi cvv ccmn cmnmnd 0elixp
-      cmnd 0ex ffvelcdmd simpr gsumsnd eqtr2d cdif cop wral adantr simprl 3expa
-      wa mpteq2dva eqtrd simprr eldifad eldifbd eleq1d snssd unssd ssfid simpll
-      c0g sseld mpd jca ixpfi syl2anc fdmfifsupp gsumixpsn eqtr4d fveq2i oveq2i
-      fvexd uncom biimpd findcard2d ) ASSJUBZUBZGUAUCZJUBZTUDZUEXTGXSTUDZUEXTGK
-      UCZJUBZTUDZUEZXTGYEFUCZUFZUGZJUBZTUDZUEZXTGIJUBZTUDZUEUAKFIYASUEZYCYDXTYQ
-      YBXSGTYQYASJYQUHUIUJUKYAYEUEZYCYGXTYRYBYFGTYRYAYEJYRUHUIUJUKYAYKUEZYCYMXT
-      YSYBYLGTYSYAYKJYSUHUIUJUKYAIUEZYCYPXTYTYBYOGTYTYAIJYTUHUIUJUKAYDGUASUFZYA
-      XSUBZULZTUDXTAXSUUCGTAXSUAESEUCZHUBZUMZUUBULZUUCAXSUUFUNXSUUGUEAUUFCXSAEL
-      UCZUUEUMZCUUHJUBZUOZUUFCXSUOLIUPZSUUHSUEUUIUUFCUUJXSUUHSJUQEUUHSUUEURUSAU
-      UKLUULQUTZASUULVIZSIVAZUUOAIVBVCAIVDVIZUUNUUOVEOSIVDVFVGVHVJZVKUAUUFXSVLV
-      MUAUUFUUAUUBEUUEVNVOVPUJAUUBCXTUAGSVQMAGVRVIZGWAVINGVSVGSVQVIAWBVCAUUFCSX
-      SUUQSUUFVIAEUUEVTVCWCAYQWMYASXSAYQWDUIWEWFAYEIVAZYIIYEWGVIZWMZWMZYHYNUVBY
-      GYMXTUVBYGGYJYEUGZJUBZTUDZYMUVBYGGDEYEUUEUMZGBYIHUBZDUCZYIBUCWHUFUGUVDUBU
-      LTUDZULZTUDUVEUVBYFUVJGTUVBYFDUVFUVHYFUBZULZUVJUVBYFUVFUNYFUVLUEUVBUVFCYF
-      UVBUUKUVFCYFUOLUULYEUUHYEUEUUIUVFCUUJYFUUHYEJUQEUUHYEUUEURUSAUUKLUULWIUVA
-      UUMWJZUVBYEUULVIZUUSAUUSUUTWKZUVBUUPUVNUUSVEAUUPUVAOWJZYEIVDVFVGVHVJVKDUV
-      FYFVLVMUVBDUVFUVKUVIAUVAUVHUVFVIUVKUVIUERWLWNWOUJUVBDBYECEUVDGHYIIMAUURUV
-      ANWJUVBYIIYEAUUSUUTWPZWQZUVBYIIYEUVQWRUVBUUEVDVIZUVGVDVIEIYIUUDYIUEUUEUVG
-      VDUUDYIHUQWSAUVSEIWIUVAAUVSEIPUTWJUVRVJUVBUUKEUVCUUEUMZCUVDUOLUULUVCUUHUV
-      CUEUUIUVTCUUJUVDUUHUVCJUQEUUHUVCUUEURUSUVMUVBUVCUULVIZUVCIVAZUVBYJYEIUVBY
-      IIUVRWTUVOXAZUVBUUPUWAUWBVEUVPUVCIVDVFVGVHVJZUVBUVTCUVDVQGXDUBUWDUVBUVCVD
-      VIUVSEUVCWIUVTVDVIUVBIUVCUVPUWCXBUVBUVSEUVCUVBUUDUVCVIZWMZAUUDIVIZWMUVSUW
-      FAUWGAUVAUWEXCUWFUWEUWGUVBUWEWDUWFUVCIUUDUVBUWBUWEUWCWJXEXFXGPVGUTEUVCUUE
-      XHXIUVBGXDXOXJXKXLUVDYLGTUVCYKJYJYEXPXMXNVPUKXQOXR $.
-  $}
-
-  ${
-    fninsif.f $e |- ( ph -> F Fn A ) $.
-    fninsif.k $e |- ( ph -> K e. U ) $.
-    fninsif.y $e |- ( ph -> Y e. V ) $.
-    fninsif.n $e |- ( ph -> -. K e. A ) $.
-    $( Extending a partial assignment at a fresh coordinate commutes with
-       applying any coordinatewise operation and supplying defaults elsewhere.
-       The observation point and default may be arbitrary classes.
-       (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    fninsif $p |- ( ph -> if ( X e. ( { K } u. A ) , ( X T ( ( F u. { <. K , Y
-      >. } ) ` X ) ) , D ) = if ( X = K , ( K T Y ) , if ( X e. A , ( X T ( F `
-      X ) ) , D ) ) ) $=
-      ( wceq wcel cfv wa syl wn co cif csn cun simpr snidg adantr eqeltrd elun1
-      cop iftrued fveq2d cdm eleq2d mtbird fsnunfv syl3anc eqtrd oveq12d eqtr2d
-      wfn fndm cres fvres fsnunres syl2anc ad2antrr fveq1d eqtr3d eqcomd oveq2d
-      elun2 3eqtr4d iffalsed wo elsni con3i jca pm4.56 sylib elun biimpi eqtr4d
-      pm2.61dan ifeqda ) AIGOZGJDUAZIBPZIIFQZDUAZCUBZUBIGUCZBUDPZIIFGJUJUCUDZQZ
-      DUAZCUBZAWFWGWKWQAWFRZWQWPWGWRWMWPCWRIWLPZWMWRIGWLAWFUEZAGWLPZWFAGEPZXALG
-      EUFSUGUHIWLBUISUKWRIGWOJDWTWRWOGWNQZJWRIGWNWTULAXCJOZWFAXBJHPGFUMZPZTXDLM
-      AXFGBPZNAXEBGAFBVAZXEBOKBFVBSUNUOFEHGJUPUQUGURUSUTAWFTZRZWHWKWQOXJWHRZWJW
-      PWKWQXKWIWOIDXKWOWIXKIWNBVCZQZWOWIXKWHXMWOOXJWHUEZIBWNVDSXKIXLFAXLFOZXIWH
-      AXHXGTXOKNBFGJVEVFVGVHVIVJVKXKWHWJCXNUKXKWMWPCXKWHWMXNIBWLVLSUKVMXJWHTZRZ
-      WKCWQXQWHWJCXJXPUEZVNXQWMWPCXQWSWHVOZTZWMTXQWSTZXPRXTXQYAXPXJYAXPXJXIYAAX
-      IUEWSWFIGVPVQSUGXRVRWSWHVSVTWMXSWMXSIWLBWAWBVQSVNWCWDWEVJ $.
-  $}
-
-  ${
-    $d B y $.  $d F i $.  $d F y $.  $d I i $.  $d I y $.  $d J x y $.
-    $d S i $.  $d T y $.  $d i x $.  $d ph x y $.
-    ixpselmap.j $e |- ( ph -> J e. V ) $.
-    ixpselmap.f $e |- ( ph -> F e. X_ i e. S ( I ` i ) ) $.
-    ixpselmap.d $e |- ( ( ( ph /\ x e. J ) /\ -. x e. S ) -> D e. B ) $.
-    ixpselmap.t $e |- ( ( ph /\ x e. J /\ y e. ( I ` x ) ) -> ( x T y ) e. B )
-      $.
-    $( Coordinatewise maps send any partial assignment into a target indexed
-       product when the remaining coordinates are filled by admissible
-       defaults.  The two index sets may overlap arbitrarily.  Only default
-       values away from their overlap need be admissible.  (Contributed by Zhi
-       Wang, 1-Dec-2026.) $)
-    ixpselmap $p |- ( ph -> ( x e. J |-> if ( x e. S , ( x T ( F ` x ) ) , D )
-      ) e. X_ x e. J B ) $=
-      ( cv wcel cfv co cif cmpt cixp wral wa wceq oveq2 eleq1d ralrimiva adantr
-      3expa ad2antrr simpr fveq2 syl2anc rspcdva ifclda wb mptelixpg syl mpbird
-      fvixp ) ABKBQZFRZVCVCISZGTZEUAZUBBKDUCRZVGDRZBKUDZAVIBKAVCKRZUEZVDVFEDVLV
-      DUEZVCCQZGTZDRZVFDRCVCJSZVEVNVEUFVOVFDVNVEVCGUGUHVLVPCVQUDVDVLVPCVQAVKVNV
-      QRVPPUKUIUJVMIHFHQZJSZUCRZVDVEVQRAVTVKVDNULVLVDUMHFVSVCVQIVRVCJUNVBUOUPOU
-      QUIAKLRVHVJURMBKVGDLUSUTVA $.
-  $}
-
-  ${
-    $d F i $.  $d I i x $.  $d J i $.  $d K i x $.  $d U i x $.  $d Y i x $.
-    $d i ph $.
-    ixpunsn.k $e |- ( ph -> K e. U ) $.
-    ixpunsn.n $e |- ( ph -> -. K e. J ) $.
-    ixpunsn.f $e |- ( ph -> F e. X_ i e. J ( I ` i ) ) $.
-    ixpunsn.y $e |- ( ph -> Y e. ( I ` K ) ) $.
-    $( Adjoining a single permissible value at a fresh coordinate extends any
-       member of an indexed Cartesian product.  No finiteness or inhabitedness
-       assumption on the other fibers is required.  (Contributed by Zhi Wang,
-       1-Dec-2026.) $)
-    ixpunsn $p |- ( ph -> ( F u. { <. K , Y >. } ) e. X_ i e. ( { K } u. J ) (
-      I ` i ) ) $=
-      ( vx cfv cixp wcel csn wceq syl c0 cv cop cun cdif wss cxp cmpt sneq eqid
-      xpeq2d snex xpex fvmpt xpsng syl2anc eqtrd wf1o wf ixpsnf1o f1of eqeltrrd
-      ffvelcdmd cin incom wn disjsn sylibr eqtrid undif5 ixpeq1d wa simpr elsnd
-      fveq2d ixpeq2dva eleqtrrd ssun2 a1i undifixp syl3anc ) ADCFCUAZENZOPGHUBQ
-      ZCGQZFUCZFUDZWBOZPFWEUEZDWCUCCWEWBOPKAWCCWDGENZOZWGAHMWIWDMUAZQZUFZUGZNZW
-      CWJAWOWDHQZUFZWCAHWIPZWOWQRLMHWMWQWIWNWKHRWLWPWDWKHUHUJWNUIZWDWPGUKHUKULU
-      MSAGBPZWRWQWCRILGHBWIUNUOUPAWIWJHWNAWIWJWNUQZWIWJWNURAWTXAIMCWIWNGBWSUSSW
-      IWJWNUTSLVBVAAWGCWDWBOWJACWFWDWBAWDFVCZTRWFWDRAXBFWDVCZTWDFVDAGFPVEXCTRJF
-      GVFVGVHWDFVISVJACWDWBWIAWAWDPZVKZWAGEXEWAGAXDVLVMVNVOUPVPWHAFWDVQVRCWEFWB
-      DWCVSVT $.
-  $}
-
-  ${
-    $d C a b d g h r $.  $d C a d e g h q r $.  $d C a d e o q r w $.
-    $d C r z $.  $d D o $.  $d F a b d g h $.  $d F a d e g h q $.  $d F f g $.
-    $d F a d e o q $.  $d I a b c d g h r $.  $d I a c d e g h q r $.
-    $d I f g j $.  $d I i j r $.  $d I a b c d g l r $.  $d I a d e o q r w $.
-    $d I a c d e q s $.  $d J a b c d g h r $.  $d J a c d e g h q r $.
-    $d J f g j $.  $d J i j r $.  $d J a b c d g l r $.  $d J a d e o q r w $.
-    $d J a c d e q s $.  $d J r z $.  $d N a b d g $.  $d N a d e g $.
-    $d N a d e o $.  $d T a b d g h r $.  $d T a d e g h q r $.  $d T f g j $.
-    $d T i j r $.  $d T a b d g l r $.  $d T a d e o q r w $.  $d V i j r $.
-    $d V i l r $.  $d V r z $.  $d a b c d g l ph r $.  $d c g j ph r $.
-    $d c d e ph q r w $.  $d e g l ph r $.  $d i j ph r $.  $d o ph q r w $.
-    $d ph q s $.
-    gsumixpquad.d $e |- D = X_ z e. J ( V ` z ) $.
-    gsumixpquad.n $e |- ( ph -> N e. CMnd ) $.
-    gsumixpquad.j $e |- ( ph -> J e. Fin ) $.
-    gsumixpquad.i $e |- ( ( ph /\ j e. J ) -> ( I ` j ) e. Fin ) $.
-    gsumixpquad.c $e |- ( ph -> C e. D ) $.
-    gsumixpquad.f $e |- ( ph -> F : D --> ( Base ` N ) ) $.
-    gsumixpquad.t $e |- ( ( ph /\ j e. J /\ i e. ( I ` j ) ) -> ( j T i ) e. (
-      V ` j ) ) $.
-    gsumixpquad.law $e |- ( ( ph /\ d e. J /\ o e. D ) -> ( ( o ` d ) = ( C ` d
-      ) -> ( F ` o ) = ( N gsum ( q e. ( I ` d ) |-> ( F ` ( w e. J |-> if ( w
-      = d , ( d T q ) , ( o ` w ) ) ) ) ) ) ) ) $.
-    $( A coordinatewise summation rule at a distinguished point gives a product
-       rule on all independent choices.  Fibers are arbitrary sets and the
-       output is any commutative monoid.  The one-coordinate identity is needed
-       only when the coordinate of the input agrees with the distinguished
-       point.  (Contributed by Zhi Wang, 1-Dec-2026.) $)
-    gsumixpquad $p |- ( ph -> ( F ` C ) = ( N gsum ( f e. X_ j e. J ( I ` j )
-      |-> ( F ` ( j e. J |-> ( j T ( f ` j ) ) ) ) ) ) ) $=
-      ( vh vg vc vr ve va vb vl vs c0 cpw cv cfv cixp wcel co cif cmpt cgsu cbs
-      eqid wa wceq fveq2 eleq1d wral ralrimiva adantr simpr rspcdva wf ad2antrr
-      wn eleqtrdi ad3antrrr fvixp syl2anc oveq2 oveq1 eleq12d raleqbidv simp-4l
-      cfn 3expb ralrimivva syl simplr 3impa ixpselmap eqtri eleqtrrdi ffvelcdmd
-      cbvixpv fmpttd ixpeq1 eleq2 ifbid mpteq2dv fveq2d mpteq12dv cvv fvex rgen
-      a1i ixpexg ax-mp mptex fvmpt mpbird wss csn wb elpw2g fveq1d fveq1 oveq2d
-      cun ifeq1d eqtrd eleq1 id oveq12d ifbieq12d ovex ifex wi ifeq2d wfn ixpfn
-      eqtr4d mpteq2dva cbvmptv eqtrdi mpteq2i fveq2i feq1d cdif simplrl simplrr
-      cop eldifad eldifbd iffalsed eqeq1d eqeq12d imbi12d jca 3expa mpd fninsif
-      simpll snssd unssd ixpunsn gsumixprec 0ss 0elixp noel iffalsei dffn5 ssid
-      sylib iftrue mpteq2ia mpteq1i 3eqtri oveq2i 3eqtr3d ) AUOUOUFMUPZUGUHUFUQ
-      ZUHUQZLURZUSZUIMUIUQZUVOUTZUVSUVSUGUQZURZFVAZUVSDURZVBZVCZKURZVCZVCZURZUR
-      ZNMUWIURZVDVAZDKURZNGIMIUQZLURZUSZIMUWOUWOGUQZURZFVAZVCZKURZVCZVDVAZAPNVE
-      URZUJUHQNLMUWIUKULUXEVFSTAUVPMUTZVGUWPWHUTZUVQWHUTIMUVPUWOUVPVHUWPUVQWHUW
-      OUVPLVIVJAUXGIMVKUXFAUXGIMUAVLVMAUXFVNVOAULUQZUVNUTZVGZUHUXHUVQUSZUXEUXHU
-      WIURZVPUXKUXEUGUXKUIMUVSUXHUTZUWCUWDVBZVCZKURZVCZVPUXJUGUXKUXPUXEUXJUWAUX
-      KUTZVGZEUXEUXOKAEUXEKVPUXIUXRUCVQUXSUXOUIMUVSOURZUSZEUXSUIUMUXTUWDUXHFUHU
-      WALMWHAMWHUTZUXIUXRTVQUXJUXRVNUXSUVSMUTZVGZUWDUXTUTZUXMVRUYDDBMBUQZOURZUS
-      ZUTZUYCUYEAUYIUXIUXRUYCADEUYHUBRVSZVTUXSUYCVNBMUYGUVSUXTDUYFUVSOVIZWAZWBV
-      MUXSUYCUMUQZUVSLURZUTZUVSUYMFVAZUXTUTZUYDUYOVGZUVSHUQZFVAZUXTUTZUYQHUYNUY
-      MUYSUYMVHUYTUYPUXTUYSUYMUVSFWCVJZUYRUWOUYSFVAZUWOOURZUTZHUWPVKZVUAHUYNVKZ
-      IMUVSUWOUVSVHZVUEVUAHUWPUYNUWOUVSLVIVUHVUCUYTVUDUXTUWOUVSUYSFWDUWOUVSOVIW
-      EWFZUYRAVUFIMVKZAUXIUXRUYCUYOWGAVUEIHMUWPAUWOMUTUYSUWPUTVUEUDWIWJZWKUXSUY
-      CUYOWLVOUYDUYOVNVOWMWNEUYHUYARBUIMUYGUXTUYKWRWOZWPWQWSUXJUXKUXEUXLUXQUXJU
-      XIUXLUXQVHAUXIVNUFUXHUWHUXQUVNUWIUVOUXHVHZUGUVRUWGUXKUXPUHUVOUXHUVQWTVUMU
-      WFUXOKVUMUIMUWEUXNVUMUVTUXMUWCUWDUVOUXHUVSXAXBXCXDXEUWIVFZUGUXKUXPUVQXFUT
-      ZUHUXHVKUXKXFUTVUOUHUXHVUOUVPUXHUTUVPLXGZXIXHUHUXHUVQXFXJXKXLXMWKUUAXNAUK
-      UQZMXOZQUQZMVUQUUBUTZVGZUJUQZUHVUQUVQUSZUTZVVBVUQUWIURZURZNPVUSLURZVVBVUS
-      PUQZUUEXPYBZVUSXPZVUQYBZUWIURZURZVCZVDVAZVHAVVAVGZVVDVGZVVFNPVVGCMCUQZVUS
-      VHZVUSVVHFVAZVVRUIMUVSVUQUTZUVSUVSVVBURZFVAZUWDVBZVCZURZVBZVCZKURZVCZVDVA
-      ZVVOVVQVVFVWEKURZVWKVVQVVFVVBUGVVCUIMVWAUWCUWDVBZVCZKURZVCZURZVWLVVQVVBVV
-      EVWPVVQVUQUVNUTZVVEVWPVHVVQVWRVURAVURVUTVVDUUCZVVQUYBVWRVURXQAUYBVVAVVDTV
-      QZVUQMWHXRWKXNUFVUQUWHVWPUVNUWIUVOVUQVHZUGUVRUWGVVCVWOUHUVOVUQUVQWTVXAUWF
-      VWNKVXAUIMUWEVWMVXAUVTVWAUWCUWDUVOVUQUVSXAXBXCXDXEVUNUGVVCVWOVUOUHVUQVKVV
-      CXFUTVUOUHVUQVUOUVPVUQUTVUPXIXHUHVUQUVQXFXJXKXLXMWKXSVVQVVDVWQVWLVHVVPVVD
-      VNZUGVVBVWOVWLVVCVWPUWAVVBVHZVWNVWEKVXCUIMVWMVWDVXCVWAUWCVWCUWDVXCUWBVWBU
-      VSFUVSUWAVVBXTYAYCXCXDVWPVFVWEKXGXMWKYDVVQVUSVWEURZVUSDURZVHZVWLVWKVHZVVQ
-      VXDVUSVUQUTZVUSVUSVVBURZFVAZVXEVBZVXEVVQVUSMUTZVXDVXKVHVVQVUSMVUQAVURVUTV
-      VDUUDZUUFZUIVUSVWDVXKMVWEUVSVUSVHZVWAVXHVWCUWDVXJVXEUVSVUSVUQYEVXOUVSVUSV
-      WBVXIFVXOYFUVSVUSVVBVIYGUVSVUSDVIYHVWEVFZVXHVXJVXEVUSVXIFYIVUSDXGYJXMWKVV
-      QVXHVXJVXEVVQVUSMVUQVXMUUGZUUHYDVVQVUSJUQZURZVXEVHZVXRKURZNPVVGCMVVSVVTVV
-      RVXRURZVBZVCZKURZVCZVDVAZVHZYKZVXFVXGYKJEVWEVXRVWEVHZVXTVXFVYHVXGVYJVXSVX
-      DVXEVUSVXRVWEXTUUIVYJVYAVWLVYGVWKVXRVWEKVIVYJVYFVWJNVDVYJPVVGVYEVWIVYJVYD
-      VWHKVYJCMVYCVWGVYJVVSVYBVWFVVTVVRVXRVWEXTYLXCXDXCYAUUJUUKVVQAVXLVGZVYIJEV
-      KVVQAVXLAVVAVVDUUPVXNUULVYKVYIJEAVXLVXREUTVYIUEUUMVLWKVVQVWEUYAEVVQUIUMUX
-      TUWDVUQFUHVVBLMWHVWTVXBVVQUYCVGZUYEVWAVRVYLUYIUYCUYEAUYIVVAVVDUYCUYJVTVVQ
-      UYCVNUYLWBVMVVQUYCUYOUYQVYLUYOVGZVUAUYQHUYNUYMVUBVYMVUFVUGIMUVSVUIVYMAVUJ
-      AVVAVVDUYCUYOWGVUKWKVVQUYCUYOWLVOVYLUYOVNVOWMWNVULWPVOUUNYDVVQVWJVVNNVDVV
-      QPVVGVWIVVMVVQVVHVVGUTZVGZVWIUIMUVSVVKUTZUVSUVSVVIURZFVAZUWDVBZVCZKURZVVM
-      VYOVWHVYTKVYOVWHCMVVRVVKUTZVVRVVRVVIURZFVAZVVRDURZVBZVCVYTVYOCMVWGWUFVYOV
-      VRMUTZVGZVWGVVSVVTVVRVUQUTZVVRVVRVVBURZFVAZWUEVBZVBWUFWUHVVSVWFWULVVTWUHW
-      UGVWFWULVHVYOWUGVNUIVVRVWDWULMVWEUVSVVRVHZVWAWUIVWCUWDWUKWUEUVSVVRVUQYEWU
-      MUVSVVRVWBWUJFWUMYFUVSVVRVVBVIYGUVSVVRDVIYHVXPWUIWUKWUEVVRWUJFYIVVRDXGYJX
-      MWKYLWUHVUQWUEFMVVBVUSVVGVVRVVHVVQVVBVUQYMZVYNWUGVVQVVDWUNVXBUHVUQUVQVVBY
-      NWKVQVVQVXLVYNWUGVXNVQVVQVYNWUGWLVVQVXHVRZVYNWUGVXQVQUUOYOYPCUIMWUFVYSVVR
-      UVSVHZWUBVYPWUDWUEVYRUWDVVRUVSVVKYEWUPVVRUVSWUCVYQFWUPYFVVRUVSVVIVIYGVVRU
-      VSDVIYHYQYRXDVYOVVMVVIUGUHVVKUVQUSZUIMVYPUWCUWDVBZVCZKURZVCZURZWUAVYOVVIV
-      VLWVAVYOVVKUVNUTZVVLWVAVHVVQWVCVYNVVQWVCVVKMXOZVVQVVJVUQMVVQVUSMVXNUUQVWS
-      UURVVQUYBWVCWVDXQVWTVVKMWHXRWKXNVMUFVVKUWHWVAUVNUWIUVOVVKVHZUGUVRUWGWUQWU
-      TUHUVOVVKUVQWTWVEUWFWUSKWVEUIMUWEWURWVEUVTVYPUWCUWDUVOVVKUVSXAXBXCXDXEVUN
-      UGWUQWUTVUOUHVVKVKWUQXFUTVUOUHVVKVUOUVPVVKUTVUPXIXHUHVVKUVQXFXJXKXLXMWKXS
-      VYOVVIWUQUTWVBWUAVHVYOVVIUNVVKUNUQZLURZUSWUQVYOMUNVVBLVUQVUSVVHVVQVXLVYNV
-      XNVMVVQWUOVYNVXQVMVYOVVBVVCUNVUQWVGUSVVPVVDVYNWLUHUNVUQUVQWVGUVPWVFLVIZWR
-      VSVVQVYNVNUUSUHUNVVKUVQWVGWVHWRWPUGVVIWUTWUAWUQWVAUWAVVIVHZWUSVYTKWVIUIMW
-      URVYSWVIVYPUWCVYRUWDWVIUWBVYQUVSFUVSUWAVVIXTYAYCXCXDWVAVFVYTKXGXMWKYDYOYP
-      YAYDWMUUTAUWKUIMUWDVCZKURZUWNAUWKUIMUVSUOUTZUVSUVSUOURZFVAZUWDVBZVCZKURZW
-      VKAUWKUOUGUHUOUVQUSZUIMWVLUWCUWDVBZVCZKURZVCZURZWVQAUOUWJWWBAUOUVNUTZUWJW
-      WBVHAWWDUOMXOZWWEAMUVAXIAUYBWWDWWEXQTUOMWHXRWKXNUFUOUWHWWBUVNUWIUVOUOVHZU
-      GUVRUWGWVRWWAUHUVOUOUVQWTWWFUWFWVTKWWFUIMUWEWVSWWFUVTWVLUWCUWDUVOUOUVSXAX
-      BXCXDXEVUNUGWVRWWAVUOUHUOVKWVRXFUTVUOUHUOVUOUVPUOUTVUPXIXHUHUOUVQXFXJXKXL
-      XMWKXSAUOWVRUTZWWCWVQVHWWGAUHUVQUVBXIUGUOWWAWVQWVRWWBUWAUOVHZWVTWVPKWWHUI
-      MWVSWVOWWHWVLUWCWVNUWDWWHUWBWVMUVSFUVSUWAUOXTYAYCXCXDWWBVFWVPKXGXMWKYDWVP
-      WVJKUIMWVOUWDWVLWVNUWDUVSUVCUVDYSYTYRADWVJKADMYMZDWVJVHAUYIWWIUYJBMUYGDYN
-      WKUIMDUVEUVGXDYOAUWMNUGUHMUVQUSZUIMUYCUWCUWDVBZVCZKURZVCZVDVAUXDAUWLWWNNV
-      DAMUVNUTZUWLWWNVHAWWOMMXOZWWPAMUVFXIAUYBWWOWWPXQTMMWHXRWKXNUFMUWHWWNUVNUW
-      IUVOMVHZUGUVRUWGWWJWWMUHUVOMUVQWTWWQUWFWWLKWWQUIMUWEWWKWWQUVTUYCUWCUWDUVO
-      MUVSXAXBXCXDXEVUNUGWWJWWMVUOUHMVKWWJXFUTVUOUHMVUOUXFVUPXIXHUHMUVQXFXJXKXL
-      XMWKYAWWNUXCNVDWWNUGWWJIMUWOUWOUWAURZFVAZVCZKURZVCUGUWQWXAVCUXCUGWWJWWMWX
-      AWWLWWTKWWLUIMUWCVCWWTUIMWWKUWCUYCUWCUWDUVHUVIUIIMUWCWWSUVSUWOVHZUVSUWOUW
-      BWWRFWXBYFUVSUWOUWAVIYGYQWOYTYSUGWWJUWQWXAUHIMUVQUWPUVPUWOLVIWRUVJUGGUWQW
-      XAUXBUWAUWRVHZWWTUXAKWXCIMWWSUWTWXCWWRUWSUWOFUWOUWAUWRXTYAXCXDYQUVKUVLYRU
-      VM $.
-  $}
-
-  ${
     $d D i l o w $.  $d D j u $.  $d F d i o $.  $d F f g $.  $d F j t u y $.
     $d I b e $.  $d I c d r v $.  $d I e g s $.  $d I f $.  $d I i o t w $.
     $d I l r z $.  $d I m $.  $d I p q $.  $d J a $.  $d J b $.  $d J c e v $.
@@ -1166357,34 +1166548,6 @@ $)
       XDBUUGPEUUQUUGNUURUXCDUUIUUQUUGUUNVEVFHVGXCXDWBUWQUWKUWRWPUWPUWKQUWQYAUWJ
       UWQUWPUWGUWSUWPUWIUWGUWTUWOSSUWQUUGUXFWJXEXHXITWEWFTWEXQXJXKXLTXMZXNXOAXR
       YDUWCAYDXQXRUXGUVOXNXOXP $.
-  $}
-
-  ${
-    $d A f k n x $.  $d B f n x $.  $d f k n ph x $.
-    gsumfprod.a $e |- ( ph -> A e. Fin ) $.
-    gsumfprod.b $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
-    $( An indexed finite complex product is the monoid sum in the
-       multiplicative monoid of the complex field.  This permits finite-product
-       identities and multiplicative homomorphisms to be used with either
-       notation.  (Contributed by Zhi Wang, 3-Dec-2026.) $)
-    gsumfprod $p |- ( ph -> ( ( mulGrp ` CCfld ) gsum ( k e. A |-> B ) ) =
-      prod_ k e. A B ) $=
-      ( vf vx c0 wceq ccnfld cfv cgsu co cprod wcel c1 cv wa cc cmgp cmpt chash
-      vn cn cfz wf1o wex mpteq1 mpt0 eqtrdi oveq2d cnfld1 ringidval gsum0 prod0
-      wi eqid eqtr4i prodeq1 eqtr4d a1i cmul ccom cseq cfn csupp ccntz cnfldbas
-      mgpbas cnfldmul mgpplusg crg cmnd cnring ringmgp mp1i adantr wf ccrg ccmn
-      fmpttd cncrng crngmgp cntzcmnf simprl wf1 simprr f1of1 syl suppssdm fssdm
-      crn f1ofo forn 3syl sseqtrrd gsumval3 prodfc fveq2 ffvelcdmda fvco3 sylan
-      wfo f1of fprod eqtr3id expr exlimdv expimpd wo fz1f1o mpjaod ) ABIJZKUALZ
-      DBCUBZMNZBCDOZJZBUCLZUEPZQXTUFNZBGRZUGZGUHZSZXNXSUQAXNXQICDOZXRXNXQXOIMNZ
-      YGXNXPIXOMXNXPDICUBIDBICUIDCUJUKULYHQYGXOQKQXOXOURZUMUNZUOCDUPUSUKBICDUTV
-      AVBAYAYEXSAYASYDXSGAYAYDXSAYAYDSZSZXQXTVCXPYCVDZQVELZXRYLBTVCXPXOYCXTVFYM
-      QVGNZQXOVHLZTKXOYIVIVJZYJKVCXOYIVKVLYPURZKVMPXOVNPYLVOKXOYIVPVQABVFPZYKEV
-      RABTXPVSYKADBCTFWBVRZYLBTXPXOYPYQYRKVTPXOWAPYLWCKXOYIWDVQYTWEAYAYDWFZYLYD
-      YBBYCWGAYAYDWHZYBBYCWIWJYLXPQVGNZBYCWMZYLBTUUCXPXPQWKYTWLYLYDYBBYCXDUUDBJ
-      UUBYBBYCWNYBBYCWOWPWQYOURWRYLXRBHRZXPLZHOYNBCHDWSYLBUUFUDRZYCLZXPLZHUDYCY
-      MXTUUEUUHXPWTUUAUUBYLBTUUEXPYTXAYLYBBYCVSZUUGYBPUUGYMLUUIJYLYDUUJUUBYBBYC
-      XEWJYBBUUGXPYCXBXCXFXGVAXHXIXJAYSXNYFXKEBGXLWJXM $.
   $}
 
   ${
@@ -1200246,109 +1200409,6 @@ $)
   $}
 
   ${
-    $d B a e w x y $.  $d B e f g h k w y z $.  $d D a e w x y $.
-    $d D e f g h k w y z $.  $d D e i y $.  $d D e j t $.  $d D u v y $.
-    $d I a e w x y $.  $d I e f g h k w y z $.  $d I e i y $.  $d I e j t $.
-    $d I e l t $.  $d I u y $.  $d M e f h k z $.  $d M e t $.
-    $d R e f h k w y z $.  $d R u y $.  $d T a e w x y $.
-    $d T e f g h k w y z $.  $d T e l t $.  $d T u v y $.  $d a e ph w x y $.
-    $d f g h k ph w y z $.  $d g v y $.  $d g h ph w x y $.  $d i ph y $.
-    $d j y $.  $d l w $.
-    gsumixpprod.b $e |- B = ( Base ` R ) $.
-    gsumixpprod.m $e |- M = ( mulGrp ` R ) $.
-    gsumixpprod.r $e |- ( ph -> R e. CRing ) $.
-    gsumixpprod.i $e |- ( ph -> I e. Fin ) $.
-    gsumixpprod.f $e |- ( ( ph /\ i e. I ) -> ( D ` i ) e. Fin ) $.
-    gsumixpprod.t $e |- ( ( ( ph /\ a e. I ) /\ x e. ( D ` a ) ) -> ( a T x )
-      e. B ) $.
-    $( Expand a finite product of sums in a commutative ring.  Apply
-       ~ gsumixpquad to the product map, factoring out the unchanged
-       coordinates by ~ gsumdifsnd .  (Contributed by Zhi Wang,
-       15-Dec-2026.) $)
-    gsumixpprod $p |- ( ph -> ( R gsum ( t e. X_ j e. I ( D ` j ) |-> ( M gsum
-      ( l e. I |-> ( l T ( t ` l ) ) ) ) ) ) = ( M gsum ( u e. I |-> ( R gsum (
-      v e. ( D ` u ) |-> ( u T v ) ) ) ) ) ) $=
-      ( vy vg ve vw vz vk vf vh cv cfv cixp co cmpt cgsu wceq csn cxp eqid wcel
-      crg ccmn ccrg crngring syl ringcmn wa cfn id fveq2d eleq1d wral ralrimiva
-      adantr simpr rspcdva wf oveq2d oveq1d raleqbidv ad2antrr simplr gsummptcl
-      cmap fmpttd cvv wb cbs fvexi a1i elmapg syl2anc mpbird fvconst2 ixpeq2dva
-      ixpconstg eqtrd eleqtrrd c0g mgpbas crngmgp mpbid fvexd fdmfifsupp gsumcl
-      eleqtrd eleqtrdi 3impa cif wi cdif cmulr ovexd ad3antrrr feqmptd mgpplusg
-      fvmptg ffvelcdmd adantl gsumdifsnd 3eqtrd mpteq12dv cbvmptv oveq2i eqeq2i
-      fveq2 sylib diffi eldifad ad4antr gsummulc2 eqcomd ifcld iftrue mpteq2dva
-      wn eldifsnneq oveq12d mpteq2i eqeq1i eqtr4d ex gsumixpquad fveq2i eleq12d
-      iffalsed wfn w3a elixp2 simp3 eqtr3d cbvixpv mpteq1i fveq1d mpteq2dv ) AH
-      EKLKUJZGUKZULZMOLOUJZUUSEUJZUKZIUMZUNZUOUMZUNZUOUMZMUBLHCUBUJZGUKZUVGCUJZ
-      IUMZUNZUOUMZUNZUOUMZUPZUVFMDLHCDUJZGUKZUVPUVIIUMZUNZUOUMZUNZUOUMZUPAUVFMU
-      BLHUCUVHUVGUCUJZIUMZUNZUOUMZUNZUOUMZUPZUVOAHUDUURMOLUUSUUSUDUJZUKZIUMZUNZ
-      UOUMZUNZUOUMZUWHUPZUWIAHUDUBLUVHULZUWNUNZUOUMZUWHUPZUWQAHUDUWRMUELUEUJZUX
-      BUWJUKZIUMZUNZUOUMZUNZUOUMZUWHUPUXAAUWGUFUELUXBLFUQURZUKZULZMUFUJZUOUMZUN
-      ZUKZUXHUWHAUXOHUDUWRUXEUXNUKZUNZUOUMZUXHAUXOHUDUWRUBLUVGUVGUWJUKZIUMZUNZU
-      XNUKZUNZUOUMZUPUXOUXRUPAUEUGUWGUXKIUDUCUBUHUXNGLHUXIUIUDUXKUSAHVAUTZHVBUT
-      ZAHVCUTZUYERHVDVEZHVFVEZSAUVGLUTZVGZJUJZGUKZVHUTZUVHVHUTJLUVGUYLUVGUPZUYM
-      UVHVHUYOUYLUVGGUYOVIVJVKAUYNJLVLZUYJAUYNJLTVMZVNAUYJVOZVPZAUWGFLWDUMZUXKA
-      UWGUYTUTZLFUWGVQZAUBLUWFFUYKFUCHUVHUWDPAUYFUYJUYIVNUYSUYKUWDFUTZUCUVHUYKU
-      WCUVHUTZVGZUVGBUJZIUMZFUTZVUCBUVHUWCVUFUWCUPZVUGUWDFVUIVUFUWCUVGIVUIVIVRV
-      KVUENUJZVUFIUMZFUTZBVUJGUKZVLZVUHBUVHVLNLUVGVUJUVGUPZVULVUHBVUMUVHVUOVUJU
-      VGGVUOVIZVJVUOVUKVUGFVUOVUJUVGVUFIVUPVSVKVTAVUNNLVLZUYJVUDAVUNNLAVUJLUTVG
-      VULBVUMUAVMVMZWAAUYJVUDWBVPUYKVUDVOVPZVMWCWEAFWFUTZLVHUTZVUAVUBWGVUTAFHWH
-      PWIZWJZSFLUWGWFVHWKWLWMAUXKUELFULZUYTAUELUXJFAUXBLUTZVGVVEUXJFUPAVVEVOLFU
-      XBVVBWNVEWOAVVAVUTVVDUYTUPSVVCUELFVHWFWPWLWQZWRZAUFUXKUXMHWHUKZAUXLUXKUTZ
-      VGZUXMFVVHVVJLFUXLMVHMWSUKZFHMQPWTZVVKUSAMVBUTZVVIAUYGVVMRHMQXAVEZVNAVVAV
-      VISVNZVVJUXLUYTUTZLFUXLVQZVVJUXLUXKUYTAVVIVOAUXKUYTUPZVVIVVFVNXFVVJVUTVVA
-      VVPVVQWGVUTVVJVVBWJVVOFLUXLWFVHWKWLXBZVVJLFUXLWFVVKVVSVVOVVJMWSXCXDXEPXGW
-      EAUYJVUDUWDUVGUXIUKZUTVUEUWDFVVTVUSUYKVVTFUPZVUDUYKUYJVWAUYRLFUVGVVBWNVEV
-      NWRXHAUWJLUTZUHUJZUXKUTZUWJVWCUKZUWJUWGUKZUPZVWCUXNUKZHUIUWJGUKZUGLUGUJZU
-      WJUPZUWJUIUJZIUMZVWJVWCUKZXIZUNZUXNUKZUNZUOUMZUPZXJAVWBVGZVWDVGZVWGVWTVXB
-      VWGVGZVWHHUIVWIMUGLUWJUQZXKZVWNUNZUOUMZVWMHXLUKZUMZUNZUOUMZVWSVXCVWHVXGVW
-      EVXHUMZVXGHUIVWIVWMUNZUOUMZVXHUMZVXKVXCVWHMVWCUOUMZMUGLVWNUNZUOUMVXLVXCVW
-      DVXPWFUTVWHVXPUPVXAVWDVWGWBZVXCMVWCUOXMUFVWCUXMVXPUXKWFUXNUXLVWCUPZUXLVWC
-      MUOVXSVIVRUXNUSZXQWLVXCVWCVXQMUOVXCUGLFVWCVXCVWCUYTUTZLFVWCVQZVXCVWCUXKUY
-      TVXRAVVRVWBVWDVWGVVFXNXFVXCVUTVVAVYAVYBWGVUTVXCVVBWJAVVAVWBVWDVWGSXNZFLVW
-      CWFVHWKWLXBZXOVRVXCLFVXHUGMUWJVHVWNVWEVVLHVXHMQVXHUSZXPZAVVMVWBVWDVWGVVNX
-      NZVYCVXCLFVXQWFVVKVXCUGLVWNFVXCVWJLUTZVGLFVWJVWCVXCVYBVYHVYDVNVXCVYHVOXRZ
-      WEVYCVXCMWSXCXDVYIVXAVWBVWDVWGAVWBVOZWAZVXCLFUWJVWCVYDVYKXRVWKVWNVWEUPVXC
-      VWJUWJVWCYFXSXTYAVXCVWEVXNVXGVXHVXCVWEVWFVXNVXBVWGVOVXCVWFHUCVWIUWJUWCIUM
-      ZUNZUOUMZUPZVWFVXNUPVXCVWBVYNWFUTVYOVYKVXCHVYMUOXMUBUWJUWFVYNLWFUWGUVGUWJ
-      UPZUWEVYMHUOVYPUCUVHUWDVWIVYLVYPUVGUWJGVYPVIZVJVYPUVGUWJUWCIVYQVSYBVRUWGU
-      SXQWLVYNVXNVWFVYMVXMHUOUCUIVWIVYLVWMUWCVWLUPZUWCVWLUWJIVYRVIVRYCYDYEYGWQV
-      RVXCVXKVXOVXCVWIFHVXHUIVHVWMVXGHWSUKZPVYSUSVYEAUYEVWBVWDVWGUYHXNVXAVWIVHU
-      TZVWDVWGVXAUYNVYTJLUWJUYLUWJUPZUYMVWIVHWUAUYLUWJGWUAVIVJVKAUYPVWBUYQVNVYJ
-      VPWAZVXCFUGMVXEVWNVVLVYGVXCVVAVXEVHUTVYCLVXDYHVEVXCVWNFUTUGVXEVXCVWJVXEUT
-      ZVGZLFVWJVWCVXCVYBWUCVYDVNWUDVWJLVXDVXCWUCVOYIXRVMWCVXCVWLVWIUTZVGZUWJVUF
-      IUMZFUTZVWMFUTZBVWIVWLVUFVWLUPZWUGVWMFWUJVUFVWLUWJIWUJVIVRVKWUFVUNWUHBVWI
-      VLNLUWJVUJUWJUPZVULWUHBVUMVWIWUKVUJUWJGWUKVIZVJWUKVUKWUGFWUKVUJUWJVUFIWUL
-      VSVKVTAVUQVWBVWDVWGWUEVURYJVXAVWBVWDVWGWUEVYJXNZVPVXCWUEVOVPZVXCVWIFVXMWF
-      VYSVXCUIVWIVWMFWUNWEWUBVXCHWSXCXDYKYLYAVXCVWRVXJHUOVXCUIVWIVWQVXIWUFVWQMV
-      WPUOUMZMUGVXEVWOUNZUOUMZVWMVXHUMVXIWUFVWPUXKUTWUOWFUTVWQWUOUPWUFVWPUYTUXK
-      WUFVWPUYTUTZLFVWPVQZWUFUGLVWOFWUFVYHVGZVWKVWMVWNFWUFWUIVYHWUNVNWUTLFVWJVW
-      CVXCVYBWUEVYHVYDWAWUFVYHVOXRYMZWEZWUFVUTVVAWURWUSWGVUTWUFVVBWJAVVAVWBVWDV
-      WGWUESYJZFLVWPWFVHWKWLWMAVVRVWBVWDVWGWUEVVFYJWRWUFMVWPUOXMUFVWPUXMWUOUXKW
-      FUXNUXLVWPUPZUXLVWPMUOWVDVIVRVXTXQWLWUFLFVXHUGMUWJVHVWOVWMVVLVYFAVVMVWBVW
-      DVWGWUEVVNYJWVCWUFLFVWPWFVVKWVBWVCWUFMWSXCXDWVAWUMWUNVWKVWOVWMUPWUFVWKVWM
-      VWNYNXSXTWUFWUQVXGVWMVXHWUFWUPVXFMUOWUFUGVXEVWOVWNWUFWUCVGZVWKVWMVWNWVEWU
-      CVWKYPWUFWUCVOVWJLUWJYQVEUUFYOVRVSYAYOVRUUAUUBXHUUCUYDUXRUXOUYCUXQHUOUDUW
-      RUYBUXPUYAUXEUXNUBUELUXTUXDUVGUXBUPZUVGUXBUXSUXCIWVFVIZWVFUVGUXBUWJWVGVJZ
-      YRYCUUDYSYDYEYGAUXQUXGHUOAUDUWRUXPUXFAUWJUWRUTZVGZUXEUXKUTUXFWFUTUXPUXFUP
-      WVJUXEUYTUXKWVJUXEUYTUTZLFUXEVQZWVJUELUXDFWVJVVEVGZUXBVUFIUMZFUTZUXDFUTBU
-      XBGUKZUXCVUFUXCUPZWVNUXDFWVQVUFUXCUXBIWVQVIVRVKWVMVUNWVOBWVPVLNLUXBVUJUXB
-      UPZVULWVOBVUMWVPWVRVUJUXBGWVRVIZVJWVRVUKWVNFWVRVUJUXBVUFIWVSVSVKVTAVUQWVI
-      VVEVURWAWVJVVEVOZVPWVMUXSUVHUTZUXCWVPUTUBLUXBWVFUXSUXCUVHWVPWVHWVFUVGUXBG
-      WVGVJUUEWVJWWAUBLVLZVVEWVJUWJWFUTZUWJLUUGZWWBUUHZWWBWVJWVIWWEAWVIVOWVIWWE
-      WGWVJUBLUVHUWJUUIWJXBWWCWWDWWBUUJVEVNWVTVPVPWEWVJVUTVVAWVKWVLWGVUTWVJVVBW
-      JAVVAWVISVNFLUXEWFVHWKWLWMAVVRWVIVVFVNWRWVJMUXEUOXMUFUXEUXMUXFUXKWFUXNUXL
-      UXEUPZUXLUXEMUOWWFVIVRVXTXQWLYOVRWQAUWGUXKUTUWHWFUTUXOUWHUPVVGAMUWGUOXMUF
-      UWGUXMUWHUXKWFUXNUXLUWGUPZUXLUWGMUOWWGVIVRVXTXQWLUUKUXHUWTUWHUXGUWSHUOUDU
-      WRUXFUWNUXEUWMMUOUEOLUXDUWLUXBUUSUPZUXBUUSUXCUWKIWWHVIZWWHUXBUUSUWJWWIVJY
-      RYCYDYSYDYTYGUWTUWPUWHUWSUWOHUOUDUWRUURUWNUBKLUVHUUQUVGUUPUPZUVGUUPGWWJVI
-      VJUULUUMYDYTYGUWPUVFUWHUWOUVEHUOUDEUURUWNUVDUWJUUTUPZUWMUVCMUOWWKOLUWLUVB
-      WWKUWKUVAUUSIWWKUUSUWJUUTWWKVIUUNVRUUOVRYCYDYTYGUWHUVNUVFUWGUVMMUOUBLUWFU
-      VLUWEUVKHUOUCCUVHUWDUVJUWCUVIUPZUWCUVIUVGIWWLVIVRYCYDYSYDYEYGUVNUWBUVFUVM
-      UWAMUOUBDLUVLUVTUVGUVPUPZUVKUVSHUOWWMCUVHUVJUVQUVRWWMUVGUVPGWWMVIZVJWWMUV
-      GUVPUVIIWWNVSYBVRYCYDYEYG $.
-  $}
-
-  ${
     $d D a f x $.  $d D e f v $.  $d D f i z $.  $d D j z $.  $d D f k y $.
     $d D f u v $.  $d F a f x $.  $d F e f l $.  $d F e l t $.  $d F f u v $.
     $d F e f w z $.  $d G e f r $.  $d G f k y $.  $d G e r t $.  $d G f u v $.
@@ -1211666,38 +1211726,6 @@ $)
       KUXJVPJUYLUYKUXKVPWLAWXSWMUHUYLUYQVCWSUMWXQAWNWOUYMUYLUHWMLMUHUGWPWQVVSQV
       WCVWHVWKVWNWUTWUSYGAUYLUYQUHVWKWVRYJYKYFXMAUYLUYQKUHVWKAKUAYIWVRYLUXLUXMY
       S $.
-  $}
-
-  ${
-    $d D i x $.  $d D j x $.  $d D k x $.  $d D x y z $.  $d I i x $.
-    $d I j x $.  $d I k x $.  $d I x y z $.  $d i ph x $.  $d ph x y z $.
-    hashixp.i $e |- ( ph -> I e. Fin ) $.
-    hashixp.f $e |- ( ( ph /\ i e. I ) -> ( D ` i ) e. Fin ) $.
-    $( The size of a finite Cartesian product of finite sets is the product of
-       their sizes.  Give every choice weight one in ~ gsumixpprod and count
-       the choices by ~ fsumconst1 .  (Contributed by Zhi Wang,
-       15-Dec-2026.) $)
-    hashixp $p |- ( ph -> ( # ` X_ j e. I ( D ` j ) ) = prod_ k e. I ( # ` ( D
-      ` k ) ) ) $=
-      ( vx vz vy cv cfv ccnfld cvv c1 co cmpt cgsu wcel cixp chash cprod fveq2i
-      fveq2 cbvixpv cmgp cxp csn csu wa wceq simpr elexd fvexd ovconst2 syl2anc
-      1ex mpteq2dva oveq2d cfn adantr cc ax-1cn a1i gsumfprod cc0 cuz wss prod1
-      wo olcd syl 3eqtrd wral wi eleq1d anbi2d fveq2d imbi12d chvarvv ralrimiva
-      ixpfi gsumfsum fsumconst1 eqcomd cnfldbas eqid ccrg cncrng simplr eqeltrd
-      id gsumixpprod cn0 hashcl nn0cnd eqtrd eqtr3id 2fveq3 cbvprodv eqtrdi ) A
-      DFDLZBMZUAZUBMZFILZBMZUBMZIUCZFELZBMUBMZEUCAXFIFXHUAZUBMZXJXMXEUBIDFXHXDX
-      GXCBUEUFUDAXNNJXMNUGMZKFKLZXPJLZMZOOUHPUIUHZQZRZSQZRZSQZXOIFNKXHXGXPXSQZR
-      ZSQZRZSQZXJAYDXNAYDNJXMPRZSQXMPJUJZXNAYCYJNSAJXMYBPAXQXMTZUKZYBXOKFPRZSQF
-      PKUCZPYMYAYNXOSYMKFXTPYMXPFTZUKZXPOTZXROTXTPULYQXPFYMYPUMUNYQXPXQUOOOPXPX
-      RURUPUQUSUTYMFPKAFVATZYLGVBZPVCTZYQVDVEVFYMFVGVHMVIZYSVKYOPULYMYSUUBYTVLF
-      KVGVJVMVNUSUTAXMPJAYSXHVATZIFVOXMVATZGAUUCIFACLZFTZUKZUUEBMZVATZVPAXGFTZU
-      KZUUCVPCIUUEXGULZUUGUUKUUIUUCUULUUFUUJAUULUUEXGFUULWMZVQVRUULUUHXHVAUULUU
-      EXGBUUMVSVQVTHWAZWBIFXHWCUQZUUAYMVDVEWDAUUDYKXNULUUOXMJWEVMVNWFAKKIJVCBNX
-      SCIFXOIKWGXOWHNWITAWJVEGHUUKXPXHTZUKZYEPVCUUQXGOTYRYEPULUUQXGFAUUJUUPWKUN
-      UUQXPXHUUKUUPUMUNOOPXGXPURUPUQZUUAUUQVDVEZWLWNAYIXOIFXIRZSQXJAYHUUTXOSAIF
-      YGXIUUKYGNKXHPRZSQXHPKUJZXIUUKYFUVANSUUKKXHYEPUURUSUTUUKXHPKUUNUUSWDUUKUU
-      CUVBXIULUUNXHKWEVMVNUSUTAFXIIGUUKXIUUKUUCXIWOTUUNXHWPVMWQVFWRVNWSFXIXLIEX
-      GXKUBBWTXAXB $.
   $}
 
   ${

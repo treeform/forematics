@@ -452095,6 +452095,415 @@ $)
       GHIJKLPNQRUFUGUH $.
   $}
 
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y ph $.
+    mbfabs.b $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    mbfabs.m $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    $( The absolute value of a measurable function is measurable.  Compare ~
+       cncombf .  Ported from theorem "Measurable.norm" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Constructions.BorelSpace.Metric).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    mbfabs $p |- ( ph -> ( x e. A |-> ( abs ` B ) ) e. MblFn ) $=
+      ( vy cabs cmpt ccom cfv cmbf cc cr wf a1i wcel ccncf co wss cv eqidd absf
+      feqmptd fveq2 fmptco fmpttd abscncf ssid cncfss mp2an sseli ax-mp cncombf
+      ax-resscn syl3anc eqeltrrd ) AHBCDIZJZBCDHKZILABGCMDGUAZHKUTURHEAURUBAGMN
+      HMNHOAUCPUDVADHUEUFAURLQCMUROHMMRSZQZUSLQFABCDMEUGVCAHMNRSZQVCUHVDVBHNMTM
+      MTVDVBTUOMUIMNMUJUKULUMPCMURHUNUPUQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y ph $.
+    $d x N $.
+    $d y N $.
+    mbfpow.b $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    mbfpow.m $e |- ( ph -> ( x e. A |-> B ) e. MblFn ) $.
+    mbfpow.n $e |- ( ph -> N e. NN0 ) $.
+    $( A nonnegative integer power of a measurable function is measurable.
+       Ported from theorem "Measurable.pow__const" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Group.Arithmetic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    mbfpow $p |- ( ph -> ( x e. A |-> ( B ^ N ) ) e. MblFn ) $=
+      ( vy cc cv cexp co cmpt ccom cmbf eqidd oveq1 fmptco wcel wf ccncf fmpttd
+      cn0 expcncf syl cncombf syl3anc eqeltrrd ) AIJIKZELMZNZBCDNZOZBCDELMZNPAB
+      ICJDUKUOUMULFAUMQAULQUJDELRSAUMPTCJUMUAULJJUBMTZUNPTGABCDJFUCAEUDTUPHIEUE
+      UFCJUMULUGUHUI $.
+  $}
+
+  ${
+    $d x ph $.
+    itgeq0.z $e |- ( ( ph /\ x e. A ) -> B = 0 ) $.
+    $( An integral is zero if the integrand is zero on the domain.  Compare
+       ~ itgz .  Ported from theorem
+       "MeasureTheory.setIntegral__eq__zero__of__forall__eq__zero" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgeq0 $p |- ( ph -> S. A B _d x = 0 ) $=
+      ( citg cc0 itgeq2dv itgz eqtrdi ) ABCDFBCGFGABCDGEHBCIJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    itgdif.b $e |- ( ph -> B e. dom vol ) $.
+    itgdif.s $e |- ( ph -> B C_ A ) $.
+    itgdif.c $e |- ( ( ph /\ x e. A ) -> C e. V ) $.
+    itgdif.i $e |- ( ph -> ( x e. A |-> C ) e. L^1 ) $.
+    $( The integral over a set difference is the difference of the
+       integrals.  Compare ~ itgsplit .  Ported from theorem
+       "MeasureTheory.setIntegral__sdiff" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgdif $p |- ( ph -> S. ( A \ B ) C _d x = ( S. A C _d x - S. B C _d x
+        ) ) $=
+      ( citg co wceq covol cfv cc0 eqcomd wcel syl itgcl cmin cdif caddc cin c0
+      disjdif fveq2i ovol0 eqtri a1i cun wss undif sylib iblss difssd cvol cmpt
+      cdm wral ralrimiva dmmptg cmbf cibl iblmbf mbfdm eqeltrrd difmbl itgsplit
+      syl2anc cv sselda syldan subaddd mpbird ) ABCEKZBDEKZUALZBCDUBZEKZAVRVTMV
+      QVTUCLZVPMAVPWAABDVSECFDVSUDZNOZPMAWCUENOPWBUENDCUFUGUHUIUJADVSUKZCADCULW
+      DCMHDCUMUNQIABDCEFHGIJUOZABVSCEFACDUPZACUQUSZRDWGRVSWGRABCEURZUSZCWGAEFRZ
+      BCUTWICMAWJBCIVABCEFVBSAWHVCRZWIWGRAWHVDRWKJWHVESWHVFSVGGCDVHVJIJUOZVIQAV
+      PVQVTABCEFIJTABDEFABVKZDRWMCRZWJADCWMHVLIVMWETABVSEFAWMVSRWNWJAVSCWMWFVLI
+      VMWLTVNVOQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    itgindif.b $e |- ( ph -> B e. dom vol ) $.
+    itgindif.c $e |- ( ( ph /\ x e. A ) -> C e. V ) $.
+    itgindif.i $e |- ( ph -> ( x e. A |-> C ) e. L^1 ) $.
+    $( Split an integral into the parts inside and outside a measurable set.
+       Compare ~ itgsplit .  Ported from theorem
+       "MeasureTheory.integral__inter__add__sdiff" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgindif $p |- ( ph -> ( S. ( A i^i B ) C _d x + S. ( A \ B ) C _d x )
+        = S. A C _d x ) $=
+      ( citg cin covol cfv cc0 wceq c0 a1i cdm wcel syl caddc co inindif fveq2i
+      cdif ovol0 eqtri cun inundif eqcomi inss1 cvol cmpt wral ralrimiva dmmptg
+      wss cmbf iblmbf mbfdm eqeltrrd inmbl syl2anc iblss difssd difmbl itgsplit
+      cibl eqcomd ) ABCEJBCDKZEJBCDUEZEJUAUBABVJVKECFVJVKKZLMZNOAVMPLMNVLPLCDUC
+      UDUFUGQCVJVKUHZOAVNCCDUIUJQHABVJCEFVJCUQACDUKQACULRZSZDVOSZVJVOSABCEUMZRZ
+      CVOAEFSZBCUNVSCOAVTBCHUOBCEFUPTAVRURSZVSVOSAVRVHSWAIVRUSTVRUTTVAZGCDVBVCH
+      IVDABVKCEFACDVEAVPVQVKVOSWBGCDVFVCHIVDVGVI $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x V $.
+    itgaddcmpl.a $e |- ( ph -> A e. dom vol ) $.
+    itgaddcmpl.c $e |- ( ( ph /\ x e. RR ) -> C e. V ) $.
+    itgaddcmpl.i $e |- ( ph -> ( x e. RR |-> C ) e. L^1 ) $.
+    $( The integrals over a measurable set and over its complement add up to
+       the integral over the reals.  Ported from theorem
+       "MeasureTheory.integral__add__compl" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgaddcmpl $p |- ( ph -> ( S. A C _d x + S. ( RR \ A ) C _d x ) = S. RR
+        C _d x ) $=
+      ( cr cin citg cdif caddc co wceq wss cvol cdm wcel syl mblss sylib itgeq1
+      sseqin2 oveq1d itgindif eqtr3d ) ABICJZDKZBICLDKZMNBCDKZUJMNBIDKAUIUKUJMA
+      UHCOZUIUKOACIPZULACQRSUMFCUATCIUDUBBUHCDUCTUEABICDEFGHUFUG $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x V $.
+    itgcmpl.a $e |- ( ph -> A e. dom vol ) $.
+    itgcmpl.c $e |- ( ( ph /\ x e. RR ) -> C e. V ) $.
+    itgcmpl.i $e |- ( ph -> ( x e. RR |-> C ) e. L^1 ) $.
+    $( The integral over the complement of a measurable set.  Compare ~
+       itgaddcmpl .  Ported from theorem "MeasureTheory.setIntegral__compl" in
+       Lean's Mathlib (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    itgcmpl $p |- ( ph -> S. ( RR \ A ) C _d x = ( S. RR C _d x - S. A C _d
+        x ) ) $=
+      ( cr cvol cdm wcel wss mblss syl itgdif ) ABICDEFACJKLCIMFCNOGHP $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x V $.
+    itgabsle2.b $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
+    itgabsle2.i $e |- ( ph -> ( x e. A |-> B ) e. L^1 ) $.
+    itgabsle2.c $e |- ( ( ph /\ x e. A ) -> C e. RR ) $.
+    itgabsle2.j $e |- ( ph -> ( x e. A |-> C ) e. L^1 ) $.
+    itgabsle2.l $e |- ( ( ph /\ x e. A ) -> ( abs ` B ) <_ C ) $.
+    $( Bound the absolute value of an integral by the integral of a function
+       dominating the absolute value of the integrand.  Compare ~ itgabs .
+       Ported from theorem "MeasureTheory.norm__integral__le__of__norm__le" in
+       Lean's Mathlib (Mathlib.MeasureTheory.Integral.Bochner.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    itgabsle2 $p |- ( ph -> ( abs ` S. A B _d x ) <_ S. A C _d x ) $=
+      ( citg cabs cfv itgcl abscld cv wcel wa itgrecl cmpt cibl cmbf iblmbf syl
+      mbfmptcl iblabs itgabs itgle letrd ) ABCDLZMNBCDMNZLBCELAUKABCDFGHOPABCUL
+      ABQCRSDABCDFABCDUAZUBRUMUCRHUMUDUEGUFPZABCDFGHUGZTABCEIJTABCDFGHUHABCULEU
+      OJUNIKUIUJ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x C $.
+    $d x ph $.
+    $d x V $.
+    itgabsle.a $e |- ( ph -> A e. dom vol ) $.
+    itgabsle.v $e |- ( ph -> ( vol ` A ) e. RR ) $.
+    itgabsle.b $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
+    itgabsle.i $e |- ( ph -> ( x e. A |-> B ) e. L^1 ) $.
+    itgabsle.r $e |- ( ph -> C e. RR ) $.
+    itgabsle.l $e |- ( ( ph /\ x e. A ) -> ( abs ` B ) <_ C ) $.
+    $( Bound the absolute value of an integral over a set of finite measure
+       by a bound on the absolute value of the integrand times the measure of
+       the set.  Compare ~ ditgabsle .  Ported from theorem
+       "MeasureTheory.norm__setIntegral__le__of__norm__le__const" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgabsle $p |- ( ph -> ( abs ` S. A B _d x ) <_ ( C x. ( vol ` A ) ) )
+        $=
+      ( citg cabs cfv cvol cr wcel cibl syl3anc cmul co cle adantr cmpt csn cxp
+      cv fconstmpt cdm recnd iblconst eqeltrrid itgabsle2 wceq itgconst breqtrd
+      cc ) ABCDMNOBCEMZECPOZUAUBZUCABCDEFIJAEQRBUHCRKUDABCEUECEUFUGZSBCEUIACPUJ
+      RZUTQRZEURRZVBSRGHAEKUKZCEULTUMLUNAVCVDVEUSVAUOGHVFBCEUPTUQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    ditgabsle2.l $e |- ( ph -> A <_ B ) $.
+    ditgabsle2.c $e |- ( ( ph /\ x e. ( A (,) B ) ) -> C e. V ) $.
+    ditgabsle2.i $e |- ( ph -> ( x e. ( A (,) B ) |-> C ) e. L^1 ) $.
+    ditgabsle2.d $e |- ( ( ph /\ x e. ( A (,) B ) ) -> D e. RR ) $.
+    ditgabsle2.j $e |- ( ph -> ( x e. ( A (,) B ) |-> D ) e. L^1 ) $.
+    ditgabsle2.e $e |- ( ( ph /\ x e. ( A (,) B ) ) -> ( abs ` C ) <_ D ) $.
+    $( Bound the absolute value of a directed integral by the directed
+       integral of a function dominating the absolute value of the integrand.
+       Compare ~ ditgabs .  Ported from theorem
+       "intervalIntegral.norm__integral__le__of__norm__le" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ditgabsle2 $p |- ( ph -> ( abs ` S_ [ A -> B ] C _d x ) <_ S_ [ A -> B
+        ] D _d x ) $=
+      ( cdit cabs cfv cioo citg cle ditgpos fveq2d itgabsle2 eqbrtrd breqtrrd
+      co ) ABCDENZOPZBCDQUEZFRZBCDFNSAUGBUHERZOPUISAUFUJOABCDEHTUAABUHEFGIJKLMU
+      BUCABCDFHTUD $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    $d x V $.
+    $d x X $.
+    $d x Y $.
+    $d x C $.
+    ditgcan.x $e |- ( ph -> X e. RR ) $.
+    ditgcan.y $e |- ( ph -> Y e. RR ) $.
+    ditgcan.a $e |- ( ph -> A e. ( X [,] Y ) ) $.
+    ditgcan.b $e |- ( ph -> B e. ( X [,] Y ) ) $.
+    ditgcan.c $e |- ( ph -> C e. ( X [,] Y ) ) $.
+    ditgcan.d $e |- ( ( ph /\ x e. ( X (,) Y ) ) -> D e. V ) $.
+    ditgcan.i $e |- ( ph -> ( x e. ( X (,) Y ) |-> D ) e. L^1 ) $.
+    $( Directed integrals around a cycle of limits add up to zero.  Compare
+       ~ ditgsplit .  Ported from theorem
+       "intervalIntegral.integral__add__adjacent__intervals__cancel" in Lean's
+       Mathlib (Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ditgcan $p |- ( ph -> ( ( S_ [ A -> B ] D _d x + S_ [ B -> C ] D _d x )
+        + S_ [ C -> A ] D _d x ) = 0 ) $=
+      ( cdit caddc co cc0 ditgsplit oveq1d ditgswap oveq2d ditgcl negidd eqtr3d
+      cneg eqtrd ) ABCEFQZBECFQZRSZBCDFQBDEFQRSZUKRSTAUJUMUKRABCDEFGHIJKLMNOPUA
+      UBAULUJUJUHZRSTAUKUNUJRABCEFGHIJKLNOPUCUDAUJABCEFGHIJKLNOPUEUFUIUG $.
+  $}
+
+  ${
+    $d x A $.
+    $d x ph $.
+    $d x y $.
+    $d y A $.
+    $d y B $.
+    $d y ph $.
+    iblnegb.b $e |- ( ( ph /\ x e. A ) -> B e. CC ) $.
+    $( A function is integrable if and only if its negative is.  Compare ~
+       iblneg .  Ported from theorem "MeasureTheory.integrable__neg__iff" in
+       Lean's Mathlib (Mathlib.MeasureTheory.Function.L1Space.Integrable).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    iblnegb $p |- ( ph -> ( ( x e. A |-> -u B ) e. L^1 <-> ( x e. A |-> B )
+        e. L^1 ) ) $=
+      ( vy cneg cmpt cibl wcel wa cv nfcv cbvmpt adantlr simpr eqeltrrid iblneg
+      cc eqeltrid csb nfcsb1v csbeq1a ralrimiva rspcsbela sylan2 ancoms negnegd
+      wral mpteq2dva negcld nfneg wceq negeqd eqeltrrd impbida ) ABCDGZHZIJZBCD
+      HZIJZAUSKZUTFCBFLZDUAZHZIBFCDVDFDMBVCDUBZBVCDUCZNZVBFCVDGZGZHVEIVBFCVJVDV
+      BVCCJZKZVDAVKVDSJZUSVKAVMAVKDSJZBCUIVMAVNBCEUDBVCCDSUEUFUGZOZUHUJVBFCVISV
+      LVDVPUKVBFCVIHZURIBFCUQVIFUQMBVDVFULBLVCUMDVDVGUNNZAUSPQRUOTAVAKZURVQIVRV
+      SFCVDSAVKVMVAVOOVSVEUTIVHAVAPQRTUP $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    itgioc.a $e |- ( ph -> A e. RR ) $.
+    itgioc.b $e |- ( ph -> B e. RR ) $.
+    itgioc.c $e |- ( ( ph /\ x e. ( A [,] B ) ) -> C e. CC ) $.
+    $( The integral over ` ( A (,] B ) ` equals the integral over the closed
+       interval.  Compare ~ itgioo .  Ported from theorem
+       "MeasureTheory.integral__Icc__eq__integral__Ioc" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgioc $p |- ( ph -> S. ( A (,] B ) C _d x = S. ( A [,] B ) C _d x ) $=
+      ( co cmpt cibl wcel wb citg wceq wss a1i cr syl2anc c0 cioc cicc iocssicc
+      iccssre cdif csn covol cfv cc0 clt wbr wa difss cxr rexrd biimpar sseqtrd
+      icc0 0ss sstrd cle cun uncom adantr snunioc syl3anc eqtrid eqcomd eqimssd
+      simpr ssundif sylib ltlecasei snssd ovolsn syl ovolssnul itgss3 simprd )
+      ABCDUAIZEJKLBCDUBIZEJKLMBVTENBWAENOABVTWAEVTWAPACDUCQACRLZDRLWARPFGCDUDSA
+      WAVTUEZCUFZPZWDRPWDUGUHUIOZWCUGUHUIOAWEDCADCUJUKZULZWCTWDWHWCWATWCWAPWHWA
+      VTUMQAWATOZWGACUNLZDUNLZWIWGMACFUOZADGUOZCDURSUPUQTWDPWHWDUSQUTACDVAUKZUL
+      ZWAVTWDVBZPWEWOWAWPWOWPWAWOWPWDVTVBZWAVTWDVCWOWJWKWNWQWAOAWJWNWLVDAWKWNWM
+      VDAWNVJCDVEVFVGVHVIWAVTWDVKVLGFVMACRFVNAWBWFFCVOVPWCWDVQVFHVRVS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    itgico.a $e |- ( ph -> A e. RR ) $.
+    itgico.b $e |- ( ph -> B e. RR ) $.
+    itgico.c $e |- ( ( ph /\ x e. ( A [,] B ) ) -> C e. CC ) $.
+    $( The integral over ` ( A [,) B ) ` equals the integral over the closed
+       interval.  Compare ~ itgioo .  Ported from theorem
+       "MeasureTheory.integral__Icc__eq__integral__Ico" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgico $p |- ( ph -> S. ( A [,) B ) C _d x = S. ( A [,] B ) C _d x ) $=
+      ( co cmpt cibl wcel wb citg wceq wss a1i cr syl2anc c0 cico cicc icossicc
+      iccssre cdif csn covol cfv cc0 clt wbr wa difss cxr rexrd biimpar sseqtrd
+      icc0 0ss sstrd cle cun adantr simpr snunico syl3anc eqimssd ssundif sylib
+      eqcomd ltlecasei snssd ovolsn syl ovolssnul itgss3 simprd ) ABCDUAIZEJKLB
+      CDUBIZEJKLMBVRENBVSENOABVRVSEVRVSPACDUCQACRLDRLZVSRPFGCDUDSAVSVRUEZDUFZPZ
+      WBRPWBUGUHUIOZWAUGUHUIOAWCDCADCUJUKZULZWATWBWFWAVSTWAVSPWFVSVRUMQAVSTOZWE
+      ACUNLZDUNLZWGWEMACFUOZADGUOZCDURSUPUQTWBPWFWBUSQUTACDVAUKZULZVSVRWBVBZPWC
+      WMVSWNWMWNVSWMWHWIWLWNVSOAWHWLWJVCAWIWLWKVCAWLVDCDVEVFVJVGVSVRWBVHVIGFVKA
+      DRGVLAVTWDGDVMVNWAWBVOVFHVPVQ $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    itgiooioc.a $e |- ( ph -> A e. RR ) $.
+    itgiooioc.b $e |- ( ph -> B e. RR ) $.
+    itgiooioc.c $e |- ( ( ph /\ x e. ( A [,] B ) ) -> C e. CC ) $.
+    $( The integral over ` ( A (,) B ) ` equals the integral over ` ( A (,]
+       B ) ` .  Compare ~ itgioo .  Ported from theorem
+       "MeasureTheory.integral__Ioc__eq__integral__Ioo" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgiooioc $p |- ( ph -> S. ( A (,) B ) C _d x = S. ( A (,] B ) C _d x )
+        $=
+      ( cioo co citg cicc cioc itgioo itgioc eqtr4d ) ABCDIJEKBCDLJEKBCDMJEKABC
+      DEFGHNABCDEFGHOP $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x ph $.
+    itgiooico.a $e |- ( ph -> A e. RR ) $.
+    itgiooico.b $e |- ( ph -> B e. RR ) $.
+    itgiooico.c $e |- ( ( ph /\ x e. ( A [,] B ) ) -> C e. CC ) $.
+    $( The integral over ` ( A (,) B ) ` equals the integral over ` ( A [,)
+       B ) ` .  Compare ~ itgioo .  Ported from theorem
+       "MeasureTheory.integral__Ico__eq__integral__Ioo" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Integral.Bochner.Set).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    itgiooico $p |- ( ph -> S. ( A (,) B ) C _d x = S. ( A [,) B ) C _d x )
+        $=
+      ( cioo co citg cicc cico itgioo itgico eqtr4d ) ABCDIJEKBCDLJEKBCDMJEKABC
+      DEFGHNABCDEFGHOP $.
+  $}
+
 $( End $[ set-numanal.mm $] $)
 
 

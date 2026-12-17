@@ -665200,6 +665200,345 @@ $)
   $}
 
   ${
+    $d p H $.
+    $d p S $.
+    $( A function on nonnegative integers that agrees with the negation `
+       FNeg ` on formulas has the same image as ` FNeg ` on every set of
+       formulas.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvnceima $p |- ( ( H : NN0 --> NN0 /\ A. p e. ( SForm ` 0 ) ( H ` p )
+        = ( FNeg ` p ) /\ S C_ ( SForm ` 0 ) ) -> ( H " S ) = ( FNeg " S ) ) $=
+      ( cn0 wf cfv cfneg wceq cc0 wral wss cres crn cima syl wfn a1i jca df-ima
+      wa cv csform w3a simp2 wi simp3 ssralv mpd simp1 ffn fnegfn sformss sstrd
+      wb fvreseq mpbird rneqd 3eqtr4g ) DDBEZCUAZBFUTGFHZCIUBFZJZAVBKZUCZBALZMG
+      ALZMBANGANVEVFVGVEVFVGHZVACAJZVEVCVIUSVCVDUDVEVDVCVIUEUSVCVDUFZVACAVBUGOU
+      HVEBDPZGDPZTZADKZTVHVIUNVEVMVNVEVKVLVEUSVKUSVCVDUIDDBUJOVLVEUKQRVEAVBDVJV
+      BDKVEIULQUMRCDABGUOOUPUQBASGASUR $.
+  $}
+
+  ${
+    $d d D $.
+    $d d F $.
+    $d p H $.
+    $d p L $.
+    $( Under the hypotheses that ` F ` agrees with ` DConcn ` on positive
+       integers and ` H ` with ` FNeg ` on formulas, the test whether ` D `
+       codes a derivation of ` P ` from the axioms of ` T ` coded by ` L ` may
+       use ` F ` and ` H ` instead.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncecond $p |- ( ( ( A. d e. NN ( F ` d ) = ( DConcn ` d ) /\ ( H :
+        NN0 --> NN0 /\ A. p e. ( SForm ` 0 ) ( H ` p ) = ( FNeg ` p ) ) ) /\ T
+        C_ ( SForm ` 0 ) ) -> ( ( D e. Drvn /\ ( ( LSetn ` L ) C_ T /\ ( LSetn
+        ` ( F ` D ) ) = ( ( H " ( LSetn ` L ) ) u. { P } ) ) ) <-> ( D e. Drvn
+        /\ ( ( LSetn ` L ) C_ T /\ ( LSetn ` ( DConcn ` D ) ) = ( ( FNeg " (
+        LSetn ` L ) ) u. { P } ) ) ) ) ) $=
+      ( cv cfv cdconcn wceq cn wral cn0 cfneg wa wss clsetn adantr wf cc0 cdrvn
+      csform wcel cima csn drvnnn adantl simpll fveq2 eqeq12d rspcv sylc fveq2d
+      cun w3a simplr simpld simprd simpr sstrd 3jca prvnceima uneq1d pm5.32da
+      syl ) HIZDJZVHKJZLZHMNZOOEUAZGIZEJVNPJLGUBUDJZNZQZQZCVORZQZAUCUEZFSJZCRZA
+      DJZSJZEWBUFZBUGZUPZLZQWCAKJZSJZPWBUFZWGUPZLZQVTWAQZWCWIWNWOWCQZWEWKWHWMWP
+      WDWJSWOWDWJLZWCWOAMUEZVLWQWAWRVTAUHUIVTVLWAVLVQVSUJTVKWQHAMVHALVIWDVJWJVH
+      ADUKVHAKUKULUMUNTUOWPWFWLWGWPVMVPWBVORZUQWFWLLWPVMVPWSWPVMVPWOVQWCVTVQWAV
+      LVQVSURTTZUSWPVMVPWTUTWPWBCVOWOWCVAWOVSWCVTVSWAVRVSVATTVBVCWBEGVDVGVEULVF
+      VF $.
+  $}
+
+  ${
+    $d d l p x $.
+    $d x T $.
+    $( The value of the test of derivations at the triple ` ( p NCPair ( l
+       NCPair d ) ) ` : 1 when ` d ` codes a derivation whose conclusion is the
+       negations of the axioms coded by ` l ` together with ` p ` , and 0
+       otherwise.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics, metamath.exe and mmverify.py.
+       (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvnceval $p |- ( ( p e. NN0 /\ l e. NN0 /\ d e. NN0 ) -> ( ( x e. NN0
+        |-> if ( ( ( NC2nd ` ( NC2nd ` x ) ) e. Drvn /\ ( ( LSetn ` ( NC1st ` (
+        NC2nd ` x ) ) ) C_ T /\ ( LSetn ` ( DConcn ` ( NC2nd ` ( NC2nd ` x ) )
+        ) ) = ( ( FNeg " ( LSetn ` ( NC1st ` ( NC2nd ` x ) ) ) ) u. { ( NC1st `
+        x ) } ) ) ) , 1 , 0 ) ) ` ( p NCPair ( l NCPair d ) ) ) = if ( ( d e.
+        Drvn /\ ( ( LSetn ` l ) C_ T /\ ( LSetn ` ( DConcn ` d ) ) = ( ( FNeg "
+        ( LSetn ` l ) ) u. { p } ) ) ) , 1 , 0 ) ) $=
+      ( cv cn0 wcel cnc2nd cfv cnc1st clsetn wceq wa c1 cc0 fveq2d adantr eqtrd
+      syl w3a cncpair cdrvn wss cdconcn cfneg cima csn cun cif cmpt eqidd simpr
+      co cvv simp1 simp2 jca ncpaircl nc2ndpair eleq1d nc1stpair sseq1d imaeq2d
+      simp3 sneqd uneq12d eqeq12d anbi12d ifbid 1ex c0ex ifex a1i fvmptd ) CFZG
+      HZEFZGHZDFZGHZUAZAVPVRVTUBUNZUBUNZAFZIJZIJZUCHZWFKJZLJZBUDZWGUEJZLJZUFWJU
+      GZWEKJZUHZUIZMZNZNZOPUJZVTUCHZVRLJZBUDZVTUEJZLJZUFXCUGZVPUHZUIZMZNZNZOPUJ
+      ZGAGXAUKZUOWBXNULWBWEWDMZNZWTXLOPXPWHXBWSXKXPWGVTUCXPWGWCIJZVTXPWFWCIXPWF
+      WDIJZWCXPWEWDIWBXOUMZQWBXRWCMZXOWBVQWCGHZNZXTWBVQYAVQVSWAUPWBVSWANZYAWBVS
+      WAVQVSWAUQVQVSWAVEURZVRVTUSTURZVPWCUTTRSZQWBXQVTMZXOWBYCYGYDVRVTUTTRSZVAX
+      PWKXDWRXJXPWJXCBXPWIVRLXPWIWCKJZVRXPWFWCKYFQWBYIVRMZXOWBYCYJYDVRVTVBTRSQZ
+      VCXPWMXFWQXIXPWLXELXPWGVTUEYHQQXPWNXGWPXHXPWJXCUFYKVDXPWOVPXPWOWDKJZVPXPW
+      EWDKXSQWBYLVPMZXOWBYBYMYEVPWCVBTRSVFVGVHVIVIVJWBYBWDGHYEVPWCUSTXMUOHWBXLO
+      PVKVLVMVNVO $.
+  $}
+
+  ${
+    $d d k p x $.
+    $d d C $.
+    $d d F $.
+    $d p H $.
+    $d p U $.
+    $d k p x T $.
+    $d x C $.
+    $d x F $.
+    $d x H $.
+    $d x U $.
+    $( The test whether the second component of the second component of ` x
+       ` codes a derivation of the first component of ` x ` from the axioms
+       coded by the first component of the second component (see ~ drvnprvn )
+       is primitive recursive, given primitive recursive functions ` C `
+       deciding ` Drvn ` , ` H ` computing ` FNeg ` on formulas, ` U ` deciding
+       ` T ` and ` F ` computing ` DConcn ` on positive integers.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncerp $p |- ( ( ( ( C e. PrimRec /\ A. d e. NN0 ( C ` d ) = if ( d
+        e. Drvn , 1 , 0 ) ) /\ ( H e. PrimRec /\ A. p e. ( SForm ` 0 ) ( H ` p
+        ) = ( FNeg ` p ) ) /\ ( U e. PrimRec /\ A. p e. NN0 ( U ` p ) = if ( p
+        e. T , 1 , 0 ) ) ) /\ ( ( F e. PrimRec /\ A. d e. NN ( F ` d ) = (
+        DConcn ` d ) ) /\ T C_ ( SForm ` 0 ) ) ) -> ( x e. NN0 |-> if ( ( (
+        NC2nd ` ( NC2nd ` x ) ) e. Drvn /\ ( ( LSetn ` ( NC1st ` ( NC2nd ` x )
+        ) ) C_ T /\ ( LSetn ` ( DConcn ` ( NC2nd ` ( NC2nd ` x ) ) ) ) = ( (
+        FNeg " ( LSetn ` ( NC1st ` ( NC2nd ` x ) ) ) ) u. { ( NC1st ` x ) } ) )
+        ) , 1 , 0 ) ) e. PrimRec ) $=
+      ( cprimrec wcel cfv c1 cc0 cif wceq cn0 wa cmpt syl jca vk cv cdrvn cfneg
+      wral csform w3a cdconcn cn wss cnc2nd cnc1st clsetn csn cun simpr nc2ndcl
+      simpl simp1d simprd adantr fveq2 eleq1 ifbid eqeq12d rspcv eqeq1d if10eq1
+      cima sylc bitrdi nc1stcl sseq1d eqid c0ex ifex fvmpt anbi1d anbi12d wb wf
+      1ex simprl simp2d simpld primrecf prvncecond bitrd ralrimiva mpteq12 mpan
+      simprr primrecmptid primrecmpt2nd ax-mp primrecmptco 1nn0 primrecmptconst
+      a1i 0nn0 primrecmptifeq primrecmpt1st wfn simp3d ffn dffn5 sylib eqeltrrd
+      eqtrd lsetpssdec lsetpeqima lsetpand ) BIJZHUBZBKZXNUCJZLMNZOZHPUEZQZFIJZ
+      GUBZFKYBUDKOGMUFKZUEZQZDIJZYBDKZYBCJLMNZOGPUEZQZUGZEIJZXNEKXNUHKOHUIUEZQZ
+      CYCUJZQZQZAPAUBZUKKZUKKZBKZLOZYSULKZUAPUAUBZUMKZCUJZLMNZRZKZLOZYTEKZUMKFU
+      UCUMKZVIYRULKZUNZUOOZQZQZLMNZRZAPYTUCJZUULCUJZYTUHKUMKUDUULVIUUNUOOQQZLMN
+      ZRZIYQUURUVCOZAPUEZUUSUVDOZYQUVEAPYQYRPJZQZUUQUVBLMUVIUUQUUTUVAUUOQZQZUVB
+      UVIUUBUUTUUPUVJUVIUUBUUTLMNZLOUUTUVIUUAUVLLUVIYTPJZXSUUAUVLOZUVIYSPJZUVMU
+      VIUVHUVOYQUVHUPYRUQSZYSUQSYQXSUVHYQXMXSYQXTYEYJYKYPURZUSZUTVAXRUVNHYTPXNY
+      TOZXOUUAXQUVLXNYTBVBUVSXPUUTLMXNYTUCVCVDVEVFVJVGUUTVHVKUVIUUJUVAUUOUVIUUJ
+      UVALMNZLOUVAUVIUUIUVTLUVIUUCPJZUUIUVTOUVIUVOUWAUVPYSVLSUAUUCUUGUVTPUUHUUD
+      UUCOZUUFUVALMUWBUUEUULCUUDUUCUMVBVMVDUUHVNUVALMWBVOVPVQSVGUVAVHVKVRVSYQUV
+      KUVBVTZUVHYQYMPPFWAZYDQZQZYOQUWCYQUWFYOYQYMUWEYQYLYMYKYNYOWCZUTYQUWDYDYQY
+      AUWDYQYAYDYQXTYEYJUVQWDZWEZFWFSYQYAYDUWHUTTTYKYNYOWLTYTUUMCEFUUCGHWGSVAWH
+      VDWIPPOZUVFUVGPVNZAPUURPUVCWJWKSYQAPUUBLMNRIJZAPUUPLMNRIJZQUUSIJYQUWLUWMY
+      QAPUUARIJZAPLRIJZQZUWOAPMRIJZQZQUWLYQUWPUWRYQUWNUWOYQAPYTRIJZXMQUWNYQUWSX
+      MUWSYQAPYSRIJZUWSAPYRRIJZUWTAWMZAYRWNWOZAYSWNWOWSZYQXMXSUVRWETAYTBWPSUWOY
+      QLPJUWOWQALWRWOWSZTYQUWOUWQUXEUWQYQMPJUWQWTAMWRWOWSTZTAUUALLMXASYQAPUUJLM
+      NRIJZAPUUOLMNRIJZQUWMYQUXGUXHYQAPUUIRIJZUWOQZUWRQUXGYQUXJUWRYQUXIUWOYQAPU
+      UCRIJZUUHIJZQUXIYQUXKUXLUXKYQUWTUXKUXCAYSXBWOWSZYQGPYHRZIJUXLYQDUXNIYQDGP
+      YGRZUXNYQDPXCZDUXOOYQPPDWAZUXPYQYFUXQYQYFYIYQXTYEYJUVQXDZWEZDWFSPPDXESGPD
+      XFXGYQYIUXOUXNOZYQYFYIUXRUTUWJYIUXTUWKGPYGPYHWJWKSXIUXSXHCGUAXJSTAUUCUUHW
+      PSUXETUXFTAUUILLMXASYQYAAPUUKRIJZQZUXKAPUUMRIJZQZQUXHYQUYBUYDYQYAUYAUWIYQ
+      UWSYLQUYAYQUWSYLUXDYQYLYMUWGWETAYTEWPSTYQUXKUYCUXMUYCYQUXAUYCUXBAYRXBWOWS
+      TTAUUKFUUCUUMXKSTUUJUUOAXLSTUUBUUPAXLSXH $.
+  $}
+
+  ${
+    $d c d f h k p t x $.
+    $d c T $.
+    $d d T $.
+    $d f T $.
+    $d h T $.
+    $d k T $.
+    $d p T $.
+    $d t T $.
+    $d x T $.
+    $( The test of derivations of ~ prvncerp is primitive recursive when the
+       set of derivation codes, the negation on formulas and the theory ` T `
+       are given by primitive recursive functions.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prvncerpr $p |- ( ( ( E. c e. PrimRec A. d e. NN0 ( c ` d ) = if ( d e.
+        Drvn , 1 , 0 ) /\ E. h e. PrimRec A. p e. ( SForm ` 0 ) ( h ` p ) = (
+        FNeg ` p ) /\ E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. T , 1 ,
+        0 ) ) /\ T C_ ( SForm ` 0 ) ) -> ( x e. NN0 |-> if ( ( ( NC2nd ` (
+        NC2nd ` x ) ) e. Drvn /\ ( ( LSetn ` ( NC1st ` ( NC2nd ` x ) ) ) C_ T
+        /\ ( LSetn ` ( DConcn ` ( NC2nd ` ( NC2nd ` x ) ) ) ) = ( ( FNeg " (
+        LSetn ` ( NC1st ` ( NC2nd ` x ) ) ) ) u. { ( NC1st ` x ) } ) ) ) , 1 ,
+        0 ) ) e. PrimRec ) $=
+      ( vf cv cfv wcel c1 cc0 wceq wral cprimrec wrex wa wi rexlimiva cdrvn cif
+      cn0 cfneg csform w3a wss cnc2nd cnc1st clsetn cdconcn cima csn lsetpdconc
+      cun cmpt cn prvncerp ex expd com12 ax-mp 3exp com13 3imp231 imp ) GIZFIZJ
+      VGUAKLMUBNGUCOZFPQZEIZDIZJVKUDJNEMUEJZOZDPQZVKBIZJVKCKLMUBNEUCOZBPQZUFCVM
+      UGZAUCAIZUHJZUHJZUAKWAUIJUJJZCUGWBUKJUJJUDWCULVTUIJUMUONRRLMUBUPPKZVRVJVO
+      VSWDSZVQVJVOWESSBPVOVJVPPKVQRZWEVNVJWFWESZSDPVJVLPKVNRZWGVIWHWGSFPVHPKVIR
+      ZWHWFWEVGHIZJVGUKJNGUQOZHPQWIWHWFUFZWESZHGUNWKWMHPWLWJPKWKRZWEWLWNVSWDWLW
+      NVSRWDAVHCVPWJVLEGURUSUTVATVBVCTVATVDTVEVF $.
+  $}
+
+  ${
+    $d c d f h k l n p r t x z $.
+    $d c T $.
+    $d d T $.
+    $d f T $.
+    $d h T $.
+    $d k T $.
+    $d l T $.
+    $d n T $.
+    $d p T $.
+    $d r T $.
+    $d t T $.
+    $d x T $.
+    $d z T $.
+    $( The proof relation of a decidable theory is primitive recursive:  if
+       the set ` Drvn ` of derivation codes, the negation ` FNeg ` on formulas
+       and the theory ` T ` are given by primitive recursive functions, a
+       primitive recursive ` r ` has value 1 at ` ( p NCPair ( l NCPair d ) ) `
+       exactly when ` d ` codes a derivation whose conclusion consists of ` p `
+       and the negations of the axioms of ` T ` coded by ` l ` , and 0
+       otherwise.  By ~ drvnprvn , ` T |-n p ` holds exactly when such ` l `
+       and ` d ` exist.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncepr $p |- ( ( ( E. c e. PrimRec A. d e. NN0 ( c ` d ) = if ( d e.
+        Drvn , 1 , 0 ) /\ E. h e. PrimRec A. p e. ( SForm ` 0 ) ( h ` p ) = (
+        FNeg ` p ) /\ E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. T , 1 ,
+        0 ) ) /\ T C_ ( SForm ` 0 ) ) -> E. r e. PrimRec A. p e. NN0 A. l e.
+        NN0 A. d e. NN0 ( r ` ( p NCPair ( l NCPair d ) ) ) = if ( ( d e. Drvn
+        /\ ( ( LSetn ` l ) C_ T /\ ( LSetn ` ( DConcn ` d ) ) = ( ( FNeg " (
+        LSetn ` l ) ) u. { p } ) ) ) , 1 , 0 ) ) $=
+      ( vx cv cfv wcel c1 cc0 cif wceq cn0 wral cprimrec wa cdrvn cfneg w3a wss
+      wrex csform cnc2nd cnc1st clsetn cdconcn cima csn cun prvncerpr prvnceval
+      cmpt cncpair co rgen3 fveq1 eqeq1d ralbidv rspcev mpan2 syl ) GJZFJKVFUAL
+      ZMNOPGQRFSUEEJZCJKVHUBKPENUFKZRCSUEVHAJKVHBLMNOPEQRASUEUCBVIUDTIQIJZUGKZU
+      GKZUALVKUHKUIKZBUDVLUJKUIKUBVMUKVJUHKULUMPTTMNOUPZSLZVHHJZVFUQURUQURZDJZK
+      ZVGVPUIKZBUDVFUJKUIKUBVTUKVHULUMPTTMNOZPZGQRZHQRZEQRZDSUEZIABCEFGUNVOVQVN
+      KZWAPZGQRZHQRZEQRZWFWHEHGQQQIBEGHUOUSWEWKDVNSVRVNPZWDWJEQWLWCWIHQWLWBWHGQ
+      WLVSWGWAVQVRVNUTVAVBVBVBVCVDVE $.
+  $}
+
+  ${
+    $d d l n $.
+    $d d l n F $.
+    $d d l n Q $.
+    $d d l n K $.
+    $( A search over all nonnegative integers ` n ` is a search over all
+       pairs ` ( l NCPair d ) ` .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncerex $p |- ( E. n e. NN0 ( F ` ( Q NCPair n ) ) = K <-> E. l e.
+        NN0 E. d e. NN0 ( F ` ( Q NCPair ( l NCPair d ) ) ) = K ) $=
+      ( cv cncpair co cfv wceq cn0 wrex wcel adantr oveq2d fveq2d eqeq1d oveq2
+      wa cnc1st cnc2nd w3a nc1stcl nc2ndcl simpr ncpair1st2nd mpbird 3jca oveq1
+      wb rspc2ev syl rexlimiva ncpaircl rspcev sylan ex rexlimivv impbii ) ABGZ
+      HIZCJZDKZBLMZAFGZEGZHIZHIZCJZDKZELMFLMZVDVLBLVALNZVDTZVAUAJZLNZVAUBJZLNZA
+      VOVQHIZHIZCJZDKZUCVLVNVPVRWBVMVPVDVAUDOVMVRVDVAUEOVNWBVDVMVDUFVMWBVDUKVDV
+      MWAVCDVMVTVBCVMVSVAAHVAUGPQROUHUIVKWBAVOVGHIZHIZCJZDKFEVOVQLLVFVOKZVJWEDW
+      FVIWDCWFVHWCAHVFVOVGHUJPQRVGVQKZWEWADWGWDVTCWGWCVSAHVGVQVOHSPQRULUMUNVKVE
+      FELLVFLNVGLNTZVKVEWHVHLNVKVEVFVGUOVDVKBVHLVAVHKZVCVJDWIVBVICVAVHAHSQRUPUQ
+      URUSUT $.
+  $}
+
+  ${
+    $d c d f h k l n p r t x z $.
+    $d c T $.
+    $d d T $.
+    $d f T $.
+    $d h T $.
+    $d k T $.
+    $d l T $.
+    $d n T $.
+    $d p T $.
+    $d r T $.
+    $d t T $.
+    $d x T $.
+    $d z T $.
+    $( If the test of derivations of ~ prvncerp is primitive recursive, the
+       set of theorems of ` T ` is the domain of a partial recursive function,
+       namely the search ` prMin ` for a pair of codes of axioms and of a
+       derivation, by ~ drvnprvn and ~ prmindmtot .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    prvncedm $p |- ( ( ( x e. NN0 |-> if ( ( ( NC2nd ` ( NC2nd ` x ) ) e.
+        Drvn /\ ( ( LSetn ` ( NC1st ` ( NC2nd ` x ) ) ) C_ T /\ ( LSetn ` (
+        DConcn ` ( NC2nd ` ( NC2nd ` x ) ) ) ) = ( ( FNeg " ( LSetn ` ( NC1st `
+        ( NC2nd ` x ) ) ) ) u. { ( NC1st ` x ) } ) ) ) , 1 , 0 ) ) e. PrimRec
+        /\ T C_ ( SForm ` 0 ) ) -> E. f e. PartRec { p | T |-n p } = dom f ) $=
+      ( vz vn vl vd cn0 cv cfv cdrvn wcel wceq wa c1 cc0 cmpt wrex syl wss cima
+      cnc2nd cnc1st clsetn cdconcn cfneg csn cun cprimrec csform cpartrec cprvn
+      cif cprmin wbr cab cdm primrecmptid a1i primrecmptco 1nn0 primrecmptconst
+      simpl jca ax-mp 0nn0 primrecmptifeq prminpartrec cncpair co sformss sseli
+      prvnsf pm4.71ri wb cvv w3a simpr fvex ssexg mpan2 3jca drvnprvn adantr cn
+      drvnss nnssnn0 sstri rexss rexbii prvnceval 3expb eqeq1d bitrdi 2rexbidva
+      vex if10eq1 bicomd bitrid prvncerex bicomi ncpaircl fveq2 ifbid eqid c0ex
+      1ex ifex fvmpt prlemif01 rexbidva bitr4d adantl bitrd pm5.32da prmindmtot
+      wf primrecf eqabcdv dmeq eqeq2d rspcev ) AIAJZUCKZUCKZLMYEUDKUEKZBUAYFUFK
+      UEKUGYGUBYDUDKUHUINOOPQUNRZUJMZBQUKKZUAZOZEIEJZYHKZPNZQPUNZRZUOKZULMZBDJZ
+      UMUPZDUQZYRURZNZOUUBCJZURZNZCULSYLYSUUDYLYQUJMZYSYLEIYNRUJMZEIPRUJMZOZEIQ
+      RUJMZUUJOZOUUHYLUUKUUMYLUUIUUJYLEIYMRUJMZYIOUUIYLUUNYIUUNYLEUSUTYIYKVDVEE
+      YMYHVATUUJYLPIMUUJVBEPVCVFUTZVEYLUULUUJUULYLQIMUULVGEQVCVFUTUUOVEVEEYNPQP
+      VHTZYQVITYLUUADUUCYLUUAYTIMZYTFJZVJVKZYQKZQNZFISZOZYTUUCMZUUAUUQUUAOYLUVC
+      UUAUUQUUAYTYJMUUQYTBVNYJIYTQVLVMTVOYLUUQUUAUVBYLUUQOUUAGJZUEKZBUAHJZUFKUE
+      KUGUVFUBYTUHUINOZHLSZGISZUVBYLUUAUVJVPZUUQYLYKBVQMZYTVQMZVRUVKYLYKUVLUVMY
+      IYKVSZYLYKUVLUVNYKYJVQMUVLQUKVTBYJVQWAWBTUVMYLDWQUTWCYTBVQVQHGWDTWEUUQUVJ
+      UVBVPYLUUQUVJUUSYHKZPNZFISZUVBUUQUVJYTUVEUVGVJVKVJVKYHKZPNZHISGISZUVQUVJU
+      VGLMUVHOZHISZGISZUUQUVTUVIUWBGILIUAUVIUWBVPLWFIWGWHWIUVHHLIWJVFWKUUQUVTUW
+      CUUQUVSUWAGHIIUUQUVEIMZUVGIMZOOZUVSUWAPQUNZPNUWAUWFUVRUWGPUUQUWDUWEUVRUWG
+      NABDHGWLWMWNUWAWRWOWPWSWTUVQUVTYTFYHPHGXAXBWOUUQUVAUVPFIUUQUURIMOZUVAUVPQ
+      PUNZQNUVPUWHUUTUWIQUWHUUSIMUUTUWINYTUURXCEUUSYPUWIIYQYMUUSNZYOUVPQPUWJYNU
+      VOPYMUUSYHXDWNXEYQXFUVPQPXGXHXIXJTWNUVPXKWOXLXMXNXOXPWTYLIIYQXRZUVDUVCVPY
+      LUUHUWKUUPYQXSTFYQYTXQTXMXTVEUUGUUDCYRULUUEYRNUUFUUCUUBUUEYRYAYBYCT $.
+  $}
+
+  ${
+    $d c d f h k l n p r t x z $.
+    $d c T $.
+    $d d T $.
+    $d f T $.
+    $d h T $.
+    $d k T $.
+    $d l T $.
+    $d n T $.
+    $d p T $.
+    $d r T $.
+    $d t T $.
+    $d x T $.
+    $d z T $.
+    $( The set of theorems of a decidable theory is computably enumerable:
+       if the set ` Drvn ` of derivation codes, the negation ` FNeg ` on
+       formulas and the theory ` T ` are given by primitive recursive
+       functions, the set of formulas provable in ` T ` is the domain of a
+       partial recursive function.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    prvncece $p |- ( ( ( E. c e. PrimRec A. d e. NN0 ( c ` d ) = if ( d e.
+        Drvn , 1 , 0 ) /\ E. h e. PrimRec A. p e. ( SForm ` 0 ) ( h ` p ) = (
+        FNeg ` p ) /\ E. t e. PrimRec A. p e. NN0 ( t ` p ) = if ( p e. T , 1 ,
+        0 ) ) /\ T C_ ( SForm ` 0 ) ) -> E. f e. PartRec { p | T |-n p } = dom
+        f ) $=
+      ( vx cv cfv wcel c1 cc0 cif wceq cn0 wral cprimrec wrex wa csform w3a wss
+      cdrvn cfneg cnc2nd cnc1st clsetn cdconcn cima csn cun cmpt cprvn cpartrec
+      wbr cab cdm prvncerpr simpr jca prvncedm syl ) GIZFIJVDUDKLMNOGPQFRSEIZDI
+      JVEUEJOEMUAJZQDRSVEAIJVEBKLMNOEPQARSUBZBVFUCZTZHPHIZUFJZUFJZUDKVKUGJUHJZB
+      UCVLUIJUHJUEVMUJVJUGJUKULOTTLMNUMRKZVHTBVEUNUPEUQCIUROCUOSVIVNVHHABDEFGUS
+      VGVHUTVAHBCEVBVC $.
+  $}
+
+  ${
     $d a f $.
     $d a T $.
     $d f T $.

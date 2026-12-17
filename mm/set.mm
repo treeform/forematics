@@ -427720,6 +427720,28 @@ $)
   $}
 
   ${
+    ovoladddif.a $e |- ( ph -> A e. dom vol ) $.
+    ovoladddif.b $e |- ( ph -> B C_ RR ) $.
+    ovoladddif.f $e |- ( ph -> ( vol* ` ( A u. B ) ) e. RR ) $.
+    $( The outer measure of a measurable set plus the outer measure of the
+       part of another set outside it is the outer measure of their union.
+       Here the union has finite outer measure.  Compare ~ mblsplit .  Ported
+       from theorem "MeasureTheory.measure__add__sdiff" in Lean's Mathlib
+       (Mathlib.MeasureTheory.Measure.Basic).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    ovoladddif $p |- ( ph -> ( ( vol* ` A ) + ( vol* ` ( B \ A ) ) ) = (
+        vol* ` ( A u. B ) ) ) $=
+      ( cun covol cfv cdif caddc co cin cvol wcel cr wss wceq eqtri fveq2i cdm
+      mblss syl unssd mblsplit syl3anc incom inabs uncom difeq1i difun2 oveq12i
+      a1i eqtrd eqcomd ) ABCGZHIZBHIZCBJZHIZKLZAUQUPBMZHIZUPBJZHIZKLZVAABNUAOZU
+      PPQUQPOUQVFRDABCPAVGBPQDBUBUCEUDFBUPUEUFVFVARAVCURVEUTKVBBHVBBUPMBUPBUGBC
+      UHSTVDUSHVDCBGZBJUSUPVHBBCUIUJCBUKSTULUMUNUO $.
+  $}
+
+  ${
     $d m n x y z A $.  $d m y z B $.  $d n t x y z ph $.  $d m n x y z Z $.
     $d m t z G $.
     mbfsup.1 $e |- Z = ( ZZ>= ` M ) $.

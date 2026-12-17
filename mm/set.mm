@@ -97490,6 +97490,22 @@ $)
   $}
 
   ${
+    $( The image of a set under a function one-to-one on it is equinumerous
+       to the set.  Compare ~ f1imaeng .  Ported from theorem
+       "Cardinal.mk__image__eq__of__injOn" in Lean's Mathlib
+       (Mathlib.SetTheory.Cardinal.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    fnresimaen $p |- ( ( ( F Fn C /\ A C_ C /\ Fun `' ( F |` A ) ) /\ A e.
+        V ) -> ( F " A ) ~~ A ) $=
+      ( wfn wss cres ccnv wfun w3a wcel wa cima cen wbr simpr simpl fncnvresf1o
+      wf1o syl f1oeng syl2anc ensymd ) CBEABFCAGZHIJZADKZLZACAMZUGUFAUHUDSZAUHN
+      OUEUFPUGUEUIUEUFQBACRTAUHDUDUAUBUC $.
+  $}
+
+  ${
     $d A f $.
     $( The empty set is equinumerous only to itself.  Exercise 1 of
        [TakeutiZaring] p. 88.  (Contributed by NM, 27-May-1998.)  Avoid

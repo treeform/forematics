@@ -608611,6 +608611,310 @@ $)
       JVKYDVOXEYDVQVOYIXJRXKRUOAWDVRVLRVSYELVEUSTVHVGTVM $.
   $}
 
+  ${
+    $( The complete development is a function from terms to terms.  This is
+       set.mm infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lcdf $p |- LCd : NN0 --> NN0 $=
+      ( vx cn0 clcdev wf wfn cv cfv wcel wral lcdfn lcdcl rgen ffnfv mpbir2an )
+      BBCDCBEAFZCGBHZABIJPABOKLABBCMN $.
+  $}
+
+  ${
+    $d u v $.
+    $( The iterated complete development of a term is a term.  An instance
+       of ~ pritercl .  This is set.mm infrastructure for lambda calculus, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcditercl $p |- ( ( A e. NN0 /\ K e. NN0 ) -> ( seq 0 ( ( u e. _V , v
+        e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` K ) e. NN0 ) $=
+      ( cn0 clcdev wf wcel cvv cfv cmpo csn cxp cc0 cseq lcdf pritercl mp3an1
+      cv ) EEFGCEHDEHDBAIIBSFJKECLMNOJEHPABCFDQR $.
+  $}
+
+  ${
+    $d u v $.
+    $( The zeroth iterate of the complete development is the term itself.
+       An instance of ~ priterval0 .  This is set.mm infrastructure for lambda
+       calculus, with no Lean counterpart.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcditer0 $p |- ( A e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd `
+        u ) ) , ( NN0 X. { A } ) ) ` 0 ) = A ) $=
+      ( clcdev cn0 priterval0 ) ABCDEF $.
+  $}
+
+  ${
+    $d u v $.
+    $( The successor iterate of the complete development.  An instance of ~
+       pritervalsuc .  This is set.mm infrastructure for lambda calculus, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcditersuc $p |- ( K e. NN0 -> ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd
+        ` u ) ) , ( NN0 X. { A } ) ) ` ( K + 1 ) ) = ( LCd ` ( seq 0 ( ( u e.
+        _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` K ) ) ) $=
+      ( clcdev pritervalsuc ) ABCEDF $.
+  $}
+
+  ${
+    $( A term reduces in parallel to its complete development, by ~ lparcd
+       and ~ lparrefl .  This is set.mm infrastructure for lambda calculus,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lparcdself $p |- ( A e. NN0 -> A LPar ( LCd ` A ) ) $=
+      ( cn0 wcel clpar wbr clcdev cfv lparrefl lparcd syl ) ABCAADEAAFGDEAHAAIJ
+      $.
+  $}
+
+  ${
+    $( A term reduces in several beta steps to its complete development.
+       This is set.mm infrastructure for lambda calculus, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetascd $p |- ( A e. NN0 -> A ( t* ` LBeta ) ( LCd ` A ) ) $=
+      ( cn0 clcdev cfv clpar wbr clbeta crtcl lparcdself lparsslbetas ssbri syl
+      wcel ) ABMAACDZEFANGHDZFAIEOANJKL $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j K $.
+    $d i j u v $.
+    $d u v $.
+    $( A term reduces in several beta steps to every iterate of its complete
+       development.  Proved by induction from ~ lbetascd .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetascditer $p |- ( ( A e. NN0 /\ K e. NN0 ) -> A ( t* ` LBeta ) ( seq
+        0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` K ) )
+        $=
+      ( vi vj cn0 wcel cv cvv clcdev cfv cc0 wbr wceq fveq2d breq2d syl mpbird
+      id cmpo csn cseq clbeta crtcl c1 caddc co lbetasrefl lcditer0 simpr simpl
+      cxp wa lcditercl syl2anc lbetascd lbetastr lcditersuc nn0indd ) CGHZCEIZB
+      AJJBIKLUAGCUBUMMUCZLZUDUELZNCMVCLZVENZCFIZVCLZVENZCVHUFUGUHZVCLZVENZCDVCL
+      ZVENEFDVBMOZVDVFCVEVOVBMVCVOTPQVBVHOZVDVICVEVPVBVHVCVPTPQVBVKOZVDVLCVEVQV
+      BVKVCVQTPQVBDOZVDVNCVEVRVBDVCVRTPQVAVGCCVENZVAVAVSVATZCUIRVAVFCCVEVAVAVFC
+      OVTABCUJRQSVAVHGHZUNZVJUNZVMCVIKLZVENZWCVJVIWDVENZWEWBVJUKWCVIGHZWFWCVAWA
+      WGWCWBVAWBVJULZVAWAULRWCWBWAWHVAWAUKRZABCVHUOUPVIUQRCVIWDURUPWCVLWDCVEWCW
+      AVLWDOWIABCVHUSRQSUT $.
+  $}
+
+  ${
+    $( The complete development is monotone for parallel reduction.  Applies
+       ~ lparcd twice.  This is set.mm infrastructure for lambda calculus, with
+       no Lean counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcdmono $p |- ( A LPar B -> ( LCd ` A ) LPar ( LCd ` B ) ) $=
+      ( clpar wbr clcdev cfv lparcd syl ) ABCDBAEFZCDIBEFCDABGBIGH $.
+  $}
+
+  ${
+    $d x y A $.
+    $d x y B $.
+    $( The complete development is monotone for parallel reduction in
+       several steps.  Lifts ~ lcdmono with ~ rtrclimg .  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lparscdmono $p |- ( A ( t* ` LPar ) B -> ( LCd ` A ) ( t* ` LPar ) (
+        LCd ` B ) ) $=
+      ( vx vy clpar crtcl cfv wbr clcdev cdm crn wcel wa lparrel a1i cn0 syl cv
+      cvv wal cun id wrel clbeta wceq lparsrtrcl breqd mpbid lbetascl1 lparrefl
+      lcdcl releldm syl2anc elun1 jca wi w3a lparex pm3.2i lcdmono gen2 3pm3.2i
+      rtrclimg mpan ) ABEFGZHZVFAIGZEJZEKZUALZMZVGBIGVEHZVFVFVJVFUBZVFVGVHLZVJV
+      FEUCZVGVGEHZVNVOVFNOVFVGPLZVPVFAPLZVQVFABUDFGZHZVRVFVFVTVMVFVEVSABVEVSUEV
+      FUFOUGUHABUIQAUKQVGUJQVGVGEULUMVGVHVIUNQUOESLZVOMZWBCRZDRZEHWCIGWDIGEHUPZ
+      DTCTZUQVKVLWBWBWFWAVOURNUSZWGWECDWCWDUTVAVBCDABEEISSVCVDQ $.
+  $}
+
+  ${
+    $d i j k m x A $.
+    $d i j k m x B $.
+    $d i j k m x u v $.
+    $d u v $.
+    $( If a term reduces to ` B ` by parallel reduction in several steps,
+       then ` B ` reduces in several parallel steps to some iterate of the
+       complete development of the term.  Proved by induction with ~ rtrclind
+       from ~ lparcd and ~ lparscdmono .  This is set.mm infrastructure for
+       lambda calculus, with no Lean counterpart.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    lparscd $p |- ( A ( t* ` LPar ) B -> E. k e. NN0 B ( t* ` LPar ) ( seq
+        0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` k ) )
+        $=
+      ( vm clpar cfv wbr cv cvv cn0 cc0 wrex id a1i wcel wceq syl breq2d clcdev
+      vi vx vj crtcl cmpo csn cxp cseq wrel lparrel clbeta lparsrtrcl lbetascl1
+      breqd mpbid lbetascl2 breq1d rexbidv 0nn0 lparex pm3.2i lparrefl rtrclbr1
+      wa syl2anc lcditer0 mpbird fveq2d rspcev wi cbvrexvw c1 caddc simpl simpr
+      1nn0 nn0addcld lparcd lparscdmono lcditersuc rtrclstepl syl3anc rexlimdva
+      co ex biimtrid rtrclind mpd ) CDGUEHZIZWKDEJZBAKKBJUAHUFLCUGUHMUIZHZWJIZE
+      LNZWKOZUBJZWNWJIZELNUCJZWNWJIZELNZCWNWJIZELNZUDJZWNWJIZELNZWPWKUCGCUBUDLL
+      DGUJZWKUKPWKCDULUEHZIZCLQZWKWKXJWQWKWJXICDWJXIRWKUMPUOUPZCDUNSZWKXJDLQXLC
+      DUQSWRCRZWSXCELXNWRCWNWJXNOURUSWRWTRZWSXAELXOWRWTWNWJXOOURUSWRXERZWSXFELX
+      PWRXEWNWJXPOURUSWTDRZXAWOELXQWTDWNWJXQOURUSWKMLQZCMWMHZWJIZXDXRWKUTPWKXTC
+      CWJIZWKGKQZXHVEZCCGIZYAYCWKYBXHVAUKVBZPWKXKYDXMCVCSCCGKVDVFWKXSCCWJWKXKXS
+      CRXMABCVGSTVHXCXTEMLWLMRZWNXSCWJYFWLMWMYFOVITVJVFWKXEWTGIZXGXBVKXGXEFJZWM
+      HZWJIZFLNWKYGVEZXBXFYJEFLWLYHRZWNYIXEWJYLWLYHWMYLOVITVLYKYJXBFLYKYHLQZVEZ
+      YJXBYNYJVEZYHVMVNWEZLQWTYPWMHZWJIZXBYOYHVMYOYNYMYNYJVOZYKYMVPSZVMLQYOVQPV
+      RYOYCWTXEUAHZGIZUUAYQWJIZYRYCYOYEPYOYGUUBYOYKYGYOYNYKYSYKYMVOSWKYGVPSXEWT
+      VSSYOUUCUUAYIUAHZWJIZYOYJUUEYNYJVPXEYIVTSYOYQUUDUUAWJYOYMYQUUDRYTABCYHWAS
+      TVHWTUUAYQGKWBWCXAYREYPLWLYPRZWNYQWTWJUUFWLYPWMUUFOVITVJVFWFWDWGWFWHWI $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k u v $.
+    $d u v $.
+    $( If a term reduces to ` B ` in several beta steps, then ` B ` reduces
+       to some iterate of the complete development of the term.  From ~ lparscd
+       and ~ lparsrtrcl .  This is set.mm infrastructure for lambda calculus,
+       with no Lean counterpart.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetascdex $p |- ( A ( t* ` LBeta ) B -> E. k e. NN0 B ( t* ` LBeta ) (
+        seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) ` k
+        ) ) $=
+      ( clbeta crtcl cfv wbr cv cvv clcdev cmpo cn0 csn cxp cc0 cseq wrex breqd
+      clpar id wceq lparsrtrcl a1i mpbird lparscd syl rexbidv mpbid ) CDFGHZIZD
+      EJBAKKBJLHMNCOPQRHZUAGHZIZENSZDUMUKIZENSULCDUNIZUPULURULULUBULUNUKCDUNUKU
+      CULUDUEZTUFABCDEUGUHULUOUQENULUNUKDUMUSTUIUJ $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k u v $.
+    $d u v $.
+    $( Normalization by complete developments:  if a term reduces in several
+       beta steps to a normal form, then some iterate of the complete
+       development of the term is that normal form.  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetanfcd $p |- ( ( A ( t* ` LBeta ) B /\ -. B e. dom LBeta ) -> E. k
+        e. NN0 ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A }
+        ) ) ` k ) = B ) $=
+      ( clbeta crtcl cfv wbr cdm wcel wa cv cvv cn0 wrex wceq simpl syl simpr
+      wn clcdev cmpo csn cxp cc0 cseq lbetascdex wrel lbetaex lbetarel rtrclndm
+      pm3.2i a1i syl3anc eqcomd ex reximdva mpd ) CDFGHZIZDFJKUAZLZDEMZBANNBMUB
+      HUCOCUDUEUFUGHZUTIZEOPZVEDQZEOPVCVAVGVAVBRABCDEUHSVCVFVHEOVCVDOKZLZVFVHVJ
+      VFLZDVEVKFNKZFUIZLZVFVBDVEQVNVKVLVMUJUKUMUNVJVFTVKVCVBVKVJVCVJVFRVCVIRSVA
+      VBTSDVEFNULUOUPUQURUS $.
+  $}
+
+  ${
+    $d k A $.
+    $d k B $.
+    $d k u v $.
+    $d u v $.
+    $( A term reduces in several beta steps to a normal form exactly when
+       some iterate of its complete development is that normal form.  This is
+       set.mm infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lbetanfcdb $p |- ( ( A e. NN0 /\ -. B e. dom LBeta ) -> ( A ( t* `
+        LBeta ) B <-> E. k e. NN0 ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u )
+        ) , ( NN0 X. { A } ) ) ` k ) = B ) ) $=
+      ( cn0 wcel clbeta cdm wn wa cfv wbr cv cvv simpr simpl syl syl2anc ex csn
+      crtcl clcdev cmpo cxp cc0 cseq wceq wrex lbetanfcd lbetascditer rexlimdva
+      breq2d mpbid impbid ) CFGZDHIGJZKZCDHUBLZMZENZBAOOBNUCLUDFCUAUEUFUGLZDUHZ
+      EFUIZURUTVDURUTKZUTUQVDURUTPVEURUQURUTQUPUQPRABCDEUJSTURVCUTEFURVAFGZKZVC
+      UTVGVCKZCVBUSMZUTVHUPVFVIVHURUPVHVGURVGVCQZURVFQRUPUQQRVHVGVFVJURVFPRABCV
+      AUKSVHVBDCUSVGVCPUMUNTULUO $.
+  $}
+
+  ${
+    $( A normal form is fixed by the complete development.  This is set.mm
+       infrastructure for lambda calculus, with no Lean counterpart.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    lcdnf $p |- ( ( B e. NN0 /\ -. B e. dom LBeta ) -> ( LCd ` B ) = B ) $=
+      ( cn0 wcel clbeta cdm wn wa clcdev cfv cvv wrel wbr wceq lbetaex lbetarel
+      crtcl pm3.2i a1i simpl lbetascd syl simpr rtrclndm syl3anc eqcomd ) ABCZA
+      DECFZGZAAHIZUHDJCZDKZGZAUIDPILZUGAUIMULUHUJUKNOQRUHUFUMUFUGSATUAUFUGUBAUI
+      DJUCUDUE $.
+  $}
+
+  ${
+    $d i j A $.
+    $d i j B $.
+    $d i j J $.
+    $d i j K $.
+    $d i j u v $.
+    $d u v $.
+    $( Once an iterate of the complete development is a normal form, all
+       later iterates are equal to it.  Proved by induction from ~ lcdnf .
+       This is set.mm infrastructure for lambda calculus, with no Lean
+       counterpart.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    lcditernf $p |- ( ( ( A e. NN0 /\ K e. NN0 /\ J e. ( ZZ>= ` K ) ) /\ (
+        ( seq 0 ( ( u e. _V , v e. _V |-> ( LCd ` u ) ) , ( NN0 X. { A } ) ) `
+        K ) = B /\ -. B e. dom LBeta ) ) -> ( seq 0 ( ( u e. _V , v e. _V |-> (
+        LCd ` u ) ) , ( NN0 X. { A } ) ) ` J ) = B ) $=
+      ( cn0 wcel cfv wceq wa co caddc simpl syl simpr c1 fveq2d eqeq1d nn0cnd
+      vi vj cuz w3a cvv cv clcdev cmpo csn cxp cc0 cseq clbeta cmin simp1 simp2
+      cdm wn jca simp3 uznn0sub id oveq2d addridd eqtrd 1nn0 a1i addassd eqcomd
+      nn0addcld lcditersuc lcditercl syl2anc eleq1d mpbid lcdnf nn0indd pncan3d
+      cc eluzelcn ) CGHZFGHZEFUCIHZUDZFBAUEUEBUFUGIUHGCUIUJUKULZIZDJZDUMUQHURZK
+      ZKZFEFUNLZMLZWEIZDJZEWEIZDJWJWAWBKZWIKZWKGHZWNWJWPWIWJWAWBWJWDWAWDWINZWAW
+      BWCUOOWJWDWBWSWAWBWCUPOZUSWDWIPUSWJWCWRWJWDWCWSWAWBWCUTOZFEVAOWQFUAUFZMLZ
+      WEIZDJFUKMLZWEIZDJFUBUFZMLZWEIZDJZFXGQMLZMLZWEIZDJWNUAUBWKXBUKJZXDXFDXNXC
+      XEWEXNXBUKFMXNVBVCRSXBXGJZXDXIDXOXCXHWEXOXBXGFMXOVBVCRSXBXKJZXDXMDXPXCXLW
+      EXPXBXKFMXPVBVCRSXBWKJZXDWMDXQXCWLWEXQXBWKFMXQVBVCRSWQXFWFDWQXEFWEWQFWQFW
+      QWPWBWPWINZWAWBPZOTVDRWQWIWGWPWIPZWGWHNZOVEWQXGGHZKZXJKZXMDUGIZDYDXMXIUGI
+      ZYEYDXMXHQMLZWEIZYFYDXLYGWEYDYGXLYDFXGQYDFYDWPWBYDWQWPYDYCWQYCXJNZWQYBNOZ
+      XROZXSOZTYDXGYDYCYBYIWQYBPOZTYDQQGHYDVFVGTVHVIRYDXHGHYHYFJYDFXGYLYMVJABCX
+      HVKOVEYDXIDUGYCXJPRVEYDDGHZWHYEDJYDWFGHZYNYDWAWBYOYDWPWAYKWAWBNOYLABCFVLV
+      MYDWFDGYDWIWGYDWQWIYJXTOZYAOVNVOYDWIWHYPWGWHPODVPVMVEVQVMWJWMWODWJWLEWEWJ
+      FEWJFWTTWJWCEVSHXAFEVTOVRRSVO $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

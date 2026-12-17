@@ -627395,6 +627395,104 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Arithmetic in models
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c <_w $.
+
+  $( Extend class notation with the constant ` <_w ` . $)
+  clew $a class <_w $.
+
+  ${
+    $d w x y $.
+    $( Define less or equal in a structure for arithmetic: the strict order
+       of the structure or equality, on its base.  The language of
+       arithmetic has only the strict order, so this is the relation that
+       the formulas for less or equal express.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-lew $a |- <_w = ( w e. _V |-> { <. x , y >. | ( ( x e. ( Base ` w
+      ) /\ y e. ( Base ` w ) ) /\ ( x ( lt ` w ) y \/ x = y ) ) } ) $.
+  $}
+
+  $c -w $.
+
+  $( Extend class notation with the constant ` -w ` . $)
+  csubw $a class -w $.
+
+  ${
+    $d w x y z $.
+    $( Define truncated subtraction in a structure for arithmetic: ` ( X (
+       -w `` W ) Y ) ` is the element that added to ` Y ` gives ` X ` , and
+       zero when ` X ` is below ` Y ` .  In a model of PA minus it is
+       defined for all elements.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-subw $a |- -w = ( w e. _V |-> ( x e. ( Base ` w ) , y e. ( Base `
+      w ) |-> ( iota_ z e. ( Base ` w ) ( ( y ( +g ` w ) z ) = x \/ ( x (
+      lt ` w ) y /\ z = ( 0g ` w ) ) ) ) ) ) $.
+  $}
+
+  $c ||w $.
+
+  $( Extend class notation with the constant ` ||w ` . $)
+  cdvdsw $a class ||w $.
+
+  ${
+    $d w x y z $.
+    $( Define divisibility in a structure for arithmetic: ` X ( ||w `` W )
+       Y ` means that ` Y ` is ` X ` times some element.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-dvdsw $a |- ||w = ( w e. _V |-> { <. x , y >. | ( ( x e. ( Base `
+      w ) /\ y e. ( Base ` w ) ) /\ E. z e. ( Base ` w ) ( x ( .r ` w ) z
+      ) = y ) } ) $.
+  $}
+
+  $c /w $.
+
+  $( Extend class notation with the constant ` /w ` . $)
+  cdivw $a class /w $.
+
+  ${
+    $d w x y z $.
+    $( Define division with rounding down in a structure for arithmetic: `
+       ( X ( /w `` W ) Y ) ` is the element ` z ` with ` Y ` times ` z ` at
+       most ` X ` and ` X ` below ` Y ` times ` z ` plus one, and zero when
+       ` Y ` is zero.  Its existence needs induction.  AI generated:  this
+       definition and its description were written by the Claude Fable 5.2
+       AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-divw $a |- /w = ( w e. _V |-> ( x e. ( Base ` w ) , y e. ( Base `
+      w ) |-> ( iota_ z e. ( Base ` w ) ( ( ( ( y ( .r ` w ) z ) ( lt ` w
+      ) x \/ ( y ( .r ` w ) z ) = x ) /\ x ( lt ` w ) ( y ( .r ` w ) ( z
+      ( +g ` w ) ( 1r ` w ) ) ) ) \/ ( y = ( 0g ` w ) /\ z = ( 0g ` w ) )
+      ) ) ) ) $.
+  $}
+
+  $c modw $.
+
+  $( Extend class notation with the constant ` modw ` . $)
+  cmodw $a class modw $.
+
+  ${
+    $d w x y $.
+    $( Define the remainder of division in a structure for arithmetic, see
+       ~ df-divw .  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-modw $a |- modw = ( w e. _V |-> ( x e. ( Base ` w ) , y e. ( Base
+      ` w ) |-> ( x ( -w ` w ) ( y ( .r ` w ) ( x ( /w ` w ) y ) ) ) ) )
+      $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -758088,6 +758186,21 @@ htmldef "Delta0Setn" as 'Delta0Setn ';
 htmldef "Sigma1Setn" as 'Sigma1Setn ';
  althtmldef "Sigma1Setn" as '&Sigma;<sub>1</sub>Set<sub>n</sub> ';
  latexdef "Sigma1Setn" as "\Sigma_1\mathrm{Set}_n";
+htmldef "<_w" as '<_w ';
+ althtmldef "<_w" as '&le;<sub>w</sub> ';
+ latexdef "<_w" as "\le_w";
+htmldef "-w" as '-w ';
+ althtmldef "-w" as '&minus;<sub>w</sub> ';
+ latexdef "-w" as "-_w";
+htmldef "||w" as '||w ';
+ althtmldef "||w" as '&#8741;<sub>w</sub> ';
+ latexdef "||w" as "\parallel_w";
+htmldef "/w" as '/w ';
+ althtmldef "/w" as '/<sub>w</sub> ';
+ latexdef "/w" as "/_w";
+htmldef "modw" as 'modw ';
+ althtmldef "modw" as 'mod<sub>w</sub> ';
+ latexdef "modw" as "\bmod_w";
 /* Computability theory */
 htmldef "NCPair" as 'NCPair';
  althtmldef "NCPair" as 'NCPair';

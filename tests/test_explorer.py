@@ -119,6 +119,7 @@ class ExplorerTest(unittest.TestCase):
         self.assertFalse(any(name.startswith("mmtheorems") for name in pages))
         self.assertEqual(len([name for name in pages if name.startswith("th")]), 111)
         contents = pages["index.html"]
+        self.assertNotIn("zfc", contents.ids)
         self.assertIn("tree.html", contents.links)
         for page in (contents, pages["tree.html"]):
             self.assertIn("tree", page.ids)
@@ -197,6 +198,34 @@ class ExplorerTest(unittest.TestCase):
         preview = Page(self.site / "section1.html")
         self.assertIn("mm4s", preview.ids)
         self.assertNotIn("mm5s", preview.ids)
+
+    def test_set_mm_reading_guide(self):
+        # Resolve by label and assertion kind, even if the page numbers shift.
+        axioms = "ax-ext ax-rep ax-pow ax-un ax-reg ax-inf ax-ac ax-sep ax-nul ax-pr".split()
+        proofs = "axsep axnul axpr sqrt2irr ftc1 ftc2 broucube flt3 flt4".split()
+        for extra in ([], ["earlier"]):
+            labels = extra + axioms + ["fta"] + proofs
+            self.database.write_text(
+                "$c |- T $.\n"
+                + "".join(f"{label} $a |- T $.\n" for label in extra + axioms + ["fta"])
+                + "".join(f"{label} $p |- T $= ax-ext $.\n" for label in proofs)
+            )
+            result = self.run_cli("explore", self.database, self.site)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            html = (self.site / "index.html").read_text()
+            self.assertLess(html.index('id="zfc"'), html.index('id="theorems"'))
+            self.assertLess(html.index('id="theorems"'), html.index('id="contents"'))
+            rows = re.findall(r'<li id="theorem-(\d+)">(.*?)</li>', html, re.S)
+            self.assertEqual([int(number) for number, _ in rows], list(range(1, 101)))
+            guide = html.split('id="zfc"')[1].split('id="contents"')[0]
+            for label in axioms + proofs:
+                self.assertIn(f'href="th{labels.index(label) + 1}.html"', guide)
+            self.assertNotIn(f'href="th{labels.index("fta") + 1}.html"', guide)
+            for number, label in [(1, "sqrt2irr"), (15, "ftc1"), (15, "ftc2"),
+                                  (33, "flt3"), (33, "flt4"), (36, "broucube")]:
+                self.assertIn(f'href="th{labels.index(label) + 1}.html"', dict(rows)[str(number)])
+            self.assertIn("Not included in this edition", dict(rows)["2"])
+            self.assertIn("Not yet formalized here", dict(rows)["100"])
 
     def test_tree_counts_direct_dependencies_once_per_proof(self):
         self.database.write_text(DATABASE + """\

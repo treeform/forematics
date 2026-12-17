@@ -1,6 +1,6 @@
 ## The contents and section documents of the static proof explorer.
 import std/[os, strutils]
-import explorerformat, explorerlayout, explorermodel, explorertree
+import explorerformat, explorerguide, explorerlayout, explorermodel, explorertree
 
 proc displayNumber(n: int): string = insertSep($n, ',')
 
@@ -54,14 +54,14 @@ proc tocLink(section: Section): string =
     explorerformat.escape(displayHeading(section.heading)) & "</a> " &
     "<span class=\"chapter-stats\">" & sectionStats(section) & "</span>"
 
-proc contentsPage(total: int, sections: seq[Section]): string =
+proc contentsPage(entries: seq[Assertion], ctx: FormatContext, sections: seq[Section]): string =
   var proofs = 0
   for section in sections: proofs += section.theorems
   result = "<h1>Proof Explorer</h1><p class=\"counts\">" &
-    quantity(total, "statement") & " · " & quantity(proofs, "theorem") & " · " &
+    quantity(entries.len, "statement") & " · " & quantity(proofs, "theorem") & " · " &
     quantity(sections.len, "section") &
     """ · <a href="tree.html">The Tree of Mathematics</a></p>""" &
-    introduction & searchForm & "<h2 id=\"contents\">Contents</h2>"
+    introduction & searchForm & readingGuide(entries, ctx) & "<h2 id=\"contents\">Contents</h2>"
   var listOpen = false
   for i, section in sections:
     let
@@ -143,7 +143,7 @@ proc sectionPage(entries: seq[Assertion], sections: seq[Section], i: int,
 
 proc writeCatalogue*(outDir: string, entries: seq[Assertion], ctx: FormatContext,
                      sections: seq[Section]) =
-  writeFile(outDir / "index.html", treeHome(contentsPage(entries.len, sections)))
+  writeFile(outDir / "index.html", treeHome(contentsPage(entries, ctx, sections)))
   for i, section in sections:
     writeFile(outDir / sectionFile(section), wrapPage(displayHeading(section.heading), "catalogue",
       sectionPage(entries, sections, i, ctx)))

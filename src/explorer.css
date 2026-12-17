@@ -62,6 +62,56 @@ a:hover { text-decoration-thickness: .1em }
 .counts { font-style: italic; text-align: center; max-width: none; margin-bottom: .75rem }
 .eyebrow { margin-bottom: .12rem; font-style: italic; text-align: center; max-width: none }
 .section-label { margin: .7rem 0 .22rem; font-style: italic }
+.guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.25rem;
+  margin: 1.1rem 0 1.6rem;
+  padding: .65rem 0;
+  border-block: 1px solid var(--rule);
+  font: .94rem/1.4 var(--sans);
+}
+.reading-guide { margin-bottom: 2rem }
+.reading-guide h2, #contents { font-size: 1.8rem }
+.reading-guide a, .guide-nav a { color: #285340 }
+.reading-guide code { font-size: .82rem; white-space: nowrap }
+.reading-guide :is(ol, ul) { padding: 0; margin: 1rem 0 }
+.reading-guide ul { list-style: none }
+.reading-guide li { border-top: 1px solid var(--rule); break-inside: avoid }
+.reading-guide li:last-child { border-bottom: 1px solid var(--rule) }
+.reading-guide li:target, .reading-guide li:hover { background: #f2f3e9 }
+.axiom-list a {
+  display: grid;
+  grid-template-columns: 11rem 1fr 4.2rem;
+  gap: .7rem;
+  align-items: baseline;
+  padding: .48rem 0;
+  text-decoration: none;
+}
+.axiom-list a span { text-decoration: underline; text-decoration-thickness: .05em }
+.axiom-list a:hover span { text-decoration-thickness: .1em }
+.axiom-list small { font-size: .97rem; color: var(--ink) }
+.axiom-list code { text-align: right }
+.derived-list li, .theorem-list li > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .2rem 1rem;
+  padding: .43rem 0;
+}
+.derived-list a:first-child { display: flex; gap: .7rem; align-items: baseline }
+.derived-list a + a, .theorem-list span { font: .87rem/1.4 var(--sans); color: var(--muted) }
+.reading-guide .theorem-list { padding-left: 2.3rem }
+.theorem-list li::marker { color: var(--muted); font-variant-numeric: tabular-nums }
+.theorem-list span { flex-shrink: 0; text-align: right }
+.theorem-list span a + a { margin-left: .4rem }
+@media (max-width: 36rem) {
+  .guide-nav { gap: .45rem 1rem }
+  .axiom-list a { grid-template-columns: 1fr auto; row-gap: .1rem }
+  .axiom-list small { grid-area: 2 / 1 / 3 / 3 }
+  .theorem-list li > div { flex-direction: column }
+  .theorem-list span { text-align: left }
+}
 .chapter-nav, .pagination {
   display: flex;
   flex-wrap: wrap;

@@ -15,8 +15,9 @@ the tree, proof pages and search index together and preserves older links.
 2. Verify the files and test the new edition at its explicit `index.html`.
 3. For the three root entry pages only, copy the new edition's `search.html`,
    `tree.html` and `index.html` with a `<base href="/tree-1ec2623/">` in
-   the head, using the new edition's prefix. Change the homepage's
-   `href="#main"` links to `href="/#main"` so they scroll within the homepage.
+   the head, using the new edition's prefix. Convert the root homepage's
+   fragment links from `href="#…"` to `href="/#…"` so the shortcuts to
+   the explorer, ZFC, theorems and contents stay on the homepage.
    Publish the root `index.html` last. Leave the files in the edition
    directory and the offline build unchanged.
 

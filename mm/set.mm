@@ -257548,6 +257548,510 @@ $)
       HURUOUSUTTUMUNUOUPUIIBCUJUKUL $.
   $}
 
+  ${
+    latnle2.b $e |- B = ( Base ` K ) $.
+    latnle2.l $e |- .<_ = ( le ` K ) $.
+    latnle2.s $e |- .< = ( lt ` K ) $.
+    latnle2.j $e |- .\/ = ( join ` K ) $.
+    $( An element is strictly less than its join with another element iff
+       the other element is not less than or equal to it.  Compare ~ latnle .
+       Ported from theorem "right__lt__sup" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    latnle2 $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( -. X .<_ Y <-> Y
+        .< ( X .\/ Y ) ) ) $=
+      ( clat wcel w3a wbr wn co wb latnle 3com23 latjcom breq2d bitr4d ) DLMZFA
+      MZGAMZNZFGEOPZGGFCQZBOZGFGCQZBOUDUFUEUHUJRABCDEGFHIJKSTUGUKUIGBACDFGHKUAU
+      BUC $.
+  $}
+
+  ${
+    latnlemlt2.b $e |- B = ( Base ` K ) $.
+    latnlemlt2.l $e |- .<_ = ( le ` K ) $.
+    latnlemlt2.s $e |- .< = ( lt ` K ) $.
+    latnlemlt2.m $e |- ./\ = ( meet ` K ) $.
+    $( The meet of two elements is strictly less than the second one iff the
+       second one is not less than or equal to the first.  Compare ~ latnlemlt
+       .  Ported from theorem "inf__lt__right" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    latnlemlt2 $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( -. Y .<_ X <->
+        ( X ./\ Y ) .< Y ) ) $=
+      ( clat wcel w3a wbr wn co wb latnlemlt 3com23 latmcom breq1d bitr4d ) CLM
+      ZFAMZGAMZNZGFDOPZGFEQZGBOZFGEQZGBOUDUFUEUHUJRABCDEGFHIJKSTUGUKUIGBACEFGHK
+      UAUBUC $.
+  $}
+
+  ${
+    latltjorb.b $e |- B = ( Base ` K ) $.
+    latltjorb.l $e |- .<_ = ( le ` K ) $.
+    latltjorb.s $e |- .< = ( lt ` K ) $.
+    latltjorb.j $e |- .\/ = ( join ` K ) $.
+    $( Two elements are different iff one of them is strictly less than
+       their join.  Mathlib states the forward direction, also as
+       left__or__right__lt__sup .  Ported from theorem
+       "Ne.lt__sup__or__lt__sup" in Lean's Mathlib (Mathlib.Order.Lattice).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    latltjorb $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( X =/= Y <-> ( X
+        .< ( X .\/ Y ) \/ Y .< ( X .\/ Y ) ) ) ) $=
+      ( clat wcel w3a wne co wbr wo wn wa latasymb ianor bitr3di latnle2 latnle
+      necon3bbid orbi12d bitrd orcom bitrdi ) DLMFAMGAMNZFGOZGFGCPZBQZFUMBQZRZU
+      OUNRUKULFGEQZSZGFEQZSZRZUPUKUQUSTZSULVAUKVBFGADEFGHIUAUFUQUSUBUCUKURUNUTU
+      OABCDEFGHIJKUDABCDEFGHIJKUEUGUHUNUOUIUJ $.
+  $}
+
+  ${
+    latmltorb.b $e |- B = ( Base ` K ) $.
+    latmltorb.l $e |- .<_ = ( le ` K ) $.
+    latmltorb.s $e |- .< = ( lt ` K ) $.
+    latmltorb.m $e |- ./\ = ( meet ` K ) $.
+    $( Two elements are different iff their meet is strictly less than one
+       of them.  Mathlib states the forward direction, also as
+       inf__lt__left__or__right .  This is the dual of ~ latltjorb .  Ported
+       from theorem "inf__lt__or__inf__lt" in Lean's Mathlib
+       (Mathlib.Order.Lattice).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    latmltorb $p |- ( ( K e. Lat /\ X e. B /\ Y e. B ) -> ( X =/= Y <-> ( (
+        X ./\ Y ) .< X \/ ( X ./\ Y ) .< Y ) ) ) $=
+      ( clat wcel w3a wne wbr wn wo co wa latasymb necon3bbid bitr3di latnlemlt
+      ianor latnlemlt2 orbi12d bitrd ) CLMFAMGAMNZFGOZFGDPZQZGFDPZQZRZFGESZFBPZ
+      UPGBPZRUIUKUMTZQUJUOUIUSFGACDFGHIUAUBUKUMUEUCUIULUQUNURABCDEFGHIJKUDABCDE
+      FGHIJKUFUGUH $.
+  $}
+
+  ${
+    clatdisjself.b $e |- B = ( Base ` K ) $.
+    clatdisjself.m $e |- ./\ = ( meet ` K ) $.
+    clatdisjself.z $e |- .0. = ( 0. ` K ) $.
+    $( In a complete lattice, an element is disjoint from itself (its meet
+       with itself is the least element) iff it is the least element.  Ported
+       from theorem "disjoint__self" in Lean's Mathlib
+       (Mathlib.Order.Disjoint).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatdisjself $p |- ( ( K e. CLat /\ X e. B ) -> ( ( X ./\ X ) = .0. <->
+        X = .0. ) ) $=
+      ( ccla wcel wa co clat wceq simpl clatl syl simpr latmidm syl2anc eqeq1d
+      ) BIJZDAJZKZDDCLZDEUDBMJZUCUEDNUDUBUFUBUCOBPQUBUCRABCDFGSTUA $.
+  $}
+
+  ${
+    clatcodisjself.b $e |- B = ( Base ` K ) $.
+    clatcodisjself.j $e |- .\/ = ( join ` K ) $.
+    clatcodisjself.t $e |- .1. = ( 1. ` K ) $.
+    $( In a complete lattice, the join of an element with itself is the
+       greatest element iff the element is the greatest element.  This is the
+       dual of ~ clatdisjself .  Ported from theorem "codisjoint__self" in
+       Lean's Mathlib (Mathlib.Order.Disjoint).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatcodisjself $p |- ( ( K e. CLat /\ X e. B ) -> ( ( X .\/ X ) = .1.
+        <-> X = .1. ) ) $=
+      ( ccla wcel wa co clat wceq simpl clatl syl simpr latjidm syl2anc eqeq1d
+      ) DIJZEAJZKZEECLZEBUDDMJZUCUEENUDUBUFUBUCODPQUBUCRACDEFGSTUA $.
+  $}
+
+  ${
+    clatdisjm1.b $e |- B = ( Base ` K ) $.
+    clatdisjm1.m $e |- ./\ = ( meet ` K ) $.
+    clatdisjm1.z $e |- .0. = ( 0. ` K ) $.
+    clatdisjm1.t $e |- .1. = ( 1. ` K ) $.
+    $( In a complete lattice, an element is disjoint from the greatest
+       element iff it is the least element.  Ported from theorem
+       "disjoint__top" in Lean's Mathlib (Mathlib.Order.Disjoint).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    clatdisjm1 $p |- ( ( K e. CLat /\ X e. B ) -> ( ( X ./\ .1. ) = .0. <->
+        X = .0. ) ) $=
+      ( ccla wcel wa co clatm11 eqeq1d ) CKLEALMEBDNEFABCDEGHJOP $.
+  $}
+
+  ${
+    clatcodisjj0.b $e |- B = ( Base ` K ) $.
+    clatcodisjj0.j $e |- .\/ = ( join ` K ) $.
+    clatcodisjj0.z $e |- .0. = ( 0. ` K ) $.
+    clatcodisjj0.t $e |- .1. = ( 1. ` K ) $.
+    $( In a complete lattice, the join of an element with the least element
+       is the greatest element iff the element is the greatest element.  This
+       is the dual of ~ clatdisjm1 .  Ported from theorem "codisjoint__bot" in
+       Lean's Mathlib (Mathlib.Order.Disjoint).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatcodisjj0 $p |- ( ( K e. CLat /\ X e. B ) -> ( ( X .\/ .0. ) = .1.
+        <-> X = .1. ) ) $=
+      ( ccla wcel wa co clatj01 eqeq1d ) DKLEALMEFCNEBACDEFGHIOP $.
+  $}
+
+  ${
+    clatdisjmono.b $e |- B = ( Base ` K ) $.
+    clatdisjmono.l $e |- .<_ = ( le ` K ) $.
+    clatdisjmono.m $e |- ./\ = ( meet ` K ) $.
+    clatdisjmono.z $e |- .0. = ( 0. ` K ) $.
+    clatdisjmono.kc $e |- ( ph -> K e. CLat ) $.
+    clatdisjmono.xb $e |- ( ph -> X e. B ) $.
+    clatdisjmono.yb $e |- ( ph -> Y e. B ) $.
+    clatdisjmono.zb $e |- ( ph -> Z e. B ) $.
+    clatdisjmono.wc $e |- ( ph -> W e. B ) $.
+    clatdisjmono.h1 $e |- ( ph -> X .<_ Y ) $.
+    clatdisjmono.h2 $e |- ( ph -> Z .<_ W ) $.
+    clatdisjmono.h3 $e |- ( ph -> ( Y ./\ W ) = .0. ) $.
+    $( In a complete lattice, elements below two disjoint elements are
+       disjoint, where disjoint means that the meet is the least element.
+       Ported from theorem "Disjoint.mono" in Lean's Mathlib
+       (Mathlib.Order.Disjoint).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatdisjmono $p |- ( ph -> ( X ./\ Z ) = .0. ) $=
+      ( co wbr wceq clat wcel wa wi ccla clatl syl jca latmlem12 syl3anc mp2and
+      breqtrd wb latmcl clatle0 syl2anc mpbid ) AGJEUCZIDUDZVCIUEZAVCHFEUCZIDAG
+      HDUDZJFDUDZVCVFDUDZTUAACUFUGZGBUGZHBUGZUHJBUGZFBUGZUHVGVHUHVIUIACUJUGZVJO
+      CUKULZAVKVLPQUMAVMVNRSUMBCDEFGHJKLMUNUOUPUBUQAVOVCBUGZVDVEUROAVJVKVMVQVPP
+      RBCEGJKMUSUOBCDVCIKLNUTVAVB $.
+  $}
+
+  ${
+    clatdisjle0.b $e |- B = ( Base ` K ) $.
+    clatdisjle0.l $e |- .<_ = ( le ` K ) $.
+    clatdisjle0.m $e |- ./\ = ( meet ` K ) $.
+    clatdisjle0.z $e |- .0. = ( 0. ` K ) $.
+    clatdisjle0.kc $e |- ( ph -> K e. CLat ) $.
+    clatdisjle0.xb $e |- ( ph -> X e. B ) $.
+    clatdisjle0.yb $e |- ( ph -> Y e. B ) $.
+    clatdisjle0.h1 $e |- ( ph -> ( X ./\ Y ) = .0. ) $.
+    clatdisjle0.h2 $e |- ( ph -> X .<_ Y ) $.
+    $( In a complete lattice, an element that is disjoint from an element
+       above it is the least element.  Ported from theorem
+       "Disjoint.eq__bot__of__le" in Lean's Mathlib (Mathlib.Order.Disjoint).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    clatdisjle0 $p |- ( ph -> X = .0. ) $=
+      ( co wbr wcel wceq clat wb ccla clatl syl latleeqm1 syl3anc mpbid eqtr3d
+      ) AFGERZFHAFGDSZUKFUAZQACUBTZFBTGBTULUMUCACUDTUNMCUEUFNOBCDEFGIJKUGUHUIPU
+      J $.
+  $}
+
+  ${
+    clatcodisjle1.b $e |- B = ( Base ` K ) $.
+    clatcodisjle1.l $e |- .<_ = ( le ` K ) $.
+    clatcodisjle1.j $e |- .\/ = ( join ` K ) $.
+    clatcodisjle1.t $e |- .1. = ( 1. ` K ) $.
+    clatcodisjle1.kc $e |- ( ph -> K e. CLat ) $.
+    clatcodisjle1.xb $e |- ( ph -> X e. B ) $.
+    clatcodisjle1.yb $e |- ( ph -> Y e. B ) $.
+    clatcodisjle1.h1 $e |- ( ph -> ( X .\/ Y ) = .1. ) $.
+    clatcodisjle1.h2 $e |- ( ph -> Y .<_ X ) $.
+    $( In a complete lattice, an element whose join with an element below it
+       is the greatest element is the greatest element.  This is the dual of ~
+       clatdisjle0 .  Ported from theorem "Codisjoint.eq__top__of__le" in
+       Lean's Mathlib (Mathlib.Order.Disjoint).  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics, metamath.exe
+       and mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    clatcodisjle1 $p |- ( ph -> X = .1. ) $=
+      ( co wbr wcel wceq clat wb ccla clatl syl latleeqj2 syl3anc mpbid eqtr3d
+      ) AGHDRZGCAHGFSZUKGUAZQAEUBTZHBTGBTULUMUCAEUDTUNMEUEUFONBDEFHGIJKUGUHUIPU
+      J $.
+  $}
+
+  ${
+    clatdisjne.b $e |- B = ( Base ` K ) $.
+    clatdisjne.m $e |- ./\ = ( meet ` K ) $.
+    clatdisjne.z $e |- .0. = ( 0. ` K ) $.
+    clatdisjne.kc $e |- ( ph -> K e. CLat ) $.
+    clatdisjne.xb $e |- ( ph -> X e. B ) $.
+    clatdisjne.h1 $e |- ( ph -> X =/= .0. ) $.
+    clatdisjne.h2 $e |- ( ph -> ( X ./\ Y ) = .0. ) $.
+    $( In a complete lattice, an element other than the least element is
+       different from every element disjoint from it.  Ported from theorem
+       "Disjoint.ne" in Lean's Mathlib (Mathlib.Order.Disjoint).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    clatdisjne $p |- ( ph -> X =/= Y ) $=
+      ( wne wceq co adantr wb wcel oveq2 eqeq1d adantl mpbird ccla clatdisjself
+      wa syl2anc mpbid ex necon3d mpd ) AEGOEFOMAEFEGAEFPZEGPZAUMUGZEEDQZGPZUNU
+      OUQEFDQZGPZAUSUMNRUMUQUSSAUMUPURGEFEDUAUBUCUDAUQUNSZUMACUETEBTUTKLBCDEGHI
+      JUFUHRUIUJUKUL $.
+  $}
+
+  ${
+    dlatdisjjl.b $e |- B = ( Base ` K ) $.
+    dlatdisjjl.j $e |- .\/ = ( join ` K ) $.
+    dlatdisjjl.m $e |- ./\ = ( meet ` K ) $.
+    dlatdisjjl.z $e |- .0. = ( 0. ` K ) $.
+    dlatdisjjl.kd $e |- ( ph -> K e. DLat ) $.
+    dlatdisjjl.kc $e |- ( ph -> K e. CLat ) $.
+    dlatdisjjl.xb $e |- ( ph -> X e. B ) $.
+    dlatdisjjl.yb $e |- ( ph -> Y e. B ) $.
+    dlatdisjjl.zb $e |- ( ph -> Z e. B ) $.
+    $( A join is disjoint from an element iff both joined elements are.
+       Here a complete distributive lattice stands in for the bounded
+       distributive lattice of Mathlib.  Ported from theorem
+       "disjoint__sup__left" in Lean's Mathlib (Mathlib.Order.Disjoint).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatdisjjl $p |- ( ph -> ( ( ( X .\/ Y ) ./\ Z ) = .0. <-> ( ( X ./\ Z
+        ) = .0. /\ ( Y ./\ Z ) = .0. ) ) ) $=
+      ( co wcel wceq wa cdlat w3a 3jca dlatmjdir syl2anc eqeq1d ccla clat dlatl
+      wb syl latmcl syl3anc clatjeq0 bitrd ) AFGCSIESZHUAFIESZGIESZCSZHUAZUSHUA
+      UTHUAUBZAURVAHADUCTZFBTZGBTZIBTZUDURVAUANAVEVFVGPQRUEBCDEFGIJKLUFUGUHADUI
+      TUSBTZUTBTZVBVCULOADUJTZVEVGVHAVDVJNDUKUMZPRBDEFIJLUNUOAVJVFVGVIVKQRBDEGI
+      JLUNUOBCDUSUTHJKMUPUOUQ $.
+  $}
+
+  ${
+    dlatdisjjr.b $e |- B = ( Base ` K ) $.
+    dlatdisjjr.j $e |- .\/ = ( join ` K ) $.
+    dlatdisjjr.m $e |- ./\ = ( meet ` K ) $.
+    dlatdisjjr.z $e |- .0. = ( 0. ` K ) $.
+    dlatdisjjr.kd $e |- ( ph -> K e. DLat ) $.
+    dlatdisjjr.kc $e |- ( ph -> K e. CLat ) $.
+    dlatdisjjr.xb $e |- ( ph -> X e. B ) $.
+    dlatdisjjr.yb $e |- ( ph -> Y e. B ) $.
+    dlatdisjjr.zb $e |- ( ph -> Z e. B ) $.
+    $( An element is disjoint from a join iff it is disjoint from both
+       joined elements.  Here a complete distributive lattice stands in for the
+       bounded distributive lattice of Mathlib.  Ported from theorem
+       "disjoint__sup__right" in Lean's Mathlib (Mathlib.Order.Disjoint).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatdisjjr $p |- ( ph -> ( ( X ./\ ( Y .\/ Z ) ) = .0. <-> ( ( X ./\ Y
+        ) = .0. /\ ( X ./\ Z ) = .0. ) ) ) $=
+      ( co wcel wceq wa cdlat w3a 3jca dlatmjdi syl2anc eqeq1d ccla wb clat syl
+      dlatl latmcl syl3anc clatjeq0 bitrd ) AFGICSESZHUAFGESZFIESZCSZHUAZUSHUAU
+      THUAUBZAURVAHADUCTZFBTZGBTZIBTZUDURVAUANAVEVFVGPQRUEBCDEFGIJKLUFUGUHADUIT
+      USBTZUTBTZVBVCUJOADUKTZVEVFVHAVDVJNDUMULZPQBDEFGJLUNUOAVJVEVGVIVKPRBDEFIJ
+      LUNUOBCDUSUTHJKMUPUOUQ $.
+  $}
+
+  ${
+    dlatdisjlej.b $e |- B = ( Base ` K ) $.
+    dlatdisjlej.l $e |- .<_ = ( le ` K ) $.
+    dlatdisjlej.j $e |- .\/ = ( join ` K ) $.
+    dlatdisjlej.m $e |- ./\ = ( meet ` K ) $.
+    dlatdisjlej.z $e |- .0. = ( 0. ` K ) $.
+    dlatdisjlej.kd $e |- ( ph -> K e. DLat ) $.
+    dlatdisjlej.kc $e |- ( ph -> K e. CLat ) $.
+    dlatdisjlej.xb $e |- ( ph -> X e. B ) $.
+    dlatdisjlej.yb $e |- ( ph -> Y e. B ) $.
+    dlatdisjlej.zb $e |- ( ph -> Z e. B ) $.
+    dlatdisjlej.h1 $e |- ( ph -> X .<_ ( Y .\/ Z ) ) $.
+    dlatdisjlej.h2 $e |- ( ph -> ( X ./\ Z ) = .0. ) $.
+    $( An element below a join and disjoint from the second joined element
+       is below the first one.  Here a complete distributive lattice stands in
+       for the bounded distributive lattice of Mathlib.  Ported from theorem
+       "Disjoint.left__le__of__le__sup__right" in Lean's Mathlib
+       (Mathlib.Order.Disjoint).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatdisjlej $p |- ( ph -> X .<_ Y ) $=
+      ( co wbr wceq clat wcel wb cdlat dlatl syl latjcl syl3anc latleeqm1 mpbid
+      3jca dlatmjdi syl2anc eqtr3d oveq2d latmcl clatj01 3eqtrd latmle2 eqbrtrd
+      w3a ccla ) AGGHFUCZHEAGVHGJFUCZCUCZVHICUCZVHAGHJCUCZFUCZGVJAGVLEUDZVMGUEZ
+      UAADUFUGZGBUGZVLBUGZVNVOUHADUIUGZVPPDUJUKZRAVPHBUGZJBUGZVRVTSTBCDHJKMULUM
+      BDEFGVLKLNUNUMUOAVSVQWAWBVFVMVJUEPAVQWAWBRSTUPBCDFGHJKMNUQURUSAVIIVHCUBUT
+      ADVGUGVHBUGZVKVHUEQAVPVQWAWCVTRSBDFGHKNVAUMBCDVHIKMOVBURVCAVPVQWAVHHEUDVT
+      RSBDEFGHKLNVDUMVE $.
+  $}
+
+  ${
+    dlatcodisjle.b $e |- B = ( Base ` K ) $.
+    dlatcodisjle.l $e |- .<_ = ( le ` K ) $.
+    dlatcodisjle.j $e |- .\/ = ( join ` K ) $.
+    dlatcodisjle.m $e |- ./\ = ( meet ` K ) $.
+    dlatcodisjle.t $e |- .1. = ( 1. ` K ) $.
+    dlatcodisjle.kd $e |- ( ph -> K e. DLat ) $.
+    dlatcodisjle.kc $e |- ( ph -> K e. CLat ) $.
+    dlatcodisjle.xb $e |- ( ph -> X e. B ) $.
+    dlatcodisjle.yb $e |- ( ph -> Y e. B ) $.
+    dlatcodisjle.zb $e |- ( ph -> Z e. B ) $.
+    dlatcodisjle.h1 $e |- ( ph -> ( X ./\ Y ) .<_ Z ) $.
+    dlatcodisjle.h2 $e |- ( ph -> ( Y .\/ Z ) = .1. ) $.
+    $( An element whose meet with a second element is below a third element,
+       where the second and third elements join to the greatest element, is
+       below the third element.  Here a complete distributive lattice stands in
+       for the bounded distributive lattice of Mathlib.  Ported from theorem
+       "Codisjoint.left__le__of__le__inf__right" in Lean's Mathlib
+       (Mathlib.Order.Disjoint).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatcodisjle $p |- ( ph -> X .<_ Z ) $=
+      ( co oveq2d ccla wcel wceq clatm11 syl2anc eqtrd w3a 3jca dlatmjdi eqtr3d
+      cdlat wbr wa clat dlatl syl latmle2 syl3anc jca wb latjle12 mpbid eqbrtrd
+      latmcl ) AHHIGUCZHJGUCZDUCZJFAHIJDUCZGUCZHVKAVMHCGUCZHAVLCHGUBUDAEUEUFHBU
+      FZVNHUGQRBCEGHKNOUHUIUJAEUOUFZVOIBUFZJBUFZUKVMVKUGPAVOVQVRRSTULBDEGHIJKMN
+      UMUIUNAVIJFUPZVJJFUPZUQZVKJFUPZAVSVTUAAEURUFZVOVRVTAVPWCPEUSUTZRTBEFGHJKL
+      NVAVBVCAWCVIBUFZVJBUFZVRUKWAWBVDWDAWEWFVRAWCVOVQWEWDRSBEGHIKNVHVBAWCVOVRW
+      FWDRTBEGHJKNVHVBTULBDEFVIVJJKLMVEUIVFVG $.
+  $}
+
+  ${
+    dlatdisjcodisj.b $e |- B = ( Base ` K ) $.
+    dlatdisjcodisj.l $e |- .<_ = ( le ` K ) $.
+    dlatdisjcodisj.j $e |- .\/ = ( join ` K ) $.
+    dlatdisjcodisj.m $e |- ./\ = ( meet ` K ) $.
+    dlatdisjcodisj.z $e |- .0. = ( 0. ` K ) $.
+    dlatdisjcodisj.t $e |- .1. = ( 1. ` K ) $.
+    dlatdisjcodisj.kd $e |- ( ph -> K e. DLat ) $.
+    dlatdisjcodisj.kc $e |- ( ph -> K e. CLat ) $.
+    dlatdisjcodisj.xb $e |- ( ph -> X e. B ) $.
+    dlatdisjcodisj.yb $e |- ( ph -> Y e. B ) $.
+    dlatdisjcodisj.zb $e |- ( ph -> Z e. B ) $.
+    dlatdisjcodisj.h1 $e |- ( ph -> ( X ./\ Y ) = .0. ) $.
+    dlatdisjcodisj.h2 $e |- ( ph -> ( Y .\/ Z ) = .1. ) $.
+    $( An element disjoint from a second element is below every element
+       whose join with the second element is the greatest element.  Here a
+       complete distributive lattice stands in for the bounded distributive
+       lattice of Mathlib.  Ported from theorem "Disjoint.le__of__codisjoint"
+       in Lean's Mathlib (Mathlib.Order.Disjoint).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    dlatdisjcodisj $p |- ( ph -> X .<_ Z ) $=
+      ( co ccla wcel wbr clat0le syl2anc eqbrtrd dlatcodisjle ) ABCDEFGHIKLMNOQ
+      RSTUAUBAHIGUEJKFUCAEUFUGKBUGJKFUHSUBBEFKJLMPUIUJUKUDUL $.
+  $}
+
+  ${
+    dlatcompluni.b $e |- B = ( Base ` K ) $.
+    dlatcompluni.j $e |- .\/ = ( join ` K ) $.
+    dlatcompluni.m $e |- ./\ = ( meet ` K ) $.
+    dlatcompluni.z $e |- .0. = ( 0. ` K ) $.
+    dlatcompluni.t $e |- .1. = ( 1. ` K ) $.
+    dlatcompluni.kd $e |- ( ph -> K e. DLat ) $.
+    dlatcompluni.xb $e |- ( ph -> X e. B ) $.
+    dlatcompluni.yb $e |- ( ph -> Y e. B ) $.
+    dlatcompluni.zb $e |- ( ph -> Z e. B ) $.
+    dlatcompluni.h1 $e |- ( ph -> ( X ./\ Z ) = .0. ) $.
+    dlatcompluni.h2 $e |- ( ph -> ( X .\/ Z ) = .1. ) $.
+    dlatcompluni.h3 $e |- ( ph -> ( Y ./\ Z ) = .0. ) $.
+    dlatcompluni.h4 $e |- ( ph -> ( Y .\/ Z ) = .1. ) $.
+    $( Two complements of the same element are equal.  Complements are
+       written with a meet equal to the least element and a join equal to the
+       greatest element.  Here a complete distributive lattice stands in for
+       the bounded distributive lattice of Mathlib.  Ported from theorem
+       "IsCompl.left__unique" in Lean's Mathlib (Mathlib.Order.Disjoint).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatcompluni $p |- ( ph -> X = Y ) $=
+      ( co wceq wa eqtr4d jca cdlat wcel w3a wi 3jca dlatcan syl2anc mpd ) AGJF
+      UDZHJFUDZUEZGJDUDZHJDUDZUEZUFZGHUEZAUSVBAUQIURTUBUGAUTCVAUAUCUGUHAEUIUJJB
+      UJZGBUJZHBUJZUKVCVDULPAVEVFVGSQRUMBDEFJGHKLMUNUOUP $.
+  $}
+
+  ${
+    dlatcomplun.b $e |- B = ( Base ` K ) $.
+    dlatcomplun.j $e |- .\/ = ( join ` K ) $.
+    dlatcomplun.m $e |- ./\ = ( meet ` K ) $.
+    dlatcomplun.z $e |- .0. = ( 0. ` K ) $.
+    dlatcomplun.t $e |- .1. = ( 1. ` K ) $.
+    dlatcomplun.kd $e |- ( ph -> K e. DLat ) $.
+    dlatcomplun.xb $e |- ( ph -> X e. B ) $.
+    dlatcomplun.yb $e |- ( ph -> Y e. B ) $.
+    dlatcomplun.zb $e |- ( ph -> Z e. B ) $.
+    dlatcomplun.h1 $e |- ( ph -> ( X ./\ Y ) = .0. ) $.
+    dlatcomplun.h2 $e |- ( ph -> ( X .\/ Y ) = .1. ) $.
+    dlatcomplun.h3 $e |- ( ph -> ( X ./\ Z ) = .0. ) $.
+    dlatcomplun.h4 $e |- ( ph -> ( X .\/ Z ) = .1. ) $.
+    $( An element has at most one complement.  Complements are written with
+       a meet equal to the least element and a join equal to the greatest
+       element.  Here a complete distributive lattice stands in for the bounded
+       distributive lattice of Mathlib.  Ported from theorem
+       "IsCompl.right__unique" in Lean's Mathlib (Mathlib.Order.Disjoint).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatcomplun $p |- ( ph -> Y = Z ) $=
+      ( co wceq wa eqtr4d clat wcel cdlat dlatl latmcom syl3anc 3eqtr4d latjcom
+      syl jca w3a wi 3jca dlatcan syl2anc mpd ) AHGFUDZJGFUDZUEZHGDUDZJGDUDZUEZ
+      UFZHJUEZAVFVIAGHFUDZGJFUDZVDVEAVLIVMTUBUGAEUHUIZHBUIZGBUIZVDVLUEAEUJUIZVN
+      PEUKUPZRQBEFHGKMULUMAVNJBUIZVPVEVMUEVRSQBEFJGKMULUMUNAGHDUDZGJDUDZVGVHAVT
+      CWAUAUCUGAVNVOVPVGVTUEVRRQBDEHGKLUOUMAVNVSVPVHWAUEVRSQBDEJGKLUOUMUNUQAVQV
+      PVOVSURVJVKUSPAVPVOVSQRSUTBDEFGHJKLMVAVBVC $.
+  $}
+
+  ${
+    dlatcomplmeq0.b $e |- B = ( Base ` K ) $.
+    dlatcomplmeq0.l $e |- .<_ = ( le ` K ) $.
+    dlatcomplmeq0.j $e |- .\/ = ( join ` K ) $.
+    dlatcomplmeq0.m $e |- ./\ = ( meet ` K ) $.
+    dlatcomplmeq0.z $e |- .0. = ( 0. ` K ) $.
+    dlatcomplmeq0.t $e |- .1. = ( 1. ` K ) $.
+    dlatcomplmeq0.kd $e |- ( ph -> K e. DLat ) $.
+    dlatcomplmeq0.kc $e |- ( ph -> K e. CLat ) $.
+    dlatcomplmeq0.xb $e |- ( ph -> X e. B ) $.
+    dlatcomplmeq0.yb $e |- ( ph -> Y e. B ) $.
+    dlatcomplmeq0.zb $e |- ( ph -> Z e. B ) $.
+    dlatcomplmeq0.h1 $e |- ( ph -> ( Y ./\ Z ) = .0. ) $.
+    dlatcomplmeq0.h2 $e |- ( ph -> ( Y .\/ Z ) = .1. ) $.
+    $( An element is disjoint from a second element iff it is below the
+       complement of the second element.  Complements are written with a meet
+       equal to the least element and a join equal to the greatest element.
+       Here a complete distributive lattice stands in for the bounded
+       distributive lattice of Mathlib.  Ported from theorem
+       "IsCompl.inf__left__eq__bot__iff" in Lean's Mathlib
+       (Mathlib.Order.Disjoint).  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    dlatcomplmeq0 $p |- ( ph -> ( ( X ./\ Y ) = .0. <-> X .<_ Z ) ) $=
+      ( co wceq wbr wa cdlat wcel adantr ccla simpr dlatdisjcodisj ex dlatl syl
+      clat latref syl2anc latmcom syl3anc eqtrd clatdisjmono impbid ) AHIGUEJUF
+      ZHKFUGZAVFVGAVFUHBCDEFGHIJKLMNOPQAEUIUJZVFRUKAEULUJZVFSUKAHBUJZVFTUKAIBUJ
+      ZVFUAUKAKBUJZVFUBUKAVFUMAIKDUECUFVFUDUKUNUOAVGVFAVGUHBEFGIHKJILMOPAVIVGSU
+      KAVJVGTUKAVLVGUBUKAVKVGUAUKZVMAVGUMAIIFUGZVGAEURUJZVKVNAVHVOREUPUQZUABEFI
+      LMUSUTUKAKIGUEZJUFVGAVQIKGUEZJAVOVLVKVQVRUFVPUBUABEGKILOVAVBUCVCUKVDUOVE
+      $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=

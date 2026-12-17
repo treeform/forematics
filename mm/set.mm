@@ -375861,6 +375861,283 @@ $)
   $}
 
   ${
+    $d x A $.
+    $d x J $.
+    $d x X $.
+    conncompn0.1 $e |- S =
+          U. { x e. ~P X | ( A e. x /\ ( J |`t x ) e. Conn ) } $.
+    $( The connected component of ` A ` is nonempty exactly when ` A ` is a
+       point of the space.  Compare connectedComponent__nonempty and
+       connectedComponentIn__nonempty__iff in Mathlib.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    conncompn0 $p |- ( J e. ( TopOn ` X ) -> ( S =/= (/) <-> A e. X ) ) $=
+      ( ctopon cfv wcel c0 wne wi cv crest co cconn wa cpw cuni syl wrex eqtrdi
+      crab wceq unieq uni0 eqtrid necon3i rabn0 sylib wss ssel adantrd rexlimiv
+      elpwi a1i conncompid ne0d ex impbid ) DEGHIZCJKZBEIZVBVCLVAVBBAMZIZDVDNOP
+      IZQZAERZUAZVCVBVGAVHUCZJKVIVJJCJVJJUDZCVJSZJFVKVLJSJVJJUEUFUBUGUHVGAVHUIU
+      JVGVCAVHVDVHIZVEVCVFVMVDEUKVEVCLVDEUOVDEBULTUMUNTUPVAVCVBVAVCQCBABCDEFUQU
+      RUSUT $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x J $.
+    $d x X $.
+    conncompdisj.1 $e |- S =
+          U. { x e. ~P X | ( A e. x /\ ( J |`t x ) e. Conn ) } $.
+    conncompdisj.2 $e |- T =
+          U. { x e. ~P X | ( B e. x /\ ( J |`t x ) e. Conn ) } $.
+    $( Two different connected components are disjoint.  Ported from theorem
+       "connectedComponent__disjoint" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conncompdisj $p |- ( ( J e. ( TopOn ` X ) /\ S =/= T ) -> ( S i^i T ) =
+        (/) ) $=
+      ( wcel wne c0 wa wss a1i crest co cconn syl2anc syl ctopon cfv wceq ssun1
+      cin cun cpw crab cuni ssrab2 sspwuni mpbi eqsstri pm3.2i unss simpl inss2
+      cv simpr ssn0 conncompn0 mpbid conncompid elun2 inss1 conncompconn unconn
+      wb wi syl3anc mp2and conncompss sstrd ssun2 elun1 eqssd ex necon1d imp )
+      FGUAUBJZDEKDEUEZLUCVTWALDEVTWALKZDEUCVTWBMZDEWCDDEUFZEDWDNWCDEUDOWCWDGNZC
+      WDJZFWDPQRJZWDENWEWCDGNZEGNZMZWEWHWIDBAURZJFWKPQRJZMZAGUGZUHZUIZGHWOWNNWP
+      GNWMAWNUJWOGUKULUMECWKJWLMZAWNUHZUIZGIWRWNNWSGNWQAWNUJWRGUKULUMUNZDEGUOUL
+      OZWCCEJZWFWCVTCGJZXBVTWBUPZWCELKZXCWCWAENZWBXEXFWCDEUQOVTWBUSZWAEUTSWCVTX
+      EXCVHXDACEFGIVATVBZACEFGIVCSCEDVDTWCFDPQRJZFEPQRJZWGWCVTBGJZXIXDWCDLKZXKW
+      CWADNZWBXLXMWCDEVEOXGWADUTSWCVTXLXKVHXDABDFGHVATVBZABDFGHVFSWCVTXCXJXDXHA
+      CEFGIVFSWCVTWJWBXIXJMWGVIXDWJWCWTOXGDEFGVGVJVKZACEWDFGIVLVJVMWCEWDDEWDNWC
+      EDVNOWCWEBWDJZWGWDDNXAWCBDJZXPWCVTXKXQXDXNABDFGHVCSBDEVOTXOABDWDFGHVLVJVM
+      VPVQVRVS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x J $.
+    $d x X $.
+    conncompeq.1 $e |- S =
+          U. { x e. ~P X | ( A e. x /\ ( J |`t x ) e. Conn ) } $.
+    conncompeq.2 $e |- T =
+          U. { x e. ~P X | ( B e. x /\ ( J |`t x ) e. Conn ) } $.
+    $( If ` B ` lies in the connected component ` S ` of ` A ` , then ` S `
+       is also the connected component of ` B ` .  Ported from theorem
+       "connectedComponent__eq" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conncompeq $p |- ( ( J e. ( TopOn ` X ) /\ B e. S ) -> S = T ) $=
+      ( ctopon cfv wcel wa cin c0 wne wceq simpr wss syl2anc simpl cv crest cpw
+      co cconn crab cuni ssrab2 sspwuni mpbi eqsstri sselid inelcm conncompdisj
+      conncompid wi ex necon1d syl mpd ) FGJKLZCDLZMZDENZOPZDEQZVDVCCELZVFVBVCR
+      ZVDVBCGLVHVBVCUAZVDDGCDBAUBZLFVKUCUEUFLMZAGUDZUGZUHZGHVNVMSVOGSVLAVMUIVNG
+      UJUKULVIUMACEFGIUPTCDEUNTVDVBVFVGUQVJVBDEVEOVBDEPVEOQABCDEFGHIUOURUSUTVA
+      $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x J $.
+    $d x X $.
+    conncompeqb.1 $e |- S =
+          U. { x e. ~P X | ( A e. x /\ ( J |`t x ) e. Conn ) } $.
+    conncompeqb.2 $e |- T =
+          U. { x e. ~P X | ( B e. x /\ ( J |`t x ) e. Conn ) } $.
+    $( Two connected components are equal if and only if the point of the
+       first lies in the second.  Ported from theorem
+       "connectedComponent__eq__iff__mem" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conncompeqb $p |- ( ( J e. ( TopOn ` X ) /\ A e. X ) -> ( S = T <-> A
+        e. T ) ) $=
+      ( ctopon cfv wcel wceq conncompid adantr simpr eleqtrd simpll conncompeq
+      wa syl2anc eqcomd impbida ) FGJKLZBGLZTZDEMZBELZUFUGTBDEUFBDLUGABDFGHNOUF
+      UGPQUFUHTZEDUIUDUHEDMUDUEUHRUFUHPACBEDFGIHSUAUBUC $.
+  $}
+
+  ${
+    $d x A $.
+    $d x F $.
+    $d x J $.
+    $d x K $.
+    $d x X $.
+    $d x Y $.
+    cnconncomp.1 $e |- S =
+          U. { x e. ~P X | ( A e. x /\ ( J |`t x ) e. Conn ) } $.
+    cnconncomp.2 $e |- T =
+          U. { x e. ~P Y | ( ( F ` A ) e. x /\ ( K |`t x ) e. Conn ) } $.
+    $( A continuous function maps the connected component of ` A ` into the
+       connected component of its value at ` A ` .  Ported from theorem
+       "Continuous.image__connectedComponent__subset" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    cnconncomp $p |- ( ( J e. ( TopOn ` X ) /\ K e. ( TopOn ` Y ) /\ F e. (
+        J Cn K ) ) -> ( F " S ) C_ T ) $=
+      ( cfv wcel co wss wa crest cconn syl c0 ctopon ccn w3a crn imassrn simpl1
+      cima wf simpl2 simpl3 cnf2 syl3anc frn sstrid wfn ffn cv crab cuni ssrab2
+      cpw sspwuni mpbi eqsstri a1i conncompid syl2anc fnfvima eqid wceq sseqtrd
+      simpr toponuni conncompconn connima conncompss wn wne wb conncompn0 sylib
+      mtbird nne imaeq2d ima0 eqtrdi 0ss eqsstrd pm2.61dan ) FHUALMZGIUALMZEFGU
+      BNMZUCZBHMZECUGZDOZWMWNPZWOIOBELZWOMZGWOQNRMWPWQWOEUDZIECUEWQHIEUHZWTIOWQ
+      WJWKWLXAWJWKWLWNUFZWJWKWLWNUIWJWKWLWNUJZEFGHIUKULZHIEUMSUNWQEHUOZCHOZBCMZ
+      WSWQXAXEXDHIEUPSXFWQCBAUQZMFXHQNRMPZAHVAZURZUSZHJXKXJOXLHOXIAXJUTXKHVBVCV
+      DVEZWQWJWNXGXBWMWNVLZABCFHJVFVGHCEBVHULWQCEFGFUSZXOVIXCWQCHXOXMWQWJHXOVJX
+      BHFVMSVKWQWJWNFCQNRMXBXNABCFHJVNVGVOAWRDWOGIKVPULWMWNVQZPZWOTDXQWOETUGTXQ
+      CTEXQCTVRZVQCTVJXQXRWNWMXPVLXQWJXRWNVSWJWKWLXPUFABCFHJVTSWBCTWCWAWDEWEWFT
+      DOXQDWGVEWHWI $.
+  $}
+
+  ${
+    $d x y $.
+    $d x A $.
+    $d x J $.
+    $d x X $.
+    $d y A $.
+    $d y J $.
+    $d y S $.
+    $d y X $.
+    conncompint.1 $e |- S =
+          U. { x e. ~P X | ( A e. x /\ ( J |`t x ) e. Conn ) } $.
+    $( The connected component of ` A ` lies in the intersection of the
+       clopen sets containing ` A ` .  Compare ~ conncompclo .  Ported from
+       theorem "connectedComponent__subset__iInter__isClopen" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Clopen).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conncompint $p |- ( J e. ( TopOn ` X ) -> S C_ |^| { y e. ( J i^i (
+        Clsd ` J ) ) | A e. y } ) $=
+      ( ctopon cfv wcel cv wss wi ccld cin wral crab cint conncompclo 3expia
+      ralrimiva ssintrab sylibr ) EFHIJZCBKZJZDUELZMZBEENIOZPDUFBUIQRLUDUHBUIUD
+      UEUIJUFUGACDUEEFGSTUAUFBDUIUBUC $.
+  $}
+
+  ${
+    $d x y $.
+    $d x J $.
+    $d x X $.
+    $d y J $.
+    $d y T $.
+    $d y X $.
+    $( A clopen set is the union of the connected components of its points.
+       Ported from theorem "IsClopen.biUnion__connectedComponent__eq" in Lean's
+       Mathlib (Mathlib.Topology.Connected.Clopen).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    conncompiun $p |- ( ( J e. ( TopOn ` X ) /\ T e. ( J i^i ( Clsd ` J ) )
+        ) -> U_ y e. T U. { x e. ~P X | ( y e. x /\ ( J |`t x ) e. Conn ) } = T
+        ) $=
+      ( ctopon cfv wcel ccld cin wa cv crest co ciun wss wral ralrimiva syl2anc
+      syl cconn cpw crab cuni simpll simplr simpr eqid conncompclo iunss sylibr
+      syl3anc csn iunid elinel1 toponss sseldd conncompid snssd eqsstrrid eqssd
+      ss2iun ) DEFGHZCDDIGZJHZKZBCBLZALZHDVHMNUAHKAEUBUCUDZOZCVFVICPZBCQVJCPVFV
+      KBCVFVGCHZKZVCVEVLVKVCVEVLUEZVCVEVLUFZVFVLUGZAVGVICDEVIUHZUIULRBCVICUJUKV
+      FCBCVGUMZOZVJBCUNVFVRVIPZBCQVSVJPVFVTBCVMVGVIVMVCVGEHVGVIHVNVMCEVGVMVCCDH
+      ZCEPVNVMVEWAVOCDVDUOTCDEUPSVPUQAVGVIDEVQURSUSRBCVRVIVBTUTVA $.
+  $}
+
+  ${
+    $d x y $.
+    $d x J $.
+    $d x X $.
+    $d y J $.
+    $d y X $.
+    $( A topology is connected if and only if the connected component of
+       every point is the whole space.  Ported from theorem
+       "preconnectedSpace__iff__connectedComponent" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    conncomptop $p |- ( J e. ( TopOn ` X ) -> ( J e. Conn <-> A. y e. X U.
+        { x e. ~P X | ( y e. x /\ ( J |`t x ) e. Conn ) } = X ) ) $=
+      ( wcel cconn cv crest co wa wceq wss a1i simpr simpll oveq2d eqtrd simplr
+      syl c0 ctopon cfv cpw crab cuni wral eqid ssrab2 sspwuni eqsstri toponuni
+      mpbi ssid restid eqeltrd conncompss syl3anc eqssd ralrimiva csn eqtr3d wb
+      ctop topontop 0top mpbid cpr indisconn eqeltri wne wrex r19.2z syl2anc wi
+      dfsn2 jca simplll conncompconn eqeltrrd rexlimdva mpd pm2.61dane impbida
+      ex ) CDUAUBZEZCFEZBGZAGZECWIHIFEJZADUCZUDZUEZDKZBDUFZWFWGJZWNBDWPWHDEZJZW
+      MDWMDLZWRWMWMDWMUGZWLWKLWSWJAWKUHWLDUIULUJMWRDDLZWQCDHIZFEDWMLXAWRDUMMWPW
+      QNWRXBCFWRXBCCUEZHIZCWRDXCCHWRWFDXCKZWFWGWQOZDCUKZSPWRWFXDCKZXFCWEXCXCUGU
+      NZSQWFWGWQRUOAWHWMDCDWTUPUQURUSWFWOJZWGDTXJDTKZJZCTUTZFXLXCTKZCXMKZXLDXCT
+      XLWFXEWFWOXKOZXGSXJXKNVAXLCVCEZXNXOVBXLWFXQXPDCVDSCVESVFXMFEXLXMTTVGFTVOT
+      VHVIMUOXJDTVJZJZWNBDVKZWGXSXRWOXTXJXRNZWFWOXRRWNBDVLVMXSWFXRJZXTWGVNXSWFX
+      RWFWOXROYAVPYBWNWGBDYBWQJZWNWGYCWNJZCWMHIZCFYDYEXBCYDWMDCHYCWNNPYDXBXDCYD
+      DXCCHYDWFXEWFXRWQWNVQZXGSPYDWFXHYFXISQQYDWFWQYEFEYFYBWQWNRAWHWMCDWTVRVMVS
+      WDVTSWAWBWC $.
+  $}
+
+  ${
+    connsubunl.1 $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    connsubunl.2 $e |- ( ph -> A C_ X ) $.
+    connsubunl.3 $e |- ( ph -> ( J |`t A ) e. Conn ) $.
+    connsubunl.4 $e |- ( ph -> U e. J ) $.
+    connsubunl.5 $e |- ( ph -> V e. J ) $.
+    connsubunl.6 $e |- ( ph -> ( U i^i V ) = (/) ) $.
+    connsubunl.7 $e |- ( ph -> A C_ ( U u. V ) ) $.
+    connsubunl.8 $e |- ( ph -> ( U i^i A ) =/= (/) ) $.
+    $( A connected subspace covered by two disjoint open sets, which meets
+       the first of them, lies in the first.  Compare ~ nconnsubb .  Ported
+       from theorem "IsPreconnected.subset__left__of__subset__union" in Lean's
+       Mathlib (Mathlib.Topology.Connected.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    connsubunl $p |- ( ph -> A C_ U ) $=
+      ( wss cin c0 wceq wcel adantr cun uncom sseqtrdi wb incom wne wn crest co
+      cconn wa ctopon cfv simpr ineq1d 0in eqtrdi nconnsubb pm2.65da nne eqtrid
+      sylib disjssun syl mpbid ) ABECUAZOZBCOZABCEUAZVFMCEUBUCABEPZQRVGVHUDAVJE
+      BPZQBEUEAVKQUFZUGVKQRAVLDBUHUIUJSZAVMVLITAVLUKBCDEFADFULUMSVLGTABFOVLHTAC
+      DSVLJTAEDSVLKTACBPQUFVLNTAVLUNACEPZBPZQRVLAVOQBPQAVNQBLUOBUPUQTABVIOVLMTU
+      RUSVKQUTVBVABECVCVDVE $.
+  $}
+
+  ${
+    connsubun.1 $e |- ( ph -> J e. ( TopOn ` X ) ) $.
+    connsubun.2 $e |- ( ph -> A C_ X ) $.
+    connsubun.3 $e |- ( ph -> ( J |`t A ) e. Conn ) $.
+    connsubun.4 $e |- ( ph -> U e. J ) $.
+    connsubun.5 $e |- ( ph -> V e. J ) $.
+    connsubun.6 $e |- ( ph -> ( U i^i V ) = (/) ) $.
+    connsubun.7 $e |- ( ph -> A C_ ( U u. V ) ) $.
+    $( A connected subspace covered by two disjoint open sets lies in one of
+       them.  Compare ~ connsubunl .  Ported from theorem
+       "IsPreconnected.subset__or__subset" in Lean's Mathlib
+       (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics, metamath.exe and
+       mmverify.py.  (Contributed by Opus 5.5 AI, 16-Dec-2026.) $)
+    connsubun $p |- ( ph -> ( A C_ U \/ A C_ V ) ) $=
+      ( wss cin c0 wceq wa adantr wcel wo cun incom simpr eqtrid disjssun mpbid
+      wb syl olcd wne ctopon cfv crest co cconn connsubunl orcd pm2.61dane ) AB
+      CNZBENZUACBOZPAVBPQZRZVAUTVDBCEUBNZVAAVEVCMSVDBCOZPQVEVAUHVDVFVBPBCUCAVCU
+      DUEBCEUFUIUGUJAVBPUKZRZUTVAVHBCDEFADFULUMTVGGSABFNVGHSADBUNUOUPTVGISACDTV
+      GJSAEDTVGKSACEOPQVGLSAVEVGMSAVGUDUQURUS $.
+  $}
+
+  ${
     $( The empty subspace of a topology is connected.  Compare ~ indisconn .
        Ported from theorem "isPreconnected__empty" in Lean's Mathlib
        (Mathlib.Topology.Connected.Basic).  AI generated: this statement, its

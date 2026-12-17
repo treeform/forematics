@@ -349577,6 +349577,59 @@ $)
   $}
 
   ${
+    aspunsnasp.a $e |- A = ( AlgSpan ` W ) $.
+    aspunsnasp.v $e |- V = ( Base ` W ) $.
+    aspunsnasp.l $e |- L = ( LSubSp ` W ) $.
+    $( Adding an element to the algebraic span of a set and taking the span
+       again gives the span of the set with the element added.  Compare ~ aspss
+       .  Ported from theorem "Algebra.adjoin__insert__adjoin" in Lean's
+       Mathlib (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspunsnasp $p |- ( ( W e. AssAlg /\ S C_ V /\ X e. V ) -> ( A ` ( ( A `
+        S ) u. { X } ) ) = ( A ` ( S u. { X } ) ) ) $=
+      ( wcel wss cfv cun unssd aspsubrg syl2anc aspss syl3anc aspssid syl simp1
+      casa w3a csn csubrg wa simp2 simp3 snssd asplss ssun1 ssun2 sstrid aspssp
+      jca a1i subrgss unss1 eqssd ) EUBJZBDKZFDJZUCZBALZFUDZMZALZBVEMZALZVCUTVI
+      EUELZJZVICJZUFVFVIKVGVIKUTVAVBUAZVCVKVLVCUTVHDKZVKVMVCBVEDUTVAVBUGZVCFDUT
+      VAVBUHUIZNZAVHDEGHOPVCUTVNVLVMVQAVHCDEGHIUJPUOVCVDVEVIVCUTVNBVHKZVDVIKVMV
+      QVRVCBVEUKUPAVHBDEGHQRVCVEVHVIVEBULVCUTVNVHVIKVMVQAVHDEGHSPUMNAVFVICDEGHI
+      UNRVCUTVFDKVHVFKZVIVGKVMVCVDVEDVCVDVJJZVDDKVCUTVAVTVMVOABDEGHOPVDDEHUQTVP
+      NVCBVDKZVSVCUTVAWAVMVOABDEGHSPBVDVEURTAVFVHDEGHQRUS $.
+  $}
+
+  ${
+    aspunsnascl.a $e |- A = ( AlgSpan ` W ) $.
+    aspunsnascl.v $e |- V = ( Base ` W ) $.
+    aspunsnascl.l $e |- L = ( LSubSp ` W ) $.
+    aspunsnascl.c $e |- C = ( algSc ` W ) $.
+    aspunsnascl.f $e |- F = ( Scalar ` W ) $.
+    aspunsnascl.k $e |- K = ( Base ` F ) $.
+    $( Adding a lifted scalar to a set does not change its algebraic span.
+       Compare ~ aspsnascl .  Ported from theorem
+       "Algebra.adjoin__insert__algebraMap" in Lean's Mathlib
+       (Mathlib.Algebra.Algebra.Subalgebra.Lattice).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    aspunsnascl $p |- ( ( W e. AssAlg /\ S C_ V /\ R e. K ) -> ( A ` ( S u.
+        { ( C ` R ) } ) ) = ( A ` S ) ) $=
+      ( wcel wss cfv syl2anc syl w3a csn cun csubrg simp1 simp2 aspsubrg asplss
+      casa wa jca aspssid crn rnasclasp simp3 asclfn fnfvelrn mpan sseldd snssd
+      wfn unssd aspssp syl3anc subrgss ssun1 a1i aspss eqssd ) IUIPZDHQZCFPZUAZ
+      DCBRZUBZUCZARZDARZVMVJVRIUDRPZVRGPZUJVPVRQVQVRQVJVKVLUEZVMVSVTVMVJVKVSWAV
+      JVKVLUFZADHIJKUGSZVMVJVKVTWAWBADGHIJKLUHSUKVMDVOVRVMVJVKDVRQWAWBADHIJKULS
+      VMVNVRVMBUMZVRVNVMVJVKWDVRQWAWBABDGHIJKLMUNSVMVLVNWDPZVJVKVLUOBFVAVLWEBEF
+      IMNOUPFCBUQURTUSZUTVBAVPVRGHIJKLVCVDVMVJVPHQDVPQZVRVQQWAVMDVOHWBVMVNHVMVR
+      HVNVMVSVRHQWCVRHIKVETWFUSUTVBWGVMDVOVFVGAVPDHIJKVHVDVI $.
+  $}
+
+  ${
     $d x y z G $.  $d x y z W $.
     zlmassa.w $e |- W = ( ZMod ` G ) $.
     $( The ` ZZ ` -module operation turns a ring into an associative algebra

@@ -331340,6 +331340,187 @@ $)
   $}
 
   ${
+    ocv3.v $e |- V = ( Base ` W ) $.
+    ocv3.o $e |- ._|_ = ( ocv ` W ) $.
+    $( The orthocomplement of the orthocomplement of the orthocomplement of
+       a set is its orthocomplement.  Compare ~ ocvocv .  Ported from theorem
+       "Submodule.triorthogonal__eq__orthogonal" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Projection.Submodule).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics, metamath.exe and mmverify.py.  (Contributed by
+       Opus 5.5 AI, 16-Dec-2026.) $)
+    ocv3 $p |- ( ( W e. PreHil /\ S C_ V ) -> ( ._|_ ` ( ._|_ ` ( ._|_ ` S
+        ) ) ) = ( ._|_ ` S ) ) $=
+      ( cphl wcel wss wa cfv ccss wceq eqid ocvcss cssi syl eqcomd ) DGHACIJZAB
+      KZTBKBKZSTDLKZHTUAMUBABCDEUBNZFOUBTBDFUCPQR $.
+  $}
+
+  ${
+    ocvocvss.o $e |- ._|_ = ( ocv ` W ) $.
+    $( Taking the orthocomplement twice preserves inclusion.  Compare ~
+       ocv2ss .  Ported from theorem
+       "Submodule.orthogonal__orthogonal__monotone" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Orthogonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ocvocvss $p |- ( T C_ S -> ( ._|_ ` ( ._|_ ` T ) ) C_ ( ._|_ ` ( ._|_ `
+        S ) ) ) $=
+      ( wss cfv ocv2ss syl ) BAFACGZBCGZFKCGJCGFABCDEHKJCDEHI $.
+  $}
+
+  ${
+    ocveqv.v $e |- V = ( Base ` W ) $.
+    ocveqv.o $e |- ._|_ = ( ocv ` W ) $.
+    ocveqv.l $e |- L = ( LSubSp ` W ) $.
+    ocveqv.y $e |- .0. = ( 0g ` W ) $.
+    $( The orthocomplement of a subspace is the whole space iff the subspace
+       is the zero subspace.  Compare ~ ocvz and ~ ocvin .  Ported from theorem
+       "Submodule.orthogonal__eq__top__iff" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Orthogonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ocveqv $p |- ( ( W e. PreHil /\ S e. L ) -> ( ( ._|_ ` S ) = V <-> S =
+        { .0. } ) ) $=
+      ( cphl wcel wa cfv wceq csn cin syl eqtr3d ex wss lssss dfss2 sylib simpr
+      simplr ineq2d ocvin adantr fveq2 adantl simpll ocvz eqtrd impbid ) EKLZAB
+      LZMZACNZDOZAFPZOZURUTVBURUTMZADQZAVAVCADUAZVDAOVCUQVEUPUQUTUFBADEGIUBRADU
+      CUDVCAUSQZVDVAVCUSDAURUTUEUGURVFVAOUTABCEFHIJUHUISSTURVBUTURVBMZUSVACNZDV
+      BUSVHOURAVACUJUKVGUPVHDOUPUQVBULCDEFGHJUMRUNTUO $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x S $.
+    $d x V $.
+    $d x W $.
+    $d x ., $.
+    $d x .0. $.
+    $d x ._|_ $.
+    $d x F $.
+    ocvi2.v $e |- V = ( Base ` W ) $.
+    ocvi2.h $e |- ., = ( .i ` W ) $.
+    ocvi2.f $e |- F = ( Scalar ` W ) $.
+    ocvi2.z $e |- .0. = ( 0g ` F ) $.
+    ocvi2.o $e |- ._|_ = ( ocv ` W ) $.
+    $( A vector of a set and a vector of its orthocomplement are orthogonal,
+       in this order.  Compare ~ ocvi .  Ported from theorem
+       "Submodule.inner__right__of__mem__orthogonal" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Orthogonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ocvi2 $p |- ( ( W e. PreHil /\ A e. S /\ B e. ( ._|_ ` S ) ) -> ( A .,
+        B ) = .0. ) $=
+      ( vx wcel w3a co wceq syl2anc cphl cfv simp3 simp2 ocvi wb simp1 wss wral
+      cv elocv sylib simp1d ssel2 simp2d iporthcom syl3anc mpbird ) HUAPZACPZBC
+      FUBPZQZABERISZBAERISZVBVAUTVDUSUTVAUCZUSUTVAUDZBACDEFGHIJKLMNUETVBUSAGPZB
+      GPZVCVDUFUSUTVAUGVBCGUHZUTVGVBVIVHBOUJERISOCUIZVBVAVIVHVJQVEOBCDEFGHIJKLM
+      NUKULZUMVFCGAUNTVBVIVHVJVKUOABDEGHILKJMUPUQUR $.
+  $}
+
+  ${
+    $d x A $.
+    $d x S $.
+    $d x V $.
+    $d x W $.
+    $d x ., $.
+    $d x .0. $.
+    $d x ._|_ $.
+    $d x F $.
+    ocvel.v $e |- V = ( Base ` W ) $.
+    ocvel.h $e |- ., = ( .i ` W ) $.
+    ocvel.f $e |- F = ( Scalar ` W ) $.
+    ocvel.z $e |- .0. = ( 0g ` F ) $.
+    ocvel.o $e |- ._|_ = ( ocv ` W ) $.
+    $( Membership in the orthocomplement of a set, with the inner product
+       taken in the other order than in ~ elocv .  Ported from theorem
+       "Submodule.mem__orthogonal" in Lean's Mathlib
+       (Mathlib.Analysis.InnerProductSpace.Orthogonal).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ocvel $p |- ( ( W e. PreHil /\ S C_ V ) -> ( A e. ( ._|_ ` S ) <-> ( A
+        e. V /\ A. x e. S ( x ., A ) = .0. ) ) ) $=
+      ( wcel wa co wceq wral simpr cphl wss cfv cv w3a 3biant1d bitr4id simplll
+      elocv wb simplr simpllr ssel2 syl2anc iporthcom syl3anc ralbidva pm5.32da
+      bitrd ) HUAOZCGUBZPZBCFUCOZBGOZBAUDZEQIRZACSZPZVDVEBEQIRZACSZPVBVCVAVDVGU
+      EVHABCDEFGHIJKLMNUIVBVGVDVAUTVATUFUGVBVDVGVJVBVDPZVFVIACVKVECOZPZUTVDVEGO
+      ZVFVIUJUTVAVDVLUHVBVDVLUKVMVAVLVNUTVAVDVLULVKVLTCGVEUMUNBVEDEGHILKJMUOUPU
+      QURUS $.
+  $}
+
+  ${
+    $d x A $.
+    $d x B $.
+    $d x V $.
+    $d x W $.
+    $d x ., $.
+    $d x .0. $.
+    $d x ._|_ $.
+    $d x F $.
+    $d x N $.
+    ocvlspsnl.v $e |- V = ( Base ` W ) $.
+    ocvlspsnl.h $e |- ., = ( .i ` W ) $.
+    ocvlspsnl.f $e |- F = ( Scalar ` W ) $.
+    ocvlspsnl.z $e |- .0. = ( 0g ` F ) $.
+    ocvlspsnl.o $e |- ._|_ = ( ocv ` W ) $.
+    ocvlspsnl.n $e |- N = ( LSpan ` W ) $.
+    $( A vector is in the orthocomplement of the span of a vector iff its
+       inner product with that vector is zero.  Ported from theorem
+       "Submodule.mem__orthogonal__singleton__iff__inner__left" in Lean's
+       Mathlib (Mathlib.Analysis.InnerProductSpace.Orthogonal).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ocvlspsnl $p |- ( ( W e. PreHil /\ A e. V /\ B e. V ) -> ( B e. ( ._|_
+        ` ( N ` { A } ) ) <-> ( B ., A ) = .0. ) ) $=
+      ( vx wcel w3a cfv wceq cphl csn cv co wral wss simp1 simp2 ocvlsp syl2anc
+      snssd eleq2d wa elocv 3biant1d simp3 biantrurd bitr4d oveq2 eqeq1d ralsng
+      bitr4id wb syl 3bitrd ) HUAQZAGQZBGQZRZBAUBZESFSZQBVJFSZQZBPUCZDUDZITZPVJ
+      UEZBADUDZITZVIVKVLBVIVFVJGUFZVKVLTVFVGVHUGVIAGVFVGVHUHZUKZVJEFGHJNOUIUJUL
+      VIVMVHVQUMZVQVIVMVTVHVQRWCPBVJCDFGHIJKLMNUNVIVQVHVTWBUOVBVIVHVQVFVGVHUPUQ
+      URVIVGVQVSVCWAVPVSPAGVNATVOVRIVNABDUSUTVAVDVE $.
+  $}
+
+  ${
+    ocvlspsnr.v $e |- V = ( Base ` W ) $.
+    ocvlspsnr.h $e |- ., = ( .i ` W ) $.
+    ocvlspsnr.f $e |- F = ( Scalar ` W ) $.
+    ocvlspsnr.z $e |- .0. = ( 0g ` F ) $.
+    ocvlspsnr.o $e |- ._|_ = ( ocv ` W ) $.
+    ocvlspsnr.n $e |- N = ( LSpan ` W ) $.
+    $( A vector is in the orthocomplement of the span of a vector iff the
+       inner product of that vector with it is zero.  Compare ~ ocvlspsnl .
+       Ported from theorem
+       "Submodule.mem__orthogonal__singleton__iff__inner__right" in Lean's
+       Mathlib (Mathlib.Analysis.InnerProductSpace.Orthogonal).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics, metamath.exe and mmverify.py.  (Contributed by Opus 5.5 AI,
+       16-Dec-2026.) $)
+    ocvlspsnr $p |- ( ( W e. PreHil /\ A e. V /\ B e. V ) -> ( B e. ( ._|_
+        ` ( N ` { A } ) ) <-> ( A ., B ) = .0. ) ) $=
+      ( cphl wcel cfv co wceq w3a csn ocvlspsnl iporthcom bitr4d ) HPQAGQBGQUAB
+      AUBERFRQBADSITABDSITABCDEFGHIJKLMNOUCABCDGHILKJMUDUE $.
+  $}
+
+  ${
     css0.c $e |- C = ( ClSubSp ` W ) $.
     $( The zero subspace is a closed subspace.  (Contributed by Mario Carneiro,
        13-Oct-2015.) $)

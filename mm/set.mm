@@ -639779,6 +639779,3014 @@ $)
   $}
 
   ${
+    $d p W $.
+    divw2or.b $e |- B = ( Base ` W ) $.
+    divw2or.p $e |- .+ = ( +g ` W ) $.
+    divw2or.t $e |- .x. = ( .r ` W ) $.
+    divw2or.z $e |- .0. = ( 0g ` W ) $.
+    divw2or.o $e |- .1. = ( 1r ` W ) $.
+    divw2or.l $e |- .< = ( lt ` W ) $.
+    divw2or.e $e |- .<_ = ( <_w ` W ) $.
+    divw2or.d $e |- .- = ( -w ` W ) $.
+    divw2or.q $e |- ./ = ( /w ` W ) $.
+    divw2or.r $e |- .* = ( modw ` W ) $.
+    divw2or.s $e |- ( ph -> W e. SRing ) $.
+    divw2or.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element is twice its half, or twice its half plus one.  Ported from
+       theorem "even__or__odd'" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    divw2or $p |- ( ( ph /\ X e. B ) -> ( X = ( ( .1. .+ .1. ) .x. ( X ./ (
+        .1. .+ .1. ) ) ) \/ X = ( ( ( .1. .+ .1. ) .x. ( X ./ ( .1. .+ .1. ) )
+        ) .+ .1. ) ) ) $=
+      ( wcel wa co wceq wo simpl simpr cmnd csrg syl srgmnd srgidcl mndcl
+      syl3anc divwmodw adantr oveq2d eqtr3d cv cmodn wbr cpamn wral srg0cl
+      isigma1npamnd jca divwcl srgcl pamnmadd0 syl2anc eqtrd orcd olcd modw2
+      mpjaodan ) ALBUGZUHZLGGDUIZHUIZMUJZLWDLWDCUIZFUIZUJZLWHGDUIZUJZUKWEGUJZWC
+      WFUHZWIWKWMLWHMDUIZWHWMWHWEDUIZLWNWCWOLUJZWFWCAWBWDBUGZWPAWBULZAWBUMZWCKU
+      NUGZGBUGZXAWQWCKUOUGZWTWCAXBWRUEUPZKUQUPWCXBXAXCBKGOSURUPZXDBDKGGOPUSUTZA
+      BCDEFGHIJKLWDMNOPQRSTUAUBUCUDUEUFVAUTZVBWMWEMWHDWCWFUMVCVDWMMBUGZKNVEVFVG
+      NVHVIZUHWHBUGZWNWHUJWMXGXHWMXBXGWCXBWFXCVBBKMORVJUPWMAXHWCAWFWRVBAKNUFVKU
+      PVLWCXIWFWCXBWQWGBUGZXIXCXEWCAWBWQXJWRWSXEABCDEFGIKLWDMNOPQRSTUAUCUEUFVMU
+      TBKFWDWGOQVNUTVBBDKWHMNOPRVOVPVQVRWCWLUHZWKWIXKWOLWJWCWPWLXFVBXKWEGWHDWCW
+      LUMVCVDVSWCAWBWFWLUKWRWSABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFVTVPWA $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .<_ $.
+    $d y .- $.
+    $d y ./ $.
+    $d y .* $.
+    divw2ex.b $e |- B = ( Base ` W ) $.
+    divw2ex.p $e |- .+ = ( +g ` W ) $.
+    divw2ex.t $e |- .x. = ( .r ` W ) $.
+    divw2ex.z $e |- .0. = ( 0g ` W ) $.
+    divw2ex.o $e |- .1. = ( 1r ` W ) $.
+    divw2ex.l $e |- .< = ( lt ` W ) $.
+    divw2ex.e $e |- .<_ = ( <_w ` W ) $.
+    divw2ex.d $e |- .- = ( -w ` W ) $.
+    divw2ex.q $e |- ./ = ( /w ` W ) $.
+    divw2ex.r $e |- .* = ( modw ` W ) $.
+    divw2ex.s $e |- ( ph -> W e. SRing ) $.
+    divw2ex.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element is even or odd:  it is twice some element, or twice some element
+       plus one.  Ported from theorem "even__or__odd" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    divw2ex $p |- ( ( ph /\ X e. B ) -> E. y e. B ( X = ( ( .1. .+ .1. )
+        .x. y ) \/ X = ( ( ( .1. .+ .1. ) .x. y ) .+ .1. ) ) ) $=
+      ( wcel wa co wceq wo cv wrex simpl simpr cmnd csrg syl srgmnd srgidcl
+      mndcl syl3anc divwcl divw2or syl2anc eqidd id oveq12d eqeq12d orbi12d
+      rspcev ) AMCUHZUIZMHHEUJZDUJZCUHZMVOVPGUJZUKZMVRHEUJZUKZULZMVOBUMZGUJZUKZ
+      MWDHEUJZUKZULZBCUNVNAVMVOCUHZVQAVMUOZAVMUPZVNLUQUHZHCUHZWMWIVNLURUHZWLVNA
+      WNWJUFUSZLUTUSVNWNWMWOCLHPTVAUSZWPCELHHPQVBVCACDEFGHJLMVONOPQRSTUAUBUDUFU
+      GVDVCVNAVMWBWJWKACDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGVEVFWHWBBVPCWCVPUKZWEVSW
+      GWAWQMMWDVRWQMVGZWQVOVOWCVPGWQVOVGWQVHVIZVJWQMMWFVTWRWQWDVRHHEWSWQHVGVIVJ
+      VKVLVF $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2or.b $e |- B = ( Base ` W ) $.
+    dvdsw2or.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2or.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2or.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2or.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2or.l $e |- .< = ( lt ` W ) $.
+    dvdsw2or.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2or.d $e |- .- = ( -w ` W ) $.
+    dvdsw2or.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2or.q $e |- ./ = ( /w ` W ) $.
+    dvdsw2or.r $e |- .* = ( modw ` W ) $.
+    dvdsw2or.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2or.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two
+       divides an element or its successor.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2or $p |- ( ( ph /\ X e. B ) -> ( ( .1. .+ .1. ) .|| X \/ ( .1. .+
+        .1. ) .|| ( X .+ .1. ) ) ) $=
+      ( wcel wa co wceq wbr wo simpl adantr cmnd csrg syl srgmnd srgidcl mndcl
+      syl3anc simpr divwcl isigma1npamnd dvdswmulr breqtrrd orcd dvdswid
+      syl2anc jca w3a wi srgcl 3jca dvdswadd mpd oveq1d cv cmodn cpamn wral
+      srg0cl pamnmaddass eqtrd olcd divw2or mpjaodan ) AMBUIZUJZMHHEUKZMWLDUKZG
+      UKZULZWLMCUMZWLMHEUKZCUMZUNMWNHEUKZULZWKWOUJZWPWRXAWLWNMCXAAWLBUIZWMBUIZW
+      LWNCUMZWKAWOAWJUOZUPWKXBWOWKLUQUIZHBUIZXGXBWKLURUIZXFWKAXHXEUGUSZLUTUSWKX
+      HXGXIBLHPTVAUSZXJBELHHPQVBVCZUPWKXCWOWKAWJXBXCXEAWJVDZXKABDEFGHJLMWLNOPQR
+      STUAUBUEUGUHVEVCZUPABCGLWLWMOPRUDUGALOUHVFZVGZVCWKWOVDVHVIWKWTUJZWRWPXPWL
+      WNWLEUKZWQCXPXDWLWLCUMZUJZWLXQCUMZXPXDXRXPAXBXCXDWKAWTXEUPZWKXBWTXKUPZWKX
+      CWTXMUPZXOVCXPAXBXRYAYBABCGHLWLNOPRSTUDUGXNVJVKVLXPAXBWNBUIZXBVMXSXTVNYAX
+      PXBYDXBYBXPXHXBXCYDWKXHWTXIUPZYBYCBLGWLWMPRVOVCZYBVPABCEGLWLWNNWLOPQRSUDU
+      GXNVQVKVRXPWQWSHEUKZXQXPMWSHEWKWTVDVSXPNBUIZLOVTWAUMOWBWCZUJYDXGXGVMYGXQU
+      LXPYHYIXPXHYHYEBLNPSWDUSXPAYIYAXNUSVLXPYDXGXGYFWKXGWTXJUPZYJVPBELWNHNHOPQ
+      SWEVKWFVHWGWKAWJWOWTUNXEXLABDEFGHIJKLMNOPQRSTUAUBUCUEUFUGUHWHVKWI $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2nboth.b $e |- B = ( Base ` W ) $.
+    dvdsw2nboth.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2nboth.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2nboth.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2nboth.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2nboth.l $e |- .< = ( lt ` W ) $.
+    dvdsw2nboth.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2nboth.d $e |- .- = ( -w ` W ) $.
+    dvdsw2nboth.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2nboth.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2nboth.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two does
+       not divide both an element and its successor.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2nboth $p |- ( ( ph /\ X e. B ) -> -. ( ( .1. .+ .1. ) .|| X /\ (
+        .1. .+ .1. ) .|| ( X .+ .1. ) ) ) $=
+      ( wcel wa co wbr wceq simpr simprd simpld jca w3a wi simpl adantr cmnd
+      csrg syl srgmnd srgidcl mndcl syl3anc 3jca isigma1npamnd dvdswsub syl2anc
+      mpd subwpncan2 breqtrd wb dvdsw1 mpbid wne pamnoltp1 pamnoltne necomd
+      neneqd pm2.65da ) AKBUEZUFZGGDUGZKCUHZWCKGDUGZCUHZUFZWCGUIZWBWGUFZWCGCUHZ
+      WHWIWCWEKIUGZGCWIWFWDUFZWCWKCUHZWIWFWDWIWDWFWBWGUJZUKWIWDWFWNULUMWIAWCBUE
+      ZWEBUEZWAUNWLWMUOWBAWGAWAUPUQZWIWOWPWAWIJURUEZGBUEZWSWOWIJUSUEZWRWIAWTWQU
+      CUTZJVAUTZWIWTWSXABJGNRVBUTZXCBDJGGNOVCVDZWIWRWAWSWPXBWBWAWGAWAUJUQZXCBDJ
+      KGNOVCVDXEVEABCDEFHIJWCWELKMNOPQSTUAUBUCAJMUDVFZVGVHVIWIAWSWAWKGUIWQXCXEA
+      BDEIJGKLMNOQSUAUCXFVJVDVKWIAWOWJWHVLWQXDABCDEFGHJWCLMNOPQRSTUBUCXFVMVHVNW
+      IWCGWIGWCWIGWCEUHZGWCVOZWIAWSXGWQXCABDEGJGLMNOQRSUCXFVPVHWIAWSWOXGXHUOWQX
+      CXDABEJGWCLMNQSUCXFVQVDVIVRVSVT $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2nb.b $e |- B = ( Base ` W ) $.
+    dvdsw2nb.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2nb.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2nb.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2nb.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2nb.l $e |- .< = ( lt ` W ) $.
+    dvdsw2nb.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2nb.d $e |- .- = ( -w ` W ) $.
+    dvdsw2nb.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2nb.q $e |- ./ = ( /w ` W ) $.
+    dvdsw2nb.r $e |- .* = ( modw ` W ) $.
+    dvdsw2nb.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2nb.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two does
+       not divide an element exactly when it divides its successor.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2nb $p |- ( ( ph /\ X e. B ) -> ( -. ( .1. .+ .1. ) .|| X <-> (
+        .1. .+ .1. ) .|| ( X .+ .1. ) ) ) $=
+      ( wcel wa co wbr wn simpr wi wo simpl dvdsw2or syl2anc ord adantr mpd jca
+      dvdsw2nboth pm2.65da impbida ) AMBUIZUJZHHEUKZMCULZUMZVIMHEUKCULZVHVKUJVK
+      VLVHVKUNVHVKVLUOVKVHVJVLVHAVGVJVLUPAVGUQZAVGUNZABCDEFGHIJKLMNOPQRSTUAUBUC
+      UDUEUFUGUHURUSUTVAVBVHVLUJZVJVJVLUJZVOVJUJVJVLVOVJUNVOVLVJVHVLUNVAVCVOVPU
+      MZVJVHVQVLVHAVGVQVMVNABCEFGHJKLMNOPQRSTUAUBUCUDUGUHVDUSVAVAVEVF $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2odd.b $e |- B = ( Base ` W ) $.
+    dvdsw2odd.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2odd.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2odd.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2odd.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2odd.l $e |- .< = ( lt ` W ) $.
+    dvdsw2odd.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2odd.d $e |- .- = ( -w ` W ) $.
+    dvdsw2odd.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2odd.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2odd.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two does
+       not divide an odd element.  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    dvdsw2odd $p |- ( ( ph /\ X e. B ) -> -. ( .1. .+ .1. ) .|| ( ( ( .1.
+        .+ .1. ) .x. X ) .+ .1. ) ) $=
+      ( wcel wa co wbr simpl cmnd csrg syl srgmnd srgidcl mndcl syl3anc simpr
+      isigma1npamnd dvdswmulr adantr jca wn srgcl dvdsw2nboth syl2anc pm2.65da
+      ) AKBUEZUFZGGDUGZVIKFUGZGDUGCUHZVIVJCUHZVKUFZVHVKUFVLVKVHVLVKVHAVIBUEZVGV
+      LAVGUIZVHJUJUEZGBUEZVQVNVHJUKUEZVPVHAVRVOUCULZJUMULVHVRVQVSBJGNRUNULZVTBD
+      JGGNOUOUPZAVGUQZABCFJVIKMNPUBUCAJMUDURUSUPUTVHVKUQVAVHVMVBZVKVHAVJBUEZWCV
+      OVHVRVNVGWDVSWAWBBJFVIKNPVCUPABCDEFGHIJVJLMNOPQRSTUAUBUCUDVDVEUTVF $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2mulsucc.b $e |- B = ( Base ` W ) $.
+    dvdsw2mulsucc.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2mulsucc.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2mulsucc.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2mulsucc.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2mulsucc.l $e |- .< = ( lt ` W ) $.
+    dvdsw2mulsucc.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2mulsucc.d $e |- .- = ( -w ` W ) $.
+    dvdsw2mulsucc.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2mulsucc.q $e |- ./ = ( /w ` W ) $.
+    dvdsw2mulsucc.r $e |- .* = ( modw ` W ) $.
+    dvdsw2mulsucc.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2mulsucc.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two
+       divides the product of an element and its successor.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2mulsucc $p |- ( ( ph /\ X e. B ) -> ( .1. .+ .1. ) .|| ( X .x. (
+        X .+ .1. ) ) ) $=
+      ( wcel wa co wbr simpr w3a wi simpl adantr cmnd csrg syl srgmnd srgidcl
+      mndcl syl3anc 3jca isigma1npamnd dvdswmul syl2anc mpd dvdswmul2 wo
+      dvdsw2or mpjaodan ) AMBUIZUJZHHEUKZMCULZVPMMHEUKZGUKCULZVPVRCULZVOVQUJZVQ
+      VSVOVQUMWAAVPBUIZVNVRBUIZUNVQVSUOVOAVQAVNUPZUQWAWBVNWCVOWBVQVOLURUIZHBUIZ
+      WFWBVOLUSUIZWEVOAWGWDUGUTZLVAUTZVOWGWFWHBLHPTVBUTZWJBELHHPQVCVDZUQVOVNVQA
+      VNUMZUQVOWCVQVOWEVNWFWCWIWLWJBELMHPQVCVDZUQVEABCGLVPMNVROPRSUDUGALOUHVFZV
+      GVHVIVOVTUJZVTVSVOVTUMWOAWBWCVNUNVTVSUOVOAVTWDUQWOWBWCVNVOWBVTWKUQVOWCVTW
+      MUQVOVNVTWLUQVEABCGLVPVRNMOPRSUDUGWNVJVHVIVOAVNVQVTVKWDWLABCDEFGHIJKLMNOP
+      QRSTUAUBUCUDUEUFUGUHVLVHVM $.
+  $}
+
+  ${
+    $d p W $.
+    modw2n.b $e |- B = ( Base ` W ) $.
+    modw2n.p $e |- .+ = ( +g ` W ) $.
+    modw2n.t $e |- .x. = ( .r ` W ) $.
+    modw2n.z $e |- .0. = ( 0g ` W ) $.
+    modw2n.o $e |- .1. = ( 1r ` W ) $.
+    modw2n.l $e |- .< = ( lt ` W ) $.
+    modw2n.e $e |- .<_ = ( <_w ` W ) $.
+    modw2n.d $e |- .- = ( -w ` W ) $.
+    modw2n.v $e |- .|| = ( ||w ` W ) $.
+    modw2n.q $e |- ./ = ( /w ` W ) $.
+    modw2n.r $e |- .* = ( modw ` W ) $.
+    modw2n.s $e |- ( ph -> W e. SRing ) $.
+    modw2n.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       remainder by two is one exactly when two does not divide the element.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    modw2n $p |- ( ( ph /\ X e. B ) -> ( ( X .* ( .1. .+ .1. ) ) = .1. <->
+        -. ( .1. .+ .1. ) .|| X ) ) $=
+      ( wcel wa co wceq wbr wn simpr adantr eqtr3d wne simpl isigma1npamnd
+      pamno1ne0 syl neneqd pm2.65da wb cmnd csrg srgmnd srgidcl mndcl syl3anc
+      modweq0 mtbid mtbird wi wo modw2 syl2anc ord mpd impbida ) AMBUIZUJZMHHEU
+      KZIUKZHULZWDMCUMZUNZWCWFUJZWENULZWGWIWJHNULWIWJUJZWEHNWIWFWJWCWFUOUPWIWJU
+      OUQWKHNWKAHNURWIAWJWCAWFAWBUSZUPUPABFHLNOPSTUAUGALOUHUTVAVBVCVDWCWJWGVEZW
+      FWCAWBWDBUIZWMWLAWBUOZWCLVFUIZHBUIZWQWNWCLVGUIZWPWCAWRWLUGVBZLVHVBWCWRWQW
+      SBLHPTVIVBZWTBELHHPQVJVKABCDEFGHIJKLMWDNOPQRSTUAUBUCUDUEUFUGUHVLVKZUPVMWC
+      WHUJZWJUNZWFXBWJWGWCWHUOWCWMWHXAUPVNWCXCWFVOWHWCWJWFWCAWBWJWFVPWLWOABDEFG
+      HIJKLMNOPQRSTUAUBUCUEUFUGUHVQVRVSUPVTWA $.
+  $}
+
+  ${
+    $d p W $.
+    modw2ne0.b $e |- B = ( Base ` W ) $.
+    modw2ne0.p $e |- .+ = ( +g ` W ) $.
+    modw2ne0.t $e |- .x. = ( .r ` W ) $.
+    modw2ne0.z $e |- .0. = ( 0g ` W ) $.
+    modw2ne0.o $e |- .1. = ( 1r ` W ) $.
+    modw2ne0.l $e |- .< = ( lt ` W ) $.
+    modw2ne0.e $e |- .<_ = ( <_w ` W ) $.
+    modw2ne0.d $e |- .- = ( -w ` W ) $.
+    modw2ne0.v $e |- .|| = ( ||w ` W ) $.
+    modw2ne0.q $e |- ./ = ( /w ` W ) $.
+    modw2ne0.r $e |- .* = ( modw ` W ) $.
+    modw2ne0.s $e |- ( ph -> W e. SRing ) $.
+    modw2ne0.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       remainder by two is not zero exactly when it is one.  Ported from
+       theorem "mod__two__not__zero__iff" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    modw2ne0 $p |- ( ( ph /\ X e. B ) -> ( -. ( X .* ( .1. .+ .1. ) ) = .0.
+        <-> ( X .* ( .1. .+ .1. ) ) = .1. ) ) $=
+      ( wcel wa co wceq wn wbr wb simpl simpr cmnd csrg syl srgmnd srgidcl
+      mndcl syl3anc modweq0 notbid modw2n syl2anc bitr4d ) AMBUIZUJZMHHEUKZIUKZ
+      NULZUMVLMCUNZUMZVMHULZVKVNVOVKAVJVLBUIZVNVOUOAVJUPZAVJUQZVKLURUIZHBUIZWBV
+      RVKLUSUIZWAVKAWCVSUGUTZLVAUTVKWCWBWDBLHPTVBUTZWEBELHHPQVCVDABCDEFGHIJKLMV
+      LNOPQRSTUAUBUCUDUEUFUGUHVEVDVFVKAVJVQVPUOVSVTABCDEFGHIJKLMNOPQRSTUAUBUCUD
+      UEUFUGUHVGVHVI $.
+  $}
+
+  ${
+    $d p W $.
+    modw2ne1.b $e |- B = ( Base ` W ) $.
+    modw2ne1.p $e |- .+ = ( +g ` W ) $.
+    modw2ne1.t $e |- .x. = ( .r ` W ) $.
+    modw2ne1.z $e |- .0. = ( 0g ` W ) $.
+    modw2ne1.o $e |- .1. = ( 1r ` W ) $.
+    modw2ne1.l $e |- .< = ( lt ` W ) $.
+    modw2ne1.e $e |- .<_ = ( <_w ` W ) $.
+    modw2ne1.d $e |- .- = ( -w ` W ) $.
+    modw2ne1.v $e |- .|| = ( ||w ` W ) $.
+    modw2ne1.q $e |- ./ = ( /w ` W ) $.
+    modw2ne1.r $e |- .* = ( modw ` W ) $.
+    modw2ne1.s $e |- ( ph -> W e. SRing ) $.
+    modw2ne1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       remainder by two is not one exactly when it is zero.  Ported from
+       theorem "mod__two__not__one__iff" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    modw2ne1 $p |- ( ( ph /\ X e. B ) -> ( -. ( X .* ( .1. .+ .1. ) ) = .1.
+        <-> ( X .* ( .1. .+ .1. ) ) = .0. ) ) $=
+      ( wcel wa co wceq wn wbr wb simpl simpr modw2n syl2anc con2bid bicomd
+      cmnd csrg syl srgmnd srgidcl mndcl syl3anc modweq0 bitr4d ) AMBUIZUJZMHHE
+      UKZIUKZHULZUMZVMMCUNZVNNULZVLVQVPVLVOVQVLAVKVOVQUMUOAVKUPZAVKUQZABCDEFGHI
+      JKLMNOPQRSTUAUBUCUDUEUFUGUHURUSUTVAVLAVKVMBUIZVRVQUOVSVTVLLVBUIZHBUIZWCWA
+      VLLVCUIZWBVLAWDVSUGVDZLVEVDVLWDWCWEBLHPTVFVDZWFBELHHPQVGVHABCDEFGHIJKLMVM
+      NOPQRSTUAUBUCUDUEUFUGUHVIVHVJ $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2mul.b $e |- B = ( Base ` W ) $.
+    dvdsw2mul.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2mul.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2mul.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2mul.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2mul.l $e |- .< = ( lt ` W ) $.
+    dvdsw2mul.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2mul.d $e |- .- = ( -w ` W ) $.
+    dvdsw2mul.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2mul.q $e |- ./ = ( /w ` W ) $.
+    dvdsw2mul.r $e |- .* = ( modw ` W ) $.
+    dvdsw2mul.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2mul.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two
+       divides a product exactly when it divides one of the factors:  two is a
+       prime element.  This combines two__dvd__mul and two__prime in the
+       Foundation library.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    dvdsw2mul $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( .1. .+ .1. ) .|| (
+        X .x. Y ) <-> ( ( .1. .+ .1. ) .|| X \/ ( .1. .+ .1. ) .|| Y ) ) ) $=
+      ( wcel w3a co wbr wo wn wa wceq simp1 adantr isigma1npamnd pamno2pos syl
+      wi simp2 simp3 cmnd csrg srgmnd srgidcl mndcl syl3anc 3jca modwmul
+      syl2anc mpd simpr ioran sylib simpld wb modw2n mpbird simprd oveq12d cv
+      cmodn cpamn wral srg0cl jca pamnmmul1 eqtrd oveq1d pamnoltp1 modwltid
+      3eqtrd srgcl mpbid ex con4d dvdswmul dvdswmul2 jaod impbid ) AMBUJZNBUJZU
+      KZHHEULZMNGULZCUMZXHMCUMZXHNCUMZUNZXGXMXJXGXMUOZXJUOZXGXNUPZXIXHIULZHUQZX
+      OXPXQMXHIULZNXHIULZGULZXHIULZHXHIULZHXPOXHFUMZXQYBUQZXPAYDXGAXNAXEXFURZUS
+      ZABEFHLOPQRTUAUBUHALPUIUTZVAVBXPAXEXFXHBUJZUKYDYEVCYGXPXEXFYIXGXEXNAXEXFV
+      DZUSZXGXFXNAXEXFVEZUSZXGYIXNXGLVFUJZHBUJZYOYIXGLVGUJZYNXGAYPYFUHVBZLVHVBX
+      GYPYOYQBLHQUAVIVBZYRBELHHQRVJVKZUSZVLABDEFGHIJKLMNOXHPQRSTUAUBUCUDUFUGUHU
+      IVMVNVOXPYAHXHIXPYAHHGULZHXPXSHXTHGXPXSHUQZXKUOZXPUUCXLUOZXPXNUUCUUDUPXGX
+      NVPXKXLVQVRZVSXPAXEUUBUUCVTYGYKABCDEFGHIJKLMOPQRSTUAUBUCUDUEUFUGUHUIWAVNW
+      BXPXTHUQZUUDXPUUCUUDUUEWCXPAXFUUFUUDVTYGYMABCDEFGHIJKLNOPQRSTUAUBUCUDUEUF
+      UGUHUIWAVNWBWDXPOBUJZLPWEWFUMPWGWHZUPYOUUAHUQXPUUGUUHXPYPUUGXGYPXNYQUSBLO
+      QTWIVBXPAUUHYGYHVBWJXGYOXNYRUSZBGHLHOPQSTUAWKVNWLWMXPHXHFUMZYCHUQZXPAYOUU
+      JYGUUIABEFHLHOPQRTUAUBUHYHWNVNXPAYOYIUUJUUKVCYGUUIYTABDEFGHIJKLHXHOPQRSTU
+      AUBUCUDUFUGUHUIWOVKVOWPXPAXIBUJZXRXOVTYGXGUULXNXGYPXEXFUULYQYJYLBLGMNQSWQ
+      VKUSABCDEFGHIJKLXIOPQRSTUAUBUCUDUEUFUGUHUIWAVNWRWSWTXGXKXJXLXGAYIXEXFUKXK
+      XJVCYFXGYIXEXFYSYJYLVLABCGLXHMONPQSTUEUHYHXAVNXGAYIXFXEUKXLXJVCYFXGYIXFXE
+      YSYLYJVLABCGLXHNOMPQSTUEUHYHXBVNXCXD $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2b.b $e |- B = ( Base ` W ) $.
+    dvdsw2b.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2b.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2b.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2b.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2b.l $e |- .< = ( lt ` W ) $.
+    dvdsw2b.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2b.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2b.q $e |- ./ = ( /w ` W ) $.
+    dvdsw2b.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2b.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two
+       divides an element exactly when the element is twice its half.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2b $p |- ( ( ph /\ X e. B ) -> ( ( .1. .+ .1. ) .|| X <-> X = ( (
+        .1. .+ .1. ) .x. ( X ./ ( .1. .+ .1. ) ) ) ) ) $=
+      ( wcel wa co wceq wbr wb simpl simpr cmnd csrg syl srgmnd srgidcl mndcl
+      syl3anc divwdvds eqcom a1i bitr3d ) AKBUEZUFZHHEUGZKVFDUGGUGZKUHZVFKCUIZK
+      VGUHZVEAVDVFBUEZVHVIUJAVDUKZAVDULVEJUMUEZHBUEZVNVKVEJUNUEZVMVEAVOVLUCUOZJ
+      UPUOVEVOVNVPBJHNRUQUOZVQBEJHHNOURUSABCDEFGHIJKVFLMNOPQRSTUAUBUCUDUTUSVHVJ
+      UJVEVGKVAVBVC $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2nb2.b $e |- B = ( Base ` W ) $.
+    dvdsw2nb2.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2nb2.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2nb2.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2nb2.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2nb2.l $e |- .< = ( lt ` W ) $.
+    dvdsw2nb2.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2nb2.d $e |- .- = ( -w ` W ) $.
+    dvdsw2nb2.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2nb2.q $e |- ./ = ( /w ` W ) $.
+    dvdsw2nb2.r $e |- .* = ( modw ` W ) $.
+    dvdsw2nb2.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2nb2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two does
+       not divide an element exactly when the element is twice its half plus
+       one.  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2nb2 $p |- ( ( ph /\ X e. B ) -> ( -. ( .1. .+ .1. ) .|| X <-> X =
+        ( ( ( .1. .+ .1. ) .x. ( X ./ ( .1. .+ .1. ) ) ) .+ .1. ) ) ) $=
+      ( wcel wa co wbr wn wceq simpr wb simpl dvdsw2b syl2anc adantr mtbid wi
+      wo divw2or ord mpd mpbid eqtr3d wne csrg syl cmnd srgmnd srgidcl mndcl
+      syl3anc divwcl srgcl isigma1npamnd pamnoltp1 pamnoltne neneqd pm2.65da
+      impbida ) AMBUIZUJZHHEUKZMCULZUMZMWGMWGDUKZGUKZHEUKZUNZWFWIUJZMWKUNZUMZWM
+      WNWHWOWFWIUOWFWHWOUPZWIWFAWEWQAWEUQZAWEUOZABCDEFGHJLMNOPQRSTUAUBUDUEUGUHU
+      RUSZUTVAWFWPWMVBWIWFWOWMWFAWEWOWMVCWRWSABDEFGHIJKLMNOPQRSTUAUBUCUEUFUGUHV
+      DUSVEUTVFWFWMUJZWHWKWLUNXAWHUJZMWKWLXBWHWOXAWHUOXAWQWHWFWQWMWTUTUTVGXAWMW
+      HWFWMUOUTVHXBWKWLXBWKWLFULZWKWLVIZXBAWKBUIZXCXAAWHWFAWMWRUTUTZXBLVJUIZWGB
+      UIZWJBUIZXEXBAXGXFUGVKZXBLVLUIZHBUIZXLXHXBXGXKXJLVMVKZXBXGXLXJBLHPTVNVKZX
+      NBELHHPQVOVPZXBAWEXHXIXFXAWEWHWFWEWMWSUTUTXOABDEFGHJLMWGNOPQRSTUAUBUEUGUH
+      VQVPBLGWGWJPRVRVPZABEFHLWKNOPQSTUAUGALOUHVSZVTUSXBAXEWLBUIZXCXDVBXFXPXBXK
+      XEXLXRXMXPXNBELWKHPQVOVPABFLWKWLNOPSUAUGXQWAVPVFWBWCWD $.
+  $}
+
+  ${
+    $d p W $.
+    dvdsw2n1.b $e |- B = ( Base ` W ) $.
+    dvdsw2n1.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2n1.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2n1.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2n1.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2n1.l $e |- .< = ( lt ` W ) $.
+    dvdsw2n1.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2n1.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2n1.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2n1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two does
+       not divide one.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    dvdsw2n1 $p |- ( ph -> -. ( .1. .+ .1. ) .|| .1. ) $=
+      ( co wbr wceq wne wcel id csrg syl srgidcl isigma1npamnd pamnoltp1
+      syl2anc wi cmnd srgmnd mndcl syl3anc pamnoltne mpd necomd neneqd wb
+      dvdsw1 mtbird ) AGGDUBZGCUCZVFGUDZAVFGAGVFAGVFEUCZGVFUEZAAGBUFZVIAUGZAIUH
+      UFZVKAAVMVLTUIZBIGLPUJUIZABDEGIGJKLMOPQTAIKUAUKZULUMAAVKVFBUFZVIVJUNVLVOA
+      IUOUFZVKVKVQAVMVRVNIUPUIVOVOBDIGGLMUQURZABEIGVFJKLOQTVPUSURUTVAVBAAVQVGVH
+      VCVLVSABCDEFGHIVFJKLMNOPQRSTVPVDUMVE $.
+  $}
+
+  ${
+    $d w x y $.
+    $d w x y B $.
+    $d w x y .1. $.
+    $d w x y .< $.
+    $d w x y .|| $.
+    $d w x y W $.
+    $d w V $.
+    primewval.b $e |- B = ( Base ` W ) $.
+    primewval.o $e |- .1. = ( 1r ` W ) $.
+    primewval.l $e |- .< = ( lt ` W ) $.
+    primewval.v $e |- .|| = ( ||w ` W ) $.
+    $( Value of the set of prime elements ~ df-primew in a structure.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primewval $p |- ( W e. V -> ( Primew ` W ) = { x e. B | ( .1. .< x /\
+        A. y e. B ( y .|| x -> ( y = .1. \/ y = x ) ) ) } ) $=
+      ( wcel vw cv cur cfv cplt wbr cdvdsw wceq wo wi cbs wral wa crab cvv
+      cprimew df-primew fveq2 eqtr4di id fveq2d eqidd breq123d eqeq12d biidd
+      orbi12d imbi12d raleqbidv anbi12d wb ax-mp breq12d ralbidv bitri bitr4di
+      rabeqbidv elex fvex eqeltri rabex a1i fvmptd3 ) HGMZNHNOZPQZAOZVQRQZSZBOZ
+      VSVQTQZSZWBVRUAZWBVSUAZUBZUCZBVQUDQZUEZUFZAWIUGFVSESZWBVSDSZWBFUAZWFUBZUC
+      ZBCUEZUFZACUGZUHUIUHABNUJVQHUAZWKWRAWICWTWIHUDQZCVQHUDUKIULWTWKHPQZVSHRQZ
+      SZWBVSHTQZSZWBXBUAZWFUBZUCZBXAUEZUFZWRWTWAXDWJXJWTVRXBVSVSVTXCWTVQHPWTUMZ
+      UNZWTVQHRXLUNWTVSUOZUPWTWHXIBWIXAWTVQHUDXLUNWTWDXFWGXHWTWBWBVSVSWCXEWTWBU
+      OZWTVQHTXLUNXNUPWTWEXGWFWFWTWBWBVRXBXOXMUQWTWFURUSUTVAVBWRXDWMXHUCZBXAUEZ
+      UFZXKWRXBVSESZXQUFZXRWRWLWPBXAUEZUFZXTCXAUAZWRYBVCIYCWLWLWQYAYCWLURYCWPWP
+      BCXAYCUMYCWPURVAVBVDFXBUAZYBXTVCJYDWLXSYAXQYDFXBVSVSEYDUMZYDVSUOVEYDWPXPB
+      XAYDWMWMWOXHYDWMURYDWNXGWFWFYDWBWBFXBYDWBUOYEUQYDWFURUSUTVFVBVDVGEXCUAZXT
+      XRVCKYFXSXDXQXQYFXBXBVSVSEXCYFXBUOYFUMYFVSUOUPYFXQURVBVDVGDXEUAZXRXKVCLYG
+      XDXDXQXJYGXDURYGXPXIBXAYGWMXFXHXHYGWBWBVSVSDXEYGWBUOYGUMYGVSUOUPYGXHURUTV
+      FVBVDVGVHVIHGVJWSUHMVPWRACCXAUHIHUDVKVLVMVNVO $.
+  $}
+
+  ${
+    $d w x y $.
+    $d w x y B $.
+    $d w x y .1. $.
+    $d w x y .< $.
+    $d w x y .|| $.
+    $d w x y .+ $.
+    $d w x y .0. $.
+    $d w x y W $.
+    $d w V $.
+    pow2wval.b $e |- B = ( Base ` W ) $.
+    pow2wval.p $e |- .+ = ( +g ` W ) $.
+    pow2wval.z $e |- .0. = ( 0g ` W ) $.
+    pow2wval.o $e |- .1. = ( 1r ` W ) $.
+    pow2wval.l $e |- .< = ( lt ` W ) $.
+    pow2wval.v $e |- .|| = ( ||w ` W ) $.
+    $( Value of the set of powers of two ~ df-pow2w in a structure.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wval $p |- ( W e. V -> ( Pow2w ` W ) = { x e. B | ( .0. .< x /\ A.
+        y e. B ( ( .1. .< y /\ y .|| x ) -> ( .1. .+ .1. ) .|| y ) ) } ) $=
+      ( wcel vw cv c0g cfv cplt wbr cur cdvdsw wa cplusg co wi cbs wral crab
+      cvv cpow2w df-pow2w wceq fveq2 eqtr4di id fveq2d eqidd breq123d anbi12d
+      oveq123d imbi12d raleqbidv wb biidd ax-mp breq12d ralbidv bitri oveq12d
+      bitr4di rabeqbidv elex fvex eqeltri rabex a1i fvmptd3 ) IHQZRIRSZTUAZASZW
+      CUBUAZUCZWCUDUAZBSZWFUCZWIWEWCUEUAZUCZUFZWHWHWCUGUAZUHZWIWKUCZUIZBWCUJUAZ
+      UKZUFZAWRULJWEFUCZGWIFUCZWIWEDUCZUFZGGEUHZWIDUCZUIZBCUKZUFZACULZUMUNUMABR
+      UOWCIUPZWTXIAWRCXKWRIUJUAZCWCIUJUQKURXKWTITUAZWEIUBUAZUCZIUDUAZWIXNUCZWIW
+      EIUEUAZUCZUFZXPXPIUGUAZUHZWIXRUCZUIZBXLUKZUFZXIXKWGXOWSYEXKWDXMWEWEWFXNXK
+      WCITXKUSZUTXKWCIUBYGUTZXKWEVAZVBXKWQYDBWRXLXKWCIUJYGUTXKWMXTWPYCXKWJXQWLX
+      SXKWHXPWIWIWFXNXKWCIUDYGUTZYHXKWIVAZVBXKWIWIWEWEWKXRYKXKWCIUEYGUTZYIVBVCX
+      KWOYBWIWIWKXRXKWHXPWHXPWNYAXKWCIUGYGUTYJYJVDYLYKVBVEVFVCXIXOXQXCUFZYBWIDU
+      CZUIZBXLUKZUFZYFXIXMWEFUCZXPWIFUCZXCUFZYNUIZBXLUKZUFZYQXIXAUUBUFZUUCXIXAX
+      DGGYAUHZWIDUCZUIZBXLUKZUFZUUDXIXAXGBXLUKZUFZUUICXLUPZXIUUKVGKUULXAXAXHUUJ
+      UULXAVHUULXGXGBCXLUULUSUULXGVHVFVCVIEYAUPZUUKUUIVGLUUMXAXAUUJUUHUUMXAVHUU
+      MXGUUGBXLUUMXDXDXFUUFUUMXDVHUUMXEUUEWIWIDUUMGGGGEYAUUMUSUUMGVAZUUNVDUUMWI
+      VAVJVEVKVCVIVLGXPUPZUUIUUDVGNUUOXAXAUUHUUBUUOXAVHUUOUUGUUABXLUUOXDYTUUFYN
+      UUOXBYSXCXCUUOGXPWIWIFUUOUSZUUOWIVAZVJUUOXCVHVCUUOUUEYBWIWIDUUOGXPGXPYAUU
+      PUUPVMUUQVJVEVKVCVIVLJXMUPZUUDUUCVGMUURXAYRUUBUUBUURJXMWEWEFUURUSUURWEVAV
+      JUURUUBVHVCVIVLFXNUPZUUCYQVGOUUSYRXOUUBYPUUSXMXMWEWEFXNUUSXMVAUUSUSZUUSWE
+      VAVBUUSUUAYOBXLUUSYTYMYNYNUUSYSXQXCXCUUSXPXPWIWIFXNUUSXPVAUUTUUSWIVAVBUUS
+      XCVHVCUUSYNVHVEVKVCVIVLDXRUPZYQYFVGPUVAXOXOYPYEUVAXOVHUVAYOYDBXLUVAYMXTYN
+      YCUVAXQXQXCXSUVAXQVHUVAWIWIWEWEDXRUVAWIVAZUVAUSZUVAWEVAVBVCUVAYBYBWIWIDXR
+      UVAYBVAUVCUVBVBVEVKVCVIVLVNVOIHVPXJUMQWBXIACCXLUMKIUJVQVRVSVTWA $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y $.
+    $d x y ph $.
+    $d x y B $.
+    $d x y W $.
+    $d x y X $.
+    $d x y .1. $.
+    $d x y .< $.
+    $d x y .|| $.
+    primewel.b $e |- B = ( Base ` W ) $.
+    primewel.o $e |- .1. = ( 1r ` W ) $.
+    primewel.l $e |- .< = ( lt ` W ) $.
+    primewel.v $e |- .|| = ( ||w ` W ) $.
+    primewel.s $e |- ( ph -> W e. SRing ) $.
+    primewel.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       is prime exactly when it is above one and its only divisors are one and
+       itself, see ~ df-primew .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    primewel $p |- ( ( ph /\ X e. B ) -> ( X e. ( Primew ` W ) <-> ( .1. .<
+        X /\ A. y e. B ( y .|| X -> ( y = .1. \/ y = X ) ) ) ) ) $=
+      ( wcel wa cprimew cfv vx cv wbr wceq wo wi wral crab csrg simpl syl
+      primewval eleq2d wb simpr eqidd id breq12d biidd eqeq12d orbi12d imbi12d
+      ralbidv anbi12d elrab3 bitrd ) AHCPZQZHGRSZPHFTUAZEUBZBUAZVIDUBZVKFUCZVKV
+      IUCZUDZUEZBCUFZQZTCUGZPZFHEUBZVKHDUBZVMVKHUCZUDZUEZBCUFZQZVGVHVSHVGGUHPZV
+      HVSUCVGAWHAVFUINUJTBCDEFUHGJKLMUKUJULVGVFVTWGUMAVFUNVRWGTHCVIHUCZVJWAVQWF
+      WIFFVIHEWIFUOWIUPZUQWIVPWEBCWIVLWBVOWDWIVKVKVIHDWIVKUOZWJUQWIVMVMVNWCWIVM
+      URWIVKVKVIHWKWJUSUTVAVBVCVDUJVE $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y $.
+    $d x y ph $.
+    $d x y B $.
+    $d x y W $.
+    $d x y X $.
+    $d x y .+ $.
+    $d x y .0. $.
+    $d x y .1. $.
+    $d x y .< $.
+    $d x y .|| $.
+    pow2wel.b $e |- B = ( Base ` W ) $.
+    pow2wel.p $e |- .+ = ( +g ` W ) $.
+    pow2wel.z $e |- .0. = ( 0g ` W ) $.
+    pow2wel.o $e |- .1. = ( 1r ` W ) $.
+    pow2wel.l $e |- .< = ( lt ` W ) $.
+    pow2wel.v $e |- .|| = ( ||w ` W ) $.
+    pow2wel.s $e |- ( ph -> W e. SRing ) $.
+    pow2wel.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       is a power of two exactly when it is above zero and all its divisors
+       above one are even, see ~ df-pow2w .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wel $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) <-> ( .0. .< X
+        /\ A. y e. B ( ( .1. .< y /\ y .|| X ) -> ( .1. .+ .1. ) .|| y ) ) ) )
+        $=
+      ( wcel wa cpow2w cfv vx cv wbr co wi wral crab csrg wceq simpl syl
+      pow2wval eleq2d wb simpr eqidd id breq12d biidd anbi12d imbi12d ralbidv
+      elrab3 bitrd ) AICTZUAZIHUBUCZTIJUDUEZFUFZGBUEZFUFZVMVKDUFZUAZGGEUGVMDUFZ
+      UHZBCUIZUAZUDCUJZTZJIFUFZVNVMIDUFZUAZVQUHZBCUIZUAZVIVJWAIVIHUKTZVJWAULVIA
+      WIAVHUMRUNUDBCDEFGUKHJLMNOPQUOUNUPVIVHWBWHUQAVHURVTWHUDICVKIULZVLWCVSWGWJ
+      JJVKIFWJJUSWJUTZVAWJVRWFBCWJVPWEVQVQWJVNVNVOWDWJVNVBWJVMVMVKIDWJVMUSWKVAV
+      CWJVQVBVDVEVCVFUNVG $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .|| $.
+    primewgt1.b $e |- B = ( Base ` W ) $.
+    primewgt1.o $e |- .1. = ( 1r ` W ) $.
+    primewgt1.l $e |- .< = ( lt ` W ) $.
+    primewgt1.v $e |- .|| = ( ||w ` W ) $.
+    primewgt1.s $e |- ( ph -> W e. SRing ) $.
+    primewgt1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a prime
+       element is above one.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    primewgt1 $p |- ( ( ph /\ X e. B ) -> ( X e. ( Primew ` W ) -> .1. .< X
+        ) ) $=
+      ( wcel wa cprimew cfv wbr vy cv wceq wo wi wral simpr wb simpl adantr
+      primewel syl2anc mpbid simpld ex ) AGBOZPZGFQROZEGDSZUPUQPZURTUAZGCSUTEUB
+      UTGUBUCUDTBUEZUSUQURVAPZUPUQUFUSAUOUQVBUGUPAUQAUOUHUIUPUOUQAUOUFUIATBCDEF
+      GHIJKLMNUJUKULUMUN $.
+  $}
+
+  ${
+    $d p W $.
+    primewpos.b $e |- B = ( Base ` W ) $.
+    primewpos.z $e |- .0. = ( 0g ` W ) $.
+    primewpos.o $e |- .1. = ( 1r ` W ) $.
+    primewpos.l $e |- .< = ( lt ` W ) $.
+    primewpos.v $e |- .|| = ( ||w ` W ) $.
+    primewpos.s $e |- ( ph -> W e. SRing ) $.
+    primewpos.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a prime
+       element is above zero.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    primewpos $p |- ( ( ph /\ X e. B ) -> ( X e. ( Primew ` W ) -> .0. .< X
+        ) ) $=
+      ( wcel wa cprimew cfv wbr cv cmodn cpamn wral csrg simpl adantr syl
+      srg0cl isigma1npamnd jca pamnm0lt1 simpr wi primewgt1 syl2anc mpd w3a
+      srgidcl 3jca pamnmlttr ex ) AGBQZRZGFSTQZHGDUAZVEVFRZHEDUAZEGDUAZRZVGVHVI
+      VJVHHBQZFIUBUCUAIUDUEZRZVIVHVLVMVHFUFQZVLVHAVOVEAVFAVDUGUHZOUIZBFHJKUJUIZ
+      VHAVMVPAFIPUKUIULZBDEFHIJKLMUMUIVHVFVJVEVFUNVHAVDVFVJUOVPVEVDVFAVDUNUHZAB
+      CDEFGIJLMNOPUPUQURULVHVNVLEBQZVDUSVKVGUOVSVHVLWAVDVRVHVOWAVQBFEJLUTUIVTVA
+      BDFHEHGIJKMVBUQURVC $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y Y $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .|| $.
+    primewdvds.b $e |- B = ( Base ` W ) $.
+    primewdvds.o $e |- .1. = ( 1r ` W ) $.
+    primewdvds.l $e |- .< = ( lt ` W ) $.
+    primewdvds.v $e |- .|| = ( ||w ` W ) $.
+    primewdvds.s $e |- ( ph -> W e. SRing ) $.
+    primewdvds.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the only
+       divisors of a prime element are one and itself.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primewdvds $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X e. ( Primew ` W )
+        -> ( Y .|| X -> ( Y = .1. \/ Y = X ) ) ) ) $=
+      ( wcel w3a cprimew cfv wbr wceq wo wi wa vy cv wral simpr wb simp1 adantr
+      simp2 primewel syl2anc mpbid simprd simp3 id eqidd breq12d eqeq12d
+      orbi12d imbi12d rspcv syl mpd ex ) AGBPZHBPZQZGFRSPZHGCTZHEUAZHGUAZUBZUCZ
+      VJVKUDZUEUFZGCTZVREUAZVRGUAZUBZUCZUEBUGZVPVQEGDTZWDVQVKWEWDUDZVJVKUHVQAVH
+      VKWFUIVJAVKAVHVIUJUKVJVHVKAVHVIULUKAUEBCDEFGIJKLMNOUMUNUOUPVQVIWDVPUCVJVI
+      VKAVHVIUQUKWCVPUEHBVRHUAZVSVLWBVOWGVRHGGCWGURZWGGUSZUTWGVTVMWAVNWGVRHEEWH
+      WGEUSVAWGVRHGGWHWIVAVBVCVDVEVFVG $.
+  $}
+
+  ${
+    $d p W $.
+    primewn1.b $e |- B = ( Base ` W ) $.
+    primewn1.z $e |- .0. = ( 0g ` W ) $.
+    primewn1.o $e |- .1. = ( 1r ` W ) $.
+    primewn1.l $e |- .< = ( lt ` W ) $.
+    primewn1.v $e |- .|| = ( ||w ` W ) $.
+    primewn1.s $e |- ( ph -> W e. SRing ) $.
+    primewn1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, one is not
+       a prime element.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    primewn1 $p |- ( ph -> -. .1. e. ( Primew ` W ) ) $=
+      ( cprimew cfv wcel wbr wa simpr wi id adantr csrg syl srgidcl primewgt1
+      syl2anc mpd cv cmodn cpamn wral wn srg0cl isigma1npamnd jca pamnmltirr
+      pm2.65da ) AEFPQRZEEDSZAVATZVAVBAVAUAVCAEBRZVAVBUBAAVAAUCUDZVCFUERZVDVCAV
+      FVENUFZBFEIKUGUFZABCDEFEHIKLMNOUHUIUJVCGBRZFHUKULSHUMUNZTVDVBUOVCVIVJVCVF
+      VIVGBFGIJUPUFVCAVJVEAFHOUQUFURVHBDFEGHIJLUSUIUT $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .<_ $.
+    $d y .|| $.
+    primew2.b $e |- B = ( Base ` W ) $.
+    primew2.p $e |- .+ = ( +g ` W ) $.
+    primew2.t $e |- .x. = ( .r ` W ) $.
+    primew2.z $e |- .0. = ( 0g ` W ) $.
+    primew2.o $e |- .1. = ( 1r ` W ) $.
+    primew2.l $e |- .< = ( lt ` W ) $.
+    primew2.e $e |- .<_ = ( <_w ` W ) $.
+    primew2.v $e |- .|| = ( ||w ` W ) $.
+    primew2.s $e |- ( ph -> W e. SRing ) $.
+    primew2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two is a
+       prime element.  Compare two__prime in the Foundation library, which
+       states the stronger property ~ dvdsw2mul .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primew2 $p |- ( ph -> ( .1. .+ .1. ) e. ( Primew ` W ) ) $=
+      ( co cprimew cfv wcel wbr vy cv wceq wo wi wral wa id csrg syl srgidcl
+      isigma1npamnd pamnoltp1 syl2anc adantr pamno2pos simpr breq1d mpbid wb
+      cmnd srgmnd mndcl syl3anc dvdswzero breqtrd cmodn cpamn wn srg0cl jca
+      pamnmltirr pm2.21dd w3o dvdswle mpd lewb pamnole2 3orass sylib mpjaodan
+      ex ralrimiva primewel mpbird ) AGGDUBZIUCUDUEZGWLEUFZUGUHZWLCUFZWOGUIZWOW
+      LUIZUJZUKZUGBULZUMZAWNXAAAGBUEZWNAUNZAIUOUEZXCAAXEXDTUPZBIGLPUQUPZABDEGIG
+      JKLMOPQTAIKUAURZUSUTAWTUGBAWOBUEZUMZWPWSXJWPUMZWOJUIZWSWSXKXLUMZJJEUFZWSX
+      MJWLJEXKJWLEUFZXLXKAXOXJAWPAAXIXDVAVAZABDEGIJKLMOPQTXHVBUPZVAXMJWLCUFZWLJ
+      UIZXMWPXRXKWPXLXJWPVCZVAXMWOJWLCXKXLVCVDVEXMAWLBUEZXRXSVFXKAXLXPVAZXKYAXL
+      XJYAWPAYAXIAIVGUEZXCXCYAAXEYCXFIVHUPXGXGBDIGGLMVIVJZVAVAZVAABCFIWLJKLNOST
+      XHVKUTVEVLXMJBUEZIKUHVMUFKVNULZUMYFXNVOXMYFYGXMXEYFXKXEXLXJXEWPAXEXIXFVAV
+      AVABIJLOVPUPZXMAYGYBXHUPVQYHBEIJJKLOQVRUTVSXKWSVCXKXLWQWRVTZXLWSUJXKWOWLE
+      UFWRUJZYIXKWOWLHUFZYJXKWPYKXTXKXOWPYKUKZXQXKAXIYAXOYLUKXPXJXIWPAXIVCVAZYE
+      ABCDEFGHIWOWLJKLMNOPQRSTXHWAVJWBWBXKAXIYAYKYJVFXPYMYEABEHIWOWLKLQRTXHWCVJ
+      VEXKAXIYJYIVFXPYMABDEGIWOJKLMOPQTXHWDUTVEXLWQWRWEWFWGWHWIVQAAYAWMXBVFXDYD
+      AUGBCEGIWLKLPQSTUAWJUTWK $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .|| $.
+    pow2wpos.b $e |- B = ( Base ` W ) $.
+    pow2wpos.p $e |- .+ = ( +g ` W ) $.
+    pow2wpos.z $e |- .0. = ( 0g ` W ) $.
+    pow2wpos.o $e |- .1. = ( 1r ` W ) $.
+    pow2wpos.l $e |- .< = ( lt ` W ) $.
+    pow2wpos.v $e |- .|| = ( ||w ` W ) $.
+    pow2wpos.s $e |- ( ph -> W e. SRing ) $.
+    pow2wpos.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two is above zero.  Ported from theorem "Pow2.pos" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wpos $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> .0. .< X )
+        ) $=
+      ( wcel wa cpow2w cfv wbr vy cv co wi wral simpr wb simpl adantr pow2wel
+      syl2anc mpbid simpld ex ) AHBSZTZHGUAUBSZIHEUCZUSUTTZVAFUDUEZEUCVCHCUCTFF
+      DUFVCCUCUGUDBUHZVBUTVAVDTZUSUTUIVBAURUTVEUJUSAUTAURUKULUSURUTAURUIULAUDBC
+      DEFGHIJKLMNOPQRUMUNUOUPUQ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y Y $.
+    $d y .+ $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .|| $.
+    pow2wdvds.b $e |- B = ( Base ` W ) $.
+    pow2wdvds.p $e |- .+ = ( +g ` W ) $.
+    pow2wdvds.z $e |- .0. = ( 0g ` W ) $.
+    pow2wdvds.o $e |- .1. = ( 1r ` W ) $.
+    pow2wdvds.l $e |- .< = ( lt ` W ) $.
+    pow2wdvds.v $e |- .|| = ( ||w ` W ) $.
+    pow2wdvds.s $e |- ( ph -> W e. SRing ) $.
+    pow2wdvds.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       divisor above one of a power of two is even.  This is Pow2.dvd in the
+       Foundation library without its bound on the divisor.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wdvds $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X e. ( Pow2w ` W ) ->
+        ( ( .1. .< Y /\ Y .|| X ) -> ( .1. .+ .1. ) .|| Y ) ) ) $=
+      ( wcel w3a cpow2w cfv wbr wa co wi vy cv wral simpr wb simp1 adantr simp2
+      pow2wel syl2anc mpbid simprd simp3 wceq eqidd id breq12d anbi12d imbi12d
+      rspcv syl mpd ex ) AHBTZIBTZUAZHGUBUCTZFIEUDZIHCUDZUEZFFDUFZICUDZUGZVMVNU
+      EZFUHUIZEUDZWBHCUDZUEZVRWBCUDZUGZUHBUJZVTWAJHEUDZWHWAVNWIWHUEZVMVNUKWAAVK
+      VNWJULVMAVNAVKVLUMUNVMVKVNAVKVLUOUNAUHBCDEFGHJKLMNOPQRSUPUQURUSWAVLWHVTUG
+      VMVLVNAVKVLUTUNWGVTUHIBWBIVAZWEVQWFVSWKWCVOWDVPWKFFWBIEWKFVBWKVCZVDWKWBIH
+      HCWLWKHVBVDVEWKVRVRWBICWKVRVBWLVDVFVGVHVIVJ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .<_ $.
+    $d y .|| $.
+    pow2w1.b $e |- B = ( Base ` W ) $.
+    pow2w1.p $e |- .+ = ( +g ` W ) $.
+    pow2w1.t $e |- .x. = ( .r ` W ) $.
+    pow2w1.z $e |- .0. = ( 0g ` W ) $.
+    pow2w1.o $e |- .1. = ( 1r ` W ) $.
+    pow2w1.l $e |- .< = ( lt ` W ) $.
+    pow2w1.e $e |- .<_ = ( <_w ` W ) $.
+    pow2w1.v $e |- .|| = ( ||w ` W ) $.
+    pow2w1.s $e |- ( ph -> W e. SRing ) $.
+    pow2w1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, one is a
+       power of two.  Ported from theorem "pow2__one" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2w1 $p |- ( ph -> .1. e. ( Pow2w ` W ) ) $=
+      ( cpow2w cfv wcel wbr vy cv wa co wi wral cmodn cpamn csrg id syl srg0cl
+      isigma1npamnd jca pamnm0lt1 simpr simpld wceq simprd wb adantr dvdsw1
+      syl2anc mpbid breqtrd wn srgidcl pamnmltirr pm2.21dd ex ralrimiva pow2wel
+      mpbird ) AGIUBUCUDZJGEUEZGUFUGZEUEZWAGCUEZUHZGGDUIWACUEZUJZUFBUKZUHZAVTWG
+      AJBUDZIKUGULUEKUMUKZUHZVTAWIWJAIUNUDZWIAAWLAUOZTUPZBIJLOUQUPAAWJWMAIKUAUR
+      ZUPUSZBEGIJKLOPQUTUPAWFUFBAWABUDZUHZWDWEWRWDUHZGGEUEZWEWSGWAGEWSWBWCWRWDV
+      AZVBWSWCWAGVCZWSWBWCXAVDWSAWQWCXBVEWRAWDAAWQWMVFVFWRWQWDAWQVAVFABCDEFGHIW
+      AJKLMNOPQRSTWOVGVHVIVJWSWKGBUDZWTVKWRWKWDAWKWQWPVFVFWRXCWDAXCWQAWLXCWNBIG
+      LPVLUPZVFVFBEIGJKLOQVMVHVNVOVPUSAAXCVSWHVEWMXDAUFBCDEGIGJKLMOPQSTUAVQVHVR
+      $.
+  $}
+
+  ${
+    $d p W $.
+    pow2wn0.b $e |- B = ( Base ` W ) $.
+    pow2wn0.p $e |- .+ = ( +g ` W ) $.
+    pow2wn0.z $e |- .0. = ( 0g ` W ) $.
+    pow2wn0.o $e |- .1. = ( 1r ` W ) $.
+    pow2wn0.l $e |- .< = ( lt ` W ) $.
+    pow2wn0.v $e |- .|| = ( ||w ` W ) $.
+    pow2wn0.s $e |- ( ph -> W e. SRing ) $.
+    pow2wn0.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, zero is
+       not a power of two.  Ported from theorem "not__pow2__zero" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wn0 $p |- ( ph -> -. .0. e. ( Pow2w ` W ) ) $=
+      ( cpow2w cfv wcel wbr wa simpr wi id adantr csrg syl srg0cl pow2wpos
+      syl2anc mpd cv cmodn cpamn wral wn isigma1npamnd jca pamnmltirr pm2.65da
+      ) AHGRSTZHHEUAZAVBUBZVBVCAVBUCVDAHBTZVBVCUDAAVBAUEUFZVDGUGTZVEVDAVGVFPUHB
+      GHJLUIUHZABCDEFGHHIJKLMNOPQUJUKULVDVEGIUMUNUAIUOUPZUBVEVCUQVDVEVIVHVDAVIV
+      FAGIQURUHUSVHBEGHHIJLNUTUKVA $.
+  $}
+
+  ${
+    $d p W $.
+    pow2w2dvds.b $e |- B = ( Base ` W ) $.
+    pow2w2dvds.p $e |- .+ = ( +g ` W ) $.
+    pow2w2dvds.t $e |- .x. = ( .r ` W ) $.
+    pow2w2dvds.z $e |- .0. = ( 0g ` W ) $.
+    pow2w2dvds.o $e |- .1. = ( 1r ` W ) $.
+    pow2w2dvds.l $e |- .< = ( lt ` W ) $.
+    pow2w2dvds.v $e |- .|| = ( ||w ` W ) $.
+    pow2w2dvds.s $e |- ( ph -> W e. SRing ) $.
+    pow2w2dvds.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two above one is even.  Ported from theorem "Pow2.two__dvd" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2w2dvds $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> ( .1. .<
+        X -> ( .1. .+ .1. ) .|| X ) ) ) $=
+      ( wcel wa cpow2w cfv wbr co wi simpr simpl adantr isigma1npamnd dvdswid
+      syl2anc jca pow2wdvds syl3anc mpd ex ) AIBUAZUBZIHUCUDUAZGIEUEZGGDUFICUEZ
+      UGUTVAUBZVBVCVDVBUBZVBIICUEZUBZVCVEVBVFVDVBUHVEAUSVFVDAVBUTAVAAUSUIUJUJZV
+      DUSVBUTUSVAAUSUHUJUJZABCFGHIJKLNOPRSAHKTUKULUMUNVEVAVGVCUGZVDVAVBUTVAUHUJ
+      VEAUSUSVAVJUGVHVIVIABCDEGHIIJKLMOPQRSTUOUPUQUQURUR $.
+  $}
+
+  ${
+    $d p W $.
+    pow2w2dvds2.b $e |- B = ( Base ` W ) $.
+    pow2w2dvds2.p $e |- .+ = ( +g ` W ) $.
+    pow2w2dvds2.t $e |- .x. = ( .r ` W ) $.
+    pow2w2dvds2.z $e |- .0. = ( 0g ` W ) $.
+    pow2w2dvds2.o $e |- .1. = ( 1r ` W ) $.
+    pow2w2dvds2.l $e |- .< = ( lt ` W ) $.
+    pow2w2dvds2.v $e |- .|| = ( ||w ` W ) $.
+    pow2w2dvds2.s $e |- ( ph -> W e. SRing ) $.
+    pow2w2dvds2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two other than one is even.  Ported from theorem "Pow2.two__dvd'" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2w2dvds2 $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> ( X =/=
+        .1. -> ( .1. .+ .1. ) .|| X ) ) ) $=
+      ( wcel wa cpow2w cfv wne co wbr wi wceq wn simpr necomd neneqd wo adantr
+      simpl pow2wpos syl2anc mpd wb isigma1npamnd pamnopos1le mpbid orcomd ord
+      pow2w2dvds ex ) AIBUAZUBZIHUCUDUAZIGUEZGGDUFICUGZUHVIVJUBZVKVLVMVKUBZGIEU
+      GZVLVNGIUIZUJVOVNGIVNIGVMVKUKULUMVNVPVOVNVOVPVNJIEUGZVOVPUNZVNVJVQVMVJVKV
+      IVJUKUOZVNAVHVJVQUHVMAVKVIAVJAVHUPUOUOZVMVHVKVIVHVJAVHUKUOUOZABCDEGHIJKLM
+      OPQRSTUQURUSVNAVHVQVRUTVTWAABDEGHIJKLMOPQSAHKTVAVBURVCVDVEUSVNVJVOVLUHZVS
+      VNAVHVJWBUHVTWAABCDEFGHIJKLMNOPQRSTVFURUSUSVGVG $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y Y $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .|| $.
+    pow2wdvdsb.b $e |- B = ( Base ` W ) $.
+    pow2wdvdsb.p $e |- .+ = ( +g ` W ) $.
+    pow2wdvdsb.t $e |- .x. = ( .r ` W ) $.
+    pow2wdvdsb.z $e |- .0. = ( 0g ` W ) $.
+    pow2wdvdsb.o $e |- .1. = ( 1r ` W ) $.
+    pow2wdvdsb.l $e |- .< = ( lt ` W ) $.
+    pow2wdvdsb.v $e |- .|| = ( ||w ` W ) $.
+    pow2wdvdsb.s $e |- ( ph -> W e. SRing ) $.
+    pow2wdvdsb.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a divisor
+       of a power of two is a power of two.  Ported from theorem "Pow2.of__dvd"
+       in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wdvdsb $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y .|| X -> ( X e. (
+        Pow2w ` W ) -> Y e. ( Pow2w ` W ) ) ) ) $=
+      ( wcel w3a wbr cpow2w cfv wi wa vy cv co wral wne wceq simpr simp1 adantr
+      simp2 pow2wpos syl2anc mpd breq1d mpbid wb isigma1npamnd dvdswzero
+      breqtrd cmodn cpamn wn csrg syl srg0cl jca pamnmltirr pm2.65da neqned
+      simp3 pamno0lt mpbird simpld simprd 3jca dvdswtr pow2wdvds syl3anc ex
+      ralrimiva pow2wel ) AIBUBZJBUBZUCZJICUDZIHUEUFZUBZJWNUBZUGWLWMUHZWOWPWQWO
+      UHZWPKJEUDZGUIUJZEUDZWTJCUDZUHZGGDUKWTCUDZUGZUIBULZUHZWRWSXFWRWSJKUMZWRJK
+      WRJKUNZKKEUDZWRXIUHZKIKEWRKIEUDZXIWRWOXLWQWOUOZWRAWJWOXLUGWQAWOWLAWMAWJWK
+      UPUQUQZWQWJWOWLWJWMAWJWKURUQUQZABCDEGHIKLMNPQRSTUAUSUTVAUQXKKICUDZIKUNZXK
+      WMXPWRWMXIWQWMWOWLWMUOUQZUQXKJKICWRXIUOVBVCXKAWJXPXQVDWRAXIXNUQZWRWJXIXOU
+      QABCFHIKLMOPSTAHLUAVEZVFUTVCVGXKKBUBZHLUJVHUDLVIULZUHYAXJVJXKYAYBXKHVKUBZ
+      YAXKAYCXSTVLBHKMPVMVLZXKAYBXSXTVLVNYDBEHKKLMPRVOUTVPVQWRAWKWSXHVDXNWQWKWO
+      WLWKWMAWJWKVRUQUQZABEHJKLMPRTXTVSUTVTWRXEUIBWRWTBUBZUHZXCXDYGXCUHZXAWTICU
+      DZUHZXDYHXAYIYHXAXBYGXCUOZWAYHXBWMUHZYIYHXBWMYHXAXBYKWBYGWMXCWRWMYFXRUQUQ
+      VNYHAYFWKWJUCYLYIUGYGAXCWRAYFXNUQUQZYHYFWKWJYGYFXCWRYFUOUQZYGWKXCWRWKYFYE
+      UQUQYGWJXCWRWJYFXOUQUQZWCABCFHWTJKILMOPSTXTWDUTVAVNYHWOYJXDUGZYGWOXCWRWOY
+      FXMUQUQYHAWJYFWOYPUGYMYOYNABCDEGHIWTKLMNPQRSTUAWEWFVAVAWGWHVNWRAWKWPXGVDX
+      NYEAUIBCDEGHJKLMNPQRSTUAWIUTVTWGWG $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .x. $.
+    $d z .0. $.
+    $d z .1. $.
+    $d z .< $.
+    $d z .<_ $.
+    $d z .- $.
+    $d z .|| $.
+    $d z ./ $.
+    $d z .* $.
+    dvdsw2dvd.b $e |- B = ( Base ` W ) $.
+    dvdsw2dvd.p $e |- .+ = ( +g ` W ) $.
+    dvdsw2dvd.t $e |- .x. = ( .r ` W ) $.
+    dvdsw2dvd.z $e |- .0. = ( 0g ` W ) $.
+    dvdsw2dvd.o $e |- .1. = ( 1r ` W ) $.
+    dvdsw2dvd.l $e |- .< = ( lt ` W ) $.
+    dvdsw2dvd.e $e |- .<_ = ( <_w ` W ) $.
+    dvdsw2dvd.d $e |- .- = ( -w ` W ) $.
+    dvdsw2dvd.v $e |- .|| = ( ||w ` W ) $.
+    dvdsw2dvd.q $e |- ./ = ( /w ` W ) $.
+    dvdsw2dvd.r $e |- .* = ( modw ` W ) $.
+    dvdsw2dvd.s $e |- ( ph -> W e. SRing ) $.
+    dvdsw2dvd.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a divisor
+       of twice ` X ` is even or divides ` X ` .  This is
+       Prime.left__dvd__or__dvd__right__of__dvd__mul for the prime two, used in
+       the Foundation library through two__prime.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2dvd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y .|| ( ( .1. .+ .1.
+        ) .x. X ) -> ( ( .1. .+ .1. ) .|| Y \/ Y .|| X ) ) ) $=
+      ( wcel w3a co wbr wo wa wn simpr orcd vz cv wceq wrex adantr wb simp1
+      simp3 csrg syl cmnd srgmnd srgidcl mndcl syl3anc simp2 srgcl
+      isigma1npamnd dvdswb mpbid divwcl dvdswmulr cmodn cpamn wral srg0cl jca
+      3jca pamnmmulass syl2anc pamnmmulcom oveq1d eqtr3d breqtrrd dvdsw2mul ord
+      mpd dvdsw2b oveq2d eqtr4d eqtrd wi pamno2pos pamnomulcan2 breqtrd olcd ex
+      rexlimdva exmidd mpjaodan ) AMBUJZNBUJZUKZNHHEULZMGULZCUMZXLNCUMZNMCUMZUN
+      ZXKXNUOZXOXQXOUPZXRXOUOXOXPXRXOUQURXRXSUOZNUSUTZGULZXMVAZUSBVBZXQXTXNYDXR
+      XNXSXKXNUQVCXTAXJXMBUJZXNYDVDXRAXSXKAXNAXIXJVEZVCVCZXRXJXSXKXJXNAXIXJVFVC
+      VCZXRYEXSXKYEXNXKLVGUJZXLBUJZXIYEXKAYIYFUHVHZXKLVIUJZHBUJZYMYJXKYIYLYKLVJ
+      VHXKYIYMYKBLHQUAVKVHZYNBELHHQRVLVMZAXIXJVNZBLGXLMQSVOVMVCVCAUSBCGLNXMPQSU
+      EUHALPUIVPZVQVMVRXTYCXQUSBXTYABUJZUOZYCXQYSYCUOZXPXOYTNNYAXLDULZGULZMCYTA
+      XJUUABUJZNUUBCUMYSAYCXTAYRYGVCVCZYSXJYCXTXJYRYHVCVCZYTAYRYJUUCUUDYSYRYCXT
+      YRUQVCZYSYJYCXTYJYRXRYJXSXKYJXNYOVCVCVCVCZABDEFGHJLYAXLOPQRSTUAUBUCUFUHUI
+      VSVMZABCGLNUUAPQSUEUHYQVTVMYTXLUUBGULZXMVAZUUBMVAZYTUUIYBXMYTUUINXLUUAGUL
+      ZGULZYBYTXLNGULZUUAGULZUUIUUMYTOBUJZLPUTWAUMPWBWCZUOZYJXJUUCUKUUOUUIVAYTU
+      UPUUQYTYIUUPYSYIYCXTYIYRXRYIXSXKYIXNYKVCVCVCVCZBLOQTWDVHYTAUUQUUDYQVHWEZY
+      TYJXJUUCUUGUUEUUHWFBGLXLNOUUAPQSTWGWHYTNXLGULZUUAGULZUUOUUMYTUVAUUNUUAGYT
+      UURXJYJUOUVAUUNVAUUTYTXJYJUUEUUGWEBGLNXLOPQSTWIWHWJYTUURXJYJUUCUKUVBUUMVA
+      UUTYTXJYJUUCUUEUUGUUHWFBGLNXLOUUAPQSTWGWHWKWKYTYAUULNGYTXLYACUMZYAUULVAZY
+      TXSUVCYSXSYCXTXSYRXRXSUQVCVCYTXOUVCYTXLYBCUMZXOUVCUNZYTXLXMYBCYTAYJXIXLXM
+      CUMUUDUUGYSXIYCXTXIYRXRXIXSXKXIXNYPVCVCVCVCZABCGLXLMPQSUEUHYQVTVMYSYCUQZW
+      LYTAXJYRUVEUVFVDUUDUUEUUFABCDEFGHIJKLNYAOPQRSTUAUBUCUDUEUFUGUHUIWMVMVRWNW
+      OYTAYRUVCUVDVDUUDUUFABCDEFGHJLYAOPQRSTUAUBUCUEUFUHUIWPWHVRWQWRUVHWSYTOXLF
+      UMZUUJUUKWTZYTAUVIUUDABEFHLOPQRTUAUBUHYQXAVHYTAUUBBUJZXIYJUKUVIUVJWTUUDYT
+      UVKXIYJYTYIXJUUCUVKUUSUUEUUHBLGNUUAQSVOVMUVGUUGWFABFGLUUBMOXLPQSTUBUHYQXB
+      WHWOWOXCXDXEXFWOXRXOXGXHXE $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .<_ $.
+    $d y .- $.
+    $d y .|| $.
+    $d y ./ $.
+    $d y .* $.
+    pow2wmul2.b $e |- B = ( Base ` W ) $.
+    pow2wmul2.p $e |- .+ = ( +g ` W ) $.
+    pow2wmul2.t $e |- .x. = ( .r ` W ) $.
+    pow2wmul2.z $e |- .0. = ( 0g ` W ) $.
+    pow2wmul2.o $e |- .1. = ( 1r ` W ) $.
+    pow2wmul2.l $e |- .< = ( lt ` W ) $.
+    pow2wmul2.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wmul2.d $e |- .- = ( -w ` W ) $.
+    pow2wmul2.v $e |- .|| = ( ||w ` W ) $.
+    pow2wmul2.q $e |- ./ = ( /w ` W ) $.
+    pow2wmul2.r $e |- .* = ( modw ` W ) $.
+    pow2wmul2.s $e |- ( ph -> W e. SRing ) $.
+    pow2wmul2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, twice an
+       element is a power of two exactly when the element is.  Ported from
+       theorem "pow2__mul__two" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wmul2 $p |- ( ( ph /\ X e. B ) -> ( ( ( .1. .+ .1. ) .x. X ) e. (
+        Pow2w ` W ) <-> X e. ( Pow2w ` W ) ) ) $=
+      ( wcel wa co cpow2w cfv wbr wi simpl simpr cmnd csrg syl srgmnd srgidcl
+      mndcl syl3anc isigma1npamnd dvdswmull srgcl pow2wdvdsb mpd vy cv wral
+      adantr pamno2pos pow2wpos syl2anc jca pamnomulpos simpld pow2wdvds wo
+      simprd dvdsw2dvd mpjaodan ex ralrimiva wb pow2wel mpbird impbid ) AMBUIZU
+      JZHHEUKZMGUKZLULUMZUIZMWOUIZWLMWNCUNZWPWQUOZWLAWKWMBUIZWRAWKUPZAWKUQZWLLU
+      RUIZHBUIZXDWTWLLUSUIZXCWLAXEXAUGUTZLVAUTWLXEXDXFBLHPTVBUTZXGBELHHPQVCVDZA
+      BCGLMWMNOPRSUDUGALOUHVEZVFVDWLAWNBUIZWKWRWSUOXAWLXEWTWKXJXFXHXBBLGWMMPRVG
+      VDZXBABCEFGHLWNMNOPQRSTUAUDUGUHVHVDVIWLWQWPWLWQUJZWPNWNFUNZHVJVKZFUNZXNWN
+      CUNZUJZWMXNCUNZUOZVJBVLZUJZXLXMXTXLNWMFUNZNMFUNZUJZXMXLYBYCXLAYBWLAWQXAVM
+      ZABEFHLNOPQSTUAUGXIVNUTXLWQYCWLWQUQZXLAWKWQYCUOYEWLWKWQXBVMZABCEFHLMNOPQS
+      TUAUDUGUHVOVPVIVQXLAWTWKYDXMUOYEWLWTWQXHVMYGABFGLWMMNOPRSUAUGXIVRVDVIXLXS
+      VJBXLXNBUIZUJZXQXRYIXQUJZXRXRXNMCUNZYJXRUQYJYKUJZXOYKUJZXRYLXOYKYJXOYKYJX
+      OXPYIXQUQZVSVMYJYKUQVQYLWQYMXRUOZYJWQYKYIWQXQXLWQYHYFVMVMVMYLAWKYHWQYOUOY
+      JAYKYIAXQXLAYHYEVMVMZVMYJWKYKYIWKXQXLWKYHYGVMVMZVMYJYHYKYIYHXQXLYHUQVMZVM
+      ABCEFHLMXNNOPQSTUAUDUGUHVTVDVIVIYJXPXRYKWAZYJXOXPYNWBYJAWKYHXPYSUOYPYQYRA
+      BCDEFGHIJKLMXNNOPQRSTUAUBUCUDUEUFUGUHWCVDVIWDWEWFVQXLAXJWPYAWGYEWLXJWQXKV
+      MAVJBCEFHLWNNOPQSTUAUDUGUHWHVPWIWEWJ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y Y $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .|| $.
+    primewdvds2.b $e |- B = ( Base ` W ) $.
+    primewdvds2.z $e |- .0. = ( 0g ` W ) $.
+    primewdvds2.o $e |- .1. = ( 1r ` W ) $.
+    primewdvds2.l $e |- .< = ( lt ` W ) $.
+    primewdvds2.v $e |- .|| = ( ||w ` W ) $.
+    primewdvds2.s $e |- ( ph -> W e. SRing ) $.
+    primewdvds2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a divisor
+       above one of a prime element is the element itself.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primewdvds2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X e. ( Primew ` W )
+        -> ( ( Y .|| X /\ .1. .< Y ) -> Y = X ) ) ) $=
+      ( wcel w3a cprimew cfv wbr wa wceq wi wn wne simpr simprd simp1 adantr
+      csrg syl srgidcl simp3 isigma1npamnd pamnoltne syl3anc mpd necomd neneqd
+      wo simpld simp2 primewdvds ord ex ) AGBRZHBRZSZGFTUARZHGCUBZEHDUBZUCZHGUD
+      ZUEVJVKUCZVNVOVPVNUCZHEUDZUFVOVQHEVQEHVQVMEHUGZVQVLVMVPVNUHZUIVQAEBRZVIVM
+      VSUEVPAVNVJAVKAVHVIUJUKUKZVQFULRZWAVQAWCWBPUMBFEKMUNUMVPVIVNVJVIVKAVHVIUO
+      UKUKZABDFEHIJKLNPAFJQUPUQURUSUTVAVQVRVOVQVLVRVOVBZVQVLVMVTVCVQVKVLWEUEZVP
+      VKVNVJVKUHUKVQAVHVIVKWFUEWBVPVHVNVJVHVKAVHVIVDUKUKWDABCDEFGHJKMNOPQVEURUS
+      USVFUSVGVG $.
+  $}
+
+  ${
+    $d p W $.
+    pow2wmul4.b $e |- B = ( Base ` W ) $.
+    pow2wmul4.p $e |- .+ = ( +g ` W ) $.
+    pow2wmul4.t $e |- .x. = ( .r ` W ) $.
+    pow2wmul4.z $e |- .0. = ( 0g ` W ) $.
+    pow2wmul4.o $e |- .1. = ( 1r ` W ) $.
+    pow2wmul4.l $e |- .< = ( lt ` W ) $.
+    pow2wmul4.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wmul4.d $e |- .- = ( -w ` W ) $.
+    pow2wmul4.v $e |- .|| = ( ||w ` W ) $.
+    pow2wmul4.q $e |- ./ = ( /w ` W ) $.
+    pow2wmul4.r $e |- .* = ( modw ` W ) $.
+    pow2wmul4.s $e |- ( ph -> W e. SRing ) $.
+    pow2wmul4.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, four times
+       an element is a power of two exactly when the element is.  Ported from
+       theorem "pow2__mul__four" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wmul4 $p |- ( ( ph /\ X e. B ) -> ( ( ( ( .1. .+ .1. ) .x. ( .1. .+
+        .1. ) ) .x. X ) e. ( Pow2w ` W ) <-> X e. ( Pow2w ` W ) ) ) $=
+      ( wcel wa co cpow2w cfv cv cmodn wbr cpamn wral w3a wceq csrg simpl syl
+      srg0cl isigma1npamnd jca cmnd srgmnd srgidcl mndcl syl3anc simpr 3jca
+      pamnmmulass syl2anc eleq1d wb srgcl pow2wmul2 3bitrd ) AMBUIZUJZHHEUKZWCG
+      UKMGUKZLULUMZUIWCWCMGUKZGUKZWEUIZWFWEUIZMWEUIZWBWDWGWEWBNBUIZLOUNUOUPOUQU
+      RZUJWCBUIZWMWAUSWDWGUTWBWKWLWBLVAUIZWKWBAWNAWAVBZUGVCZBLNPSVDVCWBAWLWOALO
+      UHVEVCVFWBWMWMWAWBLVGUIZHBUIZWRWMWBWNWQWPLVHVCWBWNWRWPBLHPTVIVCZWSBELHHPQ
+      VJVKZWTAWAVLZVMBGLWCWCNMOPRSVNVOVPWBAWFBUIZWHWIVQWOWBWNWMWAXBWPWTXABLGWCM
+      PRVRVKABCDEFGHIJKLWFNOPQRSTUAUBUCUDUEUFUGUHVSVOWBAWAWIWJVQWOXAABCDEFGHIJK
+      LMNOPQRSTUAUBUCUDUEUFUGUHVSVOVT $.
+  $}
+
+  ${
+    $d p W $.
+    pow2w2.b $e |- B = ( Base ` W ) $.
+    pow2w2.p $e |- .+ = ( +g ` W ) $.
+    pow2w2.t $e |- .x. = ( .r ` W ) $.
+    pow2w2.z $e |- .0. = ( 0g ` W ) $.
+    pow2w2.o $e |- .1. = ( 1r ` W ) $.
+    pow2w2.l $e |- .< = ( lt ` W ) $.
+    pow2w2.e $e |- .<_ = ( <_w ` W ) $.
+    pow2w2.d $e |- .- = ( -w ` W ) $.
+    pow2w2.v $e |- .|| = ( ||w ` W ) $.
+    pow2w2.q $e |- ./ = ( /w ` W ) $.
+    pow2w2.r $e |- .* = ( modw ` W ) $.
+    pow2w2.s $e |- ( ph -> W e. SRing ) $.
+    pow2w2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two is a
+       power of two.  Ported from theorem "pow2__two" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2w2 $p |- ( ph -> ( .1. .+ .1. ) e. ( Pow2w ` W ) ) $=
+      ( co cpow2w cfv wcel id pow2w1 syl wb csrg srgidcl pow2wmul2 syl2anc
+      mpbird cv cmodn wbr cpamn wral wa wceq srg0cl isigma1npamnd jca cmnd
+      srgmnd mndcl syl3anc pamnmmul1 eleq1d mpbid ) AHHEUHZHGUHZLUIUJZUKZVRVTUK
+      AWAHVTUKZAAWBAULZABCEFGHJLMNOPQRSTUAUCUFUGUMUNAAHBUKZWAWBUOWCALUPUKZWDAAW
+      EWCUFUNZBLHOSUQUNZABCDEFGHIJKLHMNOPQRSTUAUBUCUDUEUFUGURUSUTAVSVRVTAMBUKZL
+      NVAVBVCNVDVEZVFVRBUKZVSVRVGAWHWIAWEWHWFBLMORVHUNAAWIWCALNUGVIUNVJALVKUKZW
+      DWDWJAWEWKWFLVLUNWGWGBELHHOPVMVNBGHLVRMNOQRSVOUSVPVQ $.
+  $}
+
+  ${
+    $d p W $.
+    pow2wmuldiv2.b $e |- B = ( Base ` W ) $.
+    pow2wmuldiv2.p $e |- .+ = ( +g ` W ) $.
+    pow2wmuldiv2.t $e |- .x. = ( .r ` W ) $.
+    pow2wmuldiv2.z $e |- .0. = ( 0g ` W ) $.
+    pow2wmuldiv2.o $e |- .1. = ( 1r ` W ) $.
+    pow2wmuldiv2.l $e |- .< = ( lt ` W ) $.
+    pow2wmuldiv2.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wmuldiv2.v $e |- .|| = ( ||w ` W ) $.
+    pow2wmuldiv2.q $e |- ./ = ( /w ` W ) $.
+    pow2wmuldiv2.s $e |- ( ph -> W e. SRing ) $.
+    pow2wmuldiv2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two other than one is twice its half.  Ported from theorem
+       "Pow2.two__mul__div__two" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wmuldiv2 $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> ( X
+        =/= .1. -> ( ( .1. .+ .1. ) .x. ( X ./ ( .1. .+ .1. ) ) ) = X ) ) ) $=
+      ( wcel wa cpow2w cfv wne co wceq wi wbr simpr adantr simpl pow2w2dvds2
+      syl2anc mpd wb dvdsw2b mpbid eqcomd ex ) AKBUEZUFZKJUGUHUEZKHUIZHHEUJZKVI
+      DUJGUJZKUKZULVFVGUFZVHVKVLVHUFZKVJVMVIKCUMZKVJUKZVMVHVNVLVHUNVMVGVHVNULZV
+      LVGVHVFVGUNUOVMAVEVGVPULVLAVHVFAVGAVEUPUOUOZVLVEVHVFVEVGAVEUNUOUOZABCEFGH
+      JKLMNOPQRSUAUCUDUQURUSUSVMAVEVNVOUTVQVRABCDEFGHIJKLMNOPQRSTUAUBUCUDVAURVB
+      VCVDVD $.
+  $}
+
+  ${
+    $d p W $.
+    pow2wdivmul2.b $e |- B = ( Base ` W ) $.
+    pow2wdivmul2.p $e |- .+ = ( +g ` W ) $.
+    pow2wdivmul2.t $e |- .x. = ( .r ` W ) $.
+    pow2wdivmul2.z $e |- .0. = ( 0g ` W ) $.
+    pow2wdivmul2.o $e |- .1. = ( 1r ` W ) $.
+    pow2wdivmul2.l $e |- .< = ( lt ` W ) $.
+    pow2wdivmul2.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wdivmul2.v $e |- .|| = ( ||w ` W ) $.
+    pow2wdivmul2.q $e |- ./ = ( /w ` W ) $.
+    pow2wdivmul2.s $e |- ( ph -> W e. SRing ) $.
+    pow2wdivmul2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two other than one is its half times two.  Ported from theorem
+       "Pow2.div__two__mul__two" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wdivmul2 $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> ( X
+        =/= .1. -> ( ( X ./ ( .1. .+ .1. ) ) .x. ( .1. .+ .1. ) ) = X ) ) ) $=
+      ( wcel wa cpow2w cfv wne co wceq wi wbr simpr adantr simpl pow2w2dvds2
+      syl2anc mpd wb dvdsw2b mpbid cv cmodn cpamn wral csrg syl srg0cl
+      isigma1npamnd jca cmnd srgmnd srgidcl mndcl syl3anc divwcl pamnmmulcom
+      eqtr4d eqcomd ex ) AKBUEZUFZKJUGUHUEZKHUIZKHHEUJZDUJZWFGUJZKUKZULWCWDUFZW
+      EWIWJWEUFZKWHWKKWFWGGUJZWHWKWFKCUMZKWLUKZWKWEWMWJWEUNWKWDWEWMULZWJWDWEWCW
+      DUNUOWKAWBWDWOULWJAWEWCAWDAWBUPUOUOZWJWBWEWCWBWDAWBUNUOUOZABCEFGHJKLMNOPQ
+      RSUAUCUDUQURUSUSWKAWBWMWNUTWPWQABCDEFGHIJKLMNOPQRSTUAUBUCUDVAURVBWKLBUEZJ
+      MVCVDUMMVEVFZUFWGBUEZWFBUEZUFWHWLUKWKWRWSWKJVGUEZWRWKAXBWPUCVHZBJLNQVIVHW
+      KAWSWPAJMUDVJVHVKWKWTXAWKAWBXAWTWPWQWKJVLUEZHBUEZXEXAWKXBXDXCJVMVHWKXBXEX
+      CBJHNRVNVHZXFBEJHHNOVOVPZABDEFGHIJKWFLMNOPQRSTUBUCUDVQVPXGVKBGJWGWFLMNPQV
+      RURVSVTWAWA $.
+  $}
+
+  ${
+    $d p W $.
+    pow2wdiv2.b $e |- B = ( Base ` W ) $.
+    pow2wdiv2.p $e |- .+ = ( +g ` W ) $.
+    pow2wdiv2.t $e |- .x. = ( .r ` W ) $.
+    pow2wdiv2.z $e |- .0. = ( 0g ` W ) $.
+    pow2wdiv2.o $e |- .1. = ( 1r ` W ) $.
+    pow2wdiv2.l $e |- .< = ( lt ` W ) $.
+    pow2wdiv2.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wdiv2.d $e |- .- = ( -w ` W ) $.
+    pow2wdiv2.v $e |- .|| = ( ||w ` W ) $.
+    pow2wdiv2.q $e |- ./ = ( /w ` W ) $.
+    pow2wdiv2.r $e |- .* = ( modw ` W ) $.
+    pow2wdiv2.s $e |- ( ph -> W e. SRing ) $.
+    pow2wdiv2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the half
+       of a power of two other than one is a power of two.  Ported from theorem
+       "Pow2.div__two" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wdiv2 $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> ( X =/=
+        .1. -> ( X ./ ( .1. .+ .1. ) ) e. ( Pow2w ` W ) ) ) ) $=
+      ( wcel wa cpow2w cfv wne co wi simpr adantr wbr wceq simpl pow2w2dvds2
+      syl2anc mpd wb dvdsw2b mpbid eleq1d cmnd csrg syl srgmnd srgidcl mndcl
+      syl3anc divwcl pow2wmul2 ex ) AMBUIZUJZMLUKULZUIZMHUMZMHHEUNZDUNZVTUIZUOV
+      SWAUJZWBWEWFWBUJZWCWDGUNZVTUIZWEWGWAWIWFWAWBVSWAUPUQZWGMWHVTWGWCMCURZMWHU
+      SZWGWBWKWFWBUPWGWAWBWKUOZWJWGAVRWAWMUOWFAWBVSAWAAVRUTUQUQZWFVRWBVSVRWAAVR
+      UPUQUQZABCEFGHLMNOPQRSTUAUDUGUHVAVBVCVCWGAVRWKWLVDWNWOABCDEFGHJLMNOPQRSTU
+      AUBUDUEUGUHVEVBVFVGVFWGAWDBUIZWIWEVDWNWGAVRWCBUIZWPWNWOWGLVHUIZHBUIZWSWQW
+      GLVIUIZWRWGAWTWNUGVJZLVKVJWGWTWSXABLHPTVLVJZXBBELHHPQVMVNABDEFGHJLMWCNOPQ
+      RSTUAUBUEUGUHVOVNABCDEFGHIJKLWDNOPQRSTUAUBUCUDUEUFUGUHVPVBVFVQVQ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .<_ $.
+    $d y .- $.
+    $d y .|| $.
+    $d y ./ $.
+    $d y .* $.
+    pow2welim.b $e |- B = ( Base ` W ) $.
+    pow2welim.p $e |- .+ = ( +g ` W ) $.
+    pow2welim.t $e |- .x. = ( .r ` W ) $.
+    pow2welim.z $e |- .0. = ( 0g ` W ) $.
+    pow2welim.o $e |- .1. = ( 1r ` W ) $.
+    pow2welim.l $e |- .< = ( lt ` W ) $.
+    pow2welim.e $e |- .<_ = ( <_w ` W ) $.
+    pow2welim.d $e |- .- = ( -w ` W ) $.
+    pow2welim.v $e |- .|| = ( ||w ` W ) $.
+    pow2welim.q $e |- ./ = ( /w ` W ) $.
+    pow2welim.r $e |- .* = ( modw ` W ) $.
+    pow2welim.s $e |- ( ph -> W e. SRing ) $.
+    pow2welim.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       is a power of two exactly when it is one or twice a power of two.
+       Ported from theorem "Pow2.elim" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2welim $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) <-> ( X =
+        .1. \/ E. y e. B ( X = ( ( .1. .+ .1. ) .x. y ) /\ y e. ( Pow2w ` W ) )
+        ) ) ) $=
+      ( wcel wa cpow2w cfv wceq co cv wrex wo wbr simpl adantr simpr cmnd csrg
+      syl srgmnd srgidcl mndcl syl3anc divwcl wi pow2w2dvds syl2anc mpd wb
+      dvdsw2b mpbid eleq1d pow2wmul2 jca eqidd id oveq12d eqeq12d eleq12d
+      anbi12d rspcev olcd eqcomd orcd pow2wpos isigma1npamnd pamnopos1le
+      mpjaodan ex pow2w1 mpbird simprd simpld rexlimdva jaod impbid ) ANCUJZUKZ
+      NMULUMZUJZNIUNZNIIFUOZBUPZHUOZUNZXIXEUJZUKZBCUQZURZXDXFXOXDXFUKZINGUSZXOI
+      NUNZXPXQUKZXNXGXSNXHEUOZCUJZNXHXTHUOZUNZXTXEUJZUKZXNXSAXCXHCUJZYAXPAXQXDA
+      XFAXCUTZVAZVAZXPXCXQXDXCXFAXCVBVAZVAZXSMVCUJZICUJZYMYFXSMVDUJZYLXSAYNYIUH
+      VEZMVFVEXSYNYMYOCMIQUAVGVEZYPCFMIIQRVHVIACEFGHIKMNXHOPQRSTUAUBUCUFUHUIVJV
+      IZXSYCYDXSXHNDUSZYCXSXQYRXPXQVBXSXFXQYRVKZXPXFXQXDXFVBZVAZXSAXCXFYSVKYIYK
+      ACDFGHIMNOPQRSTUAUBUEUHUIVLVMVNVNXSAXCYRYCVOYIYKACDEFGHIKMNOPQRSTUAUBUCUE
+      UFUHUIVPVMVQZXSYBXEUJZYDXSXFUUCUUAXSNYBXEUUBVRVQXSAYAUUCYDVOYIYQACDEFGHIJ
+      KLMXTOPQRSTUAUBUCUDUEUFUGUHUIVSVMVQVTXMYEBXTCXIXTUNZXKYCXLYDUUDNNXJYBUUDN
+      WAUUDXHXHXIXTHUUDXHWAUUDWBZWCWDUUDXIXTXEXEUUEUUDXEWAWEWFWGVMWHXPXRUKZXGXN
+      UUFINXPXRVBWIWJXPONGUSZXQXRURZXPXFUUGYTXPAXCXFUUGVKYHYJACDFGIMNOPQRTUAUBU
+      EUHUIWKVMVNXPAXCUUGUUHVOYHYJACFGIMNOPQRTUAUBUHAMPUIWLWMVMVQWNWOXDXGXFXNXD
+      XGXFXDXGUKZXFIXEUJZUUIAUUJXDAXGYGVAACDFGHIKMOPQRSTUAUBUCUEUHUIWPVEUUINIXE
+      XDXGVBVRWQWOXDXMXFBCXDXICUJZUKZXMXFUULXMUKZXFXJXEUJZUUMUUNXLUUMXKXLUULXMV
+      BZWRUUMAUUKUUNXLVOUULAXMXDAUUKYGVAVAUULUUKXMXDUUKVBVAACDEFGHIJKLMXIOPQRST
+      UAUBUCUDUEUFUGUHUIVSVMWQUUMNXJXEUUMXKXLUUOWSVRWQWOWTXAXB $.
+  $}
+
+  ${
+    $d p W $.
+    pow2w2le.b $e |- B = ( Base ` W ) $.
+    pow2w2le.p $e |- .+ = ( +g ` W ) $.
+    pow2w2le.t $e |- .x. = ( .r ` W ) $.
+    pow2w2le.z $e |- .0. = ( 0g ` W ) $.
+    pow2w2le.o $e |- .1. = ( 1r ` W ) $.
+    pow2w2le.l $e |- .< = ( lt ` W ) $.
+    pow2w2le.e $e |- .<_ = ( <_w ` W ) $.
+    pow2w2le.v $e |- .|| = ( ||w ` W ) $.
+    pow2w2le.s $e |- ( ph -> W e. SRing ) $.
+    pow2w2le.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two other than one is at least two.  Ported from theorem "Pow2.two__le"
+       in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2w2le $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> ( X =/=
+        .1. -> ( .1. .+ .1. ) .<_ X ) ) ) $=
+      ( wcel wa cpow2w cfv wne co wbr wi simpr adantr simpl pow2w2dvds2 syl2anc
+      mpd pow2wpos cmnd csrg syl srgmnd srgidcl mndcl syl3anc isigma1npamnd
+      dvdswle ex ) AJBUCZUDZJIUEUFUCZJGUGZGGDUHZJHUIZUJVIVJUDZVKVMVNVKUDZVLJCUI
+      ZVMVOVKVPVNVKUKVOVJVKVPUJZVNVJVKVIVJUKULZVOAVHVJVQUJVNAVKVIAVJAVHUMULULZV
+      NVHVKVIVHVJAVHUKULULZABCDEFGIJKLMNOPQRTUAUBUNUOUPUPVOKJEUIZVPVMUJZVOVJWAV
+      RVOAVHVJWAUJVSVTABCDEGIJKLMNPQRTUAUBUQUOUPVOAVLBUCZVHWAWBUJVSVOIURUCZGBUC
+      ZWEWCVOIUSUCZWDVOAWFVSUAUTZIVAUTVOWFWEWGBIGMQVBUTZWHBDIGGMNVCVDVTABCDEFGH
+      IVLJKLMNOPQRSTUAAILUBVEVFVDUPUPVGVG $.
+  $}
+
+  ${
+    $d p W $.
+    pow2wn3.b $e |- B = ( Base ` W ) $.
+    pow2wn3.p $e |- .+ = ( +g ` W ) $.
+    pow2wn3.t $e |- .x. = ( .r ` W ) $.
+    pow2wn3.z $e |- .0. = ( 0g ` W ) $.
+    pow2wn3.o $e |- .1. = ( 1r ` W ) $.
+    pow2wn3.l $e |- .< = ( lt ` W ) $.
+    pow2wn3.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wn3.d $e |- .- = ( -w ` W ) $.
+    pow2wn3.v $e |- .|| = ( ||w ` W ) $.
+    pow2wn3.s $e |- ( ph -> W e. SRing ) $.
+    pow2wn3.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, three is
+       not a power of two.  Ported from theorem "Pow2.not__three" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wn3 $p |- ( ph -> -. ( ( .1. .+ .1. ) .+ .1. ) e. ( Pow2w ` W ) )
+        $=
+      ( co cpow2w cfv wcel wbr wa id adantr csrg syl srgidcl isigma1npamnd
+      pamnoltp1 syl2anc cmnd srgmnd mndcl syl3anc jca cv cmodn cpamn wral w3a
+      wi srg0cl 3jca pamnmlttr mpd simpr pow2w2dvds wn dvdsw2odd wceq pamnmmul1
+      oveq1d breq2d mtbid pm2.65da ) AGGDUDZGDUDZJUEUFUGZWCWDCUHZAWEUIZGWDEUHZW
+      FWGGWCEUHZWCWDEUHZUIZWHWGWIWJWGAGBUGZWIAAWEAUJUKZWGJULUGZWLWGAWNWMUBUMZBJ
+      GMQUNUMZABDEGJGKLMNPQRUBAJLUCUOZUPUQWGAWCBUGZWJWMWGJURUGZWLWLWRWGWNWSWOJU
+      SUMZWPWPBDJGGMNUTVAZABDEGJWCKLMNPQRUBWQUPUQVBWGKBUGZJLVCVDUHLVEVFZUIZWLWR
+      WDBUGZVGWKWHVHWGXBXCWGWNXBWOBJKMPVIUMWGAXCWMWQUMVBZWGWLWRXEWPXAWGWSWRWLXE
+      WTXAWPBDJWCGMNUTVAZVJBEJGWCKWDLMPRVKUQVLWGWEWHWFVHZAWEVMWGAXEWEXHVHWMXGAB
+      CDEFGJWDKLMNOPQRUAUBUCVNUQVLVLWGWCWCGFUDZGDUDZCUHZWFWGAWLXKVOWMWPABCDEFGH
+      IJGKLMNOPQRSTUAUBUCVPUQWGXJWDWCCWGXIWCGDWGXDWRXIWCVQXFXABFGJWCKLMOPQVRUQV
+      SVTWAWB $.
+  $}
+
+  ${
+    $d p W $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .<_ $.
+    $d y .- $.
+    $d y .|| $.
+    $d y ./ $.
+    $d y .* $.
+    pow2welim2.b $e |- B = ( Base ` W ) $.
+    pow2welim2.p $e |- .+ = ( +g ` W ) $.
+    pow2welim2.t $e |- .x. = ( .r ` W ) $.
+    pow2welim2.z $e |- .0. = ( 0g ` W ) $.
+    pow2welim2.o $e |- .1. = ( 1r ` W ) $.
+    pow2welim2.l $e |- .< = ( lt ` W ) $.
+    pow2welim2.e $e |- .<_ = ( <_w ` W ) $.
+    pow2welim2.d $e |- .- = ( -w ` W ) $.
+    pow2welim2.v $e |- .|| = ( ||w ` W ) $.
+    pow2welim2.q $e |- ./ = ( /w ` W ) $.
+    pow2welim2.r $e |- .* = ( modw ` W ) $.
+    pow2welim2.s $e |- ( ph -> W e. SRing ) $.
+    pow2welim2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       is a power of two exactly when it is one, or it is above one and twice a
+       power of two.  Ported from theorem "Pow2.elim'" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2welim2 $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) <-> ( X =
+        .1. \/ ( .1. .< X /\ E. y e. B ( X = ( ( .1. .+ .1. ) .x. y ) /\ y e. (
+        Pow2w ` W ) ) ) ) ) ) $=
+      ( wcel wa cpow2w cfv wceq wbr co cv wrex wo simpr wn wne wi simpl adantr
+      csrg syl srgidcl isigma1npamnd pamnoltne syl3anc mpd necomd neneqd wb
+      pow2welim syl2anc mpbid ord jca olcd eqcomd orcd pow2wpos pamnopos1le
+      mpjaodan ex a1i orim2d mpbird impbid ) ANCUJZUKZNMULUMZUJZNIUNZINGUOZNIIF
+      UPBUQZHUPUNWRWNUJUKBCURZUKZUSZWMWOXAWMWOUKZWQXAINUNZXBWQUKZWTWPXDWQWSXBWQ
+      UTZXDWPVAWSXDNIXDINXDWQINVBZXEXDAICUJZWLWQXFVCXBAWQWMAWOAWLVDZVEZVEZXDMVF
+      UJZXGXDAXKXJUHVGCMIQUAVHVGXBWLWQWMWLWOAWLUTZVEZVEACGMINOPQTUBUHAMPUIVIZVJ
+      VKVLVMVNXDWPWSXBWPWSUSZWQXBWOXOWMWOUTZWMWOXOVOZWOWMAWLXQXHXLABCDEFGHIJKLM
+      NOPQRSTUAUBUCUDUEUFUGUHUIVPVQZVEVRVEVSVLVTWAXBXCUKZWPWTXSINXBXCUTWBWCXBON
+      GUOZWQXCUSZXBWOXTXPXBAWLWOXTVCXIXMACDFGIMNOPQRTUAUBUEUHUIWDVQVLXBAWLXTYAV
+      OXIXMACFGIMNOPQRTUAUBUHXNWEVQVRWFWGWMXAWOWMXAUKZWOXOYBXAXOWMXAUTYBWTWSWPW
+      TWSVCYBWQWSUTWHWIVLWMXQXAXRVEWJWGWK $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y $.
+    $d x y ph $.
+    $d x y B $.
+    $d x y W $.
+    $d x y X $.
+    $d x y .+ $.
+    $d x y .x. $.
+    $d x y .0. $.
+    $d x y .1. $.
+    $d x y .< $.
+    $d x y .<_ $.
+    $d x y .|| $.
+    primewb.b $e |- B = ( Base ` W ) $.
+    primewb.p $e |- .+ = ( +g ` W ) $.
+    primewb.t $e |- .x. = ( .r ` W ) $.
+    primewb.z $e |- .0. = ( 0g ` W ) $.
+    primewb.o $e |- .1. = ( 1r ` W ) $.
+    primewb.l $e |- .< = ( lt ` W ) $.
+    primewb.e $e |- .<_ = ( <_w ` W ) $.
+    primewb.v $e |- .|| = ( ||w ` W ) $.
+    primewb.s $e |- ( ph -> W e. SRing ) $.
+    primewb.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       is prime exactly when it is above one and its only divisors at most
+       itself are one and itself:  a bounded form of ~ primewel .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    primewb $p |- ( ( ph /\ X e. B ) -> ( X e. ( Primew ` W ) <-> ( .1. .<
+        X /\ A. x e. B ( x .<_ X -> ( x .|| X -> ( x = .1. \/ x = X ) ) ) ) ) )
+        $=
+      ( wcel wa cprimew cfv wbr vy cv wceq wo wi wral wb simpl simpr primewel
+      syl2anc id eqidd breq12d eqeq12d orbi12d imbi12d cbvralvw a1i a1d ex
+      cmodn cpamn csrg adantr syl srg0cl isigma1npamnd jca pamnm0lt1 w3a
+      srgidcl 3jca pamnmlttr mpd dvdswle syl3anc impbid ralbidva bitrd pm5.32da
+      ) AKCUDZUEZKJUFUGUDZHKFUHZUIUJZKDUHZWNHUKZWNKUKZULZUMZUICUNZUEZWMBUJZKIUH
+      ZXBKDUHZXBHUKZXBKUKZULZUMZUMZBCUNZUEWKAWJWLXAUOAWJUPZAWJUQZAUICDFHJKMNRSU
+      AUBUCURUSWKWMWTXJWKWMUEZWTXHBCUNZXJWTXNUOXMWSXHUIBCWNXBUKZWOXDWRXGXOWNXBK
+      KDXOUTZXOKVAZVBXOWPXEWQXFXOWNXBHHXPXOHVAVCXOWNXBKKXPXQVCVDVEVFVGXMXHXIBCX
+      MXBCUDZUEZXHXIXSXHXIXSXHUEXHXCXSXHUQVHVIXSXIXHXSXIUEZXDXGXTXDUEZXDXGXTXDU
+      QZYAXCXHYAXDXCYBXTXDXCUMZXDXSYCXIXSLKFUHZYCXMYDXRXMLHFUHZWMUEZYDXMYEWMXML
+      CUDZJMUJVJUHMVKUNZUEZYEXMYGYHXMJVLUDZYGXMAYJWKAWMXKVMZUBVNZCJLNQVOVNZXMAY
+      HYKAJMUCVPZVNVQZCFHJLMNQRSVRVNWKWMUQVQXMYIYGHCUDZWJVSYFYDUMYOXMYGYPWJYMXM
+      YJYPYLCJHNRVTVNWKWJWMXLVMZWACFJLHLKMNQSWBUSWCVMXSAXRWJYDYCUMXMAXRYKVMXMXR
+      UQXMWJXRYQVMACDEFGHIJXBKLMNOPQRSTUAUBYNWDWEWCVMVMWCXTXIXDXSXIUQVMWCWCVIVI
+      WFWGWHWIWH $.
+  $}
+
+  ${
+    $d p W $.
+    $d x y $.
+    $d x y ph $.
+    $d x y B $.
+    $d x y W $.
+    $d x y X $.
+    $d x y .+ $.
+    $d x y .x. $.
+    $d x y .0. $.
+    $d x y .1. $.
+    $d x y .< $.
+    $d x y .<_ $.
+    $d x y .|| $.
+    pow2wb.b $e |- B = ( Base ` W ) $.
+    pow2wb.p $e |- .+ = ( +g ` W ) $.
+    pow2wb.t $e |- .x. = ( .r ` W ) $.
+    pow2wb.z $e |- .0. = ( 0g ` W ) $.
+    pow2wb.o $e |- .1. = ( 1r ` W ) $.
+    pow2wb.l $e |- .< = ( lt ` W ) $.
+    pow2wb.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wb.v $e |- .|| = ( ||w ` W ) $.
+    pow2wb.s $e |- ( ph -> W e. SRing ) $.
+    pow2wb.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       is a power of two exactly when it is above zero and its divisors above
+       one and at most itself are even:  a bounded form of ~ pow2wel , used for
+       ~ pow2wdelta0 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pow2wb $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) <-> ( .0. .< X
+        /\ A. x e. B ( x .<_ X -> ( ( .1. .< x /\ x .|| X ) -> ( .1. .+ .1. )
+        .|| x ) ) ) ) ) $=
+      ( wcel wa cpow2w cfv wbr vy cv co wi wral wb simpl simpr pow2wel syl2anc
+      wceq eqidd id breq12d anbi12d imbi12d cbvralvw a1i a1d ex simprd adantr
+      isigma1npamnd dvdswle syl3anc mpd impbid ralbidva bitrd pm5.32da ) AKCUDZ
+      UEZKJUFUGUDZLKFUHZHUIUJZFUHZWCKDUHZUEZHHEUKZWCDUHZULZUICUMZUEZWBBUJZKIUHZ
+      HWLFUHZWLKDUHZUEZWGWLDUHZULZULZBCUMZUEVTAVSWAWKUNAVSUOZAVSUPZAUICDEFHJKLM
+      NOQRSUAUBUCUQURVTWBWJWTVTWBUEZWJWRBCUMZWTWJXDUNXCWIWRUIBCWCWLUSZWFWPWHWQX
+      EWDWNWEWOXEHHWCWLFXEHUTXEVAZVBXEWCWLKKDXFXEKUTVBVCXEWGWGWCWLDXEWGUTXFVBVD
+      VEVFXCWRWSBCXCWLCUDZUEZWRWSXHWRWSXHWRUEWRWMXHWRUPVGVHXHWSWRXHWSUEZWPWQXIW
+      PUEZWPWQXIWPUPZXJWMWRXJWOWMXJWNWOXKVIXIWOWMULZWPXHXLWSXHWBXLXCWBXGVTWBUPV
+      JXHAXGVSWBXLULXCAXGVTAWBXAVJVJXCXGUPXCVSXGVTVSWBXBVJVJACDEFGHIJWLKLMNOPQR
+      STUAUBAJMUCVKVLVMVNVJVJVNXIWSWPXHWSUPVJVNVNVHVHVOVPVQVRVQ $.
+  $}
+
+  ${
+    $d b c p z $.
+    $d b W $.
+    $d c W $.
+    $d p W $.
+    $d z W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the set of
+       assignments whose value ` ( b `` 0 ) ` is even is definable by a bounded
+       formula:  two divides ` ( b `` 0 ) ` exactly when ` ( b `` 0 ) ` is
+       twice some element at most ` ( b `` 0 ) ` .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdsw2delta0 $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b
+        e. ( ( Base ` W ) ^m NN0 ) | ( ( 1r ` W ) ( +g ` W ) ( 1r ` W ) ) ( ||w
+        ` W ) ( b ` 0 ) } e. ( W Delta0Setn 1 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cur cfv cplusg co cc0 cdvdsw
+      cbs cn0 cmap crab vz clew cconsn vc cmulr c1 wceq wrex cdelta0setn wb id
+      adantr simpld eqid srgidcl syl srgacl syl3anc wf simpr elmapi 0nn0 a1i
+      jca ffvelcdm cplt c0g simpl isigma1npamnd dvdswbnd consncl eqidd fveq12d
+      oveq12d eqeq12d elrab3 consn0 oveq2d caddc 0p1e1 fveq2i w3a 3jca consnp1
+      eqtr3d bitrd anbi2d rexbidva bitr4d rabbidva cpamn cfzo simprd cn clt 1nn
+      0lt1 3pm3.2i elfzo0 mpbir c2 cbvrabv csn cxp conen cpln cbvar cmun ctvaln
+      1nn0 sigma1setf0 tconenn0 tcplncl tcbvarcl tvalnmun tvalnpln tvalnone
+      eqtrd tvalnbvar csterm ctsh 2nn0 stermone stermplncl 2pos stermbvar
+      mpbird stermmuncl tshmun tshpln tshone tshbvar 1lt2 delta0seteq eqeltrrd
+      1p1e2 oveq2i eleqtrrdi delta0fnbexv eqeltrd ) ADEZABFGHZBIJZKZALMZUUFANMZ
+      OZPCFZMZAQMZHZCARMZSTOZUAUBFZUUJAUCMZHZUUOUUIUDOZUUHPUEFZMZAUFMZOZUGUUSMZ
+      UHZUEUUNUAZEZKZUBUUMUIZCUUNUAZAUGUJOZUUEUULUVHCUUNUUEUUIUUNEZKZUULUUQUUHU
+      UOUVAOZUUJUHZKZUBUUMUIZUVHUVLUUEUUHUUMEZUUJUUMEZUULUVPUKUUEUUEUVKUUEULZUM
+      UVLUUBUUFUUMEZUVTUVQUUEUUBUVKUUEUUBUUDUVSUNZUMZUVLUUBUVTUWBUUMAUUFUUMUOZU
+      UFUOZUPUQZUWEUUMUUGAUUFUUFUWCUUGUOZURUSUVLSUUMUUIUTZPSEZKUVRUVLUWGUWHUVLU
+      VKUWGUUEUVKVAZUUIUUMSVBUQUUEUWHUVKUWHUUEVCVDZUMZVESUUMPUUIVFUQUUEUBUUMUUK
+      UUGAVGMZUVAUUFUUPAUUHUUJAVHMZBUWCUWFUVAUOUWMUOUWDUWLUOUUPUOUUKUOUUBUUDVIU
+      UEABUUBUUDVAVJVKUSUVLUVGUVOUBUUMUVLUUOUUMEZKZUVFUVNUUQUWOUVFUUHPUURMZUVAO
+      ZUGUURMZUHZUVNUWOUURUUNEZUVFUWSUKUWOUWNUVKKZUWTUWOUWNUVKUVLUWNVAZUVLUVKUW
+      NUWIUMZVEZUUOUUIUUMVLUQUVDUWSUEUURUUNUUSUURUHZUVBUWQUVCUWRUXEUUHUUHUUTUWP
+      UVAUXEUUHVMUXEPPUUSUURUXEULZUXEPVMVNVOUXEUGUGUUSUURUXFUXEUGVMVNVPVQUQUWOU
+      WQUVMUWRUUJUWOUWPUUOUUHUVAUWOUXAUWPUUOUHUXDUUOUUIUUMUUNVRUQVSUWOPUGVTOZUU
+      RMZUWRUUJUXHUWRUHUWOUXGUGUURWAWBVDUWOUWNUVKUWHWCUXHUUJUHUWOUWNUVKUWHUXBUX
+      CUVLUWHUWNUWKUMWDUUOUUIPUUMUUNWEUQWFVPWGWHWIWJWKUUEUUBUUCBWLJZKZPPUGWMOEZ
+      UVEAUGUGVTOZUJOZEZWCUVIUVJEUUEUXJUXKUXNUUEUUBUXIUWAUUEABUUEUUBUUDUVSWNVJV
+      EUXKUUEUXKUWHUGWOEZPUGWPHZWCUWHUXOUXPVCWQWRWSPUGWTXAVDUUEUVEAXBUJOZUXMUUE
+      UUHUUJUVAOZUGUUIMZUHZCUUNUAZUVEUXQUYAUVEUHUUEUXTUVDCUEUUNUUIUUSUHZUXRUVBU
+      XSUVCUYBUUHUUHUUJUUTUVAUYBUUHVMUYBPPUUIUUSUYBULZUYBPVMVNVOUYBUGUGUUIUUSUY
+      CUYBUGVMVNVPXCVDUUEUUISUWMXDXEZXFXFXGOZPXHMZXIOZAXJMZMOZUUIUYDUGXHMZUYHMO
+      ZUHZCUUNUAZUYAUXQUUEUUBUWHUGSEZKZKZUYMUYAUHUUEUUBUYOUWAUUEUWHUYNUWJUYNUUE
+      XKVDZVEVEUYPUYLUXTCUUNUYPUVKKZUYIUXRUYKUXSUYRUYIUUIUYDUYEUYHMOZUUIUYDUYFU
+      YHMOZUVAOZUXRUYRUUBUVKUYDUUNEZKZUYESEZUYFSEZKZWCUYIVUAUHUYRUUBVUCVUFUYPUU
+      BUVKUUBUYOVIZUMZUYRUVKVUBUYPUVKVAUYPVUBUVKUYPUUBVUBVUGAXLUQUMVEZUYRVUDVUE
+      UYRXFSEZVUJKZVUDUYRVUJVUJVUJUYRXMVDZVULVEZXFXFXNZUQUYRUWHVUEUYPUWHUVKUYPU
+      WHUYNUUBUYOVAZUNUMZPXOZUQVEWDUYEUUIUYFUYDDAXPUQUYRUYSUUHUYTUUJUVAUYRUYSUU
+      IUYDXFUYHMOZVURUUGOZUUHUYRUUBVUCVUKWCUYSVUSUHUYRUUBVUCVUKVUHVUIVUMWDXFUUI
+      XFUYDDAXQUQUYRVURUUFVURUUFUUGUYRUUBVUCKVURUUFUHUYRUUBVUCVUHVUIVEUUIUYDDAX
+      RUQZVUTVOXSUYRUUBVUCUWHWCUYTUUJUHUYRUUBVUCUWHVUHVUIVUPWDPUUIUYDDAXTUQVOXS
+      UYRUUBVUCUYNWCUYKUXSUHUYRUUBVUCUYNVUHVUIUYPUYNUVKUYPUWHUYNVUOWNUMWDUGUUIU
+      YDDAXTUQVPWKUQUUEUUBUYGXBYAMZEZUYGYBMZUYGUHZKZUYJVVAEZUYJYBMUYJUHZKZWCUYM
+      UXQEUUEUUBVVEVVHUWAUUEVVBVVDUUEUYEVVAEZUYFVVAEZKVVBUUEVVIVVJUUEXFVVAEZVVK
+      KVVIUUEVVKVVKUUEXBSEZVVKVVLUUEYCVDZXBYDUQZVVNVEXFXFXBYEUQUUEVVJPXBWPHZVVO
+      UUEYFVDUUEVVLUWHKVVJVVOUKUUEVVLUWHVVMUWJVEPXBYGUQYHVEUYEUYFXBYIUQUUEVVCUY
+      EYBMZUYFYBMZXIOZUYGUUEVUFVVCVVRUHUUEVUDVUEUUEVUKVUDUUEVUJVUJVUJUUEXMVDZVV
+      SVEZVUNUQUUEUWHVUEUWJVUQUQVEUYEUYFYJUQUUEVVPUYEVVQUYFXIUUEVVPXFYBMZVWAXGO
+      ZUYEUUEVUKVVPVWBUHVVTXFXFYKUQUUEVWAXFVWAXFXGVWAXFUHUUEYLVDZVWCVOXSUUEUWHV
+      VQUYFUHUWJPYMUQVOXSVEUUEVVFVVGUUEVVFUGXBWPHZVWDUUEYNVDUUEVVLUYNKVVFVWDUKU
+      UEVVLUYNVVMUYQVEUGXBYGUQYHUUEUYNVVGUYQUGYMUQVEWDUYGUYJXBACYOUQYPYPUXLXBAU
+      JYQYRYSWDUBUVEPUGABCYTUQUUA $.
+  $}
+
+  ${
+    $d b c p x $.
+    $d b W $.
+    $d c W $.
+    $d p W $.
+    $d x W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the set of
+       assignments whose value ` ( b `` 0 ) ` is a prime element is definable
+       by a bounded formula, see ~ primewb .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primewdelta0 $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b
+        e. ( ( Base ` W ) ^m NN0 ) | ( b ` 0 ) e. ( Primew ` W ) } e. ( W
+        Delta0Setn 1 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv cprimew cbs cn0 cmap
+      co crab cur cplt vx clew cconsn vc c1 cdvdsw wn wceq wo wi cdelta0setn wb
+      id adantr wf simpr elmapi syl 0nn0 a1i jca ffvelcdm cplusg cmulr c0g eqid
+      simpl primewb syl2anc consncl eqidd fveq12d breq12d notbid eqeq12d
+      orbi12d elrab3 consn0 caddc 0p1e1 fveq2i w3a 3jca consnp1 eqtr3d bitrd
+      imor bitr4d imbi2d ralbidva anbi2d rabbidva cin inrab simpld csn cxp
+      conen ctvaln cbvar sigma1setf0 tvalnone tvalnbvar csterm ctsh 1nn0
+      stermone tshone clt 0lt1 stermbvar mpbird tshbvar delta0setlt eqeltrrd
+      cpamn cfzo simprd isigma1npamnd cn 1nn 3pm3.2i elfzo0 mpbir c2 cbvrabv
+      cun unrab cdif notrab delta0fndvdsw2 delta0setdif 2nn 2pos delta0setone
+      1lt2 delta0seteqv delta0setun 1p1e2 oveq2i eleqtrrdi delta0fnbalv
+      delta0setin eqeltrd ) ADEZABFGHZBIJZKZLCFZMZANMEZCAOMZPQRZSATMZUUKAUAMZHZ
+      UBFZUUKAUCMZHZUURUUJUDRZLUEFZMZUFUVBMZAUGMZHZUHZUVCUUOUIZUVCUVDUIZUJZUJZU
+      EUUNSZEZUKZUBUUMJZKZCUUNSZAUFULRZUUIUULUVPCUUNUUIUUJUUNEZKZUULUUQUUTUURUU
+      KUVEHZUURUUOUIZUURUUKUIZUJZUKZUKZUBUUMJZKZUVPUVTUUIUUKUUMEZUULUWHUMUUIUUI
+      UVSUUIUNZUOUVTPUUMUUJUPZLPEZKUWIUVTUWKUWLUVTUVSUWKUUIUVSUQZUUJUUMPURUSUUI
+      UWLUVSUWLUUIUTVAZUOZVBPUUMLUUJVCUSUUIUBUUMUVEAVDMZUUPAVEMZUUOUUSAUUKAVFMZ
+      BUUMVGUWPVGUWQVGUWRVGUUOVGUUPVGUUSVGUVEVGUUFUUHVHUUFUUHUQVIVJUVTUVOUWGUUQ
+      UVTUVNUWFUBUUMUVTUURUUMEZKZUVMUWEUUTUWTUVMUWAUHZUWDUJZUWEUWTUVMLUVAMZUFUV
+      AMZUVEHZUHZUXCUUOUIZUXCUXDUIZUJZUJZUXBUWTUVAUUNEZUVMUXJUMUWTUWSUVSKZUXKUW
+      TUWSUVSUVTUWSUQZUVTUVSUWSUWMUOZVBZUURUUJUUMVKUSUVKUXJUEUVAUUNUVBUVAUIZUVG
+      UXFUVJUXIUXPUVFUXEUXPUVCUXCUVDUXDUVEUXPLLUVBUVAUXPUNZUXPLVLVMZUXPUFUFUVBU
+      VAUXQUXPUFVLVMZVNVOUXPUVHUXGUVIUXHUXPUVCUXCUUOUUOUXRUXPUUOVLVPUXPUVCUXCUV
+      DUXDUXRUXSVPVQVQVRUSUWTUXFUXAUXIUWDUWTUXEUWAUWTUXCUURUXDUUKUVEUWTUXLUXCUU
+      RUIUXOUURUUJUUMUUNVSUSZUWTLUFVTRZUVAMZUXDUUKUYBUXDUIUWTUYAUFUVAWAWBVAUWTU
+      WSUVSUWLWCUYBUUKUIUWTUWSUVSUWLUXMUXNUVTUWLUWSUWOUOWDUURUUJLUUMUUNWEUSWFZV
+      NVOUWTUXGUWBUXHUWCUWTUXCUURUUOUUOUXTUWTUUOVLVPUWTUXCUURUXDUUKUXTUYCVPVQVQ
+      WGUWEUXBUMUWTUWAUWDWHVAWIWJWKWLWIWMUUIUUQCUUNSZUVOCUUNSZWNZUVQUVRUYFUVQUI
+      UUIUUQUVOCUUNWOVAUUIUUFUYDUVREZUYEUVREZWCUYFUVREUUIUUFUYGUYHUUIUUFUUHUWJW
+      PZUUIUUJPUWRWQWRZWSAWTMZMRZUUJUYJLXAMZUYKMRZUUPHZCUUNSZUYDUVRUUIUUFUWLKZU
+      YPUYDUIUUIUUFUWLUYIUWNVBUYQUYOUUQCUUNUYQUVSKZUYLUUOUYNUUKUUPUYRUUFUVSUYJU
+      UNEZKZKUYLUUOUIUYRUUFUYTUYQUUFUVSUUFUWLVHZUOZUYRUVSUYSUYQUVSUQUYQUYSUVSUY
+      QUUFUYSVUAAXBUSUOVBZVBUUJUYJDAXCUSUYRUUFUYTUWLWCUYNUUKUIUYRUUFUYTUWLVUBVU
+      CUYQUWLUVSUUFUWLUQUOWDLUUJUYJDAXDUSVNWMUSUUIUUFWSUFXEMZEZWSXFMWSUIZKZUYMV
+      UDEZUYMXFMUYMUIZKZWCUYPUVREUUIUUFVUGVUJUYIUUIVUEVUFUUIUFPEZVUEVUKUUIXGVAZ
+      UFXHUSVUFUUIXIVAVBUUIVUHVUIUUIVUHLUFXJHZVUMUUIXKVAUUIVUKUWLKVUHVUMUMUUIVU
+      KUWLVULUWNVBLUFXLUSXMUUIUWLVUIUWNLXNUSVBWDWSUYMUFACXOUSXPUUIUUFUUGBXQJZKZ
+      LLUFXRREZUVLAUFUFVTRZULRZEZWCUYHUUIVUOVUPVUSUUIUUFVUNUYIUUIABUUIUUFUUHUWJ
+      XSXTVBZVUPUUIVUPUWLUFYAEZVUMWCUWLVVAVUMUTYBXKYCLUFYDYEVAUUIUVLAYFULRZVURU
+      UIUUKUFUUJMZUVEHZUHZUUKUUOUIZUUKVVCUIZUJZUJZCUUNSZUVLVVBVVJUVLUIUUIVVIUVK
+      CUEUUNUUJUVBUIZVVEUVGVVHUVJVVKVVDUVFVVKUUKUVCVVCUVDUVEVVKLLUUJUVBVVKUNZVV
+      KLVLVMZVVKUFUFUUJUVBVVLVVKUFVLVMZVNVOVVKVVFUVHVVGUVIVVKUUKUVCUUOUUOVVMVVK
+      UUOVLVPVVKUUKUVCVVCUVDVVMVVNVPVQVQYGVAUUIVVECUUNSZVVHCUUNSZYHZVVJVVBVVQVV
+      JUIUUIVVEVVHCUUNYIVAUUIUUFVVOVVBEZVVPVVBEZWCVVQVVBEUUIUUFVVRVVSUYIUUIUUNV
+      VDCUUNSZYJZVVOVVBVWAVVOUIUUIVVDCUUNYKVAUUIUUFVVTVVBEZKVWAVVBEUUIUUFVWBUYI
+      UUIVUOVWBVUTABCYLUSVBVVTYFAYMUSXPUUIVVFCUUNSZVVGCUUNSZYHZVVPVVBVWEVVPUIUU
+      IVVFVVGCUUNYIVAUUIUUFVWCVVBEZVWDVVBEZWCVWEVVBEUUIUUFVWFVWGUYIUUIUUFLLYFXR
+      RZEZKVWFUUIUUFVWIUYIVWIUUIVWIUWLYFYAEZLYFXJHZWCUWLVWJVWKUTYNYOYCLYFYDYEVA
+      ZVBLYFACYPUSUUIUUFVWIUFVWHEZKZKVWGUUIUUFVWNUYIUUIVWIVWMVWLVWMUUIVWMVUKVWJ
+      UFYFXJHZWCVUKVWJVWOXGYNYQYCUFYFYDYEVAVBVBLUFYFACYRUSWDVWCVWDYFAYSUSXPWDVV
+      OVVPYFAYSUSXPXPVUQYFAULYTUUAUUBWDUBUVLLUFABCUUCUSWDUYDUYEUFAUUDUSXPUUE $.
+  $}
+
+  ${
+    $d b c p x $.
+    $d b W $.
+    $d c W $.
+    $d p W $.
+    $d x W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the set of
+       assignments whose value ` ( b `` 0 ) ` is a power of two is definable by
+       a bounded formula, see ~ pow2wb .  This is pow2__defined in the
+       Foundation library.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pow2wdelta0 $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b
+        e. ( ( Base ` W ) ^m NN0 ) | ( b ` 0 ) e. ( Pow2w ` W ) } e. ( W
+        Delta0Setn 1 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv cpow2w cbs cn0 cmap co
+      crab c0g cplt vx clew cconsn cur vc c1 cdvdsw wn cplusg wo wi cdelta0setn
+      wb id adantr wf simpr elmapi syl 0nn0 a1i jca ffvelcdm cmulr eqid simpl
+      pow2wb syl2anc consncl wceq eqidd fveq12d breq12d anbi12d notbid orbi12d
+      elrab3 consn0 caddc 0p1e1 fveq2i w3a 3jca consnp1 eqtr3d bitrd imor
+      bitr4d imbi2d ralbidva anbi2d rabbidva cin inrab simpld csn cxp czeron
+      ctvaln cbvar sigma1setf0 tvalnzero tvalnbvar csterm ctsh 1nn0 stermzero
+      tshzero clt 0lt1 stermbvar mpbird tshbvar delta0setlt eqeltrrd cpamn cfzo
+      simprd isigma1npamnd cn 1nn 3pm3.2i elfzo0 mpbir c2 cbvrabv cun unrab
+      cdif notrab conen tvalnone 2nn0 stermone tshone 2pos delta0fndvdsw2
+      delta0setin delta0setdif cuz dvdsw2delta0 2eluzge1 delta0setlvl
+      delta0setun 1p1e2 oveq2i eleqtrrdi delta0fnbalv eqeltrd ) ADEZABFGHZBIJZK
+      ZLCFZMZANMEZCAOMZPQRZSATMZUUPAUAMZHZUBFZUUPAUCMZHZUVCUUOUDRZAUEMZLUFFZMZU
+      VAHZUVIUGUVHMZAUHMZHZKZUIZUVGUVGAUJMZRZUVIUVLHZUKZUFUUSSZEZULZUBUURJZKZCU
+      USSZAUGUMRZUUNUUQUWDCUUSUUNUUOUUSEZKZUUQUVBUVEUVGUVCUVAHZUVCUUPUVLHZKZUVQ
+      UVCUVLHZULZULZUBUURJZKZUWDUWHUUNUUPUUREZUUQUWPUNUUNUUNUWGUUNUOZUPUWHPUURU
+      UOUQZLPEZKUWQUWHUWSUWTUWHUWGUWSUUNUWGURZUUOUURPUSUTUUNUWTUWGUWTUUNVAVBZUP
+      ZVCPUURLUUOVDUTUUNUBUURUVLUVPUVAAVEMZUVGUVDAUUPUUTBUURVFUVPVFUXDVFUUTVFUV
+      GVFUVAVFUVDVFUVLVFUUKUUMVGUUKUUMURVHVIUWHUWCUWOUVBUWHUWBUWNUBUURUWHUVCUUR
+      EZKZUWAUWMUVEUXFUWAUWKUIZUWLUKZUWMUXFUWAUVGLUVFMZUVAHZUXIUGUVFMZUVLHZKZUI
+      ZUVQUXIUVLHZUKZUXHUXFUVFUUSEZUWAUXPUNUXFUXEUWGKZUXQUXFUXEUWGUWHUXEURZUWHU
+      WGUXEUXAUPZVCZUVCUUOUURVJUTUVSUXPUFUVFUUSUVHUVFVKZUVOUXNUVRUXOUYBUVNUXMUY
+      BUVJUXJUVMUXLUYBUVGUVGUVIUXIUVAUYBUVGVLUYBLLUVHUVFUYBUOZUYBLVLVMZVNUYBUVI
+      UXIUVKUXKUVLUYDUYBUGUGUVHUVFUYCUYBUGVLVMVNVOVPUYBUVQUVQUVIUXIUVLUYBUVQVLU
+      YDVNVQVRUTUXFUXNUXGUXOUWLUXFUXMUWKUXFUXJUWIUXLUWJUXFUVGUVGUXIUVCUVAUXFUVG
+      VLUXFUXRUXIUVCVKUYAUVCUUOUURUUSVSUTZVNUXFUXIUVCUXKUUPUVLUYEUXFLUGVTRZUVFM
+      ZUXKUUPUYGUXKVKUXFUYFUGUVFWAWBVBUXFUXEUWGUWTWCUYGUUPVKUXFUXEUWGUWTUXSUXTU
+      WHUWTUXEUXCUPWDUVCUUOLUURUUSWEUTWFVNVOVPUXFUVQUVQUXIUVCUVLUXFUVQVLUYEVNVQ
+      WGUWMUXHUNUXFUWKUWLWHVBWIWJWKWLWIWMUUNUVBCUUSSZUWCCUUSSZWNZUWEUWFUYJUWEVK
+      UUNUVBUWCCUUSWOVBUUNUUKUYHUWFEZUYIUWFEZWCUYJUWFEUUNUUKUYKUYLUUNUUKUUMUWRW
+      PZUUNUUOPUUTWQWRZWSAWTMZMRZUUOUYNLXAMZUYOMRZUVAHZCUUSSZUYHUWFUUNUUKUWTKZU
+      YTUYHVKUUNUUKUWTUYMUXBVCVUAUYSUVBCUUSVUAUWGKZUYPUUTUYRUUPUVAVUBUUKUWGUYNU
+      USEZKZKZUYPUUTVKVUBUUKVUDVUAUUKUWGUUKUWTVGZUPZVUBUWGVUCVUAUWGURVUAVUCUWGV
+      UAUUKVUCVUFAXBZUTUPVCZVCUUOUYNDAXCUTVUBUUKVUDUWTWCZUYRUUPVKZVUBUUKVUDUWTV
+      UGVUIVUAUWTUWGUUKUWTURUPWDLUUOUYNDAXDZUTVNWMUTUUNUUKWSUGXEMZEZWSXFMWSVKZK
+      ZUYQVUMEZUYQXFMUYQVKZKZWCUYTUWFEUUNUUKVUPVUSUYMUUNVUNVUOUUNUGPEZVUNVUTUUN
+      XGVBZUGXHUTVUOUUNXIVBVCUUNVUQVURUUNVUQLUGXJHZVVBUUNXKVBUUNVUTUWTKVUQVVBUN
+      UUNVUTUWTVVAUXBVCLUGXLUTXMUUNUWTVURUXBLXNUTZVCWDWSUYQUGACXOUTXPUUNUUKUULB
+      XQJZKZLLUGXRREZUVTAUGUGVTRZUMRZEZWCUYLUUNVVEVVFVVIUUNUUKVVDUYMUUNABUUNUUK
+      UUMUWRXSXTVCZVVFUUNVVFUWTUGYAEZVVBWCUWTVVKVVBVAYBXKYCLUGYDYEVBUUNUVTAYFUM
+      RZVVHUUNUVGUUPUVAHZUUPUGUUOMZUVLHZKZUIZUVQUUPUVLHZUKZCUUSSZUVTVVLVVTUVTVK
+      UUNVVSUVSCUFUUSUUOUVHVKZVVQUVOVVRUVRVWAVVPUVNVWAVVMUVJVVOUVMVWAUVGUVGUUPU
+      VIUVAVWAUVGVLVWALLUUOUVHVWAUOZVWALVLVMZVNVWAUUPUVIVVNUVKUVLVWCVWAUGUGUUOU
+      VHVWBVWAUGVLVMVNVOVPVWAUVQUVQUUPUVIUVLVWAUVQVLVWCVNVQYGVBUUNVVQCUUSSZVVRC
+      UUSSZYHZVVTVVLVWFVVTVKUUNVVQVVRCUUSYIVBUUNUUKVWDVVLEZVWEVVLEZWCVWFVVLEUUN
+      UUKVWGVWHUYMUUNUUSVVPCUUSSZYJZVWDVVLVWJVWDVKUUNVVPCUUSYKVBUUNUUKVWIVVLEZK
+      VWJVVLEUUNUUKVWKUYMUUNVVMCUUSSZVVOCUUSSZWNZVWIVVLVWNVWIVKUUNVVMVVOCUUSWOV
+      BUUNUUKVWLVVLEZVWMVVLEZWCVWNVVLEUUNUUKVWOVWPUYMUUNUUOUYNYLUYOMRZUYRUVAHZC
+      UUSSZVWLVVLUUNUUKUWTVUTKZKZVWSVWLVKUUNUUKVWTUYMUUNUWTVUTUXBVVAVCVCVXAVWRV
+      VMCUUSVXAUWGKZVWQUVGUYRUUPUVAVXBVUEVWQUVGVKVXBUUKVUDVXAUUKUWGUUKVWTVGZUPZ
+      VXBUWGVUCVXAUWGURVXAVUCUWGVXAUUKVUCVXCVUHUTUPVCZVCUUOUYNDAYMUTVXBVUJVUKVX
+      BUUKVUDUWTVXDVXEVXAUWTUWGVXAUWTVUTUUKVWTURWPUPWDVULUTVNWMUTUUNUUKYLYFXEMZ
+      EZYLXFMYLVKZKZUYQVXFEZVURKZWCVWSVVLEUUNUUKVXIVXKUYMUUNVXGVXHUUNYFPEZVXGVX
+      LUUNYNVBZYFYOUTVXHUUNYPVBVCUUNVXJVURUUNVXJLYFXJHZVXNUUNYQVBUUNVXLUWTKVXJV
+      XNUNUUNVXLUWTVXMUXBVCLYFXLUTXMVVCVCWDYLUYQYFACXOUTXPUUNVVEVWPVVJABCYRUTWD
+      VWLVWMYFAYSUTXPVCVWIYFAYTUTXPUUNVWEUWFEZYFUGUUAMEZKVWHUUNVXOVXPUUNUUNVXOU
+      WRABCUUBUTVXPUUNUUCVBVCVWEYFUGAUUDUTWDVWDVWEYFAUUEUTXPXPVVGYFAUMUUFUUGUUH
+      WDUBUVTLUGABCUUIUTWDUYHUYIUGAYSUTXPUUJ $.
+  $}
+
+  ${
+    $d b p $.
+    $d b W $.
+    $d p W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       property used for the induction in ~ pow2wdvdsle is definable by a
+       bounded formula.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pow2wdvdslelem $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> {
+        b e. ( ( Base ` W ) ^m NN0 ) | ( ( b ` 0 ) e. ( Pow2w ` W ) -> ( ( b `
+        0 ) ( <_w ` W ) ( b ` 1 ) -> ( b ` 0 ) ( ||w ` W ) ( b ` 1 ) ) ) } e. (
+        W Delta0Setn 2 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv cpow2w c1 clew cdvdsw
+      wi cbs cn0 cmap co crab wn wo c2 cdelta0setn wceq imor rabbii a1i cun
+      unrab w3a id simpld cdif notrab cuz pow2wdelta0 syl 2eluzge1 jca
+      delta0setlvl delta0setdif eqeltrrd cfzo cn clt 0nn0 2nn 2pos 3pm3.2i
+      elfzo0 mpbir 1nn0 1lt2 delta0fnlew cpamn simprd isigma1npamnd
+      delta0fndvdsw2 3jca delta0setun eqeltrd ) ADEZABFGHZBIJZKZLCFZMZANMEZWKOW
+      JMZAPMHZWKWMAQMHZRZRZCASMTUAUBZUCZWLUDZWPUEZCWRUCZAUFUGUBZWSXBUHWIWQXACWR
+      WLWPUIUJUKWIWTCWRUCZWPCWRUCZULZXBXCXFXBUHWIWTWPCWRUMUKWIWFXDXCEZXEXCEZUNX
+      FXCEWIWFXGXHWIWFWHWIUOZUPZWIWRWLCWRUCZUQZXDXCXLXDUHWIWLCWRURUKWIWFXKXCEZK
+      XLXCEWIWFXMXJWIXKAOUGUBEZUFOUSMEZKXMWIXNXOWIWIXNXIABCUTVAXOWIVBUKVCXKUFOA
+      VDVAVCXKUFAVEVAVFWIXEWNUDZWOUEZCWRUCZXCXEXRUHWIWPXQCWRWNWOUIUJUKWIXPCWRUC
+      ZWOCWRUCZULZXRXCYAXRUHWIXPWOCWRUMUKWIWFXSXCEZXTXCEZUNYAXCEWIWFYBYCXJWIWRW
+      NCWRUCZUQZXSXCYEXSUHWIWNCWRURUKWIWFYDXCEZKYEXCEWIWFYFXJWIWFLLUFVGUBZEZOYG
+      EZKZKYFWIWFYJXJWIYHYIYHWIYHLTEZUFVHEZLUFVIHZUNYKYLYMVJVKVLVMLUFVNVOUKYIWI
+      YIOTEZYLOUFVIHZUNYNYLYOVPVKVQVMOUFVNVOUKVCVCLOUFACVRVAVCYDUFAVEVAVFWIWFWG
+      BVSJZKYCWIWFYPXJWIABWIWFWHXIVTWAVCABCWBVAWCXSXTUFAWDVAVFWEWCXDXEUFAWDVAVF
+      WE $.
+  $}
+
+  ${
+    $d b c p z $.
+    $d b W $.
+    $d c W $.
+    $d p W $.
+    $d z W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       property used for the induction in ~ pow2wmul is definable by a bounded
+       formula.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pow2wmullem $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b
+        e. ( ( Base ` W ) ^m NN0 ) | ( ( b ` 0 ) e. ( Pow2w ` W ) -> ( ( b ` 1
+        ) ( .r ` W ) ( b ` 0 ) ) e. ( Pow2w ` W ) ) } e. ( W Delta0Setn 2 ) )
+        $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv cpow2w c1 cmulr co wi
+      cbs cn0 cmap crab wn wo c2 cdelta0setn wceq imor rabbii a1i cun unrab w3a
+      id simpld cdif notrab cuz pow2wdelta0 syl 2eluzge1 jca delta0setlvl
+      delta0setdif eqeltrrd vz c0g csn cxp cbvar cmun ctvaln clew cconsn vc
+      wrex adantr wf simpr elmapi 1nn0 ffvelcdm 0nn0 eqid srgcl syl3anc cplt
+      simpl isigma1npamnd lewid syl2anc biantrurd sigma1setf0 tcbvarcl 3jca
+      tvalnmun tvalnbvar oveq12d eqtrd breq2d wb consncl eqidd fveq12d eqeq12d
+      eleq12d anbi12d elrab3 consn0 caddc 1p1e2 fveq2i consnp1 eqtr3d 0p1e1
+      bitrd an12 rexbidva breq12d ceqsrexv bitr4d rabbidva cpamn csterm ctsh
+      simprd clt 1lt2 2nn0 stermbvar mpbird 2pos stermmuncl tshmun tshbvar c3
+      cbvrabv cin inrab cfzo cn 3nn 2lt3 3pm3.2i elfzo0 mpbir 1lt3 3pos
+      delta0setmul elnnuz mpbi delta0setin 2p1e3 oveq2i eleqtrrdi delta0fnbexw
+      eqeltrd delta0setun ) ADEZABFGHZBIJZKZLCFZMZANMZEZOUVCMZUVDAPMZQZUVEEZRZC
+      ASMZTUAQZUBZUVFUCZUVJUDZCUVMUBZAUEUFQZUVNUVQUGUVBUVKUVPCUVMUVFUVJUHUIUJUV
+      BUVOCUVMUBZUVJCUVMUBZUKZUVQUVRUWAUVQUGUVBUVOUVJCUVMULUJUVBUUSUVSUVREZUVTU
+      VREZUMUWAUVREUVBUUSUWBUWCUVBUUSUVAUVBUNZUOZUVBUVMUVFCUVMUBZUPZUVSUVRUWGUV
+      SUGUVBUVFCUVMUQUJUVBUUSUWFUVREZKUWGUVREUVBUUSUWHUWEUVBUWFAOUFQEZUEOURMZEZ
+      KUWHUVBUWIUWKUVBUVBUWIUWDABCUSUTZUWKUVBVAUJVBUWFUEOAVCUTVBUWFUEAVDUTVEUVB
+      UVTVFFZUVCTAVGMVHVIZOVJMZLVJMZVKQZAVLMZMQZAVMMZHZUWMUVCVNQZLVOFZMZUEUXCMZ
+      OUXCMZUVHQZUGZUXDUVEEZKZVOUVMUBZEZKZVFUVLVPZCUVMUBZUVRUVBUVJUXNCUVMUVBUVC
+      UVMEZKZUVJUVIUVIUWTHZUVJKZUXNUXQUXRUVJUXQUVBUVIUVLEZUXRUVBUVBUXPUWDVQUXQU
+      USUVGUVLEZUVDUVLEZUXTUVBUUSUXPUWEVQZUXQTUVLUVCVRZOTEZKUYAUXQUYDUYEUXQUXPU
+      YDUVBUXPVSZUVCUVLTVTUTZUVBUYEUXPUYEUVBWAUJZVQZVBTUVLOUVCWBUTUXQUYDLTEZKUY
+      BUXQUYDUYJUYGUVBUYJUXPUYJUVBWCUJZVQZVBTUVLLUVCWBUTUVLAUVHUVGUVDUVLWDZUVHW
+      DWEWFZUVBUVLAWGMZUWTAUVIBUYMUYOWDUWTWDUUSUVAWHUVBABUUSUVAVSWIWJWKWLUXQUXN
+      UWMUVIUGZUWMUVIUWTHZUWMUVEEZKZKZVFUVLVPZUXSUXQUXMUYTVFUVLUXQUWMUVLEZKZUXM
+      UYQUYPUYRKZKZUYTVUCUXAUYQUXLVUDVUCUWSUVIUWMUWTUXQUWSUVIUGVUBUXQUWSUVCUWNU
+      WOUWRMQZUVCUWNUWPUWRMQZUVHQZUVIUXQUUSUXPUWNUVMEZKZUWOTEZUWPTEZKZUMUWSVUHU
+      GUXQUUSVUJVUMUYCUXQUXPVUIUYFUVBVUIUXPUVBUUSVUIUWEAWMUTVQVBZUVBVUMUXPUVBVU
+      KVULUVBUYEVUKUYHOWNUTUVBUYJVULUYKLWNUTVBZVQWOUWOUVCUWPUWNDAWPUTUXQVUFUVGV
+      UGUVDUVHUXQUUSVUJUYEUMVUFUVGUGUXQUUSVUJUYEUYCVUNUYIWOOUVCUWNDAWQUTUXQUUSV
+      UJUYJUMVUGUVDUGUXQUUSVUJUYJUYCVUNUYLWOLUVCUWNDAWQUTWRWSVQWTVUCUXLLUXBMZUE
+      UXBMZOUXBMZUVHQZUGZVUPUVEEZKZVUDVUCUXBUVMEZUXLVVBXAVUCVUBUXPKZVVCVUCVUBUX
+      PUXQVUBVSZUXQUXPVUBUYFVQZVBZUWMUVCUVLXBUTUXJVVBVOUXBUVMUXCUXBUGZUXHVUTUXI
+      VVAVVHUXDVUPUXGVUSVVHLLUXCUXBVVHUNZVVHLXCXDZVVHUXEVUQUXFVURUVHVVHUEUEUXCU
+      XBVVIVVHUEXCXDVVHOOUXCUXBVVIVVHOXCXDWRXEVVHUXDVUPUVEUVEVVJVVHUVEXCXFXGXHU
+      TVUCVUTUYPVVAUYRVUCVUPUWMVUSUVIVUCVVDVUPUWMUGVVGUWMUVCUVLUVMXIUTZVUCVUQUV
+      GVURUVDUVHVUCOOXJQZUXBMZVUQUVGVVMVUQUGVUCVVLUEUXBXKXLUJVUCVUBUXPUYEUMVVMU
+      VGUGVUCVUBUXPUYEVVEVVFUXQUYEVUBUYIVQWOUWMUVCOUVLUVMXMUTXNVUCLOXJQZUXBMZVU
+      RUVDVVOVURUGVUCVVNOUXBXOXLUJVUCVUBUXPUYJUMVVOUVDUGVUCVUBUXPUYJVVEVVFUXQUY
+      JVUBUYLVQWOUWMUVCLUVLUVMXMUTXNWRXEVUCVUPUWMUVEUVEVVKVUCUVEXCXFXGXPXGVUEUY
+      TXAVUCUYQUYPUYRXQUJXPXRUXQUXTVUAUXSXAUYNUYSUXSVFUVIUVLUYPUYQUXRUYRUVJUYPU
+      WMUVIUVIUVIUWTUYPUNZUYPUVIXCXSUYPUWMUVIUVEUVEVVPUYPUVEXCXFXGXTUTXPYAYBUVB
+      UUSUUTBYCJZKZUWQUEYDMZEZUWQYEMZUWQUGZKZUXKAUEOXJQZUFQZEZUMUXOUVREUVBVVRVW
+      CVWFUVBUUSVVQUWEUVBABUVBUUSUVAUWDYFWIVBUVBVVTVWBUVBUWOVVSEZUWPVVSEZKVVTUV
+      BVWGVWHUVBVWGOUEYGHZVWIUVBYHUJUVBUETEZUYEKVWGVWIXAUVBVWJUYEVWJUVBYIUJZUYH
+      VBOUEYJUTYKUVBVWHLUEYGHZVWLUVBYLUJUVBVWJUYJKVWHVWLXAUVBVWJUYJVWKUYKVBLUEY
+      JUTYKVBUWOUWPUEYMUTUVBVWAUWOYEMZUWPYEMZVKQZUWQUVBVUMVWAVWOUGVUOUWOUWPYNUT
+      UVBVWMUWOVWNUWPVKUVBUYEVWMUWOUGUYHOYOUTUVBUYJVWNUWPUGUYKLYOUTWRWSVBUVBUXK
+      AYPUFQZVWEUVBUVDUEUVCMZUVGUVHQZUGZUVFKZCUVMUBZUXKVWPVXAUXKUGUVBVWTUXJCVOU
+      VMUVCUXCUGZVWSUXHUVFUXIVXBUVDUXDVWRUXGVXBLLUVCUXCVXBUNZVXBLXCXDZVXBVWQUXE
+      UVGUXFUVHVXBUEUEUVCUXCVXCVXBUEXCXDVXBOOUVCUXCVXCVXBOXCXDWRXEVXBUVDUXDUVEU
+      VEVXDVXBUVEXCXFXGYQUJUVBVWSCUVMUBZUWFYRZVXAVWPVXFVXAUGUVBVWSUVFCUVMYSUJUV
+      BUUSVXEVWPEZUWFVWPEZUMVXFVWPEUVBUUSVXGVXHUWEUVBUUSUELYPYTQZEZOVXIEZLVXIEZ
+      UMZKVXGUVBUUSVXMUWEUVBVXJVXKVXLVXJUVBVXJVWJYPUUAEZUEYPYGHZUMVWJVXNVXOYIUU
+      BUUCUUDUEYPUUEUUFUJVXKUVBVXKUYEVXNOYPYGHZUMUYEVXNVXPWAUUBUUGUUDOYPUUEUUFU
+      JVXLUVBVXLUYJVXNLYPYGHZUMUYJVXNVXQWCUUBUUHUUDLYPUUEUUFUJWOVBUEOLYPACUUIUT
+      UVBUWIYPUWJEZKVXHUVBUWIVXRUWLVXRUVBVXNVXRUUBYPUUJUUKUJVBUWFYPOAVCUTWOVXEU
+      WFYPAUULUTVEVEVWDYPAUFUUMUUNUUOWOVFUWQUXKUEABCUUPUTUUQWOUVSUVTUEAUURUTVEU
+      UQ $.
+  $}
+
+  ${
+    $d b p $.
+    $d b W $.
+    $d p W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the set of
+       assignments whose value ` ( b `` 0 ) ` is a divisor above one of ` ( b
+       `` 1 ) ` is definable by a bounded formula.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    dvdswgt1delta0 $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> {
+        b e. ( ( Base ` W ) ^m NN0 ) | ( ( 1r ` W ) ( lt ` W ) ( b ` 0 ) /\ ( b
+        ` 0 ) ( ||w ` W ) ( b ` 1 ) ) } e. ( W Delta0Setn 2 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cur cfv cc0 cplt cbs cn0 cmap
+      co crab c1 cdvdsw cin c2 cdelta0setn wceq inrab a1i w3a id simpld c0g csn
+      cxp conen ctvaln cbvar 0nn0 1nn0 jca simpl adantr simpr sigma1setf0 syl
+      tvalnone 3jca tvalnbvar breq12d rabbidva csterm ctsh 2nn0 stermone tshone
+      clt 2pos wb stermbvar mpbird tshbvar delta0setlt eqeltrrd cpamn simprd
+      isigma1npamnd delta0fndvdsw2 delta0setin ) ADEZABFGHZBIJZKZALMZNCFZMZAOMZ
+      HZCAPMQRSZTZWOUAWNMAUBMHZCWRTZUCZWQWTKCWRTZAUDUESZXBXCUFWLWQWTCWRUGUHWLWI
+      WSXDEZXAXDEZUIXBXDEWLWIXEXFWLWIWKWLUJZUKZWLWNQAULMUMUNZUOAUPMZMSZWNXINUQM
+      ZXJMSZWPHZCWRTZWSXDWLWINQEZUAQEZKZKZXOWSUFWLWIXRXHWLXPXQXPWLURUHZXQWLUSUH
+      UTUTXSXNWQCWRXSWNWREZKZXKWMXMWOWPYBWIYAXIWREZKZKXKWMUFYBWIYDXSWIYAWIXRVAZ
+      VBZYBYAYCXSYAVCXSYCYAXSWIYCYEAVDVEVBUTZUTWNXIDAVFVEYBWIYDXPUIXMWOUFYBWIYD
+      XPYFYGXSXPYAXSXPXQWIXRVCUKVBVGNWNXIDAVHVEVIVJVEWLWIUOUDVKMZEZUOVLMUOUFZKZ
+      XLYHEZXLVLMXLUFZKZUIXOXDEWLWIYKYNXHWLYIYJWLUDQEZYIYOWLVMUHZUDVNVEYJWLVOUH
+      UTWLYLYMWLYLNUDVPHZYQWLVQUHWLYOXPKYLYQVRWLYOXPYPXTUTNUDVSVEVTWLXPYMXTNWAV
+      EUTVGUOXLUDACWBVEWCWLWIWJBWDJZKXFWLWIYRXHWLABWLWIWKXGWEWFUTABCWGVEVGWSXAU
+      DAWHVEWC $.
+  $}
+
+  ${
+    $d b c p q $.
+    $d b W $.
+    $d c W $.
+    $d p W $.
+    $d q W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       property used for the induction in ~ pow2wsqor is definable by a bounded
+       formula.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pow2wsqorlem $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b
+        e. ( ( Base ` W ) ^m NN0 ) | ( ( b ` 0 ) e. ( Pow2w ` W ) -> E. q e. (
+        Base ` W ) ( q ( <_w ` W ) ( b ` 0 ) /\ ( ( b ` 0 ) = ( q ( .r ` W ) q
+        ) \/ ( b ` 0 ) = ( ( ( 1r ` W ) ( +g ` W ) ( 1r ` W ) ) ( .r ` W ) ( q
+        ( .r ` W ) q ) ) ) ) ) } e. ( W Delta0Setn 2 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv cpow2w clew cmulr co
+      wceq cur cplusg wo cbs wrex wi cn0 cmap crab c1 cdelta0setn c2 cuz wn
+      imor rabbii a1i cun unrab w3a id simpld cdif notrab pow2wdelta0 syl jca
+      delta0setdif eqeltrrd cconsn vc wb simpr adantr consncl eqidd fveq12d
+      oveq12d eqeq12d orbi12d elrab3 caddc 0p1e1 fveq2i 0nn0 3jca consnp1
+      eqtr3d consn0 oveq2d bitrd anbi2d rexbidva bicomd rabbidva cpamn cfzo
+      simprd isigma1npamnd cn clt 1nn 0lt1 3pm3.2i elfzo0 mpbir cbvrabv c0g csn
+      cxp cbvar ctvaln cmun 1nn0 simpl sigma1setf0 tvalnbvar tcbvarcl tvalnmun
+      eqtrd csterm ctsh 1lt2 2nn0 stermbvar mpbird tshbvar 2pos stermmuncl
+      tshmun delta0seteq conen cpln tconenn0 tcplncl tcmuncl tvalnpln tvalnone
+      stermone stermplncl tshpln tshone delta0setun 1p1e2 oveq2i eleqtrrdi
+      delta0fnbexv eqeltrd 2eluzge1 delta0setlvl ) AEFZACGHIZCJKZLZMDGZNZAONFZB
+      GZUUOAPNIZUUOUUQUUQAQNZRZSZUUOATNZUVBAUANZRZUUTUUSRZSZUBZLZBAUCNZUDZUEZDU
+      VIUFUGRZUHZAUIUJRZFZUKUIULNFZLUVMAUKUJRZFUUMUVOUVPUUMUVMUUPUMZUVJUBZDUVLU
+      HZUVNUVMUVTSUUMUVKUVSDUVLUUPUVJUNUOUPUUMUVRDUVLUHZUVJDUVLUHZUQZUVTUVNUWCU
+      VTSUUMUVRUVJDUVLURUPUUMUUJUWAUVNFZUWBUVNFZUSUWCUVNFUUMUUJUWDUWEUUMUUJUULU
+      UMUTZVAZUUMUVLUUPDUVLUHZVBZUWAUVNUWIUWASUUMUUPDUVLVCUPUUMUUJUWHUVNFZLUWIU
+      VNFUUMUUJUWJUWGUUMUUMUWJUWFACDVDVEVFUWHUIAVGVEVHUUMUWBUURUUQUUNVIRZUIVJGZ
+      NZMUWLNZUWNUUSRZSZUWMUVDUWOUUSRZSZUBZVJUVLUHZFZLZBUVIUDZDUVLUHZUVNUUMUVJU
+      XCDUVLUUMUUNUVLFZLZUXCUVJUXFUXBUVHBUVIUXFUUQUVIFZLZUXAUVGUURUXHUXAUIUWKNZ
+      MUWKNZUXJUUSRZSZUXIUVDUXKUUSRZSZUBZUVGUXHUWKUVLFZUXAUXOVKUXHUXGUXELZUXPUX
+      HUXGUXEUXFUXGVLZUXFUXEUXGUUMUXEVLVMZVFZUUQUUNUVIVNVEUWSUXOVJUWKUVLUWLUWKS
+      ZUWPUXLUWRUXNUYAUWMUXIUWOUXKUYAUIUIUWLUWKUYAUTZUYAUIVOVPZUYAUWNUXJUWNUXJU
+      USUYAMMUWLUWKUYBUYAMVOVPZUYDVQZVRUYAUWMUXIUWQUXMUYCUYAUVDUVDUWOUXKUUSUYAU
+      VDVOUYEVQVRVSVTVEUXHUXLUVAUXNUVFUXHUXIUUOUXKUUTUXHMUIWARZUWKNZUXIUUOUYGUX
+      ISUXHUYFUIUWKWBWCUPUXHUXGUXEMUFFZUSUYGUUOSUXHUXGUXEUYHUXRUXSUXFUYHUXGUUMU
+      YHUXEUYHUUMWDUPZVMVMWEUUQUUNMUVIUVLWFVEWGZUXHUXJUUQUXJUUQUUSUXHUXQUXJUUQS
+      UXTUUQUUNUVIUVLWHVEZUYKVQZVRUXHUXIUUOUXMUVEUYJUXHUXKUUTUVDUUSUYLWIVRVSWJW
+      KWLWMWNUUMUUJUUKCWOKZLZMMUIWPRFZUWTAUIUIWARZUJRZFZUSUXDUVNFUUMUYNUYOUYRUU
+      MUUJUYMUWGUUMACUUMUUJUULUWFWQWRVFUYOUUMUYOUYHUIWSFZMUIWTIZUSUYHUYSUYTWDXA
+      XBXCMUIXDXEUPUUMUWTUVQUYQUUMUIUUNNZUUOUUOUUSRZSZVUAUVDVUBUUSRZSZUBZDUVLUH
+      ZUWTUVQVUGUWTSUUMVUFUWSDVJUVLUUNUWLSZVUCUWPVUEUWRVUHVUAUWMVUBUWOVUHUIUIUU
+      NUWLVUHUTZVUHUIVOVPZVUHUUOUWNUUOUWNUUSVUHMMUUNUWLVUIVUHMVOVPZVUKVQZVRVUHV
+      UAUWMVUDUWQVUJVUHUVDUVDVUBUWOUUSVUHUVDVOVULVQVRVSXFUPUUMVUCDUVLUHZVUEDUVL
+      UHZUQZVUGUVQVUOVUGSUUMVUCVUEDUVLURUPUUMUUJVUMUVQFZVUNUVQFZUSVUOUVQFUUMUUJ
+      VUPVUQUWGUUMUUNUFAXGNXHXIZUIXJNZAXKNZNRZUUNVURMXJNZVVBXLRZVUTNRZSZDUVLUHZ
+      VUMUVQUUMUUJUYHUIUFFZLZLZVVFVUMSUUMUUJVVHUWGUUMUYHVVGUYIVVGUUMXMUPZVFVFZV
+      VIVVEVUCDUVLVVIUXELZVVAVUAVVDVUBVVLUUJUXEVURUVLFZLZVVGUSVVAVUASVVLUUJVVNV
+      VGVVIUUJUXEUUJVVHXNZVMZVVLUXEVVMVVIUXEVLVVIVVMUXEVVIUUJVVMVVOAXOVEVMVFZVV
+      IVVGUXEVVIUYHVVGUUJVVHVLZWQVMWEUIUUNVUREAXPVEZVVLVVDUUNVURVVBVUTNRZVVTUUS
+      RZVUBVVLUUJVVNVVBUFFZVWBLZUSVVDVWASVVLUUJVVNVWCVVPVVQVVLVWBVWBVVLUYHVWBVV
+      IUYHUXEVVIUYHVVGVVRVAVMZMXQZVEZVWFVFZWEVVBUUNVVBVUREAXRVEVVLVVTUUOVVTUUOU
+      USVVLUUJVVNUYHUSVVTUUOSVVLUUJVVNUYHVVPVVQVWDWEMUUNVUREAXPVEZVWHVQXSZVRWNV
+      EUUMUUJVUSUKXTNZFZVUSYANVUSSZLZVVCVWJFZVVCYANZVVCSZLZUSVVFUVQFUUMUUJVWMVW
+      QUWGUUMVWKVWLUUMVWKUIUKWTIZVWRUUMYBUPUUMUKUFFZVVGLVWKVWRVKUUMVWSVVGVWSUUM
+      YCUPZVVJVFUIUKYDVEYEUUMVVGVWLVVJUIYFVEVFZUUMVWNVWPUUMVVBVWJFZVXBLVWNUUMVX
+      BVXBUUMVXBMUKWTIZVXCUUMYGUPUUMVWSUYHLVXBVXCVKUUMVWSUYHVWTUYIVFMUKYDVEYEZV
+      XDVFVVBVVBUKYHVEZUUMVWOVVBYANZVXFXLRZVVCUUMVWCVWOVXGSUUMVWBVWBUUMUYHVWBUY
+      IVWEVEZVXHVFZVVBVVBYIVEUUMVXFVVBVXFVVBXLUUMUYHVXFVVBSUYIMYFVEZVXJVQXSZVFW
+      EVUSVVCUKADYJVEVHUUMVVAUUNVURYKYKYLRZVVCXLRZVUTNRZSZDUVLUHZVUNUVQUUMVVIVX
+      PVUNSVVKVVIVXOVUEDUVLVVLVVAVUAVXNVUDVVSVVLVXNUUNVURVXLVUTNRZVVDUUSRZVUDVV
+      LUUJVVNVXLUFFZVVCUFFZLZUSVXNVXRSVVLUUJVVNVYAVVPVVQVVLVXSVXTVVLYKUFFZVYBLZ
+      VXSVVLVYBVYBVYBVVLYMUPZVYDVFZYKYKYNZVEVVLVWCVXTVWGVVBVVBYOZVEVFWEVXLUUNVV
+      CVUREAXRVEVVLVXQUVDVVDVUBUUSVVLVXQUUNVURYKVUTNRZVYHUVCRZUVDVVLUUJVVNVYCUS
+      VXQVYISVVLUUJVVNVYCVVPVVQVYEWEYKUUNYKVUREAYPVEVVLVYHUVBVYHUVBUVCVVLUUJVVN
+      LVYHUVBSVVLUUJVVNVVPVVQVFUUNVUREAYQVEZVYJVQXSVWIVQXSVRWNVEUUMUUJVWMVXMVWJ
+      FZVXMYANZVXMSZLZUSVXPUVQFUUMUUJVWMVYNUWGVXAUUMVYKVYMUUMVXLVWJFZVWNLVYKUUM
+      VYOVWNUUMYKVWJFZVYPLVYOUUMVYPVYPUUMVWSVYPVWTUKYRVEZVYQVFYKYKUKYSVEVXEVFVX
+      LVVCUKYHVEUUMVYLVXLYANZVWOXLRZVXMUUMVYAVYLVYSSUUMVXSVXTUUMVYCVXSUUMVYBVYB
+      VYBUUMYMUPZVYTVFZVYFVEUUMVWCVXTVXIVYGVEVFVXLVVCYIVEUUMVYRVXLVWOVVCXLUUMVY
+      RYKYANZWUBYLRZVXLUUMVYCVYRWUCSWUAYKYKYTVEUUMWUBYKWUBYKYLWUBYKSUUMUUAUPZWU
+      DVQXSVXKVQXSVFWEVUSVXMUKADYJVEVHWEVUMVUNUKAUUBVEVHVHUYPUKAUJUUCUUDUUEWEBU
+      WTMUIACDUUFVEUUGWEUWAUWBUIAUUBVEVHUUGUVPUUMUUHUPVFUVMUKUIAUUIVE $.
+  $}
+
+  ${
+    $d p W $.
+    $d p z $.
+    $d p z ph $.
+    $d p z B $.
+    $d p z W $.
+    $d p z X $.
+    $d p z Y $.
+    $d p z .+ $.
+    $d p z .x. $.
+    $d p z .0. $.
+    $d p z .1. $.
+    $d p z .< $.
+    $d p z .|| $.
+    pow2wdvds2mul.b $e |- B = ( Base ` W ) $.
+    pow2wdvds2mul.p $e |- .+ = ( +g ` W ) $.
+    pow2wdvds2mul.t $e |- .x. = ( .r ` W ) $.
+    pow2wdvds2mul.z $e |- .0. = ( 0g ` W ) $.
+    pow2wdvds2mul.o $e |- .1. = ( 1r ` W ) $.
+    pow2wdvds2mul.l $e |- .< = ( lt ` W ) $.
+    pow2wdvds2mul.v $e |- .|| = ( ||w ` W ) $.
+    pow2wdvds2mul.s $e |- ( ph -> W e. SRing ) $.
+    pow2wdvds2mul.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, if ` X `
+       divides the power of two ` Y ` and is not ` Y ` , then twice ` X `
+       divides ` Y ` .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pow2wdvds2mul $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y e. ( Pow2w ` W
+        ) -> ( ( X .|| Y /\ X =/= Y ) -> ( ( .1. .+ .1. ) .x. X ) .|| Y ) ) )
+        $=
+      ( wcel w3a cpow2w cfv wbr wne wa co wi vz cv wceq wrex simpr simpld wb
+      simp1 adantr simp2 simp3 isigma1npamnd dvdswb syl3anc mpbid wn oveq2d
+      eqtr3d cmodn cpamn wral csrg syl srg0cl jca pamnmmul1 syl2anc eqtrd
+      eqcomd simprd neneqd pm2.65da neqned necomd wo pow2wpos mpd pamnmmul0
+      breqtrd pamnmltirr pamno0lt mpbird pamnopos1le orcomd ord dvdswmull
+      pow2wdvds cmnd srgmnd srgidcl mndcl 3jca dvdswmulmul pamnmmulcom ex
+      rexlimdva ) AIBUBZJBUBZUCZJHUDUEUBZIJCUFZIJUGZUHZGGDUIZIFUIZJCUFZUJXIXJUH
+      ZXMXPXQXMUHZIUKULZFUIZJUMZUKBUNZXPXRXKYBXRXKXLXQXMUOZUPXRAXGXHXKYBUQXQAXM
+      XIAXJAXGXHURUSUSZXQXGXMXIXGXJAXGXHUTUSUSZXQXHXMXIXHXJAXGXHVAUSUSZAUKBCFHI
+      JLMOSTAHLUAVBZVCVDVEXRYAXPUKBXRXSBUBZUHZYAXPYIYAUHZXOXSIFUIZJCYJXNXSCUFZX
+      OYKCUFZYJGXSEUFZXSJCUFZUHZYLYJYNYOYJGXSUMZVFYNYJGXSYJXSGYJXSGYJXSGUMZIJUM
+      YJYRUHZJIYSJIGFUIZIYSXTJYTYJYAYRYIYAUOZUSYSXSGIFYJYRUOVGVHYSKBUBZHLULVIUF
+      LVJVKZUHZXGYTIUMYSUUBUUCYSHVLUBZUUBYSAUUEYJAYRYIAYAXRAYHYDUSUSZUSZTVMBHKM
+      PVNZVMYSAUUCUUGYGVMVOYJXGYRYIXGYAXRXGYHYEUSUSZUSBFGHIKLMOPQVPVQVRVSYSIJYJ
+      XLYRYIXLYAXRXLYHXRXKXLYCVTUSUSUSWAWBWCWDWAYJYQYNYJYNYQYJKXSEUFZYNYQWEZYJU
+      UJXSKUGZYJXSKYJXSKUMZKKEUFZYJUUMUHZKJKEYJKJEUFZUUMYJXJUUPYIXJYAXRXJYHXQXJ
+      XMXIXJUOUSUSUSZYJAXHXJUUPUJUUFYIXHYAXRXHYHYFUSUSZABCDEGHJKLMNPQRSTUAWFVQW
+      GUSUUOJIKFUIZKUUOXTJUUSYJYAUUMUUAUSUUOXSKIFYJUUMUOVGVHUUOUUDXGUUSKUMUUOUU
+      BUUCUUOUUEUUBUUOAUUEYJAUUMUUFUSZTVMUUHVMZUUOAUUCUUTYGVMVOZYJXGUUMUUIUSBFH
+      IKLMOPWHVQVRWIUUOUUDUUBUUNVFUVBUVABEHKKLMPRWJVQWBWCYJAYHUUJUULUQUUFYIYHYA
+      XRYHUOUSZABEHXSKLMPRTYGWKVQWLYJAYHUUJUUKUQUUFUVCABDEGHXSKLMNPQRTYGWMVQVEW
+      NWOWGYJXSXTJCYJAYHXGXSXTCUFUUFUVCUUIABCFHXSIKLMOPSTYGWPVDUUAWIVOYJXJYPYLU
+      JZUUQYJAXHYHXJUVDUJUUFUURUVCABCDEGHJXSKLMNPQRSTUAWQVDWGWGYJAXNBUBZYHXGUCY
+      LYMUJUUFYJUVEYHXGYJHWRUBZGBUBZUVGUVEYJUUEUVFYJAUUEUUFTVMZHWSVMYJUUEUVGUVH
+      BHGMQWTVMZUVIBDHGGMNXAVDUVCUUIXBABCFHXNXSKILMOPSTYGXCVQWGYJYKXTJYJUUDYHXG
+      UHYKXTUMYJUUBUUCYJUUEUUBUVHUUHVMYJAUUCUUFYGVMVOYJYHXGUVCUUIVOBFHXSIKLMOPX
+      DVQUUAVRWIXEXFWGXEXE $.
+  $}
+
+  ${
+    $d p W $.
+    $d b p x y $.
+    $d b p x y ph $.
+    $d b p x y B $.
+    $d b p x y W $.
+    $d b p x y X $.
+    $d b p x y Y $.
+    $d b p x y .+ $.
+    $d b p x y .x. $.
+    $d b p x y .0. $.
+    $d b p x y .1. $.
+    $d b p x y .< $.
+    $d b p x y .<_ $.
+    $d b p x y .- $.
+    $d b p x y .|| $.
+    $d b p x y ./ $.
+    $d b p x y .* $.
+    pow2wdvdsle.b $e |- B = ( Base ` W ) $.
+    pow2wdvdsle.p $e |- .+ = ( +g ` W ) $.
+    pow2wdvdsle.t $e |- .x. = ( .r ` W ) $.
+    pow2wdvdsle.z $e |- .0. = ( 0g ` W ) $.
+    pow2wdvdsle.o $e |- .1. = ( 1r ` W ) $.
+    pow2wdvdsle.l $e |- .< = ( lt ` W ) $.
+    pow2wdvdsle.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wdvdsle.d $e |- .- = ( -w ` W ) $.
+    pow2wdvdsle.v $e |- .|| = ( ||w ` W ) $.
+    pow2wdvdsle.q $e |- ./ = ( /w ` W ) $.
+    pow2wdvdsle.r $e |- .* = ( modw ` W ) $.
+    pow2wdvdsle.s $e |- ( ph -> W e. SRing ) $.
+    pow2wdvdsle.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two divides every larger power of two.  The proof is by order induction
+       on ` X ` , see ~ isigma1noind1 and ~ pow2wdvdslelem .  Ported from
+       theorem "Pow2.dvd__of__le" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wdvdsle $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X e. ( Pow2w ` W
+        ) /\ Y e. ( Pow2w ` W ) ) -> ( X .<_ Y -> X .|| Y ) ) ) $=
+      ( wcel w3a cpow2w cfv wa wbr wi simpr simpld simp1 adantr simp3 simprd
+      3jca simp2 jca cc0 vb cv c1 vx vy csrg syl cmodn cisigma1n wral cn0 cmap
+      co crab clew cdvdsw cbs c2 cdelta0setn wceq wb biidd eqidd id breq123d
+      imbi12d ax-mp bitri rabbii oveq1i rabeqi eqtri pow2wdvdslelem eqeltrid
+      simpl eleq12d breq12d adantl wn simp1d simp2d isigma1npamnd dvdswone
+      syl2anc breq1d mpbird wne pow2wpos mpd srgidcl pamnoltp1 cmnd srgmnd
+      mndcl syl3anc divwltid divwcl lewltletr lewltle neqned pow2wdiv2 rspcv
+      pamnoltne simp3d pow2wdvds2mul pow2wmuldiv2 mpbid exmidd mpjaodan ex
+      isigma1noind1 ) AMBUJZNBUJZUKZMLULUMZUJZNUUAUJZUNZMNJUOZMNCUOZUPZYTUUDUNZ
+      UUBUUGUUHUUBUUCYTUUDUQZURUUHAYSUUCUKZYRUNUUBUUGUPZUUHUUJYRUUHAYSUUCYTAUUD
+      AYRYSUSUTYTYSUUDAYRYSVAUTUUHUUBUUCUUIVBVCYTYRUUDAYRYSVDUTVEUUJVFVGVHZUMZU
+      UAUJZUUMVIUULUMZJUOZUUMUUOCUOZUPZUPZVJVHZUUAUJZUUTNJUOZUUTNCUOZUPZUPZVKVH
+      ZUUAUJZUVFNJUOZUVFNCUOZUPZUPUUKVJVKBEFHLMNOPVGQRTUAUBUUJALVLUJZAYSUUCUSZU
+      HVMZUUJALPVHVNUOPVOVPZUVLUIVMZAYSUUCVDUUJUUSVGBVQVRVSZVTZUUNUUMUUOLWAUMZU
+      OZUUMUUOLWBUMZUOZUPZUPZVGLWCUMZVQVRVSZVTZLWDWEVSZUVQUWCVGUVPVTUWFUUSUWCVG
+      UVPUUSUUNUVSUUQUPZUPZUWCJUVRWFZUUSUWIWGUCUWJUUNUUNUURUWHUWJUUNWHUWJUUPUVS
+      UUQUUQUWJUUMUUMUUOUUOJUVRUWJUUMWIUWJWJUWJUUOWIWKUWJUUQWHWLWLWMCUVTWFZUWIU
+      WCWGUEUWKUUNUUNUWHUWBUWKUUNWHUWKUVSUVSUUQUWAUWKUVSWHUWKUUMUUMUUOUUOCUVTUW
+      KUUMWIUWKWJUWKUUOWIWKWLWLWMWNWOUWCVGUVPUWEBUWDVQVRQWPWQWRUUJUVKUVNUNUWFUW
+      GUJUUJUVKUVNUVMUVOVELPVGWSVMWTUUMUUTWFZUUONWFZUNZUUSUVEWGUUJUWNUUNUVAUURU
+      VDUWNUUMUUTUUAUUAUWLUWMXAZUWNUUAWIXBUWNUUPUVBUUQUVCUWNUUMUUTUUONJUWOUWLUW
+      MUQZXCUWNUUMUUTUUONCUWOUWPXCWLWLXDUUTUVFWFZUVAUVGUVDUVJUWQUUTUVFUUAUUAUWQ
+      WJZUWQUUAWIXBUWQUVBUVHUVCUVIUWQUUTUVFNNJUWRUWQNWIZXCUWQUUTUVFNNCUWRUWSXCW
+      LWLUUTMWFZUVAUUBUVDUUGUWTUUTMUUAUUAUWTWJZUWTUUAWIXBUWTUVBUUEUVCUUFUWTUUTM
+      NNJUXAUWTNWIZXCUWTUUTMNNCUXAUXBXCWLWLUUJUVFBUJZUNZUUTUVFFUOZUVEUPZVJBVPZU
+      NZUVGUVJUXHUVGUNZUVHUVIUXIUVHUNZUVFHWFZUVIUXKXEZUXJUXKUNZUVIHNCUOZUXMAYSU
+      XNUXJAUXKUXIAUVHUXHAUVGUXHAYSUUCUXHUUJUXCUXDUXGXAZURZXFUTUTZUTUXJYSUXKUXI
+      YSUVHUXHYSUVGUXHAYSUUCUXPXGUTUTZUTABCGHLNOPQSTUAUEUHALPUIXHZXIXJUXMUVFHNC
+      UXJUXKUQXKXLUXJUXLUNZHHEVSZUVFUYADVSZGVSZNCUOZUVIUXTUYBNCUOZUYBNXMZUNZUYD
+      UXTUYEUYFUXTUYBNJUOZUYEUXTUYBNFUOZUYHUXTUYBUVFFUOZUVHUNZUYIUXTUYJUVHUXTOU
+      VFFUOZHUYAFUOZUNZUYJUXTUYLUYMUXTUVGUYLUXJUVGUXLUXIUVGUVHUXHUVGUQUTUTZUXTA
+      UXCUVGUYLUPUXJAUXLUXQUTZUXJUXCUXLUXIUXCUVHUXHUXCUVGUXHUUJUXCUXOVBUTUTUTZA
+      BCEFHLUVFOPQRTUAUBUEUHUIXNXJXOUXTAHBUJZUYMUYPUXTUVKUYRUXTAUVKUYPUHVMZBLHQ
+      UAXPVMZABEFHLHOPQRTUAUBUHUXSXQXJVEUXTAUXCUYABUJZUYNUYJUPUYPUYQUXTLXRUJZUY
+      RUYRVUAUXTUVKVUBUYSLXSVMUYTUYTBELHHQRXTYAZABDEFGHJLUVFUYAOPQRSTUAUBUCUFUH
+      UIYBYAXOZUXJUVHUXLUXIUVHUQUTVEUXTAUYBBUJZUXCYSUKUYKUYIUPUYPUXTVUEUXCYSUXT
+      AUXCVUAVUEUYPUYQVUCABDEFGHJLUVFUYAOPQRSTUAUBUCUFUHUIYCYAZUYQUXJYSUXLUXRUT
+      ZVCABFJLUYBUVFONPQTUBUCUHUXSYDXJXOZUXTAVUEYSUYIUYHUPUYPVUFVUGABFJLUYBNPQU
+      BUCUHUXSYEYAXOUXTUYBUUAUJZUYHUYEUPZUXTUVFHXMZVUIUXTUVFHUXJUXLUQYFZUXTUVGV
+      UKVUIUPZUYOUXTAUXCUVGVUMUPUYPUYQABCDEFGHIJKLUVFOPQRSTUAUBUCUDUEUFUGUHUIYG
+      XJXOXOUXTUYJVUIVUJUPZVUDUXTUXGUYJVUNUPZUXJUXGUXLUXIUXGUVHUXHUXGUVGUXDUXGU
+      QUTUTUTUXTVUEUXGVUOUPVUFUXFVUOVJUYBBUUTUYBWFZUXEUYJUVEVUNVUPUUTUYBUVFUVFF
+      VUPWJZVUPUVFWIXCVUPUVAVUIUVDVUJVUPUUTUYBUUAUUAVUQVUPUUAWIXBVUPUVBUYHUVCUY
+      EVUPUUTUYBNNJVUQVUPNWIZXCVUPUUTUYBNNCVUQVURXCWLWLWLYHVMXOXOXOXOUXTUYIUYFV
+      UHUXTAVUEYSUYIUYFUPUYPVUFVUGABFLUYBNOPQTUBUHUXSYIYAXOVEUXTUUCUYGUYDUPZUXJ
+      UUCUXLUXIUUCUVHUXHUUCUVGUXHAYSUUCUXPYJUTUTUTUXTAVUEYSUUCVUSUPUYPVUFVUGABC
+      EFGHLUYBNOPQRSTUAUBUEUHUIYKYAXOXOUXTUYCUVFNCUXTVUKUYCUVFWFZVULUXTUVGVUKVU
+      TUPZUYOUXTAUXCUVGVVAUPUYPUYQABCDEFGHJLUVFOPQRSTUAUBUCUEUFUHUIYLXJXOXOXKYM
+      UXJUXKYNYOYPYPYQVMXOYP $.
+  $}
+
+  ${
+    $d p W $.
+    $d b p x y $.
+    $d b p x y ph $.
+    $d b p x y B $.
+    $d b p x y W $.
+    $d b p x y X $.
+    $d b p x y Y $.
+    $d b p x y .+ $.
+    $d b p x y .x. $.
+    $d b p x y .0. $.
+    $d b p x y .1. $.
+    $d b p x y .< $.
+    $d b p x y .<_ $.
+    $d b p x y .- $.
+    $d b p x y .|| $.
+    $d b p x y ./ $.
+    $d b p x y .* $.
+    pow2wmul.b $e |- B = ( Base ` W ) $.
+    pow2wmul.p $e |- .+ = ( +g ` W ) $.
+    pow2wmul.t $e |- .x. = ( .r ` W ) $.
+    pow2wmul.z $e |- .0. = ( 0g ` W ) $.
+    pow2wmul.o $e |- .1. = ( 1r ` W ) $.
+    pow2wmul.l $e |- .< = ( lt ` W ) $.
+    pow2wmul.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wmul.d $e |- .- = ( -w ` W ) $.
+    pow2wmul.v $e |- .|| = ( ||w ` W ) $.
+    pow2wmul.q $e |- ./ = ( /w ` W ) $.
+    pow2wmul.r $e |- .* = ( modw ` W ) $.
+    pow2wmul.s $e |- ( ph -> W e. SRing ) $.
+    pow2wmul.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       product of two powers of two is a power of two.  The proof is by order
+       induction on ` Y ` , see ~ isigma1noind1 and ~ pow2wmullem .  Ported
+       from theorem "Pow2.mul" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wmul $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X e. ( Pow2w ` W )
+        /\ Y e. ( Pow2w ` W ) ) -> ( X .x. Y ) e. ( Pow2w ` W ) ) ) $=
+      ( wcel w3a cpow2w cfv wa co simpr simprd wi simp1 adantr simp2 simpld
+      3jca simp3 jca cc0 vb cv c1 vx vy csrg syl cmodn wbr cisigma1n wral cn0
+      cmap crab cmulr cbs c2 cdelta0setn wceq wb biidd id eqidd oveq123d
+      eleq12d imbi12d ax-mp rabbii oveq1i rabeqi eqtri pow2wmullem eqeltrid
+      simpl oveq12d adantl wn simp3d oveq2d cpamn simp1d srg0cl isigma1npamnd
+      simp2d pamnmmul1 syl2anc eqtrd eleq1d mpbird wne neqned pow2wdiv2 mpd
+      pow2wpos srgidcl pamnoltp1 cmnd srgmnd mndcl syl3anc divwltid divwcl
+      breq12d rspcv srgcl pow2wmul2 pamnmmulass pamnmmulcom oveq1d eqtr3d
+      pow2wmuldiv2 mpbid exmidd mpjaodan ex isigma1noind1 ) AMBUJZNBUJZUKZMLULU
+      MZUJZNUUFUJZUNZMNGUOZUUFUJZUUEUUIUNZUUHUUKUULUUGUUHUUEUUIUPZUQUULAUUCUUGU
+      KZUUDUNUUHUUKURZUULUUNUUDUULAUUCUUGUUEAUUIAUUCUUDUSUTUUEUUCUUIAUUCUUDVAUT
+      UULUUGUUHUUMVBVCUUEUUDUUIAUUCUUDVDUTVEUUNVFVGVHZUMZUUFUJZVIUUPUMZUUQGUOZU
+      UFUJZURZVJVHZUUFUJZMUVCGUOZUUFUJZURZVKVHZUUFUJZMUVHGUOZUUFUJZURUUOVJVKBEF
+      HLNMOPVGQRTUAUBUUNALVLUJZAUUCUUGUSZUHVMZUUNALPVHVNVOZPVPVQZUVMUIVMZAUUCUU
+      GVAUUNUVBVGBVRVSUOZVTZUURUUSUUQLWAUMZUOZUUFUJZURZVGLWBUMZVRVSUOZVTZLWCWDU
+      OZUVSUWCVGUVRVTUWFUVBUWCVGUVRGUVTWEZUVBUWCWFSUWHUURUURUVAUWBUWHUURWGUWHUU
+      TUWAUUFUUFUWHUUSUUSUUQUUQGUVTUWHWHUWHUUSWIUWHUUQWIWJUWHUUFWIWKWLWMWNUWCVG
+      UVRUWEBUWDVRVSQWOWPWQUUNUVLUVPUNUWFUWGUJUUNUVLUVPUVNUVQVELPVGWRVMWSUUQUVC
+      WEZUUSMWEZUNZUVBUVGWFUUNUWKUURUVDUVAUVFUWKUUQUVCUUFUUFUWIUWJWTZUWKUUFWIZW
+      KUWKUUTUVEUUFUUFUWKUUSMUUQUVCGUWIUWJUPUWLXAUWMWKWLXBUVCUVHWEZUVDUVIUVFUVK
+      UWNUVCUVHUUFUUFUWNWHZUWNUUFWIZWKUWNUVEUVJUUFUUFUWNMMUVCUVHGUWNMWIUWOXAUWP
+      WKWLUVCNWEZUVDUUHUVFUUKUWQUVCNUUFUUFUWQWHZUWQUUFWIZWKUWQUVEUUJUUFUUFUWQMM
+      UVCNGUWQMWIUWRXAUWSWKWLUUNUVHBUJZUNZUVCUVHFVOZUVGURZVJBVQZUNZUVIUVKUXEUVI
+      UNZUVHHWEZUVKUXGXCZUXFUXGUNZUVKUUGUXFUUGUXGUXEUUGUVIUXEAUUCUUGUXEUUNUWTUX
+      AUXDWTZVBZXDUTUTUXIUVJMUUFUXIUVJMHGUOZMUXIUVHHMGUXFUXGUPXEUXIOBUJZUVOPXFV
+      QZUNZUUCUXLMWEUXIUXMUXNUXIUVLUXMUXIAUVLUXFAUXGUXEAUVIUXEAUUCUUGUXKXGUTZUT
+      ZUHVMBLOQTXHZVMUXIAUXNUXQALPUIXIZVMVEUXFUUCUXGUXEUUCUVIUXEAUUCUUGUXKXJUTZ
+      UTBGHLMOPQSTUAXKXLXMXNXOUXFUXHUNZHHEUOZMUVHUYBDUOZGUOZGUOZUUFUJZUVKUYAUYF
+      UYDUUFUJZUYAUYCUUFUJZUYGUYAUVHHXPZUYHUYAUVHHUXFUXHUPXQZUYAUVIUYIUYHURZUXF
+      UVIUXHUXEUVIUPUTZUYAAUWTUVIUYKURUXFAUXHUXPUTZUXFUWTUXHUXEUWTUVIUXEUUNUWTU
+      XJUQUTUTZABCDEFGHIJKLUVHOPQRSTUAUBUCUDUEUFUGUHUIXRXLXSXSUYAUYCUVHFVOZUYHU
+      YGURZUYAOUVHFVOZHUYBFVOZUNZUYOUYAUYQUYRUYAUVIUYQUYLUYAAUWTUVIUYQURUYMUYNA
+      BCEFHLUVHOPQRTUAUBUEUHUIXTXLXSUYAAHBUJZUYRUYMUYAUVLUYTUYAAUVLUYMUHVMZBLHQ
+      UAYAVMZABEFHLHOPQRTUAUBUHUXSYBXLVEUYAAUWTUYBBUJZUYSUYOURUYMUYNUYALYCUJZUY
+      TUYTVUCUYAUVLVUDVUALYDVMVUBVUBBELHHQRYEYFZABDEFGHJLUVHUYBOPQRSTUAUBUCUFUH
+      UIYGYFXSUYAUXDUYOUYPURZUXFUXDUXHUXEUXDUVIUXAUXDUPUTUTUYAUYCBUJZUXDVUFURUY
+      AAUWTVUCVUGUYMUYNVUEABDEFGHJLUVHUYBOPQRSTUAUBUCUFUHUIYHYFZUXCVUFVJUYCBUVC
+      UYCWEZUXBUYOUVGUYPVUIUVCUYCUVHUVHFVUIWHZVUIUVHWIYIVUIUVDUYHUVFUYGVUIUVCUY
+      CUUFUUFVUJVUIUUFWIZWKVUIUVEUYDUUFUUFVUIMMUVCUYCGVUIMWIVUJXAVUKWKWLWLYJVMX
+      SXSXSUYAAUYDBUJZUYFUYGWFUYMUYAUVLUUCVUGVULVUAUXFUUCUXHUXTUTZVUHBLGMUYCQSY
+      KYFABCDEFGHIJKLUYDOPQRSTUAUBUCUDUEUFUGUHUIYLXLXOUYAUYEUVJUUFUYAUYEMUYBUYC
+      GUOZGUOZUVJUYAUYBMGUOZUYCGUOZUYEVUOUYAUXOVUCUUCVUGUKVUQUYEWEUYAUXMUXNUYAU
+      VLUXMVUAUXRVMUYAAUXNUYMUXSVMVEZUYAVUCUUCVUGVUEVUMVUHVCBGLUYBMOUYCPQSTYMXL
+      UYAMUYBGUOZUYCGUOZVUQVUOUYAVUSVUPUYCGUYAUXOUUCVUCUNVUSVUPWEVURUYAUUCVUCVU
+      MVUEVEBGLMUYBOPQSTYNXLYOUYAUXOUUCVUCVUGUKVUTVUOWEVURUYAUUCVUCVUGVUMVUEVUH
+      VCBGLMUYBOUYCPQSTYMXLYPYPUYAVUNUVHMGUYAUYIVUNUVHWEZUYJUYAUVIUYIVVAURZUYLU
+      YAAUWTUVIVVBURUYMUYNABCDEFGHJLUVHOPQRSTUAUBUCUEUFUHUIYQXLXSXSXEXMXNYRUXFU
+      XGYSYTUUAUUBVMXSUUA $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2wmulb.b $e |- B = ( Base ` W ) $.
+    pow2wmulb.p $e |- .+ = ( +g ` W ) $.
+    pow2wmulb.t $e |- .x. = ( .r ` W ) $.
+    pow2wmulb.z $e |- .0. = ( 0g ` W ) $.
+    pow2wmulb.o $e |- .1. = ( 1r ` W ) $.
+    pow2wmulb.l $e |- .< = ( lt ` W ) $.
+    pow2wmulb.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wmulb.d $e |- .- = ( -w ` W ) $.
+    pow2wmulb.v $e |- .|| = ( ||w ` W ) $.
+    pow2wmulb.q $e |- ./ = ( /w ` W ) $.
+    pow2wmulb.r $e |- .* = ( modw ` W ) $.
+    pow2wmulb.s $e |- ( ph -> W e. SRing ) $.
+    pow2wmulb.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a product
+       is a power of two exactly when both factors are.  Ported from theorem
+       "Pow2.mul__iff" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wmulb $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X .x. Y ) e. (
+        Pow2w ` W ) <-> ( X e. ( Pow2w ` W ) /\ Y e. ( Pow2w ` W ) ) ) ) $=
+      ( wcel w3a co cpow2w cfv wa simpr wbr wi simp1 adantr simp2 simp3
+      isigma1npamnd dvdswmulr syl3anc csrg syl srgcl pow2wdvdsb mpd dvdswmull
+      jca ex pow2wmul impbid ) AMBUJZNBUJZUKZMNGULZLUMUNZUJZMVTUJZNVTUJZUOZVRWA
+      WDVRWAUOZWBWCWEWAWBVRWAUPZWEMVSCUQZWAWBURZWEAVPVQWGVRAWAAVPVQUSZUTZVRVPWA
+      AVPVQVAZUTZVRVQWAAVPVQVBZUTZABCGLMNPQSUEUHALPUIVCZVDVEWEAVSBUJZVPWGWHURWJ
+      VRWPWAVRLVFUJZVPVQWPVRAWQWIUHVGWKWMBLGMNQSVHVEUTZWLABCEFGHLVSMOPQRSTUAUBU
+      EUHUIVIVEVJVJWEWAWCWFWENVSCUQZWAWCURZWEAVQVPWSWJWNWLABCGLNMOPQSTUEUHWOVKV
+      EWEAWPVQWSWTURWJWRWNABCEFGHLVSNOPQRSTUAUBUEUHUIVIVEVJVJVLVMVRAVPVQWDWAURW
+      IWKWMABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIVNVEVO $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2wsq.b $e |- B = ( Base ` W ) $.
+    pow2wsq.p $e |- .+ = ( +g ` W ) $.
+    pow2wsq.t $e |- .x. = ( .r ` W ) $.
+    pow2wsq.z $e |- .0. = ( 0g ` W ) $.
+    pow2wsq.o $e |- .1. = ( 1r ` W ) $.
+    pow2wsq.l $e |- .< = ( lt ` W ) $.
+    pow2wsq.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wsq.d $e |- .- = ( -w ` W ) $.
+    pow2wsq.v $e |- .|| = ( ||w ` W ) $.
+    pow2wsq.q $e |- ./ = ( /w ` W ) $.
+    pow2wsq.r $e |- .* = ( modw ` W ) $.
+    pow2wsq.s $e |- ( ph -> W e. SRing ) $.
+    pow2wsq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       of an element is a power of two exactly when the element is.  Ported
+       from theorem "Pow2.sq__iff" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wsq $p |- ( ( ph /\ X e. B ) -> ( ( X .x. X ) e. ( Pow2w ` W ) <->
+        X e. ( Pow2w ` W ) ) ) $=
+      ( wcel wa co cpow2w cfv wb simpl simpr pow2wmulb syl3anc anidm a1i bitrd
+      ) AMBUIZUJZMMGUKLULUMZUIZMVDUIZVFUJZVFVCAVBVBVEVGUNAVBUOAVBUPZVHABCDEFGHI
+      JKLMMNOPQRSTUAUBUCUDUEUFUGUHUQURVGVFUNVCVFUSUTVA $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2wleb.b $e |- B = ( Base ` W ) $.
+    pow2wleb.p $e |- .+ = ( +g ` W ) $.
+    pow2wleb.t $e |- .x. = ( .r ` W ) $.
+    pow2wleb.z $e |- .0. = ( 0g ` W ) $.
+    pow2wleb.o $e |- .1. = ( 1r ` W ) $.
+    pow2wleb.l $e |- .< = ( lt ` W ) $.
+    pow2wleb.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wleb.d $e |- .- = ( -w ` W ) $.
+    pow2wleb.v $e |- .|| = ( ||w ` W ) $.
+    pow2wleb.q $e |- ./ = ( /w ` W ) $.
+    pow2wleb.r $e |- .* = ( modw ` W ) $.
+    pow2wleb.s $e |- ( ph -> W e. SRing ) $.
+    pow2wleb.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, for powers
+       of two, less or equal is the same as divisibility.  Ported from theorem
+       "Pow2.le__iff__dvd" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wleb $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X e. ( Pow2w ` W )
+        /\ Y e. ( Pow2w ` W ) ) -> ( X .<_ Y <-> X .|| Y ) ) ) $=
+      ( wcel w3a cpow2w cfv wa wbr wb wi simpr simp1 adantr simp2 simp3
+      pow2wdvdsle syl3anc mpd simprd pow2wpos syl2anc isigma1npamnd dvdswle
+      impbid ex ) AMBUJZNBUJZUKZMLULUMZUJZNVPUJZUNZMNJUOZMNCUOZUPVOVSUNZVTWAWBV
+      SVTWAUQZVOVSURZWBAVMVNVSWCUQVOAVSAVMVNUSUTZVOVMVSAVMVNVAUTZVOVNVSAVMVNVBU
+      TZABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIVCVDVEWBONFUOZWAVTUQZWBVRWHWBVQVR
+      WDVFWBAVNVRWHUQWEWGABCEFHLNOPQRTUAUBUEUHUIVGVHVEWBAVMVNWHWIUQWEWFWGABCEFG
+      HJLMNOPQRSTUAUBUCUEUHALPUIVIVJVDVEVKVL $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2wdvdsor.b $e |- B = ( Base ` W ) $.
+    pow2wdvdsor.p $e |- .+ = ( +g ` W ) $.
+    pow2wdvdsor.t $e |- .x. = ( .r ` W ) $.
+    pow2wdvdsor.z $e |- .0. = ( 0g ` W ) $.
+    pow2wdvdsor.o $e |- .1. = ( 1r ` W ) $.
+    pow2wdvdsor.l $e |- .< = ( lt ` W ) $.
+    pow2wdvdsor.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wdvdsor.d $e |- .- = ( -w ` W ) $.
+    pow2wdvdsor.v $e |- .|| = ( ||w ` W ) $.
+    pow2wdvdsor.q $e |- ./ = ( /w ` W ) $.
+    pow2wdvdsor.r $e |- .* = ( modw ` W ) $.
+    pow2wdvdsor.s $e |- ( ph -> W e. SRing ) $.
+    pow2wdvdsor.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, of two
+       powers of two, one divides the other.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wdvdsor $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X e. ( Pow2w ` W
+        ) /\ Y e. ( Pow2w ` W ) ) -> ( X .|| Y \/ Y .|| X ) ) ) $=
+      ( wcel w3a cpow2w cfv wa wbr wo simp1 adantr simp2 simp3 isigma1npamnd
+      lewtri syl3anc wi simpr pow2wdvdsle mpd ancomd orim12d ex ) AMBUJZNBUJZUK
+      ZMLULUMZUJZNVNUJZUNZMNCUOZNMCUOZUPZVMVQUNZMNJUOZNMJUOZUPZVTWAAVKVLWDVMAVQ
+      AVKVLUQURZVMVKVQAVKVLUSURZVMVLVQAVKVLUTURZABFJLMNOPQTUBUCUHALPUIVAVBVCWAW
+      BVRWCVSWAVQWBVRVDZVMVQVEZWAAVKVLVQWHVDWEWFWGABCDEFGHIJKLMNOPQRSTUAUBUCUDU
+      EUFUGUHUIVFVCVGWAVPVOUNZWCVSVDZWAVOVPWIVHWAAVLVKWJWKVDWEWGWFABCDEFGHIJKLN
+      MOPQRSTUAUBUCUDUEUFUGUHUIVFVCVGVIVGVJ $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2wlt2le.b $e |- B = ( Base ` W ) $.
+    pow2wlt2le.p $e |- .+ = ( +g ` W ) $.
+    pow2wlt2le.t $e |- .x. = ( .r ` W ) $.
+    pow2wlt2le.z $e |- .0. = ( 0g ` W ) $.
+    pow2wlt2le.o $e |- .1. = ( 1r ` W ) $.
+    pow2wlt2le.l $e |- .< = ( lt ` W ) $.
+    pow2wlt2le.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wlt2le.d $e |- .- = ( -w ` W ) $.
+    pow2wlt2le.v $e |- .|| = ( ||w ` W ) $.
+    pow2wlt2le.q $e |- ./ = ( /w ` W ) $.
+    pow2wlt2le.r $e |- .* = ( modw ` W ) $.
+    pow2wlt2le.s $e |- ( ph -> W e. SRing ) $.
+    pow2wlt2le.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two is below another exactly when its double is at most the other.
+       Ported from theorem "Pow2.lt__iff__two__mul__le" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wlt2le $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X e. ( Pow2w ` W )
+        /\ Y e. ( Pow2w ` W ) ) -> ( X .< Y <-> ( ( .1. .+ .1. ) .x. X ) .<_ Y
+        ) ) ) $=
+      ( wcel w3a cpow2w cfv wa wbr co wb wne simpr wi simp1 adantr simp2 simp3
+      isigma1npamnd lewltle syl3anc mpd pow2wdvdsle pamnoltne jca simprd
+      pow2wdvds2mul pow2wpos syl2anc csrg syl cmnd srgmnd srgidcl mndcl srgcl
+      dvdswle ex pamnoltp1 simpld pamnoltmulgt1l 3jca lewltletr impbid ) AMBUJZ
+      NBUJZUKZMLULUMZUJZNWNUJZUNZMNFUOZHHEUPZMGUPZNJUOZUQWMWQUNZWRXAXBWRXAXBWRU
+      NZWTNCUOZXAXCMNCUOZMNURZUNZXDXCXEXFXCMNJUOZXEXCWRXHXBWRUSZXCAWKWLWRXHUTXB
+      AWRWMAWQAWKWLVAVBZVBZXBWKWRWMWKWQAWKWLVCVBZVBZXBWLWRWMWLWQAWKWLVDVBZVBZAB
+      FJLMNPQUBUCUHALPUIVEZVFVGVHXCWQXHXEUTZXBWQWRWMWQUSZVBZXCAWKWLWQXQUTXKXMXO
+      ABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIVIVGVHVHXCWRXFXIXCAWKWLWRXFUTXKXMXO
+      ABFLMNOPQTUBUHXPVJVGVHVKXCWPXGXDUTZXCWOWPXSVLZXCAWKWLWPXTUTXKXMXOABCEFGHL
+      MNOPQRSTUAUBUEUHUIVMVGVHVHXCONFUOZXDXAUTZXCWPYBYAXCAWLWPYBUTXKXOABCEFHLNO
+      PQRTUAUBUEUHUIVNVOVHXCAWTBUJZWLYBYCUTXKXBYDWRXBLVPUJZWSBUJZWKYDXBAYEXJUHV
+      QZXBLVRUJZHBUJZYIYFXBYEYHYGLVSVQXBYEYIYGBLHQUAVTVQZYJBELHHQRWAVGZXLBLGWSM
+      QSWBVGZVBXOABCEFGHJLWTNOPQRSTUAUBUCUEUHXPWCVGVHVHWDXBXAWRXBXAUNZMWTFUOZXA
+      UNZWRYMYNXAYMHWSFUOZYNYMAYIYPXBAXAXJVBZXBYIXAYJVBABEFHLHOPQRTUAUBUHXPWEVO
+      YMOMFUOZYPYNUTZYMWOYRXBWOXAXBWOWPXRWFVBYMAWKWOYRUTYQXBWKXAXLVBZABCEFHLMOP
+      QRTUAUBUEUHUIVNVOVHYMAWKYFYRYSUTYQYTXBYFXAYKVBABFGHLMWSOPQSTUAUBUHXPWGVGV
+      HVHXBXAUSVKYMAWKYDWLUKYOWRUTYQYMWKYDWLYTXBYDXAYLVBXBWLXAXNVBWHABFJLMWTONP
+      QTUBUCUHXPWIVOVHWDWJWD $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2wlelt2.b $e |- B = ( Base ` W ) $.
+    pow2wlelt2.p $e |- .+ = ( +g ` W ) $.
+    pow2wlelt2.t $e |- .x. = ( .r ` W ) $.
+    pow2wlelt2.z $e |- .0. = ( 0g ` W ) $.
+    pow2wlelt2.o $e |- .1. = ( 1r ` W ) $.
+    pow2wlelt2.l $e |- .< = ( lt ` W ) $.
+    pow2wlelt2.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wlelt2.d $e |- .- = ( -w ` W ) $.
+    pow2wlelt2.v $e |- .|| = ( ||w ` W ) $.
+    pow2wlelt2.q $e |- ./ = ( /w ` W ) $.
+    pow2wlelt2.r $e |- .* = ( modw ` W ) $.
+    pow2wlelt2.s $e |- ( ph -> W e. SRing ) $.
+    pow2wlelt2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two is at most another exactly when it is below twice the other.  Ported
+       from theorem "Pow2.le__iff__lt__two" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wlelt2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X e. ( Pow2w ` W )
+        /\ Y e. ( Pow2w ` W ) ) -> ( X .<_ Y <-> X .< ( ( .1. .+ .1. ) .x. Y )
+        ) ) ) $=
+      ( wcel w3a cpow2w cfv wa wbr co wb simpr simp1 adantr csrg syl srgidcl
+      isigma1npamnd pamnoltp1 syl2anc wi simprd simp3 pow2wpos mpd cmnd srgmnd
+      mndcl syl3anc pamnoltmulgt1l jca simp2 srgcl 3jca lewleltr ex wn
+      pamno2pos pamnoltmul2 simpld pow2wmul2 mpbird pow2wlt2le mpbid lewnlt
+      pm2.65da impbid ) AMBUJZNBUJZUKZMLULUMZUJZNWQUJZUNZMNJUOZMHHEUPZNGUPZFUOZ
+      UQWPWTUNZXAXDXEXAXDXEXAUNZXANXCFUOZUNZXDXFXAXGXEXAURXEXGXAXEHXBFUOZXGXEAH
+      BUJZXIWPAWTAWNWOUSUTZXELVAUJZXJXEAXLXKUHVBZBLHQUAVCVBZABEFHLHOPQRTUAUBUHA
+      LPUIVDZVEVFXEONFUOZXIXGVGZXEWSXPXEWRWSWPWTURZVHZXEAWOWSXPVGXKWPWOWTAWNWOV
+      IUTZABCEFHLNOPQRTUAUBUEUHUIVJVFVKXEAWOXBBUJZXPXQVGXKXTXELVLUJZXJXJYAXEXLY
+      BXMLVMVBXNXNBELHHQRVNVOZABFGHLNXBOPQSTUAUBUHXOVPVOVKVKUTVQXFAWNWOXCBUJZUK
+      XHXDVGXEAXAXKUTXFWNWOYDXEWNXAWPWNWTAWNWOVRUTZUTXEWOXAXTUTXEYDXAXEXLYAWOYD
+      XMYCXTBLGXBNQSVSVOZUTVTABFJLMNOXCPQTUBUCUHXOWAVFVKWBXEXDXAXEXDUNZXANMFUOZ
+      WCZYGYHXCXBMGUPZFUOZYGYHUNZOXBFUOZYKYLAYMYGAYHXEAXDXKUTZUTZABEFHLOPQRTUAU
+      BUHXOWDVBYLYHYMYKVGZYGYHURYLAWOWNYAUKYHYPVGYOYLWOWNYAYGWOYHXEWOXDXTUTZUTY
+      GWNYHXEWNXDYEUTZUTYGYAYHXEYAXDYCUTUTVTABFGLNMOXBPQSTUBUHXOWEVFVKVKYGYKWCZ
+      YHYGYJXCJUOZYSYGXDYTXEXDURYGWRXCWQUJZUNZXDYTUQZYGWRUUAXEWRXDXEWRWSXRWFUTY
+      GUUAWSXEWSXDXSUTYGAWOUUAWSUQYNYQABCDEFGHIJKLNOPQRSTUAUBUCUDUEUFUGUHUIWGVF
+      WHVQYGAWNYDUUBUUCVGYNYRXEYDXDYFUTZABCDEFGHIJKLMXCOPQRSTUAUBUCUDUEUFUGUHUI
+      WIVOVKWJYGAYJBUJZYDYTYSUQYNXEUUEXDXEXLYAWNUUEXMYCYEBLGXBMQSVSVOUTUUDABFJL
+      YJXCOPQTUBUCUHXOWKVOWJUTWLYGAWNWOXAYIUQYNYRYQABFJLMNOPQTUBUCUHXOWKVOWHWBW
+      MWB $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p Y $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2wnbtw.b $e |- B = ( Base ` W ) $.
+    pow2wnbtw.p $e |- .+ = ( +g ` W ) $.
+    pow2wnbtw.t $e |- .x. = ( .r ` W ) $.
+    pow2wnbtw.z $e |- .0. = ( 0g ` W ) $.
+    pow2wnbtw.o $e |- .1. = ( 1r ` W ) $.
+    pow2wnbtw.l $e |- .< = ( lt ` W ) $.
+    pow2wnbtw.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wnbtw.d $e |- .- = ( -w ` W ) $.
+    pow2wnbtw.v $e |- .|| = ( ||w ` W ) $.
+    pow2wnbtw.q $e |- ./ = ( /w ` W ) $.
+    pow2wnbtw.r $e |- .* = ( modw ` W ) $.
+    pow2wnbtw.s $e |- ( ph -> W e. SRing ) $.
+    pow2wnbtw.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, there is
+       no power of two strictly between a power of two and its double.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wnbtw $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( X e. ( Pow2w ` W )
+        /\ Y e. ( Pow2w ` W ) ) -> -. ( X .< Y /\ Y .< ( ( .1. .+ .1. ) .x. X )
+        ) ) ) $=
+      ( wcel w3a cpow2w cfv wa wbr co wn simpr simprd simpld wb wi simp1 adantr
+      simp2 simp3 pow2wlt2le syl3anc mpd mpbid csrg syl cmnd srgmnd srgidcl
+      mndcl srgcl isigma1npamnd lewnlt pm2.65da ex ) AMBUJZNBUJZUKZMLULUMZUJNWE
+      UJUNZMNFUOZNHHEUPZMGUPZFUOZUNZUQWDWFUNZWKWJWLWKUNZWGWJWLWKURZUSWMWINJUOZW
+      JUQZWMWGWOWMWGWJWNUTWLWGWOVAZWKWLWFWQWDWFURWLAWBWCWFWQVBWDAWFAWBWCVCVDZWD
+      WBWFAWBWCVEVDZWDWCWFAWBWCVFVDZABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIVGVHV
+      IVDVJWMAWIBUJZWCWOWPVAWLAWKWRVDWLXAWKWLLVKUJZWHBUJZWBXAWLAXBWRUHVLZWLLVMU
+      JZHBUJZXFXCWLXBXEXDLVNVLWLXBXFXDBLHQUAVOVLZXGBELHHQRVPVHWSBLGWHMQSVQVHVDW
+      LWCWKWTVDABFJLWINOPQTUBUCUHALPUIVRVSVHVJVTWA $.
+  $}
+
+  ${
+    $d p W $.
+    $d p ph $.
+    $d p B $.
+    $d p W $.
+    $d p X $.
+    $d p .+ $.
+    $d p .x. $.
+    $d p .0. $.
+    $d p .1. $.
+    $d p .< $.
+    $d p .<_ $.
+    $d p .- $.
+    $d p .|| $.
+    $d p ./ $.
+    $d p .* $.
+    pow2w4le.b $e |- B = ( Base ` W ) $.
+    pow2w4le.p $e |- .+ = ( +g ` W ) $.
+    pow2w4le.t $e |- .x. = ( .r ` W ) $.
+    pow2w4le.z $e |- .0. = ( 0g ` W ) $.
+    pow2w4le.o $e |- .1. = ( 1r ` W ) $.
+    pow2w4le.l $e |- .< = ( lt ` W ) $.
+    pow2w4le.e $e |- .<_ = ( <_w ` W ) $.
+    pow2w4le.d $e |- .- = ( -w ` W ) $.
+    pow2w4le.v $e |- .|| = ( ||w ` W ) $.
+    pow2w4le.q $e |- ./ = ( /w ` W ) $.
+    pow2w4le.r $e |- .* = ( modw ` W ) $.
+    pow2w4le.s $e |- ( ph -> W e. SRing ) $.
+    pow2w4le.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two above two is at least four.  Ported from theorem "Pow2.four__le" in
+       the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2w4le $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> ( ( .1. .+
+        .1. ) .< X -> ( ( .1. .+ .1. ) .x. ( .1. .+ .1. ) ) .<_ X ) ) ) $=
+      ( wcel wa cpow2w cfv co wbr wi wb simpl adantr pow2w2 syl simpr jca cmnd
+      csrg srgmnd srgidcl mndcl syl3anc pow2wlt2le mpd biimpd ex ) AMBUIZUJZMLU
+      KULZUIZHHEUMZMFUNZVQVQGUMMJUNZUOVNVPUJZVRVSVTVQVOUIZVPUJZVRVSUPZVTWAVPVTA
+      WAVNAVPAVMUQURZABCDEFGHIJKLNOPQRSTUAUBUCUDUEUFUGUHUSUTVNVPVAVBVTAVQBUIZVM
+      WBWCUOWDVTLVCUIZHBUIZWGWEVTLVDUIZWFVTAWHWDUGUTZLVEUTVTWHWGWIBLHPTVFUTZWJB
+      ELHHPQVGVHVNVMVPAVMVAURABCDEFGHIJKLVQMNOPQRSTUAUBUCUDUEUFUGUHVIVHVJVKVL
+      $.
+  $}
+
+  ${
+    $d p W $.
+    $d b p x y z $.
+    $d b p x y z ph $.
+    $d b p x y z B $.
+    $d b p x y z W $.
+    $d b p x y z X $.
+    $d b p x y z .+ $.
+    $d b p x y z .x. $.
+    $d b p x y z .0. $.
+    $d b p x y z .1. $.
+    $d b p x y z .< $.
+    $d b p x y z .<_ $.
+    $d b p x y z .|| $.
+    primewex.b $e |- B = ( Base ` W ) $.
+    primewex.p $e |- .+ = ( +g ` W ) $.
+    primewex.t $e |- .x. = ( .r ` W ) $.
+    primewex.z $e |- .0. = ( 0g ` W ) $.
+    primewex.o $e |- .1. = ( 1r ` W ) $.
+    primewex.l $e |- .< = ( lt ` W ) $.
+    primewex.e $e |- .<_ = ( <_w ` W ) $.
+    primewex.v $e |- .|| = ( ||w ` W ) $.
+    primewex.s $e |- ( ph -> W e. SRing ) $.
+    primewex.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element above one has a prime divisor:  the least divisor above one,
+       which exists by the least number principle ~ isigma1nlnp1 for the
+       bounded property ~ dvdswgt1delta0 .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    primewex $p |- ( ( ph /\ X e. B ) -> ( .1. .< X -> E. y e. ( Primew ` W
+        ) y .|| X ) ) $=
+      ( wcel wa wbr cv cprimew cfv wrex vx vz wn wi wral simpr adantr simpl
+      isigma1npamnd dvdswid syl2anc jca wceq eqidd id breq12d anbi12d rspcev
+      cc0 vb c1 csrg syl cmodn cisigma1n cn0 cmap co crab cur cplt cdvdsw cbs
+      c2 cdelta0setn wb biidd ax-mp breq123d bitri rabbii oveq1i rabeqi eqtri
+      dvdswgt1delta0 eqeltrid adantl isigma1nlnp1 mpd wo simpld ioran sylib
+      neqned necomd neneqd wne cpamn srg0cl pamnm0lt1 w3a srgidcl 3jca
+      pamnmlttr breq1d mpbid dvdswzero breqtrd pamnmltirr pm2.65da pamno0lt
+      mpbird pamnopos1le orcomd ord simprd dvdswtr dvdswle syl3anc lewlt notbid
+      imbi12d rspcv pm2.21dd exmidd mpjaodan ex ralrimiva primewel rexlimdva )
+      AKCUDZUEZHKFUFZBUGZKDUFZBJUHUIZUJZUUBUUCUEZHUKUGZFUFZUUIKDUFZUEZULUGZUUIF
+      UFZHUUMFUFZUUMKDUFZUEZUMZUNZULCUOZUEZUKCUJZUUGUUHUULUKCUJZUVBUUHUUAUUCKKD
+      UFZUEZUVCUUBUUAUUCAUUAUPZUQZUUHUUCUVDUUBUUCUPUUHAUUAUVDUUBAUUCAUUAURZUQZU
+      VGACDGHJKLMNPQRUAUBAJMUCUSZUTVAVBUULUVEUKKCUUIKVCZUUJUUCUUKUVDUVKHHUUIKFU
+      VKHVDUVKVEZVFUVKUUIKKKDUVLUVKKVDVFVGVHVAUUBUVCUVBUNUUCUUBHVIVJUGZUIZFUFZU
+      VNVKUVMUIZDUFZUEZUULUUQUKULCEFHJKLMVJNOQRSUUBAJVLUDZUVHUBVMZUUBAJMUGVNUFZ
+      MVOUOZUVHUCVMZUVFUUBUVRVJCVPVQVRZVSZJVTUIZUVNJWAUIZUFZUVNUVPJWBUIZUFZUEZV
+      JJWCUIZVPVQVRZVSZJWDWEVRZUWEUWKVJUWDVSUWNUVRUWKVJUWDUVRUWHUVQUEZUWKUVRUWF
+      UVNFUFZUVQUEZUWPHUWFVCZUVRUWRWFRUWSUVOUWQUVQUVQUWSHUWFUVNUVNFUWSVEUWSUVNV
+      DVFUWSUVQWGVGWHFUWGVCZUWRUWPWFSUWTUWQUWHUVQUVQUWTUWFUWFUVNUVNFUWGUWTUWFVD
+      UWTVEUWTUVNVDWIUWTUVQWGVGWHWJDUWIVCZUWPUWKWFUAUXAUWHUWHUVQUWJUXAUWHWGUXAU
+      VNUVNUVPUVPDUWIUXAUVNVDUXAVEUXAUVPVDWIVGWHWJWKUWKVJUWDUWMCUWLVPVQNWLWMWNU
+      UBUVSUWBUEUWNUWOUDUUBUVSUWBUVTUWCVBJMVJWOVMWPUVNUUIVCZUVPKVCZUEZUVRUULWFU
+      UBUXDUVOUUJUVQUUKUXDHHUVNUUIFUXDHVDUXBUXCURZVFUXDUVNUUIUVPKDUXEUXBUXCUPVF
+      VGWQUUIUUMVCZUUJUUOUUKUUPUXFHHUUIUUMFUXFHVDUXFVEZVFUXFUUIUUMKKDUXGUXFKVDV
+      FVGWRUQWSUUHUVAUUGUKCUUHUUICUDZUEZUVAUUGUXIUVAUEZUUIUUFUDZUUKUUGUXJUXKUUJ
+      UUDUUIDUFZUUDHVCZUUDUUIVCZWTZUNZBCUOZUEZUXJUUJUXQUXJUUJUUKUXJUULUUTUXIUVA
+      UPZXAZXAZUXJUXPBCUXJUUDCUDZUEZUXLUXOUYCUXLUEZUXOUXOUXOUMZUYDUXOUPUYDUYEUE
+      ZHUUDFUFZUUEUEZUXOUYFUYGUUEUYFHUUDVCZUMUYGUYFHUUDUYFUUDHUYFUUDHUYFUXMUMZU
+      XNUMZUYFUYEUYJUYKUEUYDUYEUPUXMUXNXBXCZXAXDXEXFUYFUYIUYGUYFUYGUYIUYFLUUDFU
+      FZUYGUYIWTZUYFUYMUUDLXGZUYFUUDLUYFUUDLVCZLLFUFZUYFUYPUEZLUUILFUYFLUUIFUFZ
+      UYPUYDUYSUYEUYCUYSUXLUXJUYSUYBUXJLHFUFZUUJUEZUYSUXJUYTUUJUXJLCUDZUWAMXHUO
+      ZUEZUYTUXJVUBVUCUXJUVSVUBUXJAUVSUXIAUVAUUHAUXHUVIUQUQZUBVMZCJLNQXIVMZUXJA
+      VUCVUEUVJVMVBZCFHJLMNQRSXJVMUYAVBUXJVUDVUBHCUDZUXHXKVUAUYSUNVUHUXJVUBVUIU
+      XHVUGUXJUVSVUIVUFCJHNRXLVMUXIUXHUVAUUHUXHUPUQZXMCFJLHLUUIMNQSXNVAWSUQUQUQ
+      ZUQUYRLUUIDUFZUUILVCZUYRUXLVULUYFUXLUYPUYDUXLUYEUYCUXLUPUQZUQUYRUUDLUUIDU
+      YFUYPUPXOXPUYRAUXHVULVUMWFUYFAUYPUYDAUYEUYCAUXLUXJAUYBVUEUQUQUQZUQUYFUXHU
+      YPUYDUXHUYEUYCUXHUXLUXJUXHUYBVUJUQUQUQZUQACDGJUUILMNPQUAUBUVJXQVAXPXRUYRV
+      UDVUBUYQUMUYFVUDUYPUYDVUDUYEUYCVUDUXLUXJVUDUYBVUHUQUQUQUQZUYRVUBVUCVUQXAC
+      FJLLMNQSXSVAXTXDUYFAUYBUYMUYOWFVUOUYDUYBUYEUYCUYBUXLUXJUYBUPUQUQZACFJUUDL
+      MNQSUBUVJYAVAYBUYFAUYBUYMUYNWFVUOVURACEFHJUUDLMNOQRSUBUVJYCVAXPYDYEWSUYFU
+      XLUUKUEZUUEUYFUXLUUKVUNUYDUUKUYEUYCUUKUXLUXJUUKUYBUXJUUJUUKUXTYFZUQUQUQVB
+      UYFAUYBUXHUUAXKVUSUUEUNVUOUYFUYBUXHUUAVURVUPUYDUUAUYEUYCUUAUXLUXJUUAUYBUX
+      IUUAUVAUUHUUAUXHUVGUQUQUQUQUQXMACDGJUUDUUILKMNPQUAUBUVJYGVAWSVBUYFUUDUUIF
+      UFZUYHUMZUYFVVAUUDUUIIUFZUUDUUIXGZUEZUYFVVCVVDUYFUXLVVCVUNUYFUYSUXLVVCUNZ
+      VUKUYFAUYBUXHUYSVVFUNVUOVURVUPACDEFGHIJUUDUUILMNOPQRSTUAUBUVJYHYIWSWSUYFU
+      UDUUIUYFUYJUYKUYLYFXDVBUYFAUYBUXHVVAVVEWFVUOVURVUPACFIJUUDUUILMNQSTUBUVJY
+      JYIYBUYFUUTVVAVVBUNZUYDUUTUYEUYCUUTUXLUXJUUTUYBUXJUULUUTUXSYFUQUQUQUYFUYB
+      UUTVVGUNVURUUSVVGULUUDCUUMUUDVCZUUNVVAUURVVBVVHUUMUUDUUIUUIFVVHVEZVVHUUIV
+      DVFVVHUUQUYHVVHUUOUYGUUPUUEVVHHHUUMUUDFVVHHVDVVIVFVVHUUMUUDKKDVVIVVHKVDVF
+      VGYKYLYMVMWSWSYNUYDUXOYOYPYQYRVBUXJAUXHUXKUXRWFVUEVUJABCDFHJUUIMNRSUAUBUC
+      YSVAYBVUTUUEUUKBUUIUUFUXNUUDUUIKKDUXNVEUXNKVDVFVHVAYQYTWSYQ $.
+  $}
+
+  ${
+    $d p W $.
+    $d b p q r x y $.
+    $d b p q r x y ph $.
+    $d b p q r x y B $.
+    $d b p q r x y W $.
+    $d b p q r x y X $.
+    $d b p q r x y .+ $.
+    $d b p q r x y .x. $.
+    $d b p q r x y .0. $.
+    $d b p q r x y .1. $.
+    $d b p q r x y .< $.
+    $d b p q r x y .<_ $.
+    $d b p q r x y .- $.
+    $d b p q r x y .|| $.
+    $d b p q r x y ./ $.
+    $d b p q r x y .* $.
+    pow2wsqor.b $e |- B = ( Base ` W ) $.
+    pow2wsqor.p $e |- .+ = ( +g ` W ) $.
+    pow2wsqor.t $e |- .x. = ( .r ` W ) $.
+    pow2wsqor.z $e |- .0. = ( 0g ` W ) $.
+    pow2wsqor.o $e |- .1. = ( 1r ` W ) $.
+    pow2wsqor.l $e |- .< = ( lt ` W ) $.
+    pow2wsqor.e $e |- .<_ = ( <_w ` W ) $.
+    pow2wsqor.d $e |- .- = ( -w ` W ) $.
+    pow2wsqor.v $e |- .|| = ( ||w ` W ) $.
+    pow2wsqor.q $e |- ./ = ( /w ` W ) $.
+    pow2wsqor.r $e |- .* = ( modw ` W ) $.
+    pow2wsqor.s $e |- ( ph -> W e. SRing ) $.
+    pow2wsqor.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a power of
+       two is a square or twice a square.  The proof is by order induction, see
+       ~ isigma1noind1 and ~ pow2wsqorlem .  Ported from theorem
+       "Pow2.sq__or__dsq" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.Exponential.Pow2).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pow2wsqor $p |- ( ( ph /\ X e. B ) -> ( X e. ( Pow2w ` W ) -> E. y e. B
+        ( X = ( y .x. y ) \/ X = ( ( .1. .+ .1. ) .x. ( y .x. y ) ) ) ) ) $=
+      ( wcel wa cpow2w cfv cv co wceq wo wrex vq wbr simpr wi simpl jca cc0 vb
+      vx csrg syl cmodn cisigma1n wral cn0 cmap crab clew cmulr cur cplusg cbs
+      c2 cdelta0setn wb biidd id rexeqbidv imbi12d ax-mp eqidd oveq123d oveq12d
+      eqeq12d orbi12d anbi12d rexbidv bitri breq123d rabbii oveq1i rabeqi eqtri
+      pow2wsqorlem eqeltrid c1 eleq12d breq12d adantl wn simpld adantr srgidcl
+      isigma1npamnd lewid syl2anc breqtrrd cpamn srg0cl pamnmmul1 eqtr4d orcd
+      rspcev vr wne neqned simprd pow2wdiv2 mpd pow2wpos pamnoltp1 cmnd srgmnd
+      mndcl syl3anc divwltid divwcl rspcv cbvrexvw sylib w3a 3jca lewleltr
+      lewltle pow2wmuldiv2 oveq2d eqtr3d olcd srgcl lewmul2 breqtrd pamnmmulass
+      pamnmmulcom oveq1d eqtrd mpjaodan ex rexlimdva exmidd isigma1noind1 a1i
+      reximdva ) ANCUJZUKZNMULUMZUJZNBUNZUVEHUOZUPZNIIFUOZUVFHUOZUPZUQZBCURZUVB
+      UVDUKZNUSUNZUVNHUOZUPZNUVHUVOHUOZUPZUQZUSCURZUVLUVMUVNNKUTZUVSUKZUSCURZUV
+      TUVMUVDUWCUVBUVDVAUVBUVDUWCVBZUVDUVBUVBUVAUKUWDUVBUVBUVAUVBAUVAAUVAVCZAUV
+      AVAZVDUWFVDUVBVEVFUNZUMZUVCUJZUVNUWHKUTZUWHUVOUPZUWHUVQUPZUQZUKZUSCURZVBZ
+      VGUNZUVCUJZUVNUWQKUTZUWQUVOUPZUWQUVQUPZUQZUKZUSCURZVBZUVEUVCUJZUVNUVEKUTZ
+      UVEUVOUPZUVEUVQUPZUQZUKZUSCURZVBUWDVGBCFGIMNNOPVFQRTUAUBUVBAMVHUJZUWEUHVI
+      ZUVBAMPUNVJUTZPVKVLZUWEUIVIZUWFUVBUWPVFCVMVNUOZVOZUWIUVNUWHMVPUMZUTZUWHUV
+      NUVNMVQUMZUOZUPZUWHMVRUMZUYEMVSUMZUOZUYCUYBUOZUPZUQZUKZUSMVTUMZURZVBZVFUY
+      LVMVNUOZVOZMWAWBUOZUXSUYNVFUXRVOUYPUWPUYNVFUXRUWPUWIUWJUYJUKZUSUYLURZVBZU
+      YNUWPUWIUWJUYDUWHIIUYFUOZUYCUYBUOZUPZUQZUKZUSUYLURZVBZUYTUWPUWIUWJUWKUWHV
+      UAUVOHUOZUPZUQZUKZUSUYLURZVBZVUGUWPUWIUWNUSUYLURZVBZVUMCUYLUPZUWPVUOWCQVU
+      PUWIUWIUWOVUNVUPUWIWDVUPUWNUWNUSCUYLVUPWEVUPUWNWDWFWGWHFUYFUPZVUOVUMWCRVU
+      QUWIUWIVUNVULVUQUWIWDVUQUWNVUKUSUYLVUQUWJUWJUWMVUJVUQUWJWDVUQUWKUWKUWLVUI
+      VUQUWKWDVUQUWHUWHUVQVUHVUQUWHWIVUQUVHVUAUVOUVOHVUQIIIIFUYFVUQWEVUQIWIZVUR
+      WJVUQUVOWIWKWLWMWNWOWGWHWPHUYBUPZVUMVUGWCSVUSUWIUWIVULVUFVUSUWIWDVUSVUKVU
+      EUSUYLVUSUWJUWJVUJVUDVUSUWJWDVUSUWKUYDVUIVUCVUSUWHUWHUVOUYCVUSUWHWIZVUSUV
+      NUVNUVNUVNHUYBVUSWEZVUSUVNWIZVVBWJZWLVUSUWHUWHVUHVUBVUTVUSVUAVUAUVOUYCHUY
+      BVVAVUSVUAWIVVCWJWLWMWNWOWGWHWPIUYEUPZVUGUYTWCUAVVDUWIUWIVUFUYSVVDUWIWDVV
+      DVUEUYRUSUYLVVDUWJUWJVUDUYJVVDUWJWDVVDUYDUYDVUCUYIVVDUYDWDVVDUWHUWHVUBUYH
+      VVDUWHWIVVDVUAUYGUYCUYCUYBVVDIUYEIUYEUYFVVDWEZVVEWKVVDUYCWIWKWLWMWNWOWGWH
+      WPKUXTUPZUYTUYNWCUCVVFUWIUWIUYSUYMVVFUWIWDVVFUYRUYKUSUYLVVFUWJUYAUYJUYJVV
+      FUVNUVNUWHUWHKUXTVVFUVNWIVVFWEVVFUWHWIWQVVFUYJWDWNWOWGWHWPWRUYNVFUXRUYOCU
+      YLVMVNQWSWTXAUVBUXMUXPUKUYPUYQUJUVBUXMUXPUXNUXQVDMUSPVFXBVIXCUWHUWQUPZXDU
+      WGUMNUPZUKZUWPUXEWCUVBVVIUWIUWRUWOUXDVVIUWHUWQUVCUVCVVGVVHVCZVVIUVCWIXEVV
+      IUWNUXCUSCVVIUWJUWSUWMUXBVVIUVNUVNUWHUWQKVVIUVNWIVVJXFVVIUWKUWTUWLUXAVVIU
+      WHUWQUVOUVOVVJVVIUVOWIWLVVIUWHUWQUVQUVQVVJVVIUVQWIWLWMWNWOWGXGUWQUVEUPZUW
+      RUXFUXDUXLVVKUWQUVEUVCUVCVVKWEZVVKUVCWIXEVVKUXCUXKUSCVVKUWSUXGUXBUXJVVKUV
+      NUVNUWQUVEKVVKUVNWIVVLXFVVKUWTUXHUXAUXIVVKUWQUVEUVOUVOVVLVVKUVOWIWLVVKUWQ
+      UVEUVQUVQVVLVVKUVQWIWLWMWNWOWGUWQNUPZUWRUVDUXDUWCVVMUWQNUVCUVCVVMWEZVVMUV
+      CWIXEVVMUXCUWBUSCVVMUWSUWAUXBUVSVVMUVNUVNUWQNKVVMUVNWIVVNXFVVMUWTUVPUXAUV
+      RVVMUWQNUVOUVOVVNVVMUVOWIWLVVMUWQNUVQUVQVVNVVMUVQWIWLWMWNWOWGUVBUVECUJZUK
+      ZUWQUVEGUTZUXEVBZVGCVLZUKZUXFUXLVVTUXFUKZUVEIUPZUXLVWBXHZVWAVWBUKZICUJZIU
+      VEKUTZUVEIIHUOZUPZUVEUVHVWGHUOZUPZUQZUKZUXLVWDUXMVWEVWDAUXMVWAAVWBVVTAUXF
+      VVTAUVAVVTUVBVVOVVPVVSVCZXIXIXJZXJZUHVIZCMIQUAXKZVIZVWDVWFVWKVWDIIUVEKVWD
+      AVWEIIKUTVWOVWRACGKMIPQUBUCUHAMPUIXLZXMXNVWAVWBVAZXOVWDVWHVWJVWDUVEIVWGVW
+      TVWDOCUJZUXOPXPVLZUKZVWEVWGIUPVWDVXAVXBVWDUXMVXAVWPCMOQTXQZVIVWDAVXBVWOVW
+      SVIVDVWRCHIMIOPQSTUAXRXNXSXTVDUXKVWLUSICUVNIUPZUXGVWFUXJVWKVXEUVNIUVEUVEK
+      VXEWEZVXEUVEWIZXFVXEUXHVWHUXIVWJVXEUVEUVEUVOVWGVXGVXEUVNIUVNIHVXFVXFWKZWL
+      VXEUVEUVEUVQVWIVXGVXEUVHUVHUVOVWGHVXEUVHWIVXHWKWLWMWNYAXNVWAVWCUKZYBUNZUV
+      EUVHEUOZKUTZVXKVXJVXJHUOZUPZVXKUVHVXMHUOZUPZUQZUKZYBCURZUXLVXIUVNVXKKUTZV
+      XKUVOUPZVXKUVQUPZUQZUKZUSCURZVXSVXIVXKUVCUJZVYEVXIUVEIYCZVYFVXIUVEIVWAVWC
+      VAYDZVXIUXFVYGVYFVBZVWAUXFVWCVVTUXFVAXJZVXIAVVOUXFVYIVBVWAAVWCVWNXJZVWAVV
+      OVWCVVTVVOUXFVVTUVBVVOVWMYEXJXJZACDEFGHIJKLMUVEOPQRSTUAUBUCUDUEUFUGUHUIYF
+      XNYGYGVXIVXKUVEGUTZVYFVYEVBZVXIOUVEGUTZIUVHGUTZUKZVYMVXIVYOVYPVXIUXFVYOVY
+      JVXIAVVOUXFVYOVBVYKVYLACDFGIMUVEOPQRTUAUBUEUHUIYHXNYGVXIAVWEVYPVYKVXIUXMV
+      WEVXIAUXMVYKUHVIZVWQVIZACFGIMIOPQRTUAUBUHVWSYIXNVDVXIAVVOUVHCUJZVYQVYMVBV
+      YKVYLVXIMYJUJZVWEVWEVYTVXIUXMWUAVYRMYKVIVYSVYSCFMIIQRYLYMZACEFGHIKMUVEUVH
+      OPQRSTUAUBUCUFUHUIYNYMYGZVXIVVSVYMVYNVBZVWAVVSVWCVVTVVSUXFVVPVVSVAXJXJVXI
+      VXKCUJZVVSWUDVBVXIAVVOVYTWUEVYKVYLWUBACEFGHIKMUVEUVHOPQRSTUAUBUCUFUHUIYOY
+      MZVVRWUDVGVXKCUWQVXKUPZVVQVYMUXEVYNWUGUWQVXKUVEUVEGWUGWEZWUGUVEWIXFWUGUWR
+      VYFUXDVYEWUGUWQVXKUVCUVCWUHWUGUVCWIXEWUGUXCVYDUSCWUGUWSVXTUXBVYCWUGUVNUVN
+      UWQVXKKWUGUVNWIWUHXFWUGUWTVYAUXAVYBWUGUWQVXKUVOUVOWUHWUGUVOWIWLWUGUWQVXKU
+      VQUVQWUHWUGUVQWIWLWMWNWOWGWGYPVIYGYGYGVYDVXRUSYBCUVNVXJUPZVXTVXLVYCVXQWUI
+      UVNVXJVXKVXKKWUIWEZWUIVXKWIZXFWUIVYAVXNVYBVXPWUIVXKVXKUVOVXMWUKWUIUVNVXJU
+      VNVXJHWUJWUJWKZWLWUIVXKVXKUVQVXOWUKWUIUVHUVHUVOVXMHWUIUVHWIWULWKZWLWMWNYQ
+      YRVXIVXRUXLYBCVXIVXJCUJZUKZVXRUXLWUOVXRUKZVXNUXLVXPWUPVXNUKZWUNVXJUVEKUTZ
+      UVEVXMUPZUVEVXOUPZUQZUKZUXLWUPWUNVXNWUOWUNVXRVXIWUNVAXJZXJWUQWURWVAWUPWUR
+      VXNWUPVXJUVEGUTZWURWUPVXLVYMUKZWVDWUPVXLVYMWUPVXLVXQWUOVXRVAZXIZWUOVYMVXR
+      VXIVYMWUNWUCXJXJVDWUPAWUNWUEVVOYSWVEWVDVBWUOAVXRVXIAWUNVYKXJXJZWUPWUNWUEV
+      VOWVCWUOWUEVXRVXIWUEWUNWUFXJXJZWUOVVOVXRVXIVVOWUNVYLXJXJZYTACGKMVXJVXKOUV
+      EPQTUBUCUHVWSUUAXNYGWUPAWUNVVOWVDWURVBWVHWVCWVJACGKMVXJUVEPQUBUCUHVWSUUBY
+      MYGXJWUQWUTWUSWUQUVHVXKHUOZUVEVXOWUPWVKUVEUPZVXNWUOWVLVXRVXIWVLWUNVXIVYGW
+      VLVYHVXIUXFVYGWVLVBZVYJVXIAVVOUXFWVMVBVYKVYLACDEFGHIKMUVEOPQRSTUAUBUCUEUF
+      UHUIUUCXNYGYGXJXJZXJWUQVXKVXMUVHHWUPVXNVAUUDUUEUUFVDUXKWVBUSVXJCWUIUXGWUR
+      UXJWVAWUIUVNVXJUVEUVEKWUJWUIUVEWIZXFWUIUXHWUSUXIWUTWUIUVEUVEUVOVXMWVOWULW
+      LWUIUVEUVEUVQVXOWVOWUMWLWMWNYAXNWUPVXPUKZUVHVXJHUOZCUJZWVQUVEKUTZUVEWVQWV
+      QHUOZUPZUVEUVHWVTHUOZUPZUQZUKZUXLWVPUXMVYTWUNWVRWUPUXMVXPWUOUXMVXRVXIUXMW
+      UNVYRXJXJXJZWUPVYTVXPWUOVYTVXRVXIVYTWUNWUBXJXJXJZWUPWUNVXPWVCXJZCMHUVHVXJ
+      QSUUGYMZWVPWVSWWDWVPWVQWVKUVEKWVPVXLWVQWVKKUTZWUPVXLVXPWVGXJWVPAWUNWUEVYT
+      YSVXLWWJVBWUPAVXPWVHXJZWVPWUNWUEVYTWWHWUPWUEVXPWVIXJWWGYTACGHKMVXJVXKOUVH
+      PQSTUBUCUHVWSUUHXNYGWUPWVLVXPWVNXJZUUIWVPWWAWWCWVPUVEUVHVXOHUOZWVTWVPWVKU
+      VEWWMWWLWVPVXKVXOUVHHWUPVXPVAUUDUUEWVPWVTUVHVXJWVQHUOZHUOZWWMWVPVXCVYTWUN
+      WVRYSWVTWWOUPWVPVXAVXBWVPUXMVXAWWFVXDVIWVPAVXBWWKVWSVIVDZWVPVYTWUNWVRWWGW
+      WHWWIYTCHMUVHVXJOWVQPQSTUUJXNWVPWWNVXOUVHHWVPWWNWVQVXJHUOZVXOWVPVXJUVHHUO
+      ZVXJHUOZWWNWWQWVPVXCWUNVYTWUNYSWWSWWNUPWWPWVPWUNVYTWUNWWHWWGWWHYTCHMVXJUV
+      HOVXJPQSTUUJXNWVPWWRWVQVXJHWVPVXCWUNVYTUKWWRWVQUPWWPWVPWUNVYTWWHWWGVDCHMV
+      XJUVHOPQSTUUKXNUULUUEWVPVXCVYTWUNWUNYSWWQVXOUPWWPWVPVYTWUNWUNWWGWWHWWHYTC
+      HMUVHVXJOVXJPQSTUUJXNUUMUUDUUMXSXTVDUXKWWEUSWVQCUVNWVQUPZUXGWVSUXJWWDWWTU
+      VNWVQUVEUVEKWWTWEZWWTUVEWIZXFWWTUXHWWAUXIWWCWWTUVEUVEUVOWVTWXBWWTUVNWVQUV
+      NWVQHWXAWXAWKZWLWWTUVEUVEUVQWWBWXBWWTUVHUVHUVOWVTHWWTUVHWIWXCWKWLWMWNYAXN
+      WUPVXLVXQWVFYEUUNUUOUUPYGVWAVWBUUQUUNUUOUURVIXJYGUVMUWBUVSUSCUWBUVSVBUVMU
+      VNCUJUKUWAUVSVAUUSUUTYGUVSUVKUSBCUVNUVEUPZUVPUVGUVRUVJWXDNNUVOUVFWXDNWIZW
+      XDUVNUVEUVNUVEHWXDWEZWXFWKZWLWXDNNUVQUVIWXEWXDUVHUVHUVOUVFHWXDUVHWIWXGWKW
+      LWMYQYRUUO $.
+  $}
+
+  ${
     $d w x z $.
     $d w x z B $.
     $d w x z W $.

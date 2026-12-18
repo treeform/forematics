@@ -728958,6 +728958,882 @@ $)
   $}
 
   ${
+    $( Every coded sentence is a coded formula without bound variables, by ~
+       df-sentn .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    godel2sss $p |- Sentn C_ ( SForm ` 0 ) $=
+      ( csentn vp cv cfsh cfv wceq cc0 csform crab df-sentn ssrab2 eqsstri ) AB
+      CZDEMFZBGHEZIOBJNBOKL $.
+  $}
+
+  ${
+    $( Codes of sentences are nonnegative integers.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2sn0 $p |- Sentn C_ NN0 $=
+      ( csentn cc0 csform cfv cn0 godel2sss sformss sstri ) ABCDEFBGH $.
+  $}
+
+  ${
+    $( The class of coded sentences is a set.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2sex $p |- Sentn e. _V $=
+      ( csentn cc0 csform cfv wss cvv wcel godel2sss fvex ssex ax-mp ) ABCDZEAF
+      GHALBCIJK $.
+  $}
+
+  ${
+    $( The false formula ` F.n ` is a sentence.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2bot $p |- F.n e. Sentn $=
+      ( cbotn0 csentn wcel cc0 csform cfv cfsh wceq cn0 0nn0 sformbot ax-mp
+      fshbot rznsentel mpbir2an ) ABCADEFCZAGFAHDICPJDKLMANO $.
+  $}
+
+  ${
+    $( The coded sentences are closed under implication ` ->n ` , by ~
+       lkndimval , ~ sfnegopsh and ~ pamnrepfshor .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2imcl $p |- ( ( A e. Sentn /\ B e. Sentn ) -> ( A ->n B ) e. Sentn
+        ) $=
+      ( csentn wcel wa cimn co cc0 csform cfv cfsh wceq id simpld rznsentel
+      sylib simprd lkndimcl syl2anc cfneg corn cn0 sformss sselid lkndimval
+      fveq2d sfnegopsh syl eqtrd jca wb sfnegcl pamnrepfshor mpbird eqtr4d a1i
+      mpbir2and ) ACDZBCDZEZABFGZCDZVAHIJZDZVAKJZVALZUTAVCDZBVCDZVDUTVGAKJZALZU
+      TURVGVJEUTURUSUTMZNAOPZNZUTVHBKJBLZUTUSVHVNEUTURUSVKQBOPZNZABRSUTVEATJZBU
+      AGZVAUTVEVRKJZVRUTVAVRKUTAUBDBUBDVAVRLUTVCUBAHUCZVMUDUTVCUBBVTVPUDABUESZU
+      FUTVSVRLZVQKJZVQLZVNEZUTWDVNUTWCVITJZVQUTVGWCWFLVMAHUGUHUTVIATUTVGVJVLQUF
+      UIUTVHVNVOQUJUTVQVCDZVHWBWEUKUTVGWGVMAHULUHVPVQBHUMSUNUIWAUOVBVDVFEUKUTVA
+      OUPUQ $.
+  $}
+
+  ${
+    $d p q $.
+    $d p x $.
+    $d p y $.
+    $d q x $.
+    $d q y $.
+    $d x y $.
+    $( Implication ` ->n ` restricted to the coded sentences is an operation
+       on them, the hypothesis on ` I ` of the abstract theorems such as ~
+       aprvinc2 , in the form used by ~ godel2inc .  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2opf $p |- ( ->n |` ( Sentn X. Sentn ) ) : ( Sentn X. Sentn ) -->
+        Sentn $=
+      ( csentn cxp cimn cres wf wfn vx cv vy co wcel wral cn0 wss vp cfneg cfv
+      vq corn cvv wa ovex a1i rgen2 df-imn fnmpo ax-mp godel2sn0 xpss12 mp2an
+      fnssres wceq id simpld simprd ovres syl2anc godel2imcl eqeltrd ffnov
+      mpbir2an ) AABZACVBDZEVCVBFZGHZIHZVCJZAKZIALGALCMMBZFZVBVINZVDOHZPQZRHZSJ
+      ZTKZRMLOMLVJVPORMMVPVLMKVNMKUAVMVNSUBUCUDORMMVOCTROUEUFUGAMNZVQVKUHUHAMAM
+      UIUJVIVBCUKUJVHGIAAVEAKZVFAKZUAZVGVEVFCJZAVTVRVSVGWAULVTVRVSVTUMZUNZVTVRV
+      SWBUOZVEVFAACUPUQVTVRVSWAAKWCWDVEVFURUQUSUDGIAAAVCUTVA $.
+  $}
+
+  ${
+    $d p A $.
+    $d p T $.
+    $( A sentence belongs to the class of sentences provable from ` T `
+       exactly when ` T ` proves it.  This class plays the role of the provable
+       formulas in the instances ~ godel2inc and ~ godel2loebs of the abstract
+       theorems.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    godel2el $p |- ( A e. Sentn -> ( A e. { p e. Sentn | T |-n p } <-> T
+        |-n A ) ) $=
+      ( cv cprvn wbr csentn breq2 elrab3 ) BCDZEFBAEFCAGJABEHI $.
+  $}
+
+  ${
+    $d p u $.
+    $d p v $.
+    $d p T $.
+    $d u v $.
+    $d u T $.
+    $d v T $.
+    $( The sentences provable from ` T ` are closed under modus ponens for
+       the restricted implication of ~ godel2opf .  From ~ prvndmp .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2mp $p |- A. u e. Sentn A. v e. Sentn ( ( u e. { p e. Sentn | T
+        |-n p } /\ ( u ( ->n |` ( Sentn X. Sentn ) ) v ) e. { p e. Sentn | T
+        |-n p } ) -> v e. { p e. Sentn | T |-n p } ) $=
+      ( cv cprvn wbr csentn crab wcel cimn cxp cres co wa wi cc0 csform cfv id
+      simprd godel2sss sseli syl prvndmp 3expib wb simpld godel2el wceq ovres
+      syl2anc eleq1d godel2imcl bitrd anbi12d imbi12d mpbird rgen2 ) BEZCDEFGDH
+      IZJZUTAEZKHHLMNZVAJZOZVCVAJZPZBAHHUTHJZVCHJZOZVHCUTFGZCUTVCKNZFGZOZCVCFGZ
+      PZVKVCQRSZJZVQVKVJVSVKVIVJVKTZUAZHVRVCUBUCUDVSVLVNVPUTVCCUEUFUDVKVFVOVGVP
+      VKVBVLVEVNVKVIVBVLUGVKVIVJVTUHZUTCDUIUDVKVEVMVAJZVNVKVDVMVAVKVIVJVDVMUJWB
+      WAUTVCHHKUKULUMVKVMHJZWCVNUGVKVIVJWDWBWAUTVCUNULVMCDUIUDUOUPVKVJVGVPUGWAV
+      CCDUIUDUQURUS $.
+  $}
+
+  ${
+    $d p u $.
+    $d p v $.
+    $d p T $.
+    $d p V $.
+    $d u v $.
+    $d u T $.
+    $d u V $.
+    $d v T $.
+    $d v V $.
+    $( The axiom K holds for the sentences provable from a set ` T ` with
+       the restricted implication of ~ godel2opf .  From ~ prvndax1 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2ax1 $p |- ( T e. V -> A. u e. Sentn A. v e. Sentn ( u ( ->n |` (
+        Sentn X. Sentn ) ) ( v ( ->n |` ( Sentn X. Sentn ) ) u ) ) e. { p e.
+        Sentn | T |-n p } ) $=
+      ( wcel cv cimn csentn cxp cres co cprvn wbr crab wa cc0 csform cfv id
+      adantr simpr simpld godel2sss sseli syl simprd prvndax1 syl3anc wceq
+      ovres syl2anc oveq2d godel2imcl eqtrd eleq1d wb godel2el bitrd mpbird
+      ralrimivva ) CDFZBGZAGZVCHIIJKZLZVELZCEGMNEIOZFZBAIIVBVCIFZVDIFZPZPZVICVC
+      VDVCHLZHLZMNZVMVBVCQRSZFZVDVQFZVPVBVBVLVBTUAVMVJVRVMVJVKVBVLUBZUCZIVQVCUD
+      UEUFVMVKVSVMVJVKVTUGZIVQVDUDUEUFVCVDCDUHUIVMVIVOVHFZVPVMVGVOVHVMVGVCVNVEL
+      ZVOVMVFVNVCVEVMVKVJVFVNUJWBWAVDVCIIHUKULUMVMVJVNIFZWDVOUJWAVMVKVJWEWBWAVD
+      VCUNULZVCVNIIHUKULUOUPVMVOIFZWCVPUQVMVJWEWGWAWFVCVNUNULVOCEURUFUSUTVA $.
+  $}
+
+  ${
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p T $.
+    $d p V $.
+    $d u v $.
+    $d u w $.
+    $d u T $.
+    $d u V $.
+    $d v w $.
+    $d v T $.
+    $d v V $.
+    $d w T $.
+    $d w V $.
+    $( The axiom S holds for the sentences provable from a set ` T ` with
+       the restricted implication of ~ godel2opf .  From ~ prvndax2 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2ax2 $p |- ( T e. V -> A. u e. Sentn A. v e. Sentn A. w e. Sentn (
+        ( u ( ->n |` ( Sentn X. Sentn ) ) ( v ( ->n |` ( Sentn X. Sentn ) ) w )
+        ) ( ->n |` ( Sentn X. Sentn ) ) ( ( u ( ->n |` ( Sentn X. Sentn ) ) v )
+        ( ->n |` ( Sentn X. Sentn ) ) ( u ( ->n |` ( Sentn X. Sentn ) ) w ) ) )
+        e. { p e. Sentn | T |-n p } ) $=
+      ( wcel cv cimn csentn cxp cres co cprvn wbr crab w3a wa cc0 csform cfv id
+      adantr simpr simp1d godel2sss sseli syl simp2d simp3d 3jca prvndax2
+      syl2anc wceq ovres oveq2d godel2imcl eqtrd oveq12d eleq1d wb godel2el
+      bitrd mpbird ralrimivvva ) DEGZCHZBHZAHZIJJKLZMZVJMZVGVHVJMZVGVIVJMZVJMZV
+      JMZDFHNOFJPZGZCBAJJJVFVGJGZVHJGZVIJGZQZRZVRDVGVHVIIMZIMZVGVHIMZVGVIIMZIMZ
+      IMZNOZWCVFVGSTUAZGZVHWKGZVIWKGZQWJVFVFWBVFUBUCWCWLWMWNWCVSWLWCVSVTWAVFWBU
+      DZUEZJWKVGUFUGUHWCVTWMWCVSVTWAWOUIZJWKVHUFUGUHWCWAWNWCVSVTWAWOUJZJWKVIUFU
+      GUHUKVGVHVIDEULUMWCVRWIVQGZWJWCVPWIVQWCVPWEWHVJMZWIWCVLWEVOWHVJWCVLVGWDVJ
+      MZWEWCVKWDVGVJWCVTWAVKWDUNWQWRVHVIJJIUOUMUPWCVSWDJGZXAWEUNWPWCVTWAXBWQWRV
+      HVIUQUMZVGWDJJIUOUMURWCVOWFWGVJMZWHWCVMWFVNWGVJWCVSVTVMWFUNWPWQVGVHJJIUOU
+      MWCVSWAVNWGUNWPWRVGVIJJIUOUMUSWCWFJGZWGJGZXDWHUNWCVSVTXEWPWQVGVHUQUMZWCVS
+      WAXFWPWRVGVIUQUMZWFWGJJIUOUMURUSWCWEJGZWHJGZWTWIUNWCVSXBXIWPXCVGWDUQUMZWC
+      XEXFXJXGXHWFWGUQUMZWEWHJJIUOUMURUTWCWIJGZWSWJVAWCXIXJXMXKXLWEWHUQUMWIDFVB
+      UHVCVDVE $.
+  $}
+
+  ${
+    $d p u $.
+    $d p A $.
+    $d p B $.
+    $d p G $.
+    $d p K $.
+    $d p T $.
+    $d p V $.
+    $d p ph $.
+    $d u A $.
+    $d u B $.
+    $d u G $.
+    $d u K $.
+    $d u T $.
+    $d u V $.
+    $d u ph $.
+    godel2hd1.hb $e |- ( ph -> B : Sentn --> Sentn ) $.
+    godel2hd1.hd1 $e |- ( ph -> A. u e. Sentn ( T |-n u -> T |-n ( B ` u ) )
+      ) $.
+    $( The derivability condition D1 for an operator ` B ` on the coded
+       sentences, stated with ` |-n ` , gives D1 in the form of the abstract
+       theorems such as ~ aprvinc2 .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    godel2hd1 $p |- ( ph -> A. u e. { p e. Sentn | T |-n p } ( B ` u ) e. {
+        p e. Sentn | T |-n p } ) $=
+      ( cv cfv cprvn wbr csentn crab wcel wa simpr wb elrabi syl godel2el mpbid
+      wi wral adantr rsp mpd wf ffvelcdmd mpbird ralrimiva ) ABHZCIZDEHJKZELMZN
+      ZBUNAUKUNNZOZUODULJKZUQDUKJKZURUQUPUSAUPPZUQUKLNZUPUSQUQUPVAUTUMEUKLRSZUK
+      DETSUAUQVAUSURUBZVBUQVCBLUCZVAVCUBAVDUPGUDVCBLUESUFUFUQULLNUOURQUQLLUKCAL
+      LCUGUPFUDVBUHULDETSUIUJ $.
+  $}
+
+  ${
+    $d p u $.
+    $d p v $.
+    $d p A $.
+    $d p B $.
+    $d p G $.
+    $d p K $.
+    $d p T $.
+    $d p V $.
+    $d p ph $.
+    $d u v $.
+    $d u A $.
+    $d u B $.
+    $d u G $.
+    $d u K $.
+    $d u T $.
+    $d u V $.
+    $d u ph $.
+    $d v A $.
+    $d v B $.
+    $d v G $.
+    $d v K $.
+    $d v T $.
+    $d v V $.
+    $d v ph $.
+    godel2hd2.hb $e |- ( ph -> B : Sentn --> Sentn ) $.
+    godel2hd2.hd2 $e |- ( ph -> A. u e. Sentn A. v e. Sentn T |-n ( ( B ` ( u
+      ->n v ) ) ->n ( ( B ` u ) ->n ( B ` v ) ) ) ) $.
+    $( The derivability condition D2 for an operator ` B ` on the coded
+       sentences, stated with ` |-n ` and ` ->n ` , gives D2 in the form of the
+       abstract theorems such as ~ aprvinc2 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2hd2 $p |- ( ph -> A. u e. Sentn A. v e. Sentn ( ( B ` ( u ( ->n
+        |` ( Sentn X. Sentn ) ) v ) ) ( ->n |` ( Sentn X. Sentn ) ) ( ( B ` u )
+        ( ->n |` ( Sentn X. Sentn ) ) ( B ` v ) ) ) e. { p e. Sentn | T |-n p }
+        ) $=
+      ( cv cimn csentn cxp cres co cfv cprvn wbr crab wcel wa simpr simprd wral
+      wi simpld adantr rsp syl mpd wceq ovres syl2anc fveq2d wf ffvelcdmd
+      oveq12d godel2imcl eqtrd eleq1d wb godel2el bitrd mpbird ralrimivva ) ACI
+      ZBIZJKKLMZNZDOZVEDOZVFDOZVGNZVGNZEFIPQFKRZSZCBKKAVEKSZVFKSZTZTZVOEVEVFJNZ
+      DOZVJVKJNZJNZPQZVSVQWDVSVPVQAVRUAZUBZVSWDBKUCZVQWDUDVSVPWGVSVPVQWEUEZVSWG
+      CKUCZVPWGUDAWIVRHUFWGCKUGUHUIWDBKUGUHUIVSVOWCVNSZWDVSVMWCVNVSVMWAWBVGNZWC
+      VSVIWAVLWBVGVSVHVTDVSVPVQVHVTUJWHWFVEVFKKJUKULUMVSVJKSZVKKSZVLWBUJVSKKVED
+      AKKDUNVRGUFZWHUOZVSKKVFDWNWFUOZVJVKKKJUKULUPVSWAKSZWBKSZWKWCUJVSKKVTDWNVS
+      VPVQVTKSWHWFVEVFUQULUOZVSWLWMWRWOWPVJVKUQULZWAWBKKJUKULURUSVSWCKSZWJWDUTV
+      SWQWRXAWSWTWAWBUQULWCEFVAUHVBVCVD $.
+  $}
+
+  ${
+    $d p u $.
+    $d p A $.
+    $d p B $.
+    $d p G $.
+    $d p K $.
+    $d p T $.
+    $d p V $.
+    $d p ph $.
+    $d u A $.
+    $d u B $.
+    $d u G $.
+    $d u K $.
+    $d u T $.
+    $d u V $.
+    $d u ph $.
+    godel2hd3.hb $e |- ( ph -> B : Sentn --> Sentn ) $.
+    godel2hd3.hd3 $e |- ( ph -> A. u e. Sentn T |-n ( ( B ` u ) ->n ( B ` ( B
+      ` u ) ) ) ) $.
+    $( The derivability condition D3 for an operator ` B ` on the coded
+       sentences, stated with ` |-n ` and ` ->n ` , gives D3 in the form of the
+       abstract theorems such as ~ aprvinc2 .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2hd3 $p |- ( ph -> A. u e. Sentn ( ( B ` u ) ( ->n |` ( Sentn X.
+        Sentn ) ) ( B ` ( B ` u ) ) ) e. { p e. Sentn | T |-n p } ) $=
+      ( cv cfv cimn csentn cxp cres co cprvn wbr crab wcel wa simpr wral wi
+      adantr rsp syl mpd wceq wf ffvelcdmd ovres syl2anc eleq1d wb godel2imcl
+      godel2el bitrd mpbird ralrimiva ) ABHZCIZUTCIZJKKLMNZDEHOPEKQZRZBKAUSKRZS
+      ZVDDUTVAJNZOPZVFVEVHAVETZVFVHBKUAZVEVHUBAVJVEGUCVHBKUDUEUFVFVDVGVCRZVHVFV
+      BVGVCVFUTKRZVAKRZVBVGUGVFKKUSCAKKCUHVEFUCZVIUIZVFKKUTCVNVOUIZUTVAKKJUJUKU
+      LVFVGKRZVKVHUMVFVLVMVQVOVPUTVAUNUKVGDEUOUEUPUQUR $.
+  $}
+
+  ${
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p A $.
+    $d p B $.
+    $d p G $.
+    $d p K $.
+    $d p T $.
+    $d p V $.
+    $d p ph $.
+    $d u v $.
+    $d u w $.
+    $d u A $.
+    $d u B $.
+    $d u G $.
+    $d u K $.
+    $d u T $.
+    $d u V $.
+    $d u ph $.
+    $d v w $.
+    $d v A $.
+    $d v B $.
+    $d v G $.
+    $d v K $.
+    $d v T $.
+    $d v V $.
+    $d v ph $.
+    $d w A $.
+    $d w B $.
+    $d w G $.
+    $d w K $.
+    $d w T $.
+    $d w V $.
+    $d w ph $.
+    godel2inc.ht $e |- ( ph -> T e. V ) $.
+    godel2inc.hb $e |- ( ph -> B : Sentn --> Sentn ) $.
+    godel2inc.hd1 $e |- ( ph -> A. u e. Sentn ( T |-n u -> T |-n ( B ` u ) )
+      ) $.
+    godel2inc.hd2 $e |- ( ph -> A. u e. Sentn A. v e. Sentn T |-n ( ( B ` ( u
+      ->n v ) ) ->n ( ( B ` u ) ->n ( B ` v ) ) ) ) $.
+    godel2inc.hd3 $e |- ( ph -> A. u e. Sentn T |-n ( ( B ` u ) ->n ( B ` ( B
+      ` u ) ) ) ) $.
+    godel2inc.hg $e |- ( ph -> G e. Sentn ) $.
+    godel2inc.hg1 $e |- ( ph -> T |-n ( G ->n ( ( B ` G ) ->n F.n ) ) ) $.
+    godel2inc.hg2 $e |- ( ph -> T |-n ( ( ( B ` G ) ->n F.n ) ->n G ) ) $.
+    $( Second incompleteness theorem for coded theories, with the
+       derivability conditions stated for sentences only: if ` B ` is an
+       operator on the coded sentences satisfying D1, D2 and D3 for ` T ` on
+       sentences, and the sentence ` G ` is a fixed point of ` ( ( B `` G ) ->n
+       F.n ) ` , then a consistent ` T ` does not prove ` ( ( B `` F.n ) ->n
+       F.n ) ` .  Variant of ~ prvninc2 , instance of ~ aprvinc2 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2inc $p |- ( ph -> ( -. T |-n F.n -> -. T |-n ( ( B ` F.n ) ->n
+        F.n ) ) ) $=
+      ( cbotn0 vp cv cprvn wbr csentn crab wcel wn cfv cimn cxp cres co wi vw
+      wf godel2opf a1i wa wral godel2mp godel2ax1 syl godel2ax2 godel2hd1
+      godel2hd2 godel2hd3 godel2bot wceq ffvelcdmd ovres syl2anc oveq2d
+      godel2imcl eqtrd eleq1d wb godel2el bitrd mpbird oveq1d aprvinc2 notbid
+      imbi12d mpbid ) APEQRSTQUAUBZUCZUDZPDUEZPUFUAUAUGZUHZUIZWBUCZUDZUJEPSTZUD
+      ZEWEPUFUIZSTZUDZUJACBUKDWBUAFWGPWFUAWGULAUMUNCRZWBUCWPBRZWGUIZWBUCUOWQWBU
+      CUJBUAUPCUAUPABCEQUQUNAEGUCZWPWQWPWGUIWGUIWBUCBUAUPCUAUPHBCEGQURUSAWSWPWQ
+      UKRZWGUIWGUIWRWPWTWGUIWGUIWGUIWBUCUKUAUPBUAUPCUAUPHUKBCEGQUTUSIACDEQIJVAA
+      BCDEQIKVBACDEQILVCPUAUCZAVDUNZMAFFDUEZPWGUIZWGUIZWBUCZEFXCPUFUIZUFUIZSTZN
+      AXFXHWBUCZXIAXEXHWBAXEFXGWGUIZXHAXDXGFWGAXCUAUCZXAXDXGVEAUAUAFDIMVFZXBXCP
+      UAUAUFVGVHZVIAFUAUCZXGUAUCZXKXHVEMAXLXAXPXMXBXCPVJVHZFXGUAUAUFVGVHVKVLAXH
+      UAUCZXJXIVMAXOXPXRMXQFXGVJVHXHEQVNUSVOVPAXDFWGUIZWBUCZEXGFUFUIZSTZOAXTYAW
+      BUCZYBAXSYAWBAXSXGFWGUIZYAAXDXGFWGXNVQAXPXOYDYAVEXQMXGFUAUAUFVGVHVKVLAYAU
+      AUCZYCYBVMAXPXOYEXQMXGFVJVHYAEQVNUSVOVPVRAWDWLWJWOAWCWKAXAWCWKVMXBPEQVNUS
+      VSAWIWNAWIWMWBUCZWNAWHWMWBAWEUAUCZXAWHWMVEAUAUAPDIXBVFZXBWEPUAUAUFVGVHVLA
+      WMUAUCZYFWNVMAYGXAYIYHXBWEPVJVHWMEQVNUSVOVSVTWA $.
+  $}
+
+  ${
+    $d p u $.
+    $d p v $.
+    $d p w $.
+    $d p A $.
+    $d p B $.
+    $d p G $.
+    $d p K $.
+    $d p T $.
+    $d p V $.
+    $d p ph $.
+    $d u v $.
+    $d u w $.
+    $d u A $.
+    $d u B $.
+    $d u G $.
+    $d u K $.
+    $d u T $.
+    $d u V $.
+    $d u ph $.
+    $d v w $.
+    $d v A $.
+    $d v B $.
+    $d v G $.
+    $d v K $.
+    $d v T $.
+    $d v V $.
+    $d v ph $.
+    $d w A $.
+    $d w B $.
+    $d w G $.
+    $d w K $.
+    $d w T $.
+    $d w V $.
+    $d w ph $.
+    godel2loebs.ht $e |- ( ph -> T e. V ) $.
+    godel2loebs.hb $e |- ( ph -> B : Sentn --> Sentn ) $.
+    godel2loebs.hd1 $e |- ( ph -> A. u e. Sentn ( T |-n u -> T |-n ( B ` u )
+      ) ) $.
+    godel2loebs.hd2 $e |- ( ph -> A. u e. Sentn A. v e. Sentn T |-n ( ( B ` (
+      u ->n v ) ) ->n ( ( B ` u ) ->n ( B ` v ) ) ) ) $.
+    godel2loebs.hd3 $e |- ( ph -> A. u e. Sentn T |-n ( ( B ` u ) ->n ( B ` (
+      B ` u ) ) ) ) $.
+    godel2loebs.hkk $e |- ( ph -> K e. Sentn ) $.
+    godel2loebs.ha $e |- ( ph -> A e. Sentn ) $.
+    godel2loebs.hk1 $e |- ( ph -> T |-n ( K ->n ( ( B ` K ) ->n A ) ) ) $.
+    godel2loebs.hk2 $e |- ( ph -> T |-n ( ( ( B ` K ) ->n A ) ->n K ) ) $.
+    $( Loeb's theorem for coded theories, with the derivability conditions
+       stated for sentences only: if ` B ` satisfies D1, D2 and D3 for ` T ` on
+       sentences and the sentence ` K ` is a fixed point of ` ( ( B `` K ) ->n
+       A ) ` , then ` T ` proves ` A ` as soon as it proves ` ( ( B `` A ) ->n
+       A ) ` .  Variant of ~ prvnincloeb , instance of ~ aprvloeb .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2loebs $p |- ( ph -> ( T |-n ( ( B ` A ) ->n A ) -> T |-n A ) ) $=
+      ( cfv cimn csentn cxp cres co vp cv cprvn wbr crab wcel wi vw wf
+      godel2opf a1i wa wral godel2mp godel2ax1 syl godel2ax2 godel2hd1
+      godel2hd2 godel2hd3 wceq ffvelcdmd ovres syl2anc oveq2d godel2imcl eqtrd
+      eleq1d wb godel2el bitrd mpbird oveq1d aprvloeb imbi12d mpbid ) ADERZDSTT
+      UAZUBZUCZFUDUEUFUGUDTUHZUIZDWDUIZUJFVTDSUCZUFUGZFDUFUGZUJACBUKDEWDTWBGWAT
+      WBULAUMUNCUEZWDUIWJBUEZWBUCZWDUIUOWKWDUIUJBTUPCTUPABCFUDUQUNAFHUIZWJWKWJW
+      BUCWBUCWDUIBTUPCTUPIBCFHUDURUSAWMWJWKUKUEZWBUCWBUCWLWJWNWBUCWBUCWBUCWDUIU
+      KTUPBTUPCTUPIUKBCFHUDUTUSJACEFUDJKVAABCEFUDJLVBACEFUDJMVCNOAGGERZDWBUCZWB
+      UCZWDUIZFGWODSUCZSUCZUFUGZPAWRWTWDUIZXAAWQWTWDAWQGWSWBUCZWTAWPWSGWBAWOTUI
+      ZDTUIZWPWSVDATTGEJNVEZOWODTTSVFVGZVHAGTUIZWSTUIZXCWTVDNAXDXEXIXFOWODVIVGZ
+      GWSTTSVFVGVJVKAWTTUIZXBXAVLAXHXIXKNXJGWSVIVGWTFUDVMUSVNVOAWPGWBUCZWDUIZFW
+      SGSUCZUFUGZQAXMXNWDUIZXOAXLXNWDAXLWSGWBUCZXNAWPWSGWBXGVPAXIXHXQXNVDXJNWSG
+      TTSVFVGVJVKAXNTUIZXPXOVLAXIXHXRXJNWSGVIVGXNFUDVMUSVNVOVQAWEWHWFWIAWEWGWDU
+      IZWHAWCWGWDAVTTUIZXEWCWGVDATTDEJOVEZOVTDTTSVFVGVKAWGTUIZXSWHVLAXTXEYBYAOV
+      TDVIVGWGFUDVMUSVNAXEWFWIVLODFUDVMUSVRVS $.
+  $}
+
+  ${
+    $d n A $.
+    $( The operator that sends a sentence to the instance of a formula ` A `
+       with one bound variable at its numeral maps sentences to sentences.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2pf $p |- ( ( A e. ( SForm ` 1 ) /\ ( FSh ` A ) = A ) -> ( n e.
+        Sentn |-> ( 0 ( FSubst ` A ) ( Numn ` n ) ) ) : Sentn --> Sentn ) $=
+      ( c1 csform cfv wcel cfsh wceq wa csentn cc0 cv cnumn cfsubst co cmpt cn0
+      id simpld adantr simprd simpr godel2sn0 sseli syl tarskisent syl3anc eqid
+      fmptd ) ACDEFZAGEAHZIZBJKBLZMEANEOZJBJUNPZULUMJFZIZUJUKUMQFZUNJFULUJUPULU
+      JUKULRZSTULUKUPULUJUKUSUATUQUPURULUPUBJQUMUCUDUEAUMUFUGUOUHUI $.
+  $}
+
+  ${
+    $d n A $.
+    $d n K $.
+    $( Value of the operator of ~ godel2pf .  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2pv $p |- ( K e. Sentn -> ( ( n e. Sentn |-> ( 0 ( FSubst ` A ) (
+        Numn ` n ) ) ) ` K ) = ( 0 ( FSubst ` A ) ( Numn ` K ) ) ) $=
+      ( cc0 cv cnumn cfv cfsubst co csentn cmpt wceq id fveq2d oveq2d eqid ovex
+      fvmpt ) BCDBEZFGZAHGZIZDCFGZUAIJBJUBKZSCLZTUCDUAUESCFUEMNOUDPDUCUAQR $.
+  $}
+
+  ${
+    $d n u $.
+    $d n v $.
+    $d n x $.
+    $d n y $.
+    $d n A $.
+    $d n T $.
+    $d u v $.
+    $d u x $.
+    $d u y $.
+    $d u A $.
+    $d u T $.
+    $d v x $.
+    $d v y $.
+    $d v A $.
+    $d v T $.
+    $d x y $.
+    $d x A $.
+    $d x T $.
+    $d y A $.
+    $d y T $.
+    $( The derivability conditions for a formula ` A ` with one bound
+       variable, stated with the instances of ` A ` at numerals, give the
+       derivability conditions for the operator of ~ godel2pf , in the form of
+       the hypotheses of ~ godel2inc .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    godel2bd $p |- ( ( ( A e. ( SForm ` 1 ) /\ ( FSh ` A ) = A ) /\ ( A. x
+        e. Sentn ( T |-n x -> T |-n ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) /\ A. x
+        e. Sentn A. y e. Sentn T |-n ( ( 0 ( FSubst ` A ) ( Numn ` ( x ->n y )
+        ) ) ->n ( ( 0 ( FSubst ` A ) ( Numn ` x ) ) ->n ( 0 ( FSubst ` A ) (
+        Numn ` y ) ) ) ) /\ A. x e. Sentn T |-n ( ( 0 ( FSubst ` A ) ( Numn ` x
+        ) ) ->n ( 0 ( FSubst ` A ) ( Numn ` ( 0 ( FSubst ` A ) ( Numn ` x ) ) )
+        ) ) ) ) -> ( A. u e. Sentn ( T |-n u -> T |-n ( ( n e. Sentn |-> ( 0 (
+        FSubst ` A ) ( Numn ` n ) ) ) ` u ) ) /\ A. u e. Sentn A. v e. Sentn T
+        |-n ( ( ( n e. Sentn |-> ( 0 ( FSubst ` A ) ( Numn ` n ) ) ) ` ( u ->n
+        v ) ) ->n ( ( ( n e. Sentn |-> ( 0 ( FSubst ` A ) ( Numn ` n ) ) ) ` u
+        ) ->n ( ( n e. Sentn |-> ( 0 ( FSubst ` A ) ( Numn ` n ) ) ) ` v ) ) )
+        /\ A. u e. Sentn T |-n ( ( ( n e. Sentn |-> ( 0 ( FSubst ` A ) ( Numn `
+        n ) ) ) ` u ) ->n ( ( n e. Sentn |-> ( 0 ( FSubst ` A ) ( Numn ` n ) )
+        ) ` ( ( n e. Sentn |-> ( 0 ( FSubst ` A ) ( Numn ` n ) ) ) ` u ) ) ) )
+        ) $=
+      ( c1 csform cfv wcel cfsh wceq wa cv cprvn wbr cc0 cnumn cfsubst co wi
+      csentn wral cimn w3a cmpt id simprd simp1d adantr simpr breq2d fveq2d
+      oveq2d imbi12d rspcv syl mpd godel2pv imbi2d mpbird ralrimiva simp2d
+      simpld oveq1d oveq12d ralbidv godel2imcl syl2anc ralrimivva simp3d cn0
+      godel2sn0 sseli tarskisent syl3anc eqtrd 3jca ) EHIJKZELJEMZNZFAOZPQZFRWC
+      SJZETJZUAZPQZUBZAUCUDZFRWCBOZUEUAZSJZWFUAZWGRWKSJZWFUAZUEUAZUEUAZPQZBUCUD
+      ZAUCUDZFWGRWGSJZWFUAZUEUAZPQZAUCUDZUFZNZFDOZPQZFXIGUCRGOSJWFUAUGZJZPQZUBZ
+      DUCUDFXICOZUEUAZXKJZXLXOXKJZUEUAZUEUAZPQZCUCUDDUCUDFXLXLXKJZUEUAZPQZDUCUD
+      XHXNDUCXHXIUCKZNZXNXJFRXISJZWFUAZPQZUBZYFWJYJXHWJYEXHWJXAXFXHWBXGXHUHZUIZ
+      UJUKYFYEWJYJUBXHYEULZWIYJAXIUCWCXIMZWDXJWHYIYNWCXIFPYNUHZUMYNWGYHFPYNWEYG
+      RWFYNWCXISYOUNUOZUMUPUQURUSYFXMYIXJYFXLYHFPYFYEXLYHMZYMEGXIUTZURZUMVAVBVC
+      XHYADCUCUCXHYEXOUCKZNZNZYAFRXPSJZWFUAZYHRXOSJZWFUAZUEUAZUEUAZPQZUUBFRXIWK
+      UEUAZSJZWFUAZYHWPUEUAZUEUAZPQZBUCUDZUUIUUBXAUUPXHXAUUAXHWJXAXFYLVDUKUUBYE
+      XAUUPUBUUBYEYTXHUUAULZVEZWTUUPAXIUCYNWSUUOBUCYNWRUUNFPYNWNUULWQUUMUEYNWMU
+      UKRWFYNWLUUJSYNWCXIWKUEYOVFUNUOYNWGYHWPUEYPVFVGUMVHUQURUSUUBYTUUPUUIUBUUB
+      YEYTUUQUIZUUOUUIBXOUCWKXOMZUUNUUHFPUUTUULUUDUUMUUGUEUUTUUKUUCRWFUUTUUJXPS
+      UUTWKXOXIUEUUTUHZUOUNUOUUTWPUUFYHUEUUTWOUUERWFUUTWKXOSUVAUNUOUOVGUMUQURUS
+      UUBXTUUHFPUUBXQUUDXSUUGUEUUBXPUCKZXQUUDMUUBYEYTUVBUURUUSXIXOVIVJEGXPUTURU
+      UBXLYHXRUUFUEUUBYEYQUURYRURUUBYTXRUUFMUUSEGXOUTURVGVGUMVBVKXHYDDUCYFYDFYH
+      RYHSJZWFUAZUEUAZPQZYFXFUVFXHXFYEXHWJXAXFYLVLUKYFYEXFUVFUBYMXEUVFAXIUCYNXD
+      UVEFPYNWGYHXCUVDUEYPYNXBUVCRWFYNWGYHSYPUNUOVGUMUQURUSYFYCUVEFPYFXLYHYBUVD
+      UEYSYFYBYHXKJZUVDYFXLYHXKYSUNYFYHUCKZUVGUVDMYFVTWAXIVMKZUVHXHVTYEXHVTWAXH
+      WBXGYKVEZVEUKXHWAYEXHVTWAUVJUIUKYFYEUVIYMUCVMXIVNVOUREXIVPVQEGYHUTURVRVGU
+      MVBVCVS $.
+  $}
+
+  ${
+    $d g n $.
+    $d g u $.
+    $d g v $.
+    $d g x $.
+    $d g y $.
+    $d g A $.
+    $d g T $.
+    $d n u $.
+    $d n v $.
+    $d n x $.
+    $d n y $.
+    $d n A $.
+    $d n T $.
+    $d u v $.
+    $d u x $.
+    $d u y $.
+    $d u A $.
+    $d u T $.
+    $d v x $.
+    $d v y $.
+    $d v A $.
+    $d v T $.
+    $d x y $.
+    $d x A $.
+    $d x T $.
+    $d y A $.
+    $d y T $.
+    $( Goedel's second incompleteness theorem for theories containing ` PAmn
+       ` , reduced to the derivability conditions D1, D2 and D3 for a
+       provability formula ` A ` (with one bound variable and no free
+       variables) on sentences: a consistent ` T ` does not prove its
+       consistency statement Pr(F.n) ->n F.n, where Pr(x) is ` A ` at the
+       numeral of ` x ` .  From ~ godel2inc and the diagonal lemma ~
+       pamndiagbot .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    godel2c $p |- ( ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm ` 1 )
+        /\ ( FSh ` A ) = A ) ) /\ ( A. x e. Sentn ( T |-n x -> T |-n ( 0 (
+        FSubst ` A ) ( Numn ` x ) ) ) /\ A. x e. Sentn A. y e. Sentn T |-n ( (
+        0 ( FSubst ` A ) ( Numn ` ( x ->n y ) ) ) ->n ( ( 0 ( FSubst ` A ) (
+        Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn ` y ) ) ) ) /\ A. x e. Sentn
+        T |-n ( ( 0 ( FSubst ` A ) ( Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn
+        ` ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) ) ) ) ) -> ( -. T |-n F.n -> -. T
+        |-n ( ( 0 ( FSubst ` A ) ( Numn ` F.n ) ) ->n F.n ) ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq cv cprvn wbr cc0 cnumn
+      cfsubst co wi wral cimn w3a vg cbotn0 wn wrex id simpld simprd
+      pamndiagbot syl2anc vn cmpt vv vu cvv godel2sex ssex syl adantr wf
+      godel2pf godel2bd simp1d simp2d simp3d simpr godel2pv oveq1d oveq2d
+      breq2d mpbird godel2inc godel2bot a1i notbid imbi2d mpbid rexlimddv ) EDF
+      ZDGFZHZCIJKLZCMKCNZHZHZDAOZPQDRWJSKCTKZUAZPQUBAGUCDRWJBOZUDUASKWKUAWLRWMS
+      KWKUAUDUAUDUAPQBGUCAGUCDWLRWLSKWKUAUDUAPQAGUCUEZHZDUFOZRWPSKWKUAZUGUDUAZU
+      DUAZPQZDWRWPUDUAZPQZHZDUGPQUHZDRUGSKWKUAZUGUDUAZPQZUHZUBZUFGWOWEWHXCUFGUI
+      WOWEWHWOWIWNWOUJZUKZUKZWOWEWHXKULZCDUFUMUNWOWPGLZXCHZHZXDDUGUOGRUOOSKWKUA
+      UPZKZUGUDUAZPQZUHZUBXIXPUQURXQDWPUSWODUSLZXOWOWDYBWOWCWDXLULDGUTVAVBVCWOG
+      GXQVDZXOWOWFWGYCWOWFWGXMUKWOWFWGXMULCUOVEUNVCWODUROZPQDYDXQKZPQUBURGUCZXO
+      WOYFDYDUQOZUDUAXQKYEYGXQKUDUAUDUAPQUQGUCURGUCZDYEYEXQKUDUAPQURGUCZWOWHWNY
+      FYHYIUEXMWOWIWNXJULABUQURCDUOVFUNZVGVCWOYHXOWOYFYHYIYJVHVCWOYIXOWOYFYHYIY
+      JVIVCXPXNXCWOXOVJZUKZXPDWPWPXQKZUGUDUAZUDUAZPQWTXPWTXBXPXNXCYKULZUKXPYOWS
+      DPXPYNWRWPUDXPYMWQUGUDXPXNYMWQNYLCUOWPVKVBVLZVMVNVOXPDYNWPUDUAZPQXBXPWTXB
+      YPULXPYRXADPXPYNWRWPUDYQVLVNVOVPXPYAXHXDXPXTXGXPXSXFDPXPXRXEUGUDXPUGGLZXR
+      XENYSXPVQVRCUOUGVKVBVLVNVSVTWAWB $.
+  $}
+
+  ${
+    $d x y $.
+    $d x A $.
+    $d x T $.
+    $d y A $.
+    $d y T $.
+    $( Goedel's second incompleteness theorem ~ godel2c with the consistency
+       statement written as the negation ` FNeg ` of Pr(F.n).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2cn $p |- ( ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm ` 1
+        ) /\ ( FSh ` A ) = A ) ) /\ ( A. x e. Sentn ( T |-n x -> T |-n ( 0 (
+        FSubst ` A ) ( Numn ` x ) ) ) /\ A. x e. Sentn A. y e. Sentn T |-n ( (
+        0 ( FSubst ` A ) ( Numn ` ( x ->n y ) ) ) ->n ( ( 0 ( FSubst ` A ) (
+        Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn ` y ) ) ) ) /\ A. x e. Sentn
+        T |-n ( ( 0 ( FSubst ` A ) ( Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn
+        ` ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) ) ) ) ) -> ( -. T |-n F.n -> -. T
+        |-n ( FNeg ` ( 0 ( FSubst ` A ) ( Numn ` F.n ) ) ) ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq cv cprvn wbr cc0 cnumn
+      cfsubst co wi wral cimn w3a cbotn0 wn cfneg id godel2c syl cvv simpld
+      simprd godel2sss a1i sstrd godel2sex ssex cn0 godel2bot godel2sn0 sseli
+      tarskisent syl3anc prvnincneg con3d syld ) EDFZDGFZHZCIJKLZCMKCNZHZHZDAOZ
+      PQDRVPSKCTKZUAZPQUBAGUCDRVPBOZUDUASKVQUAVRRVSSKVQUAUDUAUDUAPQBGUCAGUCDVRR
+      VRSKVQUAUDUAPQAGUCUEZHZDUFPQUGZDRUFSKVQUAZUFUDUAPQZUGZDWCUHKPQZUGWAWAWBWE
+      UBWAUIZABCDUJUKWAWFWDWADRJKZFDULLZWCWHLZWFWDUBWADGWHWAVIVJWAVKVNWAVOVTWGU
+      MZUMUNZGWHFWAUOUPUQWAVJWIWLDGURUSUKWAWCGLZWJWAVLVMUFUTLZWMWAVLVMWAVKVNWKU
+      NZUMWAVLVMWOUNWAUFGLZWNWPWAVAUPGUTUFVBVCUKCUFVDVEGWHWCUOVCUKWCDULVFVEVGVH
+      $.
+  $}
+
+  ${
+    $d p u $.
+    $d p x $.
+    $d p y $.
+    $d p A $.
+    $d p T $.
+    $d u x $.
+    $d u y $.
+    $d u A $.
+    $d u T $.
+    $d x y $.
+    $d x A $.
+    $d x T $.
+    $d y A $.
+    $d y T $.
+    $( Goedel's second incompleteness theorem for theories containing ` PAmn
+       ` , reduced to the derivability conditions D2 and D3: if the provability
+       formula ` A ` is Sigma-1 and every sentence ` x ` provable from ` T `
+       makes Pr(x) true in the standard model, then D1 holds by Sigma-1
+       completeness ~ rznsginst , and a consistent ` T ` does not prove Pr(F.n)
+       ->n F.n.  From ~ godel2c .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    godel2d $p |- ( ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm ` 1 )
+        /\ ( FSh ` A ) = A /\ 1 Sigma1n A ) ) /\ ( A. x e. Sentn ( T |-n x -> (
+        CCfld |`s NN0 ) |=n ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) /\ A. x e.
+        Sentn A. y e. Sentn T |-n ( ( 0 ( FSubst ` A ) ( Numn ` ( x ->n y ) ) )
+        ->n ( ( 0 ( FSubst ` A ) ( Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn `
+        y ) ) ) ) /\ A. x e. Sentn T |-n ( ( 0 ( FSubst ` A ) ( Numn ` x ) )
+        ->n ( 0 ( FSubst ` A ) ( Numn ` ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) ) )
+        ) ) -> ( -. T |-n F.n -> -. T |-n ( ( 0 ( FSubst ` A ) ( Numn ` F.n ) )
+        ->n F.n ) ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq csigma1n wbr w3a cv
+      cprvn ccnfld cn0 cress co cc0 cnumn cfsubst cmodn wi wral cimn cbotn0 wn
+      id simpld simprd simp1d simp2d jca vu crzn adantr simpr breq2d fveq2d
+      oveq2d imbi12d rspcv syl mpd wb simp3d godel2sn0 sseli rznsginst syl2anc
+      biimpd syld cvv vp pamnsent godel2sex ssex ax-mp pamnrprzn prvncut
+      mp3an12 a1i prvnss 3expia ralrimiva cbvralvw sylib 3jca godel2c ) EDFZDGF
+      ZHZCIJKLZCMKCNZICOPZQZHZDARZSPZTUAUBUCZUDXCUEKZCUFKZUCZUGPZUHZAGUIZDUDXCB
+      RZUJUCUEKXGUCXHUDXLUEKXGUCUJUCUJUCSPBGUIAGUIZDXHUDXHUEKXGUCUJUCSPAGUIZQZH
+      ZWQWRWSHZHXDDXHSPZUHZAGUIZXMXNQDUKSPULDUDUKUEKXGUCUKUJUCSPULUHXPWQXQXPWQX
+      AXPXBXOXPUMZUNZUNZXPWRWSXPWRWSWTXPWQXAYBUOZUPXPWRWSWTYDUQZURURXPXTXMXNXPD
+      USRZSPZDUDYFUEKZXGUCZSPZUHZUSGUIXTXPYKUSGXPYFGLZHZYGEYISPZYJYMYGUTYISPZYN
+      YMYGXEYIUGPZYOYMXKYGYPUHZXPXKYLXPXKXMXNXPXBXOYAUOZUPVAYMYLXKYQUHXPYLVBZXJ
+      YQAYFGXCYFNZXDYGXIYPYTXCYFDSYTUMZVCYTXHYIXEUGYTXFYHUDXGYTXCYFUEUUAVDVEVCV
+      FVGVHVIYMYPYOYMWTWSHYFUALZYPYOVJYMWTWSXPWTYLXPWRWSWTYDVKVAXPWSYLYEVAURYMY
+      LUUBYSGUAYFVLVMVHCYFVNVOVPVQYOYNUHYMEVRLZEVSRSPVSUTUIYOYNEGFUUCVTEGWAWBWC
+      VSWDYIEUTVRVSWEWFWGVQYMWODVRLZYNYJUHXPWOYLXPWOWPYCUNVAXPUUDYLXPWPUUDXPWOW
+      PYCUODGWAWBVHVAWOUUDYNYJYIEDVRWHWIVOVQWJYKXSUSAGYFXCNZYGXDYJXRUUEYFXCDSUU
+      EUMZVCUUEYIXHDSUUEYHXFUDXGUUEYFXCUEUUFVDVEVCVFWKWLXPXKXMXNYRUQXPXKXMXNYRV
+      KWMABCDWNVO $.
+  $}
+
+  ${
+    $d x y $.
+    $d x A $.
+    $d x T $.
+    $d y A $.
+    $d y T $.
+    $( Goedel's second incompleteness theorem ~ godel2d with the consistency
+       statement written as the negation ` FNeg ` of Pr(F.n).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2dn $p |- ( ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm ` 1
+        ) /\ ( FSh ` A ) = A /\ 1 Sigma1n A ) ) /\ ( A. x e. Sentn ( T |-n x ->
+        ( CCfld |`s NN0 ) |=n ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) /\ A. x e.
+        Sentn A. y e. Sentn T |-n ( ( 0 ( FSubst ` A ) ( Numn ` ( x ->n y ) ) )
+        ->n ( ( 0 ( FSubst ` A ) ( Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn `
+        y ) ) ) ) /\ A. x e. Sentn T |-n ( ( 0 ( FSubst ` A ) ( Numn ` x ) )
+        ->n ( 0 ( FSubst ` A ) ( Numn ` ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) ) )
+        ) ) -> ( -. T |-n F.n -> -. T |-n ( FNeg ` ( 0 ( FSubst ` A ) ( Numn `
+        F.n ) ) ) ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq csigma1n wbr w3a cv
+      cprvn ccnfld cn0 cress co cc0 cnumn cfsubst cmodn wi wral cimn cbotn0 wn
+      cfneg id godel2d syl cvv simpld simprd godel2sss a1i sstrd godel2sex ssex
+      simp1d simp2d godel2bot godel2sn0 sseli tarskisent syl3anc prvnincneg
+      con3d syld ) EDFZDGFZHZCIJKLZCMKCNZICOPZQZHZDARZSPTUAUBUCUDWCUEKCUFKZUCZU
+      GPUHAGUIDUDWCBRZUJUCUEKWDUCWEUDWFUEKWDUCUJUCUJUCSPBGUIAGUIDWEUDWEUEKWDUCU
+      JUCSPAGUIQZHZDUKSPULZDUDUKUEKWDUCZUKUJUCSPZULZDWJUMKSPZULWHWHWIWLUHWHUNZA
+      BCDUOUPWHWMWKWHDUDJKZFDUQLZWJWOLZWMWKUHWHDGWOWHVOVPWHVQWAWHWBWGWNURZURUSZ
+      GWOFWHUTVAVBWHVPWPWSDGVCVDUPWHWJGLZWQWHVRVSUKUALZWTWHVRVSVTWHVQWAWRUSZVEW
+      HVRVSVTXBVFWHUKGLZXAXCWHVGVAGUAUKVHVIUPCUKVJVKGWOWJUTVIUPWJDUQVLVKVMVN $.
+  $}
+
+  ${
+    $d g x $.
+    $d g A $.
+    $d g B $.
+    $d g T $.
+    $d x A $.
+    $d x B $.
+    $d x T $.
+    $( The diagonal lemma in the form used by Loeb's theorem: for a sentence
+       ` B ` (also a formula with one bound variable) there is a sentence ` g `
+       with ` T ` proving ` g ` equivalent to Pr(g) ->n B, where Pr(g) is ` A `
+       at the numeral of ` g ` .  Generalizes ~ pamndiagbot .  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2diag $p |- ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm ` 1
+        ) /\ ( FSh ` A ) = A ) /\ ( B e. Sentn /\ B e. ( SForm ` 1 ) ) ) -> E.
+        g e. Sentn ( T |-n ( g ->n ( ( 0 ( FSubst ` A ) ( Numn ` g ) ) ->n B )
+        ) /\ T |-n ( ( ( 0 ( FSubst ` A ) ( Numn ` g ) ) ->n B ) ->n g ) ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq w3a vx cv cc0 cnumn
+      cimn co cfsubst cprvn wbr wrex id simp1d simp2d simpld simp3d simprd
+      lkndimcln syl2anc cfneg corn cn0 sformss sselid lkndimval fveq2d
+      sfnegopsh syl eqtrd rznsentel sylib jca wb sfnegcl pamnrepfshor mpbird
+      eqtr4d pamndiag oveq2d oveq12d breq2d anbi12d cbvrexvw simpr csterm
+      adantr godel2sn0 sseli 1nn0 a1i numnsterm 0nn0 eqthnpsbim sformopsubstid
+      mpbid oveq1d rspcev rexlimddv ) ECFCGFHZAIJKZLZAMKZANZHZBGLZBWNLZHZOZCPQZ
+      RXCSKZABTUAZUBKZUAZTUAZUCUDZCXGXCTUAZUCUDZHZCDQZRXMSKZAUBKZUAZBTUAZTUAZUC
+      UDZCXQXMTUAZUCUDZHZDGUEZPGXBCXMRXNXFUAZTUAZUCUDZCYDXMTUAZUCUDZHZDGUEZXLPG
+      UEXBWMXEWNLZXEMKZXENZHYJXBWMWRXAXBUFZUGXBYKYMXBWOWTYKXBWOWQXBWMWRXAYNUHZU
+      IZXBWSWTXBWMWRXAYNUJZUKZABIULUMXBYLAUNKZBUOUAZXEXBYLYTMKZYTXBXEYTMXBAUPLB
+      UPLXEYTNXBWNUPAIUQZYPURXBWNUPBUUBYRURABUSUMZUTXBUUAYTNZYSMKZYSNZBMKBNZHZX
+      BUUFUUGXBUUEWPUNKZYSXBWOUUEUUINYPAIVAVBXBWPAUNXBWOWQYOUKUTVCXBBRJKLZUUGXB
+      WSUUJUUGHXBWSWTYQUIBVDVEZUKVFXBYSWNLZWTUUDUUHVGXBWOUULYPAIVHVBYRYSBIVIUMV
+      JVCUUCVKVFXECDVLUMYIXLDPGXMXCNZYFXIYHXKUUMYEXHCUCUUMXMXCYDXGTUUMUFZUUMXNX
+      DRXFUUMXMXCSUUNUTZVMZVNVOUUMYGXJCUCUUMYDXGXMXCTUUPUUNVNVOVPVQVEXBXCGLZXLH
+      ZHZUUQCXCRXDXOUAZBTUAZTUAZUCUDZCUVAXCTUAZUCUDZHZYCUUSUUQXLXBUURVRZUIZUUSU
+      VCUVEUUSXIUVCUUSXIXKUUSUUQXLUVGUKZUIUUSXHUVBCUCUUSXGUVAXCTUUSXGUUTRXDBUBK
+      UAZTUAZUVAUUSWOWTHXDIVSKLZRUPLZHXGUVKNUUSWOWTXBWOUURYPVTXBWTUURYRVTVFUUSU
+      VLUVMUUSXCUPLZIUPLZUVLUUSUUQUVNUVHGUPXCWAWBVBUVOUUSWCWDIXCWEUMZUVMUUSWFWD
+      VFABXDRIWGUMUUSUVJBUUTTUUSUUJUVLUVJBNXBUUJUURXBUUJUUGUUKUIVTUVPBXDRIWHUMV
+      MVCZVMVOWIUUSXKUVEUUSXIXKUVIUKUUSXJUVDCUCUUSXGUVAXCTUVQWJVOWIVFYBUVFDXCGU
+      UMXSUVCYAUVEUUMXRUVBCUCUUMXMXCXQUVATUUNUUMXPUUTBTUUMXNXDRXOUUOVMWJZVNVOUU
+      MXTUVDCUCUUMXQUVAXMXCTUVRUUNVNVOVPWKUMWL $.
+  $}
+
+  ${
+    $d g n $.
+    $d g u $.
+    $d g v $.
+    $d g x $.
+    $d g y $.
+    $d g A $.
+    $d g B $.
+    $d g T $.
+    $d n u $.
+    $d n v $.
+    $d n x $.
+    $d n y $.
+    $d n A $.
+    $d n B $.
+    $d n T $.
+    $d u v $.
+    $d u x $.
+    $d u y $.
+    $d u A $.
+    $d u B $.
+    $d u T $.
+    $d v x $.
+    $d v y $.
+    $d v A $.
+    $d v B $.
+    $d v T $.
+    $d x y $.
+    $d x A $.
+    $d x B $.
+    $d x T $.
+    $d y A $.
+    $d y B $.
+    $d y T $.
+    $( Loeb's theorem for theories containing ` PAmn ` , from the
+       derivability conditions D1, D2 and D3 for a provability formula ` A ` on
+       sentences: if ` T ` proves Pr(B) ->n B for a sentence ` B ` , then ` T `
+       proves ` B ` .  From ~ godel2loebs and the diagonal lemma ~ godel2diag .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    godel2loeb $p |- ( ( ( ( PAmn C_ T /\ T C_ Sentn ) /\ ( A e. ( SForm `
+        1 ) /\ ( FSh ` A ) = A ) ) /\ ( A. x e. Sentn ( T |-n x -> T |-n ( 0 (
+        FSubst ` A ) ( Numn ` x ) ) ) /\ A. x e. Sentn A. y e. Sentn T |-n ( (
+        0 ( FSubst ` A ) ( Numn ` ( x ->n y ) ) ) ->n ( ( 0 ( FSubst ` A ) (
+        Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn ` y ) ) ) ) /\ A. x e. Sentn
+        T |-n ( ( 0 ( FSubst ` A ) ( Numn ` x ) ) ->n ( 0 ( FSubst ` A ) ( Numn
+        ` ( 0 ( FSubst ` A ) ( Numn ` x ) ) ) ) ) ) /\ ( B e. Sentn /\ B e. (
+        SForm ` 1 ) ) ) -> ( T |-n ( ( 0 ( FSubst ` A ) ( Numn ` B ) ) ->n B )
+        -> T |-n B ) ) $=
+      ( cpamn wss csentn wa c1 csform cfv wcel cfsh wceq cv cprvn wbr cc0 cnumn
+      cfsubst co wi wral cimn w3a vg wrex id simp1d simpld simprd simp3d
+      godel2diag syl3anc vn cmpt vv vu cvv godel2sex ssex syl adantr wf
+      godel2pf syl2anc simp2d godel2bd simpr godel2pv oveq1d oveq2d breq2d
+      mpbird godel2loebs imbi1d mpbid rexlimddv ) FEGZEHGZIZCJKLZMZCNLCOZIZIZEA
+      PZQRESWHTLCUALZUBZQRUCAHUDESWHBPZUEUBTLWIUBWJSWKTLWIUBUEUBUEUBQRBHUDAHUDE
+      WJSWJTLWIUBUEUBQRAHUDUFZDHMZDWCMZIZUFZEUGPZSWQTLWIUBZDUEUBZUEUBZQRZEWSWQU
+      EUBZQRZIZESDTLWIUBZDUEUBZQRZEDQRZUCZUGHWPWBWFWOXDUGHUHWPWBWFWPWGWLWOWPUIZ
+      UJZUKZWPWBWFXKULZWPWGWLWOXJUMZCDEUGUNUOWPWQHMZXDIZIZEDUPHSUPPTLWIUBUQZLZD
+      UEUBZQRZXHUCXIXQURUSDXREWQUTWPEUTMZXPWPWAYBWPVTWAXLULEHVAVBVCVDWPHHXRVEZX
+      PWPWDWEYCWPWDWEXMUKWPWDWEXMULCUPVFVGVDWPEUSPZQREYDXRLZQRUCUSHUDZXPWPYFEYD
+      URPZUEUBXRLYEYGXRLUEUBUEUBQRURHUDUSHUDZEYEYEXRLUEUBQRUSHUDZWPWFWLYFYHYIUF
+      XMWPWGWLWOXJVHABURUSCEUPVIVGZUJVDWPYHXPWPYFYHYIYJVHVDWPYIXPWPYFYHYIYJUMVD
+      XQXOXDWPXPVJZUKZWPWMXPWPWMWNXNUKVDZXQEWQWQXRLZDUEUBZUEUBZQRXAXQXAXCXQXOXD
+      YKULZUKXQYPWTEQXQYOWSWQUEXQYNWRDUEXQXOYNWROYLCUPWQVKVCVLZVMVNVOXQEYOWQUEU
+      BZQRXCXQXAXCYQULXQYSXBEQXQYOWSWQUEYRVLVNVOVPXQYAXGXHXQXTXFEQXQXSXEDUEXQWM
+      XSXEOYMCUPDVKVCVLVNVQVRVS $.
+  $}
+
+  ${
     $d a g p t $.
     $( The first incompleteness theorem for PA minus ~ df-pamn , true form:
        some sentence true in the standard model of arithmetic is not provable

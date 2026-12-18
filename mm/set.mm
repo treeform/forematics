@@ -639778,6 +639778,3386 @@ $)
       ` w ) y ) ) } ) $.
   $}
 
+  ${
+    $d w x z $.
+    $d w x z B $.
+    $d w x z W $.
+    $d w x z X $.
+    $d w x z .+ $.
+    $d w x z .x. $.
+    $d w x z .< $.
+    $d w x z .<_ $.
+    $d w x z .1. $.
+    $d w V $.
+    sqrtwval.b $e |- B = ( Base ` W ) $.
+    sqrtwval.p $e |- .+ = ( +g ` W ) $.
+    sqrtwval.t $e |- .x. = ( .r ` W ) $.
+    sqrtwval.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwval.l $e |- .< = ( lt ` W ) $.
+    sqrtwval.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwval.g $e |- R = ( sqrtw ` W ) $.
+    $( Value of the square root ~ df-sqrtw in a structure:  the element ` z
+       ` of the base with ` ( z .x. z ) ` at most ` X ` and ` X ` below ` ( ( z
+       .+ .1. ) .x. ( z .+ .1. ) ) ` .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    sqrtwval $p |- ( ( W e. V /\ X e. B ) -> ( R ` X ) = ( iota_ z e. B ( (
+        z .x. z ) .<_ X /\ X .< ( ( z .+ .1. ) .x. ( z .+ .1. ) ) ) ) ) $=
+      ( wcel cfv vx cv co wbr wa crio cmpt csqrtw vw cbs cmulr clew cur cplusg
+      cplt cvv df-sqrtw wceq fveq2 eqtr4di id fveq2d eqidd oveq123d breq123d
+      anbi12d wb biidd oveq12d breq12d ax-mp bitri bitr4di riotaeqbidv
+      mpteq12dv elex fvex eqeltri mptex a1i fvmptd3 eqtrid fveq1d riotabidv
+      eqid riotaex fvmpt sylan9eq ) JISZKBSKDTKUABAUBZWJFUCZUAUBZHUDZWLWJGCUCZW
+      NFUCZEUDZUEZABUFZUGZTWKKHUDZKWOEUDZUEZABUFZWIKDWSWIDJUHTWSRWIUIJUAUIUBZUJ
+      TZWJWJXDUKTZUCZWLXDULTZUDZWLWJXDUMTZXDUNTZUCZXLXFUCZXDUOTZUDZUEZAXEUFZUGW
+      SUPUHUPUAAUIUQXDJURZUAXEXQBWRXRXEJUJTZBXDJUJUSLUTZXRXPWQAXEBXTXRXPWJWJJUK
+      TZUCZWLJULTZUDZWLWJJUMTZJUNTZUCZYGYAUCZJUOTZUDZUEZWQXRXIYDXOYJXRXGYBWLWLX
+      HYCXRWJWJWJWJXFYAXRXDJUKXRVAZVBZXRWJVCZYNVDXRXDJULYLVBXRWLVCZVEXRWLWLXMYH
+      XNYIYOXRXDJUOYLVBXRXLYGXLYGXFYAYMXRWJWJXJYEXKYFXRXDJUNYLVBYNXRXDJUMYLVBVD
+      ZYPVDVEVFWQYBWLHUDZYJUEZYKWQYQWLYHEUDZUEZYRWQYQWLWJGYFUCZUUAYAUCZEUDZUEZY
+      TWQWMWLUUAUUAFUCZEUDZUEZUUDCYFURZWQUUGVGMUUHWMWMWPUUFUUHWMVHUUHWLWLWOUUEE
+      UUHWLVCUUHWNUUAWNUUAFUUHWJWJGGCYFUUHVAUUHWJVCUUHGVCVDZUUIVIVJVFVKFYAURZUU
+      GUUDVGNUUJWMYQUUFUUCUUJWKYBWLWLHUUJWJWJWJWJFYAUUJVAZUUJWJVCZUULVDUUJWLVCZ
+      VJUUJWLWLUUEUUBEUUMUUJUUAUUAUUAUUAFYAUUKUUJUUAVCZUUNVDVJVFVKVLGYEURZUUDYT
+      VGOUUOYQYQUUCYSUUOYQVHUUOWLWLUUBYHEUUOWLVCUUOUUAYGUUAYGYAUUOWJWJGYEYFUUOW
+      JVCUUOVAVIZUUPVIVJVFVKVLEYIURZYTYRVGPUUQYQYQYSYJUUQYQVHUUQWLWLYHYHEYIUUQW
+      LVCUUQVAUUQYHVCVEVFVKVLHYCURZYRYKVGQUURYQYDYJYJUURYBYBWLWLHYCUURYBVCUURVA
+      UURWLVCVEUURYJVHVFVKVLVMVNVOJIVPWSUPSWIUABWRBXSUPLJUJVQVRVSVTWAWBWCUAKWRX
+      CBWSWLKURZWQXBABUUSWMWTWPXAUUSWKWKWLKHUUSWKVCUUSVAZVJUUSWLKWOWOEUUTUUSWOV
+      CVJVFWDWSWEXBABWFWGWH $.
+  $}
+
+  ${
+    $d b c q $.
+    $d b W $.
+    $d c W $.
+    $d q W $.
+    $( In a semiring, the existence property of the square root of ` ( b ``
+       0 ) ` (see ~ df-sqrtw ) is definable by a Sigma-1 formula.  It is used
+       for the induction in ~ sqrtwex .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwexsig $p |- ( W e. SRing -> { b e. ( ( Base ` W ) ^m NN0 ) | E. q
+        e. ( Base ` W ) ( ( ( q ( .r ` W ) q ) ( lt ` W ) ( b ` 0 ) \/ ( q ( .r
+        ` W ) q ) = ( b ` 0 ) ) /\ ( b ` 0 ) ( lt ` W ) ( ( q ( +g ` W ) ( 1r `
+        W ) ) ( .r ` W ) ( q ( +g ` W ) ( 1r ` W ) ) ) ) } e. ( W Sigma1Setn 1
+        ) ) $=
+      ( csrg wcel cv cconsn co cc0 vc cfv cmulr c1 cplt wbr wceq wo cur cplusg
+      wa cbs cn0 cmap crab wrex csigma1setn wb simpr adantr jca consncl syl id
+      eqidd fveq12d oveq12d breq12d eqeq12d orbi12d anbi12d elrab3 consn0 caddc
+      0p1e1 fveq2i a1i w3a 0nn0 3jca consnp1 eqtr3d oveq1d bitrd rexbidva
+      rabbidva 1nn0 c2 cdelta0setn sigma1setd0ss cbvrabv cin inrab cun unrab
+      c0g csn cxp cbvar cmun ctvaln simpl sigma1setf0 simpld tcbvarcl tvalnmun
+      tvalnbvar eqtrd simprd csterm ctsh clt 2pos 2nn0 stermbvar mpbird
+      stermmuncl tshmun tshbvar 1lt2 delta0setlt eqeltrrd delta0seteq
+      delta0setun conen cpln tconenn0 tcplncl tvalnpln tvalnone stermone
+      stermplncl tshpln tshone delta0setin sselid 1p1e2 oveq2i eleqtrrdi
+      sigma1setex ) ADEZBFZCFZGHZIJFZKZYOALKZHZMYNKZANKZOZYQYRPZQZYRYOARKZASKZH
+      ZUUEYPHZYSOZTZJAUAKZUBUCHZUDZEZBUUIUEZCUUJUDZYKYKYPHZIYLKZYSOZUUOUUPPZQZU
+      UPYKUUCUUDHZUUTYPHZYSOZTZBUUIUEZCUUJUDAMUFHZYJUUMUVDCUUJYJYLUUJEZTZUULUVC
+      BUUIUVGYKUUIEZTZUULIYMKZUVJYPHZMYMKZYSOZUVKUVLPZQZUVLUVJUUCUUDHZUVPYPHZYS
+      OZTZUVCUVIYMUUJEZUULUVSUGUVIUVHUVFTZUVTUVIUVHUVFUVGUVHUHZUVGUVFUVHYJUVFUH
+      UIZUJZYKYLUUIUKULUUHUVSJYMUUJYNYMPZUUBUVOUUGUVRUWEYTUVMUUAUVNUWEYQUVKYRUV
+      LYSUWEYOUVJYOUVJYPUWEIIYNYMUWEUMZUWEIUNUOZUWGUPZUWEMMYNYMUWFUWEMUNUOZUQUW
+      EYQUVKYRUVLUWHUWIURUSUWEYRUVLUUFUVQYSUWIUWEUUEUVPUUEUVPYPUWEYOUVJUUCUUCUU
+      DUWGUWEUUCUNUPZUWJUPUQUTVAULUVIUVOUUSUVRUVBUVIUVMUUQUVNUURUVIUVKUUOUVLUUP
+      YSUVIUVJYKUVJYKYPUVIUWAUVJYKPUWDYKYLUUIUUJVBULZUWKUPZUVIIMVCHZYMKZUVLUUPU
+      WNUVLPUVIUWMMYMVDVEVFUVIUVHUVFIUBEZVGUWNUUPPUVIUVHUVFUWOUWBUWCUVGUWOUVHYJ
+      UWOUVFUWOYJVHVFZUIUIVIYKYLIUUIUUJVJULVKZUQUVIUVKUUOUVLUUPUWLUWQURUSUVIUVL
+      UUPUVQUVAYSUWQUVIUVPUUTUVPUUTYPUVIUVJYKUUCUUDUWKVLZUWRUPUQUTVMVNVOYJYJMUB
+      EZUUKAMMVCHZUFHZEZVGUUNUVEEYJYJUWSUXBYJUMZUWSYJVPVFZYJUUKAVQUFHZUXAYJAVQV
+      RHZUXEUUKVQAVSYJUUPUUPYPHZMYLKZYSOZUXGUXHPZQZUXHUUPUUCUUDHZUXLYPHZYSOZTZC
+      UUJUDZUUKUXFUXPUUKPYJUXOUUHCJUUJYLYNPZUXKUUBUXNUUGUXQUXIYTUXJUUAUXQUXGYQU
+      XHYRYSUXQUUPYOUUPYOYPUXQIIYLYNUXQUMZUXQIUNUOZUXSUPZUXQMMYLYNUXRUXQMUNUOZU
+      QUXQUXGYQUXHYRUXTUYAURUSUXQUXHYRUXMUUFYSUYAUXQUXLUUEUXLUUEYPUXQUUPYOUUCUU
+      CUUDUXSUXQUUCUNUPZUYBUPUQUTVTVFYJUXKCUUJUDZUXNCUUJUDZWAZUXPUXFUYEUXPPYJUX
+      KUXNCUUJWBVFYJYJUYCUXFEZUYDUXFEZVGUYEUXFEYJYJUYFUYGUXCYJUXICUUJUDZUXJCUUJ
+      UDZWCZUYCUXFUYJUYCPYJUXIUXJCUUJWDVFYJYJUYHUXFEZUYIUXFEZVGUYJUXFEYJYJUYKUY
+      LUXCYJYLUBAWEKWFWGZIWHKZUYNWIHZAWJKZKHZYLUYMMWHKZUYPKHZYSOZCUUJUDZUYHUXFY
+      JYJUWOUWSTZTZVUAUYHPYJYJVUBUXCYJUWOUWSUWPUXDUJUJZVUCUYTUXICUUJVUCUVFTZUYQ
+      UXGUYSUXHYSVUEUYQYLUYMUYNUYPKHZVUFYPHZUXGVUEYJUVFUYMUUJEZTZUYNUBEZVUJTZVG
+      UYQVUGPVUEYJVUIVUKVUCYJUVFYJVUBWKZUIZVUEUVFVUHVUCUVFUHVUCVUHUVFVUCYJVUHVU
+      LAWLULUIUJZVUEVUJVUJVUEUWOVUJVUCUWOUVFVUCUWOUWSYJVUBUHZWMUIZIWNZULZVURUJV
+      IUYNYLUYNUYMDAWOULVUEVUFUUPVUFUUPYPVUEYJVUIUWOVGVUFUUPPVUEYJVUIUWOVUMVUNV
+      UPVIIYLUYMDAWPULZVUSUPWQZVUEYJVUIUWSVGUYSUXHPVUEYJVUIUWSVUMVUNVUCUWSUVFVU
+      CUWOUWSVUOWRUIVIMYLUYMDAWPULZUQVOULYJYJUYOVQWSKZEZUYOWTKZUYOPZTZUYRVVBEZU
+      YRWTKUYRPZTZVGZVUAUXFEYJYJVVFVVIUXCYJVVCVVEYJUYNVVBEZVVKTVVCYJVVKVVKYJVVK
+      IVQXAOZVVLYJXBVFYJVQUBEZUWOTVVKVVLUGYJVVMUWOVVMYJXCVFZUWPUJIVQXDULXEZVVOU
+      JUYNUYNVQXFULYJVVDUYNWTKZVVPWIHZUYOYJVUKVVDVVQPYJVUJVUJYJUWOVUJUWPVUQULZV
+      VRUJUYNUYNXGULYJVVPUYNVVPUYNWIYJUWOVVPUYNPUWPIXHULZVVSUPWQUJYJVVGVVHYJVVG
+      MVQXAOZVVTYJXIVFYJVVMUWSTVVGVVTUGYJVVMUWSVVNUXDUJMVQXDULXEYJUWSVVHUXDMXHU
+      LUJZVIZUYOUYRVQACXJULXKYJUYQUYSPZCUUJUDZUYIUXFYJVUCVWDUYIPVUDVUCVWCUXJCUU
+      JVUEUYQUXGUYSUXHVUTVVAURVOULYJVVJVWDUXFEVWBUYOUYRVQACXLULXKVIUYHUYIVQAXMU
+      LXKYJUYSYLUYMUYNXNXOHZVWEWIHZUYPKHZYSOZCUUJUDZUYDUXFYJVUCVWIUYDPVUDVUCVWH
+      UXNCUUJVUEUYSUXHVWGUXMYSVVAVUEVWGYLUYMVWEUYPKHZVWJYPHZUXMVUEYJVUIVWEUBEZV
+      WLTZVGVWGVWKPVUEYJVUIVWMVUMVUNVUEVWLVWLVUEVUJXNUBEZTZVWLVUEVUJVWNVURVWNVU
+      EXPVFUJZUYNXNXQZULZVWRUJVIVWEYLVWEUYMDAWOULVUEVWJUXLVWJUXLYPVUEVWJVUFYLUY
+      MXNUYPKHZUUDHZUXLVUEYJVUIVWOVGVWJVWTPVUEYJVUIVWOVUMVUNVWPVIUYNYLXNUYMDAXR
+      ULVUEVUFUUPVWSUUCUUDVUSVUEYJVUITVWSUUCPVUEYJVUIVUMVUNUJYLUYMDAXSULUPWQZVX
+      AUPWQUQVOULYJYJVVIVWFVVBEZVWFWTKZVWFPZTZVGVWIUXFEYJYJVVIVXEUXCVWAYJVXBVXD
+      YJVWEVVBEZVXFTVXBYJVXFVXFYJVVKXNVVBEZTVXFYJVVKVXGVVOYJVVMVXGVVNVQXTULUJUY
+      NXNVQYAULZVXHUJVWEVWEVQXFULYJVXCVWEWTKZVXIWIHZVWFYJVWMVXCVXJPYJVWLVWLYJVW
+      OVWLYJVUJVWNVVRVWNYJXPVFUJZVWQULZVXLUJVWEVWEXGULYJVXIVWEVXIVWEWIYJVXIVVPX
+      NWTKZXOHZVWEYJVWOVXIVXNPVXKUYNXNYBULYJVVPUYNVXMXNXOVVSVXMXNPYJYCVFUPWQZVX
+      OUPWQUJVIUYRVWFVQACXJULXKVIUYCUYDVQAYDULXKXKYEUWTVQAUFYFYGYHVIBUUKMACYIUL
+      XK $.
+  $}
+
+  ${
+    $d p W $.
+    $d b q r x y $.
+    $d b ph $.
+    $d b B $.
+    $d b W $.
+    $d b X $.
+    $d b .+ $.
+    $d b .x. $.
+    $d b .0. $.
+    $d b .1. $.
+    $d b .< $.
+    $d b .<_ $.
+    $d q ph $.
+    $d q B $.
+    $d q W $.
+    $d q X $.
+    $d q .+ $.
+    $d q .x. $.
+    $d q .0. $.
+    $d q .1. $.
+    $d q .< $.
+    $d q .<_ $.
+    $d r ph $.
+    $d r B $.
+    $d r W $.
+    $d r X $.
+    $d r .+ $.
+    $d r .x. $.
+    $d r .0. $.
+    $d r .1. $.
+    $d r .< $.
+    $d r .<_ $.
+    $d x ph $.
+    $d x B $.
+    $d x W $.
+    $d x X $.
+    $d x .+ $.
+    $d x .x. $.
+    $d x .0. $.
+    $d x .1. $.
+    $d x .< $.
+    $d x .<_ $.
+    $d y ph $.
+    $d y B $.
+    $d y W $.
+    $d y X $.
+    $d y .+ $.
+    $d y .x. $.
+    $d y .0. $.
+    $d y .1. $.
+    $d y .< $.
+    $d y .<_ $.
+    sqrtwex.b $e |- B = ( Base ` W ) $.
+    sqrtwex.p $e |- .+ = ( +g ` W ) $.
+    sqrtwex.t $e |- .x. = ( .r ` W ) $.
+    sqrtwex.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwex.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwex.l $e |- .< = ( lt ` W ) $.
+    sqrtwex.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwex.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwex.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element ` X ` has a square root ` q ` , with ` ( q .x. q ) ` at most ` X
+       ` and ` X ` below ` ( ( q .+ .1. ) .x. ( q .+ .1. ) ) ` .  The proof is
+       by induction on ` X ` , see ~ isigma1nind0 and ~ sqrtwexsig .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwex $p |- ( ( ph /\ X e. B ) -> E. q e. B ( ( q .x. q ) .<_ X /\ X
+        .< ( ( q .+ .1. ) .x. ( q .+ .1. ) ) ) ) $=
+      ( wcel wa cv co wbr wrex wceq wo cc0 vb cfv vx vy cn0 cmap crab cmulr
+      cplt cur cplusg cbs c1 csigma1setn wb id biidd rexeqbidv ax-mp eqidd
+      oveq123d oveq12d breq12d anbi12d rexbidv bitri eqeq12d orbi12d breq123d
+      rabbii oveq1i rabeqi eqtri csrg sqrtwexsig syl eqeltrid adantl srg0cl
+      cmodn cpamn wral isigma1npamnd jca pamnmmul0 syl2anc olcd pamnm0lt1 cmnd
+      srgmnd srgidcl mndlid pamnmmul1 eqtrd breqtrrd rspcev vr cbvrexvw simpl
+      simprd adantr simpr simpld pamnoltp1 w3a wi srgcl syl3anc mndcl 3jca
+      pamnolelttr mpd orcd eqcomd pamnoltsq mpbird eqbrtrd pamnoltp1le mpbid
+      mpjaodan ex rexlimdva biimtrid imp isigma1nind0 lewb rexbidva ) AIBUBZUCZ
+      KUDZYTEUEZIGUFZIYTFCUEZUUCEUEZDUFZUCZKBUGUUAIDUFZUUAIUHZUIZUUEUCZKBUGZAUU
+      AUJUKUDULZDUFZUUAUULUHZUIZUULUUDDUFZUCZKBUGZUUAUMUDZDUFZUUAUUSUHZUIZUUSUU
+      DDUFZUCZKBUGZUUAJDUFZUUAJUHZUIZJUUDDUFZUCZKBUGZUUAUNUDZDUFZUUAUVLUHZUIZUV
+      LUUDDUFZUCZKBUGZUUAUVLFCUEZDUFZUUAUVSUHZUIZUVSUUDDUFZUCZKBUGZUUKUMUNBCFHI
+      JLUKMNPQTUAAUURUKBUOUPUEZUQZYTYTHURULZUEZUULHUSULZUFZUWIUULUHZUIZUULYTHUT
+      ULZHVAULZUEZUWPUWHUEZUWJUFZUCZKHVBULZUGZUKUWTUOUPUEZUQZHVCVDUEZUWGUXAUKUW
+      FUQUXCUURUXAUKUWFUURUWIUULDUFZUWLUIZUULUWQDUFZUCZKUWTUGZUXAUURUXFUULYTFUW
+      OUEZUXJUWHUEZDUFZUCZKUWTUGZUXIUURUUOUULUXJUXJEUEZDUFZUCZKUWTUGZUXNUURUUQK
+      UWTUGZUXRBUWTUHZUURUXSVEMUXTUUQUUQKBUWTUXTVFUXTUUQVGVHVICUWOUHZUXSUXRVENU
+      YAUUQUXQKUWTUYAUUOUUOUUPUXPUYAUUOVGUYAUULUULUUDUXODUYAUULVJUYAUUCUXJUUCUX
+      JEUYAYTYTFFCUWOUYAVFUYAYTVJUYAFVJVKZUYBVLVMVNVOVIVPEUWHUHZUXRUXNVEOUYCUXQ
+      UXMKUWTUYCUUOUXFUXPUXLUYCUUMUXEUUNUWLUYCUUAUWIUULUULDUYCYTYTYTYTEUWHUYCVF
+      ZUYCYTVJZUYEVKZUYCUULVJZVMUYCUUAUWIUULUULUYFUYGVQVRUYCUULUULUXOUXKDUYGUYC
+      UXJUXJUXJUXJEUWHUYDUYCUXJVJZUYHVKVMVNVOVIVPFUWNUHZUXNUXIVEQUYIUXMUXHKUWTU
+      YIUXFUXFUXLUXGUYIUXFVGUYIUULUULUXKUWQDUYIUULVJUYIUXJUWPUXJUWPUWHUYIYTYTFU
+      WNUWOUYIYTVJUYIVFVLZUYJVLVMVNVOVIVPDUWJUHZUXIUXAVERUYKUXHUWSKUWTUYKUXFUWM
+      UXGUWRUYKUXEUWKUWLUWLUYKUWIUWIUULUULDUWJUYKUWIVJUYKVFZUYKUULVJZVSUYKUWLVG
+      VRUYKUULUULUWQUWQDUWJUYMUYLUYKUWQVJVSVNVOVIVPVTUXAUKUWFUXBBUWTUOUPMWAWBWC
+      AHWDUBZUXCUXDUBTHKUKWEWFWGUULUUSUHZUURUVEVEAUYOUUQUVDKBUYOUUOUVBUUPUVCUYO
+      UUMUUTUUNUVAUYOUUAUUAUULUUSDUYOUUAVJZUYOVFZVMUYOUUAUUAUULUUSUYPUYQVQVRUYO
+      UULUUSUUDUUDDUYQUYOUUDVJVMVNVOWHUUSJUHZUVDUVJKBUYRUVBUVHUVCUVIUYRUUTUVFUV
+      AUVGUYRUUAUUAUUSJDUYRUUAVJZUYRVFZVMUYRUUAUUAUUSJUYSUYTVQVRUYRUUSJUUDUUDDU
+      YTUYRUUDVJVMVNVOUUSUVLUHZUVDUVQKBVUAUVBUVOUVCUVPVUAUUTUVMUVAUVNVUAUUAUUAU
+      USUVLDVUAUUAVJZVUAVFZVMVUAUUAUUAUUSUVLVUBVUCVQVRVUAUUSUVLUUDUUDDVUCVUAUUD
+      VJVMVNVOUUSUVSUHZUVDUWDKBVUDUVBUWBUVCUWCVUDUUTUVTUVAUWAVUDUUAUUAUUSUVSDVU
+      DUUAVJZVUDVFZVMVUDUUAUUAUUSUVSVUEVUFVQVRVUDUUSUVSUUDUUDDVUFVUDUUDVJVMVNVO
+      UUSIUHZUVDUUJKBVUGUVBUUIUVCUUEVUGUUTUUGUVAUUHVUGUUAUUAUUSIDVUGUUAVJZVUGVF
+      ZVMVUGUUAUUAUUSIVUHVUIVQVRVUGUUSIUUDUUDDVUIVUGUUDVJVMVNVOAJBUBZJJEUEZJDUF
+      ZVUKJUHZUIZJJFCUEZVUOEUEZDUFZUCZUVKAUYNVUJAAUYNAVFZTWFZBHJMPWIWFZAVUNVUQA
+      VUMVULAVUJHLUDWJUFLWKWLZUCZVUJVUMAVUJVVBVVAAAVVBVUSAHLUAWMZWFWNZVVABEHJJL
+      MOPWOWPWQAJFVUPDAVVCJFDUFVVEBDFHJLMPQRWRWFAVUPFFEUEZFAVUOFVUOFEAHWSUBZFBU
+      BZVUOFUHAUYNVVGVUTHWTZWFAUYNVVHVUTBHFMQXAZWFZBCHFJMNPXBWPZVVLVLAVVCVVHVVF
+      FUHVVEVVKBEFHFJLMOPQXCWPXDXEWNUVJVURKJBYTJUHZUVHVUNUVIVUQVVMUVFVULUVGVUMV
+      VMUUAVUKJJDVVMYTJYTJEVVMVFZVVNVLZVVMJVJZVMVVMUUAVUKJJVVOVVPVQVRVVMJJUUDVU
+      PDVVPVVMUUCVUOUUCVUOEVVMYTJFFCVVNVVMFVJVLZVVQVLVMVNXFWPAUVLBUBZUCZUVRUWEU
+      VRXGUDZVVTEUEZUVLDUFZVWAUVLUHZUIZUVLVVTFCUEZVWEEUEZDUFZUCZXGBUGVVSUWEUVQV
+      WHKXGBYTVVTUHZUVOVWDUVPVWGVWIUVMVWBUVNVWCVWIUUAVWAUVLUVLDVWIYTVVTYTVVTEVW
+      IVFZVWJVLZVWIUVLVJZVMVWIUUAVWAUVLUVLVWKVWLVQVRVWIUVLUVLUUDVWFDVWLVWIUUCVW
+      EUUCVWEEVWIYTVVTFFCVWJVWIFVJVLZVWMVLZVMVNXHVVSVWHUWEXGBVVSVVTBUBZUCZVWHUW
+      EVWPVWHUCZUVSVWFDUFZUWEUVSVWFUHZVWQVWRUCZVWOVWAUVSDUFZVWAUVSUHZUIZVWRUCZU
+      WEVWQVWOVWRVWQVVSVWOVWPVWHXIZXJZXKZVWTVXCVWRVWTVXAVXBVWTVWDUVLUVSDUFZUCZV
+      XAVWTVWDVXHVWQVWDVWRVWQVWDVWGVWPVWHXLZXMXKVWTAVVRVXHVWQAVWRVWQAVVRVWQVVSV
+      WOVXEXMZXMZXKZVWQVVRVWRVWQAVVRVXKXJZXKZABCDFHUVLJLMNPQRTVVDXNWPWNVWTAVWAB
+      UBZVVRUVSBUBZXOVXIVXAXPVXMVWTVXPVVRVXQVWTUYNVWOVWOVXPVWQUYNVWRVWQAUYNVXLT
+      WFZXKVXGVXGBHEVVTVVTMOXQXRVXOVWTVVGVVRVVHVXQVWQVVGVWRVWQUYNVVGVXRVVIWFZXK
+      VXOVWQVVHVWRVWQUYNVVHVXRVVJWFZXKBCHUVLFMNXSXRXTABDHVWAUVLJUVSLMPRTVVDYAWP
+      YBYCVWQVWRXLWNUWDVXDKVVTBVWIUWBVXCUWCVWRVWIUVTVXAUWAVXBVWIUUAVWAUVSUVSDVW
+      KVWIUVSVJZVMVWIUUAVWAUVSUVSVWKVYAVQVRVWIUVSUVSUUDVWFDVYAVWNVMVNXFWPVWQVWS
+      UCZVWEBUBZVWFUVSDUFZVWFUVSUHZUIZUVSVWEFCUEZVYGEUEZDUFZUCZUWEVWQVYCVWSVWQV
+      VGVWOVVHVYCVXSVXFVXTBCHVVTFMNXSXRZXKZVYBVYFVYIVYBVYEVYDVYBUVSVWFVWQVWSXLZ
+      YDWQVYBUVSVWFVYHDVYMVYBVWFVYHDUFZVWEVYGDUFZVYBAVYCVYOVWQAVWSVXLXKZVYLABCD
+      FHVWEJLMNPQRTVVDXNWPVYBAVYCVYGBUBZVYNVYOVEVYPVYLVYBVVGVYCVVHVYQVWQVVGVWSV
+      XSXKVYLVWQVVHVWSVXTXKBCHVWEFMNXSXRABDEHVWEVYGJLMOPRTVVDYEXRYFYGWNUWDVYJKV
+      WEBYTVWEUHZUWBVYFUWCVYIVYRUVTVYDUWAVYEVYRUUAVWFUVSUVSDVYRYTVWEYTVWEEVYRVF
+      ZVYSVLZVYRUVSVJZVMVYRUUAVWFUVSUVSVYTWUAVQVRVYRUVSUVSUUDVYHDWUAVYRUUCVYGUU
+      CVYGEVYRYTVWEFFCVYSVYRFVJVLZWUBVLVMVNXFWPVWQVWGVWRVWSUIZVWQVWDVWGVXJXJVWQ
+      AVVRVWFBUBZVWGWUCVEVXLVXNVWQUYNVYCVYCWUDVXRVYKVYKBHEVWEVWEMOXQXRABCDFHUVL
+      VWFJLMNPQRTVVDYHXRYIYJYKYLYMYNYOYSUUFUUJKBYSYTBUBZUCZUUBUUIUUEUUEWUFAUUAB
+      UBZYRUUBUUIVEYSAWUEAYRXIXKZWUFUYNWUEWUEWUGWUFAUYNWUHTWFYSWUEXLZWUIBHEYTYT
+      MOXQXRYSYRWUEAYRXLXKABDGHUUAILMRSTVVDYPXRWUFUUEVGVNYQYF $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwlem.b $e |- B = ( Base ` W ) $.
+    sqrtwlem.p $e |- .+ = ( +g ` W ) $.
+    sqrtwlem.t $e |- .x. = ( .r ` W ) $.
+    sqrtwlem.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwlem.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwlem.l $e |- .< = ( lt ` W ) $.
+    sqrtwlem.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwlem.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwlem.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, if the
+       square of ` Y ` is at most ` X ` and ` X ` is below the square of ` ( Z
+       .+ .1. ) ` , then ` Y ` is at most ` Z ` .  This gives the uniqueness
+       and the monotonicity of the square root.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwlem $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( ( ( Y
+        .x. Y ) .<_ X /\ X .< ( ( Z .+ .1. ) .x. ( Z .+ .1. ) ) ) -> Y .<_ Z )
+        ) $=
+      ( wcel w3a wa co wbr wn wceq wo simpr wb simpl adantr simp3d simp2d
+      isigma1npamnd lewltp1 syl3anc mpbid cmnd csrg syl srgmnd srgidcl mndcl
+      lewb pamnolesq mpbird srgcl simpld jca wi simp1d 3jca lewtr syl2anc mpd
+      simprd lewleltr cv cmodn cpamn wral srg0cl pamnmltirr pm2.65da lewnlt ex
+      ) AIBUCZJBUCZLBUCZUDZUEZJJEUFZIGUGZILFCUFZWQEUFZDUGZUEZJLGUGZWNWTUEZXALJD
+      UGZUHZXBXCWRWRDUGZXBXCUEZWRIGUGZWSUEZXEXFXGWSXFWRWOGUGZWPUEZXGXFXIWPXFXIW
+      RWODUGWRWOUIUJZXFXKWQJDUGWQJUIUJZXFWQJGUGZXLXFXCXMXBXCUKXFAWLWKXCXMULXBAX
+      CWNAWTAWMUMUNZUNZXBWLXCWNWLWTWNWJWKWLAWMUKZUOUNZUNZXBWKXCWNWKWTWNWJWKWLXP
+      UPUNZUNZABCDFGHLJKMNOQRSTUAAHMUBUQZURUSUTXFAWQBUCZWKXMXLULXOXFHVAUCZWLFBU
+      CZYBXFHVBUCZYCXFAYEXOUAVCZHVDVCXRXFYEYDYFBHFNRVEVCBCHLFNOVFUSZXTABDGHWQJM
+      NSTUAYAVGUSUTXFAYBWKXKXLULXOYGXTABDEHWQJKMNPQSUAYAVHUSVIXFAWRBUCZWOBUCZXI
+      XKULXOXFYEYBYBYHYFYGYGBHEWQWQNPVJUSZXFYEWKWKYIYFXTXTBHEJJNPVJUSZABDGHWRWO
+      MNSTUAYAVGUSVIXBWPXCXBWPWSWNWTUKZVKUNVLXFAYHYIWJUDXJXGVMXOXFYHYIWJYJYKXBW
+      JXCWNWJWTWNWJWKWLXPVNUNUNZVOABDGHWRWOKIMNQSTUAYAVPVQVRXBWSXCXBWPWSYLVSUNV
+      LXFAYHWJYHUDXHXEVMXOXFYHWJYHYJYMYJVOABDGHWRIKWRMNQSTUAYAVTVQVRXFKBUCZHMWA
+      WBUGMWCWDZUEYHXEUHXFYNYOXFYEYNYFBHKNQWEVCXFAYOXOYAVCVLYJBDHWRKMNQSWFVQWGX
+      BAWKWLXAXDULXNXSXQABDGHJLKMNQSTUAYAWHUSVIWI $.
+  $}
+
+  ${
+    $d p W $.
+    $d q w z $.
+    $d q w z ph $.
+    $d q w z B $.
+    $d q w z W $.
+    $d q w z X $.
+    $d q w z .+ $.
+    $d q w z .x. $.
+    $d q w z .0. $.
+    $d q w z .1. $.
+    $d q w z .< $.
+    $d q w z .<_ $.
+    sqrtweu.b $e |- B = ( Base ` W ) $.
+    sqrtweu.p $e |- .+ = ( +g ` W ) $.
+    sqrtweu.t $e |- .x. = ( .r ` W ) $.
+    sqrtweu.z $e |- .0. = ( 0g ` W ) $.
+    sqrtweu.o $e |- .1. = ( 1r ` W ) $.
+    sqrtweu.l $e |- .< = ( lt ` W ) $.
+    sqrtweu.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtweu.s $e |- ( ph -> W e. SRing ) $.
+    sqrtweu.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       defining property of the square root ~ df-sqrtw has exactly one
+       solution, see ~ sqrtwex and ~ sqrtwlem .  Ported from theorem
+       "sqrt__exists__unique" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtweu $p |- ( ( ph /\ X e. B ) -> E! z e. B ( ( z .x. z ) .<_ X /\ X
+        .< ( ( z .+ .1. ) .x. ( z .+ .1. ) ) ) ) $=
+      ( wcel wa cv co wbr wrex vw wceq wi wral wreu vq simpl simpr sqrtwex
+      syl2anc id oveq12d eqidd breq12d anbi12d cbvrexvw sylib simpld simprd jca
+      w3a adantr 3jca sqrtwlem mpd isigma1npamnd lewasym syl3anc ex ralrimivva
+      reu4 sylibr ) AJCUBZUCZBUDZWBFUEZJHUFZJWBGDUEZWEFUEZEUFZUCZBCUGZWHUHUDZWJ
+      FUEZJHUFZJWJGDUEZWMFUEZEUFZUCZUCZWBWJUIZUJZUHCUKBCUKZUCWHBCULWAWIWTWAUMUD
+      ZXAFUEZJHUFZJXAGDUEZXDFUEZEUFZUCZUMCUGZWIWAAVTXHAVTUNZAVTUOZACDEFGHIJKUML
+      MNOPQRSTUAUPUQXGWHUMBCXAWBUIZXCWDXFWGXKXBWCJJHXKXAWBXAWBFXKURZXLUSXKJUTZV
+      AXKJJXEWFEXMXKXDWEXDWEFXKXAWBGGDXLXKGUTUSZXNUSVAVBVCVDWAWSBUHCCWAWBCUBZWJ
+      CUBZUCZUCZWQWRXRWQUCZWBWJHUFZWJWBHUFZUCZWRXSXTYAXSWDWOUCZXTXSWDWOXSWDWGXS
+      WHWPXRWQUOZVEZVEXSWLWOXSWHWPYDVFZVFVGXSAVTXOXPVHYCXTUJXRAWQWAAXQXIVIVIZXS
+      VTXOXPXRVTWQWAVTXQXJVIVIZXRXOWQXRXOXPWAXQUOZVEVIZXRXPWQXRXOXPYIVFVIZVJACD
+      EFGHIJWBKWJLMNOPQRSTUAVKUQVLXSWLWGUCZYAXSWLWGXSWLWOYFVEXSWDWGYEVFVGXSAVTX
+      PXOVHYLYAUJYGXSVTXPXOYHYKYJVJACDEFGHIJWJKWBLMNOPQRSTUAVKUQVLVGXSAXOXPYBWR
+      UJYGYJYKACEHIWBWJKLMPRSTAILUAVMVNVOVLVPVQVGWHWPBUHCWRWDWLWGWOWRWCWKJJHWRW
+      BWJWBWJFWRURZYMUSWRJUTZVAWRJJWFWNEYNWRWEWMWEWMFWRWBWJGGDYMWRGUTUSZYOUSVAV
+      BVRVS $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z .+ $.
+    $d z .x. $.
+    $d z .0. $.
+    $d z .1. $.
+    $d z .< $.
+    $d z .<_ $.
+    $d z R $.
+    sqrtwcl.b $e |- B = ( Base ` W ) $.
+    sqrtwcl.p $e |- .+ = ( +g ` W ) $.
+    sqrtwcl.t $e |- .x. = ( .r ` W ) $.
+    sqrtwcl.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwcl.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwcl.l $e |- .< = ( lt ` W ) $.
+    sqrtwcl.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwcl.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwcl.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwcl.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, closure of
+       the square root ~ df-sqrtw .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    sqrtwcl $p |- ( ( ph /\ X e. B ) -> ( R ` X ) e. B ) $=
+      ( wcel wa cfv vz cv co wbr crio csrg wceq simpl syl simpr sqrtwval
+      syl2anc wreu sqrtweu riotacl eqeltrd ) AJBUCZUDZJDUEZUFUGZVEFUHJHUIJVEGCU
+      HZVFFUHEUIUDZUFBUJZBVCIUKUCZVBVDVHULVCAVIAVBUMZUAUNAVBUOZUFBCDEFGHUKIJMNO
+      QRSTUPUQVCVGUFBURZVHBUCVCAVBVLVJVKAUFBCEFGHIJKLMNOPQRSUAUBUSUQVGUFBUTUNVA
+      $.
+  $}
+
+  ${
+    $d p W $.
+    $d z ph $.
+    $d z B $.
+    $d z W $.
+    $d z X $.
+    $d z Y $.
+    $d z .+ $.
+    $d z .x. $.
+    $d z .0. $.
+    $d z .1. $.
+    $d z .< $.
+    $d z .<_ $.
+    $d z R $.
+    sqrtweq.b $e |- B = ( Base ` W ) $.
+    sqrtweq.p $e |- .+ = ( +g ` W ) $.
+    sqrtweq.t $e |- .x. = ( .r ` W ) $.
+    sqrtweq.z $e |- .0. = ( 0g ` W ) $.
+    sqrtweq.o $e |- .1. = ( 1r ` W ) $.
+    sqrtweq.l $e |- .< = ( lt ` W ) $.
+    sqrtweq.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtweq.g $e |- R = ( sqrtw ` W ) $.
+    sqrtweq.s $e |- ( ph -> W e. SRing ) $.
+    sqrtweq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       characteristic property of the square root ~ df-sqrtw :  ` ( R `` X ) `
+       is the element ` Y ` whose square is at most ` X ` while the square of `
+       ( Y .+ .1. ) ` is above ` X ` .  This is sqrt__graph in the Foundation
+       library, with the equation reversed.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtweq $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( R ` X ) = Y <-> ( ( Y
+        .x. Y ) .<_ X /\ X .< ( ( Y .+ .1. ) .x. ( Y .+ .1. ) ) ) ) ) $=
+      ( wcel w3a cfv wceq vz cv co wbr wa crio csrg simp1 syl simp2 sqrtwval
+      syl2anc eqeq1d wreu wb simp3 sqrtweu id oveq12d eqidd breq12d anbi12d
+      riota2 bitr4d ) AJBUDZKBUDZUEZJDUFZKUGUHUIZVPFUJZJHUKZJVPGCUJZVSFUJZEUKZU
+      LZUHBUMZKUGZKKFUJZJHUKZJKGCUJZWGFUJZEUKZULZVNVOWCKVNIUNUDZVLVOWCUGVNAWKAV
+      LVMUOZUBUPAVLVMUQZUHBCDEFGHUNIJNOPRSTUAURUSUTVNVMWBUHBVAZWJWDVBAVLVMVCVNA
+      VLWNWLWMAUHBCEFGHIJLMNOPQRSTUBUCVDUSWBWJUHBKVPKUGZVRWFWAWIWOVQWEJJHWOVPKV
+      PKFWOVEZWPVFWOJVGZVHWOJJVTWHEWQWOVSWGVSWGFWOVPKGGCWPWOGVGVFZWRVFVHVIVJUSV
+      K $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtweqi.b $e |- B = ( Base ` W ) $.
+    sqrtweqi.p $e |- .+ = ( +g ` W ) $.
+    sqrtweqi.t $e |- .x. = ( .r ` W ) $.
+    sqrtweqi.z $e |- .0. = ( 0g ` W ) $.
+    sqrtweqi.o $e |- .1. = ( 1r ` W ) $.
+    sqrtweqi.l $e |- .< = ( lt ` W ) $.
+    sqrtweqi.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtweqi.g $e |- R = ( sqrtw ` W ) $.
+    sqrtweqi.s $e |- ( ph -> W e. SRing ) $.
+    sqrtweqi.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       ` Y ` whose square is at most ` X ` while the square of ` ( Y .+ .1. ) `
+       is above ` X ` is the square root of ` X ` .  This is
+       sqrt__eq__of__le__of__lt in the Foundation library.  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtweqi $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( ( Y .x. Y ) .<_ X /\
+        X .< ( ( Y .+ .1. ) .x. ( Y .+ .1. ) ) ) -> ( R ` X ) = Y ) ) $=
+      ( wcel w3a co wbr wa cfv wceq simpr wb simp1 adantr simp2 simp3 sqrtweq
+      syl3anc mpbird ex ) AJBUDZKBUDZUEZKKFUFJHUGJKGCUFZVDFUFEUGUHZJDUIKUJZVCVE
+      UHZVFVEVCVEUKVGAVAVBVFVEULVCAVEAVAVBUMUNVCVAVEAVAVBUOUNVCVBVEAVAVBUPUNABC
+      DEFGHIJKLMNOPQRSTUAUBUCUQURUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwle.b $e |- B = ( Base ` W ) $.
+    sqrtwle.p $e |- .+ = ( +g ` W ) $.
+    sqrtwle.t $e |- .x. = ( .r ` W ) $.
+    sqrtwle.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwle.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwle.l $e |- .< = ( lt ` W ) $.
+    sqrtwle.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwle.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwle.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwle.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       of the square root of ` X ` is at most ` X ` .  Ported from theorem
+       "sqrt__spec__le" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwle $p |- ( ( ph /\ X e. B ) -> ( ( R ` X ) .x. ( R ` X ) ) .<_ X )
+        $=
+      ( wcel wa cfv co wbr wceq eqidd wb simpl simpr sqrtwcl syl2anc sqrtweq
+      syl3anc mpbid simpld id syl ) AJBUCZUDZJDUEZVCFUFJHUGZVDVBVDJVCGCUFZVEFUF
+      EUGZVBVCVCUHZVDVFUDZVBVCUIVBAVAVCBUCZVGVHUJAVAUKZAVAULZVBAVAVIVJVKABCDEFG
+      HIJKLMNOPQRSTUAUBUMUNABCDEFGHIJVCKLMNOPQRSTUAUBUOUPUQURVDUSUT $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwlt.b $e |- B = ( Base ` W ) $.
+    sqrtwlt.p $e |- .+ = ( +g ` W ) $.
+    sqrtwlt.t $e |- .x. = ( .r ` W ) $.
+    sqrtwlt.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwlt.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwlt.l $e |- .< = ( lt ` W ) $.
+    sqrtwlt.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwlt.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwlt.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwlt.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, ` X ` is
+       below the square of the successor of its square root.  Ported from
+       theorem "sqrt__spec__lt" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwlt $p |- ( ( ph /\ X e. B ) -> X .< ( ( ( R ` X ) .+ .1. ) .x. ( (
+        R ` X ) .+ .1. ) ) ) $=
+      ( wcel wa cfv co wbr wceq eqidd wb simpl simpr sqrtwcl syl2anc sqrtweq
+      syl3anc mpbid simprd ) AJBUCZUDZJDUEZVAFUFJHUGZJVAGCUFZVCFUFEUGZUTVAVAUHZ
+      VBVDUDZUTVAUIUTAUSVABUCZVEVFUJAUSUKZAUSULZUTAUSVGVHVIABCDEFGHIJKLMNOPQRST
+      UAUBUMUNABCDEFGHIJVAKLMNOPQRSTUAUBUOUPUQUR $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwsq.b $e |- B = ( Base ` W ) $.
+    sqrtwsq.p $e |- .+ = ( +g ` W ) $.
+    sqrtwsq.t $e |- .x. = ( .r ` W ) $.
+    sqrtwsq.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwsq.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwsq.l $e |- .< = ( lt ` W ) $.
+    sqrtwsq.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwsq.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwsq.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwsq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of a square.  Ported from theorem "sqrt__mul__self" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwsq $p |- ( ( ph /\ X e. B ) -> ( R ` ( X .x. X ) ) = X ) $=
+      ( wcel wa co wbr cfv wceq simpl csrg syl simpr srgcl syl3anc
+      isigma1npamnd lewid syl2anc pamnoltp1 wi cmnd srgmnd srgidcl mndcl
+      pamnoltmulsf mpd jca sqrtweqi ) AJBUCZUDZJJFUEZVJHUFZVJJGCUEZVLFUEEUFZUDZ
+      VJDUGJUHZVIVKVMVIAVJBUCZVKAVHUIZVIIUJUCZVHVHVPVIAVRVQUAUKZAVHULZVTBIFJJMO
+      UMUNZABEHIVJLMRSUAAILUBUOZUPUQVIJVLEUFZVMVIAVHWCVQVTABCEGIJKLMNPQRUAWBURU
+      QVIAVHVLBUCZWCVMUSVQVTVIIUTUCZVHGBUCZWDVIVRWEVSIVAUKVTVIVRWFVSBIGMQVBUKBC
+      IJGMNVCUNABEFIJVLKLMOPRUAWBVDUNVEVFVIAVPVHVNVOUSVQWAVTABCDEFGHIVJJKLMNOPQ
+      RSTUAUBVGUNVE $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtw0.b $e |- B = ( Base ` W ) $.
+    sqrtw0.p $e |- .+ = ( +g ` W ) $.
+    sqrtw0.t $e |- .x. = ( .r ` W ) $.
+    sqrtw0.z $e |- .0. = ( 0g ` W ) $.
+    sqrtw0.o $e |- .1. = ( 1r ` W ) $.
+    sqrtw0.l $e |- .< = ( lt ` W ) $.
+    sqrtw0.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtw0.g $e |- R = ( sqrtw ` W ) $.
+    sqrtw0.s $e |- ( ph -> W e. SRing ) $.
+    sqrtw0.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of zero is zero.  Ported from theorem "sqrt__zero" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtw0 $p |- ( ph -> ( R ` .0. ) = .0. ) $=
+      ( co cfv wcel cv cmodn wbr cpamn wral wa wceq csrg id syl srg0cl
+      isigma1npamnd jca pamnmmul0 syl2anc fveq2d sqrtwsq eqtr3d ) AJJFUBZDUCZJD
+      UCJAVCJDAJBUDZIKUEUFUGKUHUIZUJVEVCJUKAVEVFAIULUDZVEAAVGAUMZTUNBIJLOUOUNZA
+      AVFVHAIKUAUPUNUQVIBFIJJKLNOURUSUTAAVEVDJUKVHVIABCDEFGHIJJKLMNOPQRSTUAVAUS
+      VB $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtw1.b $e |- B = ( Base ` W ) $.
+    sqrtw1.p $e |- .+ = ( +g ` W ) $.
+    sqrtw1.t $e |- .x. = ( .r ` W ) $.
+    sqrtw1.z $e |- .0. = ( 0g ` W ) $.
+    sqrtw1.o $e |- .1. = ( 1r ` W ) $.
+    sqrtw1.l $e |- .< = ( lt ` W ) $.
+    sqrtw1.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtw1.g $e |- R = ( sqrtw ` W ) $.
+    sqrtw1.s $e |- ( ph -> W e. SRing ) $.
+    sqrtw1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of one is one.  Ported from theorem "sqrt__one" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtw1 $p |- ( ph -> ( R ` .1. ) = .1. ) $=
+      ( co cfv wcel cv cmodn wbr cpamn wral wa wceq csrg id syl srg0cl
+      isigma1npamnd jca srgidcl pamnmmul1 syl2anc fveq2d sqrtwsq eqtr3d ) AGGFU
+      BZDUCZGDUCGAVDGDAJBUDZIKUEUFUGKUHUIZUJGBUDZVDGUKAVFVGAIULUDZVFAAVIAUMZTUN
+      ZBIJLOUOUNAAVGVJAIKUAUPUNUQAVIVHVKBIGLPURUNZBFGIGJKLNOPUSUTVAAAVHVEGUKVJV
+      LABCDEFGHIGJKLMNOPQRSTUAVBUTVC $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwleid.b $e |- B = ( Base ` W ) $.
+    sqrtwleid.p $e |- .+ = ( +g ` W ) $.
+    sqrtwleid.t $e |- .x. = ( .r ` W ) $.
+    sqrtwleid.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwleid.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwleid.l $e |- .< = ( lt ` W ) $.
+    sqrtwleid.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwleid.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwleid.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwleid.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of ` X ` is at most ` X ` .  Ported from theorem "sqrt__le__self"
+       in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwleid $p |- ( ( ph /\ X e. B ) -> ( R ` X ) .<_ X ) $=
+      ( wcel wa cfv co wbr wceq wo simpl simpr sqrtwcl syl2anc isigma1npamnd
+      pamnolemulsf wb csrg syl srgcl syl3anc lewb mpbird sqrtwle jca w3a wi
+      3jca lewtr mpd ) AJBUCZUDZJDUEZVLVLFUFZHUGZVMJHUGZUDZVLJHUGZVKVNVOVKVNVLV
+      MEUGVLVMUHUIZVKAVLBUCZVRAVJUJZVKAVJVSVTAVJUKZABCDEFGHIJKLMNOPQRSTUAUBULUM
+      ZABCEFGIVLKLMNOPQRUAAILUBUNZUOUMVKAVSVMBUCZVNVRUPVTWBVKIUQUCZVSVSWDVKAWEV
+      TUAURWBWBBIFVLVLMOUSUTZABEHIVLVMLMRSUAWCVAUTVBVKAVJVOVTWAABCDEFGHIJKLMNOP
+      QRSTUAUBVCUMVDVKAVSWDVJVEVPVQVFVTVKVSWDVJWBWFWAVGABEHIVLVMKJLMPRSUAWCVHUM
+      VI $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwltid.b $e |- B = ( Base ` W ) $.
+    sqrtwltid.p $e |- .+ = ( +g ` W ) $.
+    sqrtwltid.t $e |- .x. = ( .r ` W ) $.
+    sqrtwltid.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwltid.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwltid.l $e |- .< = ( lt ` W ) $.
+    sqrtwltid.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwltid.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwltid.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwltid.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of an element above one is below it.  Ported from theorem
+       "sqrt__lt__self__of__one__lt" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwltid $p |- ( ( ph /\ X e. B ) -> ( .1. .< X -> ( R ` X ) .< X ) )
+        $=
+      ( wcel wa wbr cfv wn co simpr adantr wi simpl isigma1npamnd pamnoltsqself
+      syl2anc mpd wceq wo wb sqrtwcl lewnlt syl3anc mpbird lewb mpbid pamnolesq
+      csrg syl srgcl jca w3a 3jca lewltletr sqrtwle cv cmodn cpamn wral srg0cl
+      pamnmltirr pm2.65da notnotrd ex ) AJBUCZUDZGJEUEZJDUFZJEUEZWEWFUDZWHWIWHU
+      GZJJEUEZWIWJUDZJWGWGFUHZEUEZWMJHUEZUDZWKWLWNWOWLJJJFUHZEUEZWQWMHUEZUDZWNW
+      LWRWSWLWFWRWIWFWJWEWFUIUJWLAWDWFWRUKWIAWJWEAWFAWDULUJUJZWIWDWJWEWDWFAWDUI
+      UJUJZABEFGIJKLMOPQRUAAILUBUMZUNUOUPWLWSWQWMEUEWQWMUQURZWLXDJWGEUEJWGUQURZ
+      WLJWGHUEZXEWLXFWJWIWJUIWLAWDWGBUCZXFWJUSXAXBWLAWDXGXAXBABCDEFGHIJKLMNOPQR
+      STUAUBUTUOZABEHIJWGKLMPRSUAXCVAVBVCWLAWDXGXFXEUSXAXBXHABEHIJWGLMRSUAXCVDV
+      BVEWLAWDXGXDXEUSXAXBXHABEFIJWGKLMOPRUAXCVFVBVCWLAWQBUCZWMBUCZWSXDUSXAWLIV
+      GUCZWDWDXIWLAXKXAUAVHZXBXBBIFJJMOVIVBZWLXKXGXGXJXLXHXHBIFWGWGMOVIVBZABEHI
+      WQWMLMRSUAXCVDVBVCVJWLAWDXIXJVKWTWNUKXAWLWDXIXJXBXMXNVLABEHIJWQKWMLMPRSUA
+      XCVMUOUPWLAWDWOXAXBABCDEFGHIJKLMNOPQRSTUAUBVNUOVJWLAWDXJWDVKWPWKUKXAWLWDX
+      JWDXBXNXBVLABEHIJWMKJLMPRSUAXCVMUOUPWLKBUCZILVOVPUELVQVRZUDWDWKUGWLXOXPWL
+      XKXOXLBIKMPVSVHWLAXPXAXCVHVJXBBEIJKLMPRVTUOWAWBWC $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwlesq.b $e |- B = ( Base ` W ) $.
+    sqrtwlesq.p $e |- .+ = ( +g ` W ) $.
+    sqrtwlesq.t $e |- .x. = ( .r ` W ) $.
+    sqrtwlesq.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwlesq.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwlesq.l $e |- .< = ( lt ` W ) $.
+    sqrtwlesq.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwlesq.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwlesq.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwlesq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       at most the square of ` Y ` has a square root at most ` Y ` .  Ported
+       from theorem "sqrt__le__of__le__sq" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwlesq $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .<_ ( Y .x. Y ) ->
+        ( R ` X ) .<_ Y ) ) $=
+      ( wcel w3a co wbr cfv wa wn simpr wi simp1 adantr simp3 simp2 sqrtwcl
+      syl2anc isigma1npamnd pamnoltmulsf syl3anc mpd sqrtwle jca csrg syl srgcl
+      3jca lewltletr cv cmodn cpamn wral srg0cl pamnmltirr pm2.65da wb lewnlt
+      mpbird ex ) AJBUDZKBUDZUEZJKKFUFZHUGZJDUHZKHUGZWCWEUIZWGKWFEUGZUJZWHWIWDW
+      DEUGZWHWIUIZWDJEUGZWEUIZWKWLWMWEWLWDWFWFFUFZEUGZWOJHUGZUIZWMWLWPWQWLWIWPW
+      HWIUKWLAWBWFBUDZWIWPULWHAWIWCAWEAWAWBUMUNZUNZWHWBWIWCWBWEAWAWBUOUNZUNZWLA
+      WAWSXAWHWAWIWCWAWEAWAWBUPUNZUNZABCDEFGHIJLMNOPQRSTUAUBUCUQZURZABEFIKWFLMN
+      PQSUBAIMUCUSZUTVAVBWLAWAWQXAXEABCDEFGHIJLMNOPQRSTUAUBUCVCURVDWLAWDBUDZWOB
+      UDZWAUEWRWMULXAWLXIXJWAWLIVEUDZWBWBXIWLAXKXAUBVFZXCXCBIFKKNPVGVAZWLXKWSWS
+      XJXLXGXGBIFWFWFNPVGVAXEVHABEHIWDWOLJMNQSTUBXHVIURVBWHWEWIWCWEUKUNVDWLAXIW
+      AXIUEWNWKULXAWLXIWAXIXMXEXMVHABEHIWDJLWDMNQSTUBXHVIURVBWLLBUDZIMVJVKUGMVL
+      VMZUIXIWKUJWLXNXOWLXKXNXLBILNQVNVFWLAXOXAXHVFVDXMBEIWDLMNQSVOURVPWHAWSWBW
+      GWJVQWTWHAWAWSWTXDXFURXBABEHIWFKLMNQSTUBXHVRVAVSVT $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwltsq.b $e |- B = ( Base ` W ) $.
+    sqrtwltsq.p $e |- .+ = ( +g ` W ) $.
+    sqrtwltsq.t $e |- .x. = ( .r ` W ) $.
+    sqrtwltsq.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwltsq.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwltsq.l $e |- .< = ( lt ` W ) $.
+    sqrtwltsq.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwltsq.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwltsq.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwltsq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       below the square root of ` Y ` has a square below ` Y ` .  Ported from
+       theorem "sq__lt__of__lt__sqrt" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwltsq $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< ( R ` Y ) -> ( X
+        .x. X ) .< Y ) ) $=
+      ( wcel w3a cfv wbr co wa wn simpr adantr wb simp1 simp3 csrg syl simp2
+      srgcl syl3anc isigma1npamnd lewnlt mpbird wi sqrtwlesq mpd jca sqrtwcl
+      syl2anc 3jca lewltletr cv cmodn cpamn wral srg0cl pamnmltirr pm2.65da
+      notnotrd ex ) AJBUDZKBUDZUEZJKDUFZEUGZJJFUHZKEUGZWCWEUIZWGWHWGUJZJJEUGZWH
+      WIUIZWEWDJHUGZUIZWJWKWEWLWHWEWIWCWEUKULWKKWFHUGZWLWKWNWIWHWIUKWKAWBWFBUDZ
+      WNWIUMWHAWIWCAWEAWAWBUNULULZWHWBWIWCWBWEAWAWBUOULULZWKIUPUDZWAWAWOWKAWRWP
+      UBUQZWHWAWIWCWAWEAWAWBURULULZWTBIFJJNPUSUTABEHIKWFLMNQSTUBAIMUCVAZVBUTVCW
+      KAWBWAWNWLVDWPWQWTABCDEFGHIKJLMNOPQRSTUAUBUCVEUTVFVGWKAWAWDBUDZWAUEWMWJVD
+      WPWKWAXBWAWTWKAWBXBWPWQABCDEFGHIKLMNOPQRSTUAUBUCVHVIWTVJABEHIJWDLJMNQSTUB
+      XAVKVIVFWKLBUDZIMVLVMUGMVNVOZUIWAWJUJWKXCXDWKWRXCWSBILNQVPUQWKAXDWPXAUQVG
+      WTBEIJLMNQSVQVIVRVSVT $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwle2.b $e |- B = ( Base ` W ) $.
+    sqrtwle2.p $e |- .+ = ( +g ` W ) $.
+    sqrtwle2.t $e |- .x. = ( .r ` W ) $.
+    sqrtwle2.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwle2.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwle2.l $e |- .< = ( lt ` W ) $.
+    sqrtwle2.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwle2.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwle2.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwle2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root is monotone.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    sqrtwle2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .<_ Y -> ( R ` X )
+        .<_ ( R ` Y ) ) ) $=
+      ( wcel w3a wbr cfv wa co simp1 adantr simp2 sqrtwle syl2anc simpr jca wi
+      csrg syl sqrtwcl srgcl syl3anc simp3 3jca isigma1npamnd lewtr mpd sqrtwlt
+      sqrtwlem ex ) AJBUDZKBUDZUEZJKHUFZJDUGZKDUGZHUFZVMVNUHZVOVOFUIZKHUFZKVPGC
+      UIZWAFUIEUFZUHZVQVRVTWBVRVSJHUFZVNUHZVTVRWDVNVRAVKWDVMAVNAVKVLUJUKZVMVKVN
+      AVKVLULUKZABCDEFGHIJLMNOPQRSTUAUBUCUMUNVMVNUOUPVRAVSBUDZVKVLUEWEVTUQWFVRW
+      HVKVLVRIURUDZVOBUDZWJWHVRAWIWFUBUSVRAVKWJWFWGABCDEFGHIJLMNOPQRSTUAUBUCUTU
+      NZWKBIFVOVONPVAVBWGVMVLVNAVKVLVCUKZVDABEHIVSJLKMNQSTUBAIMUCVEVFUNVGVRAVLW
+      BWFWLABCDEFGHIKLMNOPQRSTUAUBUCVHUNUPVRAVLWJVPBUDZUEWCVQUQWFVRVLWJWMWLWKVR
+      AVLWMWFWLABCDEFGHIKLMNOPQRSTUAUBUCUTUNVDABCEFGHIKVOLVPMNOPQRSTUBUCVIUNVGV
+      J $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwp1sq.b $e |- B = ( Base ` W ) $.
+    sqrtwp1sq.p $e |- .+ = ( +g ` W ) $.
+    sqrtwp1sq.t $e |- .x. = ( .r ` W ) $.
+    sqrtwp1sq.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwp1sq.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwp1sq.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwp1sq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       of ` ( X .+ .1. ) ` is ` ( ( X .x. X ) .+ ( ( .1. .+ .1. ) .x. X ) ) `
+       plus one.  A special case of add__mul__self__eq in the Foundation
+       library.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sqrtwp1sq $p |- ( ( ph /\ X e. B ) -> ( ( X .+ .1. ) .x. ( X .+ .1. ) )
+        = ( ( ( X .x. X ) .+ ( ( .1. .+ .1. ) .x. X ) ) .+ .1. ) ) $=
+      ( wcel wa co wceq simpl cmnd csrg syl srgmnd simpr srgidcl mndcl syl3anc
+      isigma1npamnd pamnomulsucc cv cmodn wbr cpamn wral srg0cl jca pamnmmulcom
+      syl2anc eqtrd oveq1d w3a srgcl 3jca pamnmaddass oveq2d eqcomd pamnmdistr
+      pamnmmul1 oveq12d ) AGBQZRZGECSZVNDSZGGDSZGGCSZCSZECSZVPEECSZGDSZCSZECSZV
+      MVOVPVQECSZCSZVSVMVOVPGVNCSZCSZWEVMVOVPGCSZVNCSZWGVMVOVNGDSZVNCSZWIVMAVNB
+      QZVLVOWKTAVLUAZVMFUBQZVLEBQZWLVMFUCQZWNVMAWPWMOUDZFUEUDZAVLUFZVMWPWOWQBFE
+      JNUGUDZBCFGEJKUHUIZWSABCDEFVNGHIJKLMNOAFIPUJZUKUIVMWJWHVNCVMWJGVNDSZWHVMH
+      BQZFIULUMUNIUOUPZRZWLVLRWJXCTVMXDXEVMWPXDWQBFHJMUQUDVMAXEWMXBUDURZVMWLVLX
+      AWSURBDFVNGHIJLMUSUTVMAVLVLXCWHTWMWSWSABCDEFGGHIJKLMNOXBUKUIVAVBVAVMXFVPB
+      QZVLWLVCWIWGTXGVMXHVLWLVMWPVLVLXHWQWSWSBFDGGJLVDUIZWSXAVEBCFVPGHVNIJKMVFU
+      TVAVMWEWGVMWDWFVPCVMXFVLVLWOVCWDWFTXGVMVLVLWOWSWSWTVEBCFGGHEIJKMVFUTVGVHV
+      AVMVSWEVMXFXHVQBQZWOVCVSWETXGVMXHXJWOXIVMWNVLVLXJWRWSWSBCFGGJKUHUIWTVEBCF
+      VPVQHEIJKMVFUTVHVAVMWCVSVMWBVRECVMWAVQVPCVMWAGEDSZXKCSZVQVMWAGVTDSZXLVMXF
+      VTBQZVLRWAXMTXGVMXNVLVMWNWOWOXNWRWTWTBCFEEJKUHUIWSURBDFVTGHIJLMUSUTVMXFVL
+      WOWOVCXMXLTXGVMVLWOWOWSWTWTVEBCDFGEHEIJKLMVIUTVAVMXKGXKGCVMXFVLXKGTXGWSBD
+      EFGHIJLMNVJUTZXOVKVAVGVBVHVA $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtweqi2.b $e |- B = ( Base ` W ) $.
+    sqrtweqi2.p $e |- .+ = ( +g ` W ) $.
+    sqrtweqi2.t $e |- .x. = ( .r ` W ) $.
+    sqrtweqi2.z $e |- .0. = ( 0g ` W ) $.
+    sqrtweqi2.o $e |- .1. = ( 1r ` W ) $.
+    sqrtweqi2.l $e |- .< = ( lt ` W ) $.
+    sqrtweqi2.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtweqi2.g $e |- R = ( sqrtw ` W ) $.
+    sqrtweqi2.s $e |- ( ph -> W e. SRing ) $.
+    sqrtweqi2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       ` Y ` whose square is at most ` X ` with ` X ` at most ` ( ( Y .x. Y )
+       .+ ( ( .1. .+ .1. ) .x. Y ) ) ` is the square root of ` X ` .  Ported
+       from theorem "sqrt__eq__of__le__of__le" in the Foundation library for
+       Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtweqi2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( ( Y .x. Y ) .<_ X
+        /\ X .<_ ( ( Y .x. Y ) .+ ( ( .1. .+ .1. ) .x. Y ) ) ) -> ( R ` X ) = Y
+        ) ) $=
+      ( wcel w3a co wbr wa cfv wceq simpr simpld simprd wb simp1 adantr simp2
+      cmnd csrg syl srgmnd simp3 srgcl syl3anc srgidcl mndcl isigma1npamnd
+      lewltp1b mpbird sqrtwp1sq syl2anc breqtrrd jca wi sqrtweqi mpd ex ) AJBUD
+      ZKBUDZUEZKKFUFZJHUGZJWAGGCUFZKFUFZCUFZHUGZUHZJDUIKUJZVTWGUHZWBJKGCUFZWJFU
+      FZEUGZUHZWHWIWBWLWIWBWFVTWGUKZULWIJWEGCUFZWKEWIJWOEUGZWFWIWBWFWNUMWIAVRWE
+      BUDZWPWFUNVTAWGAVRVSUOUPZVTVRWGAVRVSUQUPZWIIURUDZWABUDZWDBUDZWQWIIUSUDZWT
+      WIAXCWRUBUTZIVAUTZWIXCVSVSXAXDVTVSWGAVRVSVBUPZXFBIFKKNPVCVDWIXCWCBUDZVSXB
+      XDWIWTGBUDZXHXGXEWIXCXHXDBIGNRVEUTZXIBCIGGNOVFVDXFBIFWCKNPVCVDBCIWAWDNOVF
+      VDABCEGHIJWELMNOQRSTUBAIMUCVGVHVDVIWIAVSWKWOUJWRXFABCFGIKLMNOPQRUBUCVJVKV
+      LVMWIAVRVSWMWHVNWRWSXFABCDEFGHIJKLMNOPQRSTUAUBUCVOVDVPVQ $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwleadd.b $e |- B = ( Base ` W ) $.
+    sqrtwleadd.p $e |- .+ = ( +g ` W ) $.
+    sqrtwleadd.t $e |- .x. = ( .r ` W ) $.
+    sqrtwleadd.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwleadd.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwleadd.l $e |- .< = ( lt ` W ) $.
+    sqrtwleadd.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwleadd.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwleadd.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwleadd.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       is at most the square of its square root plus twice its square root.
+       Ported from theorem "sqrt__le__add" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwleadd $p |- ( ( ph /\ X e. B ) -> X .<_ ( ( ( R ` X ) .x. ( R ` X
+        ) ) .+ ( ( .1. .+ .1. ) .x. ( R ` X ) ) ) ) $=
+      ( wcel wa cfv co wbr simpl simpr sqrtwlt syl2anc wceq sqrtwcl sqrtwp1sq
+      breqtrd wb cmnd csrg syl srgmnd srgcl syl3anc srgidcl mndcl isigma1npamnd
+      lewltp1b mpbid ) AJBUCZUDZJJDUEZVJFUFZGGCUFZVJFUFZCUFZGCUFZEUGZJVNHUGZVIJ
+      VJGCUFZVRFUFZVOEVIAVHJVSEUGAVHUHZAVHUIZABCDEFGHIJKLMNOPQRSTUAUBUJUKVIAVJB
+      UCZVSVOULVTVIAVHWBVTWAABCDEFGHIJKLMNOPQRSTUAUBUMUKZABCFGIVJKLMNOPQUAUBUNU
+      KUOVIAVHVNBUCZVPVQUPVTWAVIIUQUCZVKBUCZVMBUCZWDVIIURUCZWEVIAWHVTUAUSZIUTUS
+      ZVIWHWBWBWFWIWCWCBIFVJVJMOVAVBVIWHVLBUCZWBWGWIVIWEGBUCZWLWKWJVIWHWLWIBIGM
+      QVCUSZWMBCIGGMNVDVBWCBIFVLVJMOVAVBBCIVKVMMNVDVBABCEGHIJVNKLMNPQRSUAAILUBV
+      EVFVBVG $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtwsqadd.b $e |- B = ( Base ` W ) $.
+    sqrtwsqadd.p $e |- .+ = ( +g ` W ) $.
+    sqrtwsqadd.t $e |- .x. = ( .r ` W ) $.
+    sqrtwsqadd.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwsqadd.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwsqadd.l $e |- .< = ( lt ` W ) $.
+    sqrtwsqadd.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwsqadd.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwsqadd.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwsqadd.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of ` ( ( X .x. X ) .+ Y ) ` is ` X ` when ` Y ` is at most twice `
+       X ` .  AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwsqadd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y .<_ ( ( .1. .+ .1.
+        ) .x. X ) -> ( R ` ( ( X .x. X ) .+ Y ) ) = X ) ) $=
+      ( wcel w3a co wbr cfv wceq wa simp1 adantr csrg syl simp2 srgcl syl3anc
+      simp3 isigma1npamnd lewaddr simpr wi cmnd srgmnd srgidcl mndcl 3jca
+      lewadd2 syl2anc mpd jca sqrtweqi2 ex ) AJBUDZKBUDZUEZKGGCUFZJFUFZHUGZJJFU
+      FZKCUFZDUHJUIZVPVSUJZVTWAHUGZWAVTVRCUFHUGZUJZWBWCWDWEWCAVTBUDZVOWDVPAVSAV
+      NVOUKULZWCIUMUDZVNVNWGWCAWIWHUBUNZVPVNVSAVNVOUOULZWKBIFJJNPUPUQZVPVOVSAVN
+      VOURULZABCEHIVTKLMNOQSTUBAIMUCUSZUTUQWCVSWEVPVSVAWCAVOVRBUDZWGUEVSWEVBWHW
+      CVOWOWGWMWCWIVQBUDZVNWOWJWCIVCUDZGBUDZWRWPWCWIWQWJIVDUNZWCWIWRWJBIGNRVEUN
+      ZWTBCIGGNOVFUQWKBIFVQJNPUPUQWLVGABCEHIKVRLVTMNOQSTUBWNVHVIVJVKWCAWABUDZVN
+      WFWBVBWHWCWQWGVOXAWSWLWMBCIVTKNOVFUQWKABCDEFGHIWAJLMNOPQRSTUAUBUCVLUQVJVM
+      $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtw2.b $e |- B = ( Base ` W ) $.
+    sqrtw2.p $e |- .+ = ( +g ` W ) $.
+    sqrtw2.t $e |- .x. = ( .r ` W ) $.
+    sqrtw2.z $e |- .0. = ( 0g ` W ) $.
+    sqrtw2.o $e |- .1. = ( 1r ` W ) $.
+    sqrtw2.l $e |- .< = ( lt ` W ) $.
+    sqrtw2.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtw2.g $e |- R = ( sqrtw ` W ) $.
+    sqrtw2.s $e |- ( ph -> W e. SRing ) $.
+    sqrtw2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of two is one.  Ported from theorem "sqrt__two" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtw2 $p |- ( ph -> ( R ` ( .1. .+ .1. ) ) = .1. ) $=
+      ( co cfv wcel cv cmodn wbr cpamn wral wa wceq csrg id syl srg0cl
+      isigma1npamnd jca srgidcl pamnmmul1 syl2anc oveq1d fveq2d lewaddr syl3anc
+      cmnd srgmnd mndcl breqtrrd wi sqrtwsqadd mpd eqtr3d ) AGGFUBZGCUBZDUCZGGC
+      UBZDUCGAVNVPDAVMGGCAJBUDZIKUEUFUGKUHUIZUJZGBUDZVMGUKAVQVRAIULUDZVQAAWAAUM
+      ZTUNZBIJLOUOUNAAVRWBAIKUAUPZUNUQZAWAVTWCBIGLPURUNZBFGIGJKLNOPUSUTVAVBAGVP
+      GFUBZHUGZVOGUKZAGVPWGHAAVTVTGVPHUGWBWFWFABCEHIGGJKLMOQRTWDVCVDAVSVPBUDZWG
+      VPUKWEAIVEUDZVTVTWJAWAWKWCIVFUNWFWFBCIGGLMVGVDBFGIVPJKLNOPUSUTVHAAVTVTWHW
+      IVIWBWFWFABCDEFGHIGGJKLMNOPQRSTUAVJVDVKVL $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtw3.b $e |- B = ( Base ` W ) $.
+    sqrtw3.p $e |- .+ = ( +g ` W ) $.
+    sqrtw3.t $e |- .x. = ( .r ` W ) $.
+    sqrtw3.z $e |- .0. = ( 0g ` W ) $.
+    sqrtw3.o $e |- .1. = ( 1r ` W ) $.
+    sqrtw3.l $e |- .< = ( lt ` W ) $.
+    sqrtw3.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtw3.g $e |- R = ( sqrtw ` W ) $.
+    sqrtw3.s $e |- ( ph -> W e. SRing ) $.
+    sqrtw3.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of three is one.  Ported from theorem "sqrt__three" in the
+       Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtw3 $p |- ( ph -> ( R ` ( ( .1. .+ .1. ) .+ .1. ) ) = .1. ) $=
+      ( co cfv wcel cv cmodn wbr cpamn wral wa wceq csrg id syl srg0cl
+      isigma1npamnd jca srgidcl pamnmmul1 syl2anc oveq1d w3a 3jca pamnmaddass
+      eqcomd eqtrd fveq2d cmnd srgmnd mndcl syl3anc lewid breqtrrd wi
+      sqrtwsqadd mpd eqtr3d ) AGGFUBZGGCUBZCUBZDUCZVSGCUBZDUCGAVTWBDAVTGVSCUBZW
+      BAVRGVSCAJBUDZIKUEUFUGKUHUIZUJZGBUDZVRGUKAWDWEAIULUDZWDAAWHAUMZTUNZBIJLOU
+      OUNAAWEWIAIKUAUPZUNUQZAWHWGWJBIGLPURUNZBFGIGJKLNOPUSUTVAAWBWCAWFWGWGWGVBW
+      BWCUKWLAWGWGWGWMWMWMVCBCIGGJGKLMOVDUTVEVFVGAVSVSGFUBZHUGZWAGUKZAVSVSWNHAA
+      VSBUDZVSVSHUGWIAIVHUDZWGWGWQAWHWRWJIVIUNWMWMBCIGGLMVJVKZABEHIVSKLQRTWKVLU
+      TAWFWQWNVSUKWLWSBFGIVSJKLNOPUSUTVMAAWGWQWOWPVNWIWMWSABCDEFGHIGVSJKLMNOPQR
+      STUAVOVKVPVQ $.
+  $}
+
+  ${
+    $d p W $.
+    sqrtw2nsq.b $e |- B = ( Base ` W ) $.
+    sqrtw2nsq.p $e |- .+ = ( +g ` W ) $.
+    sqrtw2nsq.t $e |- .x. = ( .r ` W ) $.
+    sqrtw2nsq.z $e |- .0. = ( 0g ` W ) $.
+    sqrtw2nsq.o $e |- .1. = ( 1r ` W ) $.
+    sqrtw2nsq.l $e |- .< = ( lt ` W ) $.
+    sqrtw2nsq.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtw2nsq.g $e |- R = ( sqrtw ` W ) $.
+    sqrtw2nsq.s $e |- ( ph -> W e. SRing ) $.
+    sqrtw2nsq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, two is not
+       a square.  Ported from theorem "two__ne__square" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtw2nsq $p |- ( ( ph /\ X e. B ) -> ( .1. .+ .1. ) =/= ( X .x. X ) )
+        $=
+      ( wcel wa co wceq wbr simpl adantr csrg syl srgidcl isigma1npamnd
+      pamnoltp1 syl2anc simpr cfv sqrtw2 eqcomd fveq2d eqtrd sqrtwsq oveq12d cv
+      cmodn cpamn wral srg0cl jca pamnmmul1 breqtrd wn pamnmltirr pm2.65da
+      neqned ) AJBUCZUDZGGCUEZJJFUEZVQVRVSUFZGGEUGZVQVTUDZGVRGEWBAGBUCZGVREUGVQ
+      AVTAVPUHUIZWBIUJUCZWCWBAWEWDUAUKZBIGMQULUKZABCEGIGKLMNPQRUAAILUBUMZUNUOWB
+      VRGGFUEZGWBVRVSWIVQVTUPZWBJGJGFWBGJWBGVSDUQZJWBGVRDUQZWKWBWLGWBAWLGUFWDAB
+      CDEFGHIKLMNOPQRSTUAUBURUKUSWBVRVSDWJUTVAWBAVPWKJUFWDVQVPVTAVPUPUIABCDEFGH
+      IJKLMNOPQRSTUAUBVBUOVAUSZWMVCVAWBKBUCZILVDVEUGLVFVGZUDZWCWIGUFWBWNWOWBWEW
+      NWFBIKMPVHUKWBAWOWDWHUKVIZWGBFGIGKLMOPQVJUOVAVKWBWPWCWAVLWQWGBEIGKLMPRVMU
+      OVNVO $.
+  $}
+
+  ${
+    $d w x y $.
+    $d w x y B $.
+    $d w x y W $.
+    $d w x y X $.
+    $d w x y Y $.
+    $d w x y .+ $.
+    $d w x y .x. $.
+    $d w x y .< $.
+    $d w x y ., $.
+    $d w V $.
+    pairwval.b $e |- B = ( Base ` W ) $.
+    pairwval.p $e |- .+ = ( +g ` W ) $.
+    pairwval.t $e |- .x. = ( .r ` W ) $.
+    pairwval.l $e |- .< = ( lt ` W ) $.
+    pairwval.c $e |- ., = ( pairw ` W ) $.
+    $( Value of the pairing function ~ df-pairw in a structure.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwval $p |- ( ( W e. V /\ X e. B /\ Y e. B ) -> ( X ., Y ) = if ( X
+        .< Y , ( ( Y .x. Y ) .+ X ) , ( ( ( X .x. X ) .+ X ) .+ Y ) ) ) $=
+      ( wcel co wbr cif wceq wa vx vy cv cmpo cpairw cfv vw cbs cplt cmulr
+      cplusg cvv df-pairw fveq2 eqtr4di eqidd breq123d oveq123d ifbieq12d
+      mpoeq123dv elex fvex eqeltri mpoex a1i fvmptd3 eqtrid oveqd id breq12d
+      oveq12d eqid ovex ifex ovmpo sylan9eq 3impb ) GFOZHAOZIAOZHIEPZHICQZIIDPZ
+      HBPZHHDPZHBPZIBPZRZSVRVSVTTWAHIUAUBAAUAUCZUBUCZCQZWJWJDPZWIBPZWIWIDPZWIBP
+      ZWJBPZRZUDZPWHVREWRHIVREGUEUFWRNVRUGGUAUBUGUCZUHUFZWTWIWJWSUIUFZQZWJWJWSU
+      JUFZPZWIWSUKUFZPZWIWIXCPZWIXEPZWJXEPZRZUDWRULUEULUAUBUGUMWSGSZUAUBWTWTXJA
+      AWQXKWTGUHUFZAWSGUHUNJUOZXMXKXBWKXFXIWMWPXKWIWIWJWJXACXKWIUPZXKXAGUIUFCWS
+      GUIUNMUOXKWJUPZUQXKXDWLWIWIXEBXKXEGUKUFBWSGUKUNKUOZXKWJWJWJWJXCDXKXCGUJUF
+      DWSGUJUNLUOZXOXOURXNURXKXHWOWJWJXEBXPXKXGWNWIWIXEBXPXKWIWIWIWIXCDXQXNXNUR
+      XNURXOURUSUTGFVAWRULOVRUAUBAAWQAXLULJGUHVBVCZXRVDVEVFVGVHUAUBHIAAWQWHWRHW
+      JCQZWLHBPZWFWJBPZRWIHSZWKXSWMWPXTYAYBWIHWJWJCYBVIZYBWJUPZVJYBWLWLWIHBYBWL
+      UPYCVKYBWOWFWJWJBYBWNWEWIHBYBWIHWIHDYCYCVKYCVKYDVKUSWJISZXSWBXTYAWDWGYEHH
+      WJICYEHUPZYEVIZVJYEWLWCHHBYEWJIWJIDYGYGVKYFVKYEWFWFWJIBYEWFUPYGVKUSWRVLWB
+      WDWGWCHBVMWFIBVMVNVOVPVQ $.
+  $}
+
+  ${
+    $d p W $.
+    pairwcl.b $e |- B = ( Base ` W ) $.
+    pairwcl.p $e |- .+ = ( +g ` W ) $.
+    pairwcl.t $e |- .x. = ( .r ` W ) $.
+    pairwcl.l $e |- .< = ( lt ` W ) $.
+    pairwcl.c $e |- ., = ( pairw ` W ) $.
+    pairwcl.s $e |- ( ph -> W e. SRing ) $.
+    pairwcl.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, closure of
+       the pairing function ~ df-pairw .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwcl $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X ., Y ) e. B ) $=
+      ( wcel w3a co wbr cif csrg wceq simp1 syl simp2 simp3 pairwval syl3anc
+      cmnd srgmnd srgcl mndcl ifcl syl2anc eqeltrd ) AHBRZIBRZSZHIFTZHIDUAZIIET
+      ZHCTZHHETZHCTZICTZUBZBUTGUCRZURUSVAVHUDUTAVIAURUSUEPUFZAURUSUGZAURUSUHZBC
+      DEFUCGHIKLMNOUIUJUTVDBRZVGBRZVHBRUTGUKRZVCBRZURVMUTVIVOVJGULUFZUTVIUSUSVP
+      VJVLVLBGEIIKMUMUJVKBCGVCHKLUNUJUTVOVFBRZUSVNVQUTVOVEBRZURVRVQUTVIURURVSVJ
+      VKVKBGEHHKMUMUJVKBCGVEHKLUNUJVLBCGVFIKLUNUJVBVDVGBUOUPUQ $.
+  $}
+
+  ${
+    $d p W $.
+    pairwvallt.b $e |- B = ( Base ` W ) $.
+    pairwvallt.p $e |- .+ = ( +g ` W ) $.
+    pairwvallt.t $e |- .x. = ( .r ` W ) $.
+    pairwvallt.l $e |- .< = ( lt ` W ) $.
+    pairwvallt.c $e |- ., = ( pairw ` W ) $.
+    pairwvallt.s $e |- ( ph -> W e. SRing ) $.
+    pairwvallt.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the value
+       of the pairing function ~ df-pairw when the first component is below the
+       second.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pairwvallt $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> ( X ., Y )
+        = ( ( Y .x. Y ) .+ X ) ) ) $=
+      ( wcel w3a wbr co wceq wa cif csrg simp1 syl simp2 simp3 pairwval syl3anc
+      adantr simpr iftrue eqtrd ex ) AHBRZIBRZSZHIDTZHIFUAZIIEUAHCUAZUBUSUTUCZV
+      AUTVBHHEUAHCUAICUAZUDZVBUSVAVEUBZUTUSGUERZUQURVFUSAVGAUQURUFPUGAUQURUHAUQ
+      URUIBCDEFUEGHIKLMNOUJUKULVCUTVEVBUBUSUTUMUTVBVDUNUGUOUP $.
+  $}
+
+  ${
+    $d p W $.
+    pairwvalge.b $e |- B = ( Base ` W ) $.
+    pairwvalge.p $e |- .+ = ( +g ` W ) $.
+    pairwvalge.t $e |- .x. = ( .r ` W ) $.
+    pairwvalge.z $e |- .0. = ( 0g ` W ) $.
+    pairwvalge.l $e |- .< = ( lt ` W ) $.
+    pairwvalge.e $e |- .<_ = ( <_w ` W ) $.
+    pairwvalge.c $e |- ., = ( pairw ` W ) $.
+    pairwvalge.s $e |- ( ph -> W e. SRing ) $.
+    pairwvalge.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the value
+       of the pairing function ~ df-pairw when the second component is at most
+       the first.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pairwvalge $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y .<_ X -> ( X ., Y
+        ) = ( ( ( X .x. X ) .+ X ) .+ Y ) ) ) $=
+      ( wcel w3a wbr co wceq wa cif csrg simp1 syl simp2 simp3 pairwval syl3anc
+      adantr wn simpr wb isigma1npamnd lewnlt mpbid iffalse eqtrd ex ) AIBUBZJB
+      UBZUCZJIGUDZIJFUEZIIEUEICUEJCUEZUFVHVIUGZVJIJDUDZJJEUEICUEZVKUHZVKVHVJVOU
+      FZVIVHHUIUBZVFVGVPVHAVQAVFVGUJZTUKAVFVGULZAVFVGUMZBCDEFUIHIJMNOQSUNUOUPVL
+      VMUQZVOVKUFVLVIWAVHVIURVLAVGVFVIWAUSVHAVIVRUPVHVGVIVTUPVHVFVIVSUPABDGHJIK
+      LMPQRTAHLUAUTVAUOVBVMVNVKVCUKVDVE $.
+  $}
+
+  ${
+    $d p W $.
+    pairwsqrtlt.b $e |- B = ( Base ` W ) $.
+    pairwsqrtlt.p $e |- .+ = ( +g ` W ) $.
+    pairwsqrtlt.t $e |- .x. = ( .r ` W ) $.
+    pairwsqrtlt.z $e |- .0. = ( 0g ` W ) $.
+    pairwsqrtlt.o $e |- .1. = ( 1r ` W ) $.
+    pairwsqrtlt.l $e |- .< = ( lt ` W ) $.
+    pairwsqrtlt.e $e |- .<_ = ( <_w ` W ) $.
+    pairwsqrtlt.g $e |- R = ( sqrtw ` W ) $.
+    pairwsqrtlt.c $e |- ., = ( pairw ` W ) $.
+    pairwsqrtlt.s $e |- ( ph -> W e. SRing ) $.
+    pairwsqrtlt.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of the pair ~ df-pairw of ` X ` and a larger ` Y ` is ` Y ` .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwsqrtlt $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X .< Y -> ( R ` ( X
+        ., Y ) ) = Y ) ) $=
+      ( wcel w3a wbr co cfv wceq wa simpr wi simp1 adantr simp2 simp3
+      pairwvallt syl3anc mpd fveq2d isigma1npamnd lewltle lewaddr jca cmnd csrg
+      syl srgmnd mndcl 3jca lewtr syl2anc cv cmodn cpamn wral srg0cl srgidcl
+      pamnmmulcom pamnmdistr eqtrd pamnmmul1 oveq12d eqcomd breqtrd sqrtwsqadd
+      ex ) AKBUFZLBUFZUGZKLEUHZKLHUIZDUJZLUKWLWMULZWOLLFUIKCUIZDUJZLWPWNWQDWPWM
+      WNWQUKZWLWMUMZWPAWJWKWMWSUNWLAWMAWJWKUOUPZWLWJWMAWJWKUQUPZWLWKWMAWJWKURUP
+      ZABCEFHJKLNOPQTUCUDUEUSUTVAVBWPKGGCUIZLFUIZIUHZWRLUKZWPKLLCUIZXEIWPKLIUHZ
+      LXHIUHZULZKXHIUHZWPXIXJWPWMXIWTWPAWJWKWMXIUNXAXBXCABEIJKLNOTUAUDAJNUEVCZV
+      DUTVAWPAWKWKXJXAXCXCABCEIJLLMNOPRTUAUDXMVEUTVFWPAWJWKXHBUFZUGXKXLUNXAWPWJ
+      WKXNXBXCWPJVGUFZWKWKXNWPJVHUFZXOWPAXPXAUDVIZJVJVIZXCXCBCJLLOPVKUTVLABEIJK
+      LMXHNORTUAUDXMVMVNVAWPXEXHWPXELGFUIZXSCUIZXHWPXELXDFUIZXTWPMBUFZJNVOVPUHN
+      VQVRZULZXDBUFZWKULXEYAUKWPYBYCWPXPYBXQBJMORVSVIWPAYCXAXMVIVFZWPYEWKWPXOGB
+      UFZYGYEXRWPXPYGXQBJGOSVTVIZYHBCJGGOPVKUTXCVFBFJXDLMNOQRWAVNWPYDWKYGYGUGYA
+      XTUKYFWPWKYGYGXCYHYHVLBCFJLGMGNOPQRWBVNWCWPXSLXSLCWPYDWKXSLUKYFXCBFGJLMNO
+      QRSWDVNZYIWEWCWFWGWPAWKWJXFXGUNXAXCXBABCDEFGIJLKMNOPQRSTUAUBUDUEWHUTVAWCW
+      I $.
+  $}
+
+  ${
+    $d p W $.
+    pairwsqrtge.b $e |- B = ( Base ` W ) $.
+    pairwsqrtge.p $e |- .+ = ( +g ` W ) $.
+    pairwsqrtge.t $e |- .x. = ( .r ` W ) $.
+    pairwsqrtge.z $e |- .0. = ( 0g ` W ) $.
+    pairwsqrtge.o $e |- .1. = ( 1r ` W ) $.
+    pairwsqrtge.l $e |- .< = ( lt ` W ) $.
+    pairwsqrtge.e $e |- .<_ = ( <_w ` W ) $.
+    pairwsqrtge.g $e |- R = ( sqrtw ` W ) $.
+    pairwsqrtge.c $e |- ., = ( pairw ` W ) $.
+    pairwsqrtge.s $e |- ( ph -> W e. SRing ) $.
+    pairwsqrtge.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root of the pair ~ df-pairw of ` X ` and ` Y ` at most ` X ` is ` X ` .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwsqrtge $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y .<_ X -> ( R ` (
+        X ., Y ) ) = X ) ) $=
+      ( wcel w3a wbr co cfv wceq wa simpr wi simp1 adantr simp2 simp3
+      pairwvalge syl3anc mpd cv cmodn cpamn wral csrg syl srg0cl isigma1npamnd
+      jca srgcl 3jca pamnmaddass syl2anc eqtrd fveq2d lewadd2 cmnd srgmnd
+      srgidcl mndcl pamnmmulcom pamnmdistr pamnmmul1 oveq12d eqcomd breqtrd
+      sqrtwsqadd ex ) AKBUFZLBUFZUGZLKIUHZKLHUIZDUJZKUKWLWMULZWOKKFUIZKLCUIZCUI
+      ZDUJZKWPWNWSDWPWNWQKCUILCUIZWSWPWMWNXAUKZWLWMUMZWPAWJWKWMXBUNWLAWMAWJWKUO
+      UPZWLWJWMAWJWKUQUPZWLWKWMAWJWKURUPZABCEFHIJKLMNOPQRTUAUCUDUEUSUTVAWPMBUFZ
+      JNVBVCUHNVDVEZULZWQBUFZWJWKUGXAWSUKWPXGXHWPJVFUFZXGWPAXKXDUDVGZBJMORVHVGW
+      PAXHXDAJNUEVIZVGVJZWPXJWJWKWPXKWJWJXJXLXEXEBJFKKOQVKUTXEXFVLBCJWQKMLNOPRV
+      MVNVOVPWPWRGGCUIZKFUIZIUHZWTKUKZWPWRKKCUIZXPIWPWMWRXSIUHZXCWPAWKWJWJUGWMX
+      TUNXDWPWKWJWJXFXEXEVLABCEIJLKMKNOPRTUAUDXMVQVNVAWPXPXSWPXPKGFUIZYACUIZXSW
+      PXPKXOFUIZYBWPXIXOBUFZWJULXPYCUKXNWPYDWJWPJVRUFZGBUFZYFYDWPXKYEXLJVSVGZWP
+      XKYFXLBJGOSVTVGZYHBCJGGOPWAUTXEVJBFJXOKMNOQRWBVNWPXIWJYFYFUGYCYBUKXNWPWJY
+      FYFXEYHYHVLBCFJKGMGNOPQRWCVNVOWPYAKYAKCWPXIWJYAKUKXNXEBFGJKMNOQRSWDVNZYIW
+      EVOWFWGWPAWJWRBUFZXQXRUNXDXEWPYEWJWKYJYGXEXFBCJKLOPWAUTABCDEFGIJKWRMNOPQR
+      STUAUBUDUEWHUTVAVOWI $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    pairwex.b $e |- B = ( Base ` W ) $.
+    pairwex.p $e |- .+ = ( +g ` W ) $.
+    pairwex.t $e |- .x. = ( .r ` W ) $.
+    pairwex.z $e |- .0. = ( 0g ` W ) $.
+    pairwex.o $e |- .1. = ( 1r ` W ) $.
+    pairwex.l $e |- .< = ( lt ` W ) $.
+    pairwex.e $e |- .<_ = ( <_w ` W ) $.
+    pairwex.d $e |- .- = ( -w ` W ) $.
+    pairwex.g $e |- R = ( sqrtw ` W ) $.
+    pairwex.c $e |- ., = ( pairw ` W ) $.
+    pairwex.s $e |- ( ph -> W e. SRing ) $.
+    pairwex.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element is a pair ~ df-pairw :  with the square root ` s ` of ` X ` and
+       ` r ` the difference of ` X ` and the square of ` s ` , ` X ` is the
+       pair of ` r ` and ` s ` when ` r ` is below ` s ` , and the pair of ` s
+       ` and ` r ` minus ` s ` otherwise.  This is the surjectivity part of
+       pair__unpair in the Foundation library.  AI generated: this statement,
+       its proof and this description were written by the Claude Opus 5.5 AI
+       model, not by a human, coordinated and reviewed by the Claude Fable 5.2
+       AI model, and the proof was machine checked by Forematics.  (Contributed
+       by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwex $p |- ( ( ph /\ X e. B ) -> E. y e. B E. z e. B ( y ., z ) = X
+        ) $=
+      ( wcel wa cfv co wbr cv wceq wrex wn simpl adantr simpr csrg syl sqrtwcl
+      syl2anc srgcl syl3anc isigma1npamnd subwcl wi pairwvallt mpd sqrtwle
+      subwadd eqtrd id eqidd oveq12d eqeq12d rspc2ev sqrtwleadd cmodn cpamn
+      wral srg0cl jca cmnd srgmnd srgidcl mndcl pamnmmulcom w3a 3jca pamnmdistr
+      pamnmmul1 oveq2d breqtrd pamnmaddcom wb subwlesub mpbird pairwvalge
+      pamnmaddass lewnlt exmidd mpjaodan ) ANDUIZUJZNNFUKZXHHULZLULZXHGUMZBUNZC
+      UNZJULZNUOZCDUPBDUPZXKUQZXGXKUJZXJDUIZXHDUIZXJXHJULZNUOZXPXRAXFXIDUIZXSXG
+      AXKAXFURZUSZXGXFXKAXFUTZUSXGYCXKXGMVAUIZXTXTYCXGAYGYDUGVBZXGAXFXTYDYFADEF
+      GHIKMNOPQRSTUAUBUCUEUGUHVCVDZYIDMHXHXHQSVEVFZUSADEGLMNXIOPQRTUBUDUGAMPUHV
+      GZVHZVFZXGXTXKYIUSZXRYAXIXJEULZNXRXKYAYOUOZXGXKUTXRAXSXTXKYPVIYEYMYNADEGH
+      JMXJXHPQRSUBUFUGUHVJVFVKXGYONUOZXKXGXINKUMZYQXGAXFYRYDYFADEFGHIKMNOPQRSTU
+      AUBUCUEUGUHVLVDXGAXFYCYRYQVIYDYFYJADEGKLMNXIOPQRTUBUCUDUGYKVMVFVKZUSVNXOY
+      BXJXMJULZNUOBCXJXHDDXLXJUOZXNYTNNUUAXLXJXMXMJUUAVOUUAXMVPVQUUANVPVRXMXHUO
+      ZYTYANNUUBXJXJXMXHJUUBXJVPUUBVOVQUUBNVPVRVSVFXGXQUJZXTXJXHLULZDUIZXHUUDJU
+      LZNUOZXPXGXTXQYIUSZUUCAXSXTUUEXGAXQYDUSZUUCAXFYCXSUUIXGXFXQYFUSXGYCXQYJUS
+      ZYLVFZUUHADEGLMXJXHOPQRTUBUDUGYKVHVFZUUCUUFYONUUCUUFXIXHUUDEULZEULZYOUUCU
+      UFXIXHEULUUDEULZUUNUUCUUDXHKUMZUUFUUOUOZUUCUUPXJXHXHEULZKUMZXGUUSXQXGUUSN
+      UURXIEULZKUMZXGNXIUUREULZUUTKXGNXIIIEULZXHHULZEULZUVBKXGAXFNUVEKUMYDYFADE
+      FGHIKMNOPQRSTUAUBUCUEUGUHVTVDXGUVDUURXIEXGUVDXHIHULZUVFEULZUURXGUVDXHUVCH
+      ULZUVGXGODUIZMPUNWAUMPWBWCZUJZUVCDUIZXTUJUVDUVHUOXGUVIUVJXGYGUVIYHDMOQTWD
+      VBXGAUVJYDYKVBWEZXGUVLXTXGMWFUIZIDUIZUVOUVLXGYGUVNYHMWGVBZXGYGUVOYHDMIQUA
+      WHVBZUVQDEMIIQRWIVFYIWEDHMUVCXHOPQSTWJVDXGUVKXTUVOUVOWKUVHUVGUOUVMXGXTUVO
+      UVOYIUVQUVQWLDEHMXHIOIPQRSTWMVDVNXGUVFXHUVFXHEXGUVKXTUVFXHUOUVMYIDHIMXHOP
+      QSTUAWNVDZUVRVQVNWOWPXGUVKYCUURDUIZUJUVBUUTUOUVMXGYCUVSYJXGUVNXTXTUVSUVPY
+      IYIDEMXHXHQRWIVFZWEDEMXIUUROPQRTWQVDWPXGAXFYCUVSWKUUSUVAWRYDXGXFYCUVSYFYJ
+      UVTWLADEGKLMNXIOUURPQRTUBUCUDUGYKWSVDWTUSUUCAXSXTXTWKUUPUUSWRUUIUUCXSXTXT
+      UUKUUHUUHWLADEGKLMXJXHOXHPQRTUBUCUDUGYKWSVDWTUUCAXTUUEUUPUUQVIUUIUUHUULAD
+      EGHJKMXHUUDOPQRSTUBUCUFUGUHXAVFVKUUCUVKYCXTUUEWKUUOUUNUOXGUVKXQUVMUSUUCYC
+      XTUUEUUJUUHUULWLDEMXIXHOUUDPQRTXBVDVNUUCUUMXJXIEUUCXHXJKUMZUUMXJUOZUUCUWA
+      XQXGXQUTUUCAXTXSUWAXQWRUUIUUHUUKADGKMXHXJOPQTUBUCUGYKXCVFWTUUCAXSXTUWAUWB
+      VIUUIUUKUUHADEGKLMXJXHOPQRTUBUCUDUGYKVMVFVKWOVNXGYQXQYSUSVNXOUUGXHXMJULZN
+      UOBCXHUUDDDXLXHUOZXNUWCNNUWDXLXHXMXMJUWDVOUWDXMVPVQUWDNVPVRXMUUDUOZUWCUUF
+      NNUWEXHXHXMUUDJUWEXHVPUWEVOVQUWENVPVRVSVFXGXKXDXE $.
+  $}
+
+  ${
+    $d p W $.
+    pairwlem1.b $e |- B = ( Base ` W ) $.
+    pairwlem1.p $e |- .+ = ( +g ` W ) $.
+    pairwlem1.t $e |- .x. = ( .r ` W ) $.
+    pairwlem1.z $e |- .0. = ( 0g ` W ) $.
+    pairwlem1.o $e |- .1. = ( 1r ` W ) $.
+    pairwlem1.l $e |- .< = ( lt ` W ) $.
+    pairwlem1.e $e |- .<_ = ( <_w ` W ) $.
+    pairwlem1.g $e |- R = ( sqrtw ` W ) $.
+    pairwlem1.c $e |- ., = ( pairw ` W ) $.
+    pairwlem1.s $e |- ( ph -> W e. SRing ) $.
+    pairwlem1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, a pair ~
+       df-pairw whose first component is below the second is different from a
+       pair whose second component is at most the first.  Lemma for ~ pairw11 .
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwlem1 $p |- ( ( ph /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\ U e. B )
+        ) -> ( ( X .< Y /\ U .<_ Z ) -> ( X ., Y ) =/= ( Z ., U ) ) ) $=
+      ( wcel wa w3a wbr co wne wceq simpr simpld adantr simp1 simp2 simprd
+      simp3 isigma1npamnd lewaddr syl3anc jca wi cmnd csrg syl srgmnd mndcl
+      3jca lewltletr syl2anc mpd pairwvallt eqcomd eqtrd pairwvalge cfv
+      pairwsqrtge fveq2d pairwsqrtlt oveq12d oveq1d cv cmodn cpamn wral srg0cl
+      srgcl pamnmaddass pamnoaddcan2 breqtrd wn pamnmltirr pm2.65da neqned ex )
+      ALBUHZMBUHZUIZOBUHZGBUHZUIZUJZLMEUKZGOJUKZUIZLMIULZOGIULZUMXFXIUIZXJXKXLX
+      JXKUNZLLEUKZXLXMUIZLMGCULZLEXOXGMXPJUKZUIZLXPEUKZXOXGXQXLXGXMXLXGXHXFXIUO
+      ZUPUQZXOAXAXDXQXLAXMXFAXIAXBXEURUQUQZXLXAXMXFXAXIXFWTXAAXBXEUSZUTUQUQZXLX
+      DXMXFXDXIXFXCXDAXBXEVAZUTUQUQZABCEJKMGNPQRTUBUCUFAKPUGVBZVCVDVEXOAWTXAXPB
+      UHZUJXRXSVFYBXOWTXAYHXLWTXMXFWTXIXFWTXAYCUPUQUQZYDXOKVGUHZXAXDYHXOKVHUHZY
+      JXOAYKYBUFVIZKVJVIYDYFBCKMGQRVKVDZVLABEJKLMNXPPQTUBUCUFYGVMVNVOXOLXPXOMMF
+      ULZLCULZYNXPCULZUNZLXPUNZXOYOYNMCULZGCULZYPXOYOOOFULZOCULZGCULZYTXOYOXKUU
+      CXOYOXJXKXOXJYOXOXGXJYOUNZYAXOAWTXAXGUUDVFYBYIYDABCEFIKLMPQRSUBUEUFUGVPVD
+      VOVQXLXMUOZVRXOXHXKUUCUNZXLXHXMXLXGXHXTUTUQZXOAXCXDXHUUFVFYBXLXCXMXFXCXIX
+      FXCXDYEUPUQUQZYFABCEFIJKOGNPQRSTUBUCUEUFUGVSVDVOVRXOUUBYSGCXOUUAYNOMCXOOM
+      OMFXOOXJDVTZMXOOXKDVTZUUIXOUUJOXOXHUUJOUNZUUGXOAXCXDXHUUKVFYBUUHYFABCDEFH
+      IJKOGNPQRSTUAUBUCUDUEUFUGWAVDVOVQXOUUIUUJXOXJXKDUUEWBVQVRXOXGUUIMUNZYAXOA
+      WTXAXGUULVFYBYIYDABCDEFHIJKLMNPQRSTUAUBUCUDUEUFUGWCVDVOVRZUUMWDUUMWDWEVRX
+      ONBUHZKPWFWGUKPWHWIZUIZYNBUHZXAXDUJYTYPUNXOUUNUUOXOYKUUNYLBKNQTWJVIXOAUUO
+      YBYGVIVEZXOUUQXAXDXOYKXAXAUUQYLYDYDBKFMMQSWKVDZYDYFVLBCKYNMNGPQRTWLVNVRXO
+      AWTYHUUQUJYQYRVFYBXOWTYHUUQYIYMUUSVLABCEKLXPNYNPQRTUBUFYGWMVNVOVQWNXOUUPW
+      TXNWOUURYIBEKLNPQTUBWPVNWQWRWS $.
+  $}
+
+  ${
+    $d p W $.
+    pairw11.b $e |- B = ( Base ` W ) $.
+    pairw11.p $e |- .+ = ( +g ` W ) $.
+    pairw11.t $e |- .x. = ( .r ` W ) $.
+    pairw11.z $e |- .0. = ( 0g ` W ) $.
+    pairw11.o $e |- .1. = ( 1r ` W ) $.
+    pairw11.l $e |- .< = ( lt ` W ) $.
+    pairw11.e $e |- .<_ = ( <_w ` W ) $.
+    pairw11.g $e |- R = ( sqrtw ` W ) $.
+    pairw11.c $e |- ., = ( pairw ` W ) $.
+    pairw11.s $e |- ( ph -> W e. SRing ) $.
+    pairw11.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is injective.  Ported from theorem
+       "pair__ext__iff" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairw11 $p |- ( ( ph /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\ U e. B ) )
+        -> ( ( X ., Y ) = ( Z ., U ) <-> ( X = Z /\ Y = U ) ) ) $=
+      ( wcel wa w3a co wceq wbr wn simpr adantr wi simp1 simp2 simpld simprd
+      pairwvallt syl3anc mpd eqcomd eqtrd simp3 cfv pairwsqrtlt fveq2d oveq12d
+      oveq1d csrg syl srgcl 3jca isigma1npamnd pamnoaddcan2 syl2anc jca wne wb
+      lewnlt mpbird pairwlem1 neneqd pm2.21dd exmidd mpjaodan necomd
+      pairwsqrtge pairwvalge cmnd srgmnd mndcl impbida ) ALBUHZMBUHZUIZOBUHZGBU
+      HZUIZUJZLMIUKZOGIUKZULZLOULZMGULZUIZXCXFUIZLMEUMZXIXKUNZXJXKUIZOGEUMZXIXN
+      UNZXMXNUIZXGXHXPMMFUKZLCUKZXQOCUKZULZXGXPXRGGFUKZOCUKZXSXPXRXEYBXPXRXDXEX
+      PXDXRXPXKXDXRULZXMXKXNXJXKUOZUPZXPAWQWRXKYCUQXMAXNXJAXKXCAXFAWSXBURUPZUPZ
+      UPZXMWQXNXJWQXKXCWQXFXCWQWRAWSXBUSZUTUPZUPUPZXMWRXNXJWRXKXCWRXFXCWQWRYIVA
+      UPZUPUPZABCEFIKLMPQRSUBUEUFUGVBVCVDVEXMXFXNXJXFXKXCXFUOZUPZUPZVFXPXNXEYBU
+      LZXMXNUOZXPAWTXAXNYQUQYHXMWTXNXJWTXKXCWTXFXCWTXAAWSXBVGZUTUPUPZUPZXMXAXNX
+      JXAXKXCXAXFXCWTXAYSVAUPUPZUPZABCEFIKOGPQRSUBUEUFUGVBVCVDVFXPYAXQOCXPGMGMF
+      XPGXDDVHZMXPGXEDVHZUUDXPUUEGXPXNUUEGULZYRXPAWTXAXNUUFUQYHUUAUUCABCDEFHIJK
+      OGNPQRSTUAUBUCUDUEUFUGVIVCVDVEXPUUDUUEXPXDXEDYPVJVEVFXPXKUUDMULZYEXPAWQWR
+      XKUUGUQYHYKYMABCDEFHIJKLMNPQRSTUAUBUCUDUEUFUGVIVCVDVFZUUHVKVLVFXPAWQWTXQB
+      UHZUJXTXGUQYHXPWQWTUUIYKUUAXPKVMUHZWRWRUUIXPAUUJYHUFVNYMYMBKFMMQSVOVCVPAB
+      CEKLONXQPQRTUBUFAKPUGVQZVRVSVDXPGMUUHVEVTXMXOUIZXFXIXMXFXOYOUPUULXDXEUULX
+      KGOJUMZUIZXDXEWAZUULXKUUMXMXKXOYDUPUULUUMXOXMXOUOUULAXAWTUUMXOWBZXMAXOYGU
+      PZXMXAXOUUBUPXMWTXOYTUPABEJKGONPQTUBUCUFUUKWCZVCWDVTUULAWSXBUUNUUOUQUUQXM
+      WSXOXJWSXKXCWSXFYIUPZUPUPXMXBXOXJXBXKXCXBXFYSUPZUPUPABCDEFGHIJKLMNOPQRSTU
+      AUBUCUDUEUFUGWEVCVDWFWGXMXNWHWIXJXLUIZXNXIXOUVAXNUIZXFXIUVAXFXNXJXFXLYNUP
+      ZUPUVBXDXEUVBXEXDUVBXNMLJUMZUIZXEXDWAZUVBXNUVDUVAXNUOUVAUVDXNUVAUVDXLXJXL
+      UOUVAAWRWQUVDXLWBXJAXLYFUPZXJWRXLYLUPZXJWQXLYJUPZABEJKMLNPQTUBUCUFUUKWCVC
+      WDZUPVTUVBAXBWSUVEUVFUQUVAAXNUVGUPUVAXBXNXJXBXLUUTUPZUPUVAWSXNXJWSXLUUSUP
+      UPABCDEFMHIJKOGNLPQRSTUAUBUCUDUEUFUGWEVCVDWJWFWGUVAXOUIZXGXHUVLOLUVLOUUDL
+      UVLOUUEUUDUVLUUEOUVLUUMUUEOULZUVLUUMXOUVAXOUOUVLAXAWTUUPUVAAXOUVGUPZUVAXA
+      XOUVAWTXAUVKVAUPZUVAWTXOUVAWTXAUVKUTUPZUURVCWDZUVLAWTXAUUMUVMUQUVNUVPUVOA
+      BCDEFHIJKOGNPQRSTUAUBUCUDUEUFUGWKVCVDVEUVLUUDUUEUVLXDXEDUVAXFXOUVCUPZVJVE
+      VFUVLUVDUUDLULZUVAUVDXOUVJUPZUVLAWQWRUVDUVSUQUVNUVAWQXOUVIUPZUVAWRXOUVHUP
+      ZABCDEFHIJKLMNPQRSTUAUBUCUDUEUFUGWKVCVDVFZVEUVLLLFUKZLCUKZMCUKZUWEGCUKZUL
+      ZXHUVLUWFOOFUKZOCUKZGCUKZUWGUVLUWFXEUWKUVLUWFXDXEUVLXDUWFUVLUVDXDUWFULZUV
+      TUVLAWQWRUVDUWLUQUVNUWAUWBABCEFIJKLMNPQRSTUBUCUEUFUGWLVCVDVEUVRVFUVLUUMXE
+      UWKULZUVQUVLAWTXAUUMUWMUQUVNUVPUVOABCEFIJKOGNPQRSTUBUCUEUFUGWLVCVDVFUVLUW
+      JUWEGCUVLUWIUWDOLCUVLOLOLFUWCUWCVKUWCVKVLVFUVLAWRXAUWEBUHZUJUWHXHUQUVNUVL
+      WRXAUWNUWBUVOUVLKWMUHZUWDBUHZWQUWNUVLUUJUWOUVLAUUJUVNUFVNZKWNVNUVLUUJWQWQ
+      UWPUWQUWAUWABKFLLQSVOVCUWABCKUWDLQRWOVCVPABCEKMGNUWEPQRTUBUFUUKVRVSVDVTUV
+      AXNWHWIXJXKWHWIXCXIUIZLOMGIUWRXGXHXCXIUOZUTUWRXGXHUWSVAVKWP $.
+  $}
+
+  ${
+    $d p W $.
+    pairwgr.b $e |- B = ( Base ` W ) $.
+    pairwgr.p $e |- .+ = ( +g ` W ) $.
+    pairwgr.t $e |- .x. = ( .r ` W ) $.
+    pairwgr.z $e |- .0. = ( 0g ` W ) $.
+    pairwgr.l $e |- .< = ( lt ` W ) $.
+    pairwgr.e $e |- .<_ = ( <_w ` W ) $.
+    pairwgr.c $e |- ., = ( pairw ` W ) $.
+    pairwgr.s $e |- ( ph -> W e. SRing ) $.
+    pairwgr.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the graph
+       of the pairing function ~ df-pairw .  Ported from theorem "pair__graph"
+       in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwgr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Z = ( X
+        ., Y ) <-> ( ( X .< Y /\ Z = ( ( Y .x. Y ) .+ X ) ) \/ ( Y .<_ X /\ Z =
+        ( ( ( X .x. X ) .+ X ) .+ Y ) ) ) ) ) $=
+      ( wcel w3a wa co wceq wbr wn wo cif csrg simpl syl simpr simp1d simp2d
+      pairwval syl3anc eqeq2d wb eqif a1i bitrd isigma1npamnd lewnlt anbi1d
+      orbi2d bitr4d ) AIBUCZJBUCZLBUCZUDZUEZLIJFUFZUGZIJDUHZLJJEUFICUFZUGUEZVQU
+      IZLIIEUFICUFJCUFZUGZUEZUJZVSJIGUHZWBUEZUJVNVPLVQVRWAUKZUGZWDVNVOWGLVNHULU
+      CZVJVKVOWGUGVNAWIAVMUMZUAUNVNVJVKVLAVMUOZUPZVNVJVKVLWKUQZBCDEFULHIJNOPRTU
+      RUSUTWHWDVAVNVQLVRWAVBVCVDVNWFWCVSVNWEVTWBVNAVKVJWEVTVAWJWMWLABDGHJIKMNQR
+      SUAAHMUBVEVFUSVGVHVI $.
+  $}
+
+  ${
+    $d p W $.
+    $d v w y z $.
+    $d v w y z ph $.
+    $d v w y z B $.
+    $d v w y z W $.
+    $d v w y z X $.
+    $d v w y z .+ $.
+    $d v w y z .x. $.
+    $d v w y z .0. $.
+    $d v w y z .1. $.
+    $d v w y z .< $.
+    $d v w y z .<_ $.
+    $d v w y z .- $.
+    $d v w y z R $.
+    $d v w y z ., $.
+    pairweu1.b $e |- B = ( Base ` W ) $.
+    pairweu1.p $e |- .+ = ( +g ` W ) $.
+    pairweu1.t $e |- .x. = ( .r ` W ) $.
+    pairweu1.z $e |- .0. = ( 0g ` W ) $.
+    pairweu1.o $e |- .1. = ( 1r ` W ) $.
+    pairweu1.l $e |- .< = ( lt ` W ) $.
+    pairweu1.e $e |- .<_ = ( <_w ` W ) $.
+    pairweu1.d $e |- .- = ( -w ` W ) $.
+    pairweu1.g $e |- R = ( sqrtw ` W ) $.
+    pairweu1.c $e |- ., = ( pairw ` W ) $.
+    pairweu1.s $e |- ( ph -> W e. SRing ) $.
+    pairweu1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element is a pair ~ df-pairw with exactly one first component, by ~
+       pairwex and ~ pairw11 .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pairweu1 $p |- ( ( ph /\ X e. B ) -> E! y e. B E. z e. B ( y ., z ) = X
+        ) $=
+      ( wcel wa cv co wceq wrex vw wi wral wreu simpl simpr pairwex syl2anc vv
+      eqidd id oveq12d eqeq12d cbvrexvw anbi2i reeanv bitr4i simpld simprd
+      eqtr4d wb adantr jca pairw11 syl3anc mpbid ex rexlimdvva biimtrid
+      ralrimivva rexbidv reu4 sylibr ) ANDUIZUJZBUKZCUKZJULZNUMZCDUNZBDUNZWNUOU
+      KZWKJULZNUMZCDUNZUJZWJWPUMZUPZUODUQBDUQZUJWNBDURWIWOXCWIAWHWOAWHUSZAWHUTA
+      BCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHVAVBWIXBBUODDWTWMWPVCUKZJULZNUMZUJZVCD
+      UNCDUNZWIWJDUIZWPDUIZUJZUJZXAWTWNXGVCDUNZUJXIWSXNWNWRXGCVCDWKXEUMZWQXFNNX
+      OWPWPWKXEJXOWPVDXOVEVFXONVDVGVHVIWMXGCVCDDVJVKXMXHXACVCDDXMWKDUIZXEDUIZUJ
+      ZUJZXHXAXSXHUJZXAXOXTWLXFUMZXAXOUJZXTWLNXFXTWMXGXSXHUTZVLXTWMXGYCVMVNXTAX
+      JXPUJXKXQUJYAYBVOXSAXHXMAXRWIAXLXDVPVPVPXTXJXPXSXJXHXMXJXRXMXJXKWIXLUTZVL
+      VPVPXSXPXHXSXPXQXMXRUTZVLVPVQXTXKXQXSXKXHXMXKXRXMXJXKYDVMVPVPXSXQXHXSXPXQ
+      YEVMVPVQADEFGHXEIJKMWJWKOWPPQRSTUAUBUCUEUFUGUHVRVSVTVLWAWBWCWDVQWNWSBUODX
+      AWMWRCDXAWLWQNNXAWJWPWKWKJXAVEXAWKVDVFXANVDVGWEWFWG $.
+  $}
+
+  ${
+    $d p W $.
+    $d v w y z $.
+    $d v w y z ph $.
+    $d v w y z B $.
+    $d v w y z W $.
+    $d v w y z X $.
+    $d v w y z .+ $.
+    $d v w y z .x. $.
+    $d v w y z .0. $.
+    $d v w y z .1. $.
+    $d v w y z .< $.
+    $d v w y z .<_ $.
+    $d v w y z .- $.
+    $d v w y z R $.
+    $d v w y z ., $.
+    pairweu2.b $e |- B = ( Base ` W ) $.
+    pairweu2.p $e |- .+ = ( +g ` W ) $.
+    pairweu2.t $e |- .x. = ( .r ` W ) $.
+    pairweu2.z $e |- .0. = ( 0g ` W ) $.
+    pairweu2.o $e |- .1. = ( 1r ` W ) $.
+    pairweu2.l $e |- .< = ( lt ` W ) $.
+    pairweu2.e $e |- .<_ = ( <_w ` W ) $.
+    pairweu2.d $e |- .- = ( -w ` W ) $.
+    pairweu2.g $e |- R = ( sqrtw ` W ) $.
+    pairweu2.c $e |- ., = ( pairw ` W ) $.
+    pairweu2.s $e |- ( ph -> W e. SRing ) $.
+    pairweu2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element is a pair ~ df-pairw with exactly one second component, by ~
+       pairwex and ~ pairw11 .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pairweu2 $p |- ( ( ph /\ X e. B ) -> E! z e. B E. y e. B ( y ., z ) = X
+        ) $=
+      ( wcel wa cv co wceq wrex vw wi wral wreu simpl simpr pairwex syl2anc
+      rexcom sylib vv id eqidd oveq12d eqeq12d cbvrexvw anbi2i reeanv bitr4i
+      simpld simprd eqtr4d wb adantr jca pairw11 syl3anc mpbid ex rexlimdvva
+      biimtrid ralrimivva rexbidv reu4 sylibr ) ANDUIZUJZBUKZCUKZJULZNUMZBDUNZC
+      DUNZWPWLUOUKZJULZNUMZBDUNZUJZWMWRUMZUPZUODUQCDUQZUJWPCDURWKWQXEWKWOCDUNBD
+      UNZWQWKAWJXFAWJUSZAWJUTABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHVAVBWOBCDDVCVD
+      WKXDCUODDXBWOVEUKZWRJULZNUMZUJZVEDUNBDUNZWKWMDUIZWRDUIZUJZUJZXCXBWPXJVEDU
+      NZUJXLXAXQWPWTXJBVEDWLXHUMZWSXINNXRWLXHWRWRJXRVFXRWRVGVHXRNVGVIVJVKWOXJBV
+      EDDVLVMXPXKXCBVEDDXPWLDUIZXHDUIZUJZUJZXKXCYBXKUJZXRXCYCWNXIUMZXRXCUJZYCWN
+      NXIYCWOXJYBXKUTZVNYCWOXJYFVOVPYCAXSXMUJXTXNUJYDYEVQYBAXKXPAYAWKAXOXGVRVRV
+      RYCXSXMYBXSXKYBXSXTXPYAUTZVNVRYBXMXKXPXMYAXPXMXNWKXOUTZVNVRVRVSYCXTXNYBXT
+      XKYBXSXTYGVOVRYBXNXKXPXNYAXPXMXNYHVOVRVRVSADEFGHWRIJKMWLWMOXHPQRSTUAUBUCU
+      EUFUGUHVTWAWBVOWCWDWEWFVSWPXACUODXCWOWTBDXCWNWSNNXCWLWLWMWRJXCWLVGXCVFVHX
+      CNVGVIWGWHWI $.
+  $}
+
+  ${
+    $d w x y z $.
+    $d w x y z B $.
+    $d w x y z W $.
+    $d w x y z X $.
+    $d w x y z ., $.
+    $d w V $.
+    pi1wval.b $e |- B = ( Base ` W ) $.
+    pi1wval.c $e |- ., = ( pairw ` W ) $.
+    pi1wval.f $e |- F = ( pi1w ` W ) $.
+    $( Value of the first component ~ df-pi1w of an element of a structure
+       seen as a pair ~ df-pairw .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pi1wval $p |- ( ( W e. V /\ X e. B ) -> ( F ` X ) = ( iota_ y e. B E. z
+        e. B ( y ., z ) = X ) ) $=
+      ( wcel cfv vx cv co wceq wrex crio cmpt cpi1w vw cbs cpairw cvv df-pi1w
+      fveq2 eqtr4di oveqd eqeq1d rexeqbidv riotaeqbidv mpteq12dv elex fvex
+      eqeltri mptex a1i fvmptd3 eqtrid fveq1d eqidd id eqeq12d rexbidv
+      riotabidv eqid riotaex fvmpt sylan9eq ) GFLZHCLHDMHNCAOZBOZEPZNOZQZBCRZAC
+      SZTZMVNHQZBCRZACSZVKHDVSVKDGUAMVSKVKUBGNUBOZUCMZVLVMWCUDMZPZVOQZBWDRZAWDS
+      ZTVSUEUAUENABUBUFWCGQZNWDWICVRWJWDGUCMZCWCGUCUGIUHZWJWHVQAWDCWLWJWGVPBWDC
+      WLWJWFVNVOWJWEEVLVMWJWEGUDMEWCGUDUGJUHUIUJUKULUMGFUNVSUELVKNCVRCWKUEIGUCU
+      OUPUQURUSUTVANHVRWBCVSVOHQZVQWAACWMVPVTBCWMVNVNVOHWMVNVBWMVCVDVEVFVSVGWAA
+      CVHVIVJ $.
+  $}
+
+  ${
+    $d w x y z $.
+    $d w x y z B $.
+    $d w x y z W $.
+    $d w x y z X $.
+    $d w x y z ., $.
+    $d w V $.
+    pi2wval.b $e |- B = ( Base ` W ) $.
+    pi2wval.c $e |- ., = ( pairw ` W ) $.
+    pi2wval.h $e |- G = ( pi2w ` W ) $.
+    $( Value of the second component ~ df-pi2w of an element of a structure
+       seen as a pair ~ df-pairw .  AI generated: this statement, its proof and
+       this description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pi2wval $p |- ( ( W e. V /\ X e. B ) -> ( G ` X ) = ( iota_ z e. B E. y
+        e. B ( y ., z ) = X ) ) $=
+      ( wcel cfv vx cv co wceq wrex crio cmpt cpi2w vw cbs cpairw cvv df-pi2w
+      fveq2 eqtr4di oveqd eqeq1d rexeqbidv riotaeqbidv mpteq12dv elex fvex
+      eqeltri mptex a1i fvmptd3 eqtrid fveq1d eqidd id eqeq12d rexbidv
+      riotabidv eqid riotaex fvmpt sylan9eq ) GFLZHCLHDMHNCAOZBOZEPZNOZQZACRZBC
+      SZTZMVNHQZACRZBCSZVKHDVSVKDGUAMVSKVKUBGNUBOZUCMZVLVMWCUDMZPZVOQZAWDRZBWDS
+      ZTVSUEUAUENABUBUFWCGQZNWDWICVRWJWDGUCMZCWCGUCUGIUHZWJWHVQBWDCWLWJWGVPAWDC
+      WLWJWFVNVOWJWEEVLVMWJWEGUDMEWCGUDUGJUHUIUJUKULUMGFUNVSUELVKNCVRCWKUEIGUCU
+      OUPUQURUSUTVANHVRWBCVSVOHQZVQWABCWMVPVTACWMVNVNVOHWMVNVBWMVCVDVEVFVSVGWAB
+      CVHVIVJ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z F $.
+    pi1wcl.b $e |- B = ( Base ` W ) $.
+    pi1wcl.p $e |- .+ = ( +g ` W ) $.
+    pi1wcl.t $e |- .x. = ( .r ` W ) $.
+    pi1wcl.z $e |- .0. = ( 0g ` W ) $.
+    pi1wcl.o $e |- .1. = ( 1r ` W ) $.
+    pi1wcl.l $e |- .< = ( lt ` W ) $.
+    pi1wcl.e $e |- .<_ = ( <_w ` W ) $.
+    pi1wcl.d $e |- .- = ( -w ` W ) $.
+    pi1wcl.g $e |- R = ( sqrtw ` W ) $.
+    pi1wcl.c $e |- ., = ( pairw ` W ) $.
+    pi1wcl.f $e |- F = ( pi1w ` W ) $.
+    pi1wcl.s $e |- ( ph -> W e. SRing ) $.
+    pi1wcl.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, closure of
+       the first component ~ df-pi1w .  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pi1wcl $p |- ( ( ph /\ X e. B ) -> ( F ` X ) e. B ) $=
+      ( wcel wa cfv vy cv vz co wceq wrex crio csrg simpl syl simpr pi1wval
+      syl2anc wreu pairweu1 riotacl eqeltrd ) AMBUIZUJZMHUKZULUMUNUMIUOMUPUNBUQ
+      ZULBURZBVJLUSUIZVIVKVMUPVJAVNAVIUTZUGVAAVIVBZULUNBHIUSLMPUEUFVCVDVJVLULBV
+      EZVMBUIVJAVIVQVOVPAULUNBCDEFGIJKLMNOPQRSTUAUBUCUDUEUGUHVFVDVLULBVGVAVH $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z G $.
+    pi2wcl.b $e |- B = ( Base ` W ) $.
+    pi2wcl.p $e |- .+ = ( +g ` W ) $.
+    pi2wcl.t $e |- .x. = ( .r ` W ) $.
+    pi2wcl.z $e |- .0. = ( 0g ` W ) $.
+    pi2wcl.o $e |- .1. = ( 1r ` W ) $.
+    pi2wcl.l $e |- .< = ( lt ` W ) $.
+    pi2wcl.e $e |- .<_ = ( <_w ` W ) $.
+    pi2wcl.d $e |- .- = ( -w ` W ) $.
+    pi2wcl.g $e |- R = ( sqrtw ` W ) $.
+    pi2wcl.c $e |- ., = ( pairw ` W ) $.
+    pi2wcl.h $e |- G = ( pi2w ` W ) $.
+    pi2wcl.s $e |- ( ph -> W e. SRing ) $.
+    pi2wcl.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, closure of
+       the second component ~ df-pi2w .  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pi2wcl $p |- ( ( ph /\ X e. B ) -> ( G ` X ) e. B ) $=
+      ( wcel wa cfv vy cv vz co wceq wrex crio csrg simpl syl simpr pi2wval
+      syl2anc wreu pairweu2 riotacl eqeltrd ) AMBUIZUJZMHUKZULUMUNUMIUOMUPULBUQ
+      ZUNBURZBVJLUSUIZVIVKVMUPVJAVNAVIUTZUGVAAVIVBZULUNBHIUSLMPUEUFVCVDVJVLUNBV
+      EZVMBUIVJAVIVQVOVPAULUNBCDEFGIJKLMNOPQRSTUAUBUCUDUEUGUHVFVDVLUNBVGVAVH $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z Y $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z F $.
+    pi1weq.b $e |- B = ( Base ` W ) $.
+    pi1weq.p $e |- .+ = ( +g ` W ) $.
+    pi1weq.t $e |- .x. = ( .r ` W ) $.
+    pi1weq.z $e |- .0. = ( 0g ` W ) $.
+    pi1weq.o $e |- .1. = ( 1r ` W ) $.
+    pi1weq.l $e |- .< = ( lt ` W ) $.
+    pi1weq.e $e |- .<_ = ( <_w ` W ) $.
+    pi1weq.d $e |- .- = ( -w ` W ) $.
+    pi1weq.g $e |- R = ( sqrtw ` W ) $.
+    pi1weq.c $e |- ., = ( pairw ` W ) $.
+    pi1weq.f $e |- F = ( pi1w ` W ) $.
+    pi1weq.s $e |- ( ph -> W e. SRing ) $.
+    pi1weq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       characteristic property of the first component ~ df-pi1w .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi1weq $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( F ` X ) = Y <-> E. z
+        e. B ( Y ., z ) = X ) ) $=
+      ( wcel w3a cfv wceq vy cv co wrex crio csrg simp1 syl simp2 pi1wval
+      syl2anc eqeq1d wreu wb simp3 pairweu1 id eqidd oveq12d eqeq12d rexbidv
+      riota2 bitr4d ) ANCUKZOCUKZULZNIUMZOUNUOUPZBUPZJUQZNUNZBCURZUOCUSZOUNZOWC
+      JUQZNUNZBCURZVTWAWGOVTMUTUKZVRWAWGUNVTAWLAVRVSVAZUIVBAVRVSVCZUOBCIJUTMNRU
+      GUHVDVEVFVTVSWFUOCVGZWKWHVHAVRVSVIVTAVRWOWMWNAUOBCDEFGHJKLMNPQRSTUAUBUCUD
+      UEUFUGUIUJVJVEWFWKUOCOWBOUNZWEWJBCWPWDWINNWPWBOWCWCJWPVKWPWCVLVMWPNVLVNVO
+      VPVEVQ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z Y $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z G $.
+    pi2weq.b $e |- B = ( Base ` W ) $.
+    pi2weq.p $e |- .+ = ( +g ` W ) $.
+    pi2weq.t $e |- .x. = ( .r ` W ) $.
+    pi2weq.z $e |- .0. = ( 0g ` W ) $.
+    pi2weq.o $e |- .1. = ( 1r ` W ) $.
+    pi2weq.l $e |- .< = ( lt ` W ) $.
+    pi2weq.e $e |- .<_ = ( <_w ` W ) $.
+    pi2weq.d $e |- .- = ( -w ` W ) $.
+    pi2weq.g $e |- R = ( sqrtw ` W ) $.
+    pi2weq.c $e |- ., = ( pairw ` W ) $.
+    pi2weq.h $e |- G = ( pi2w ` W ) $.
+    pi2weq.s $e |- ( ph -> W e. SRing ) $.
+    pi2weq.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       characteristic property of the second component ~ df-pi2w .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi2weq $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( ( G ` X ) = Y <-> E. y
+        e. B ( y ., Y ) = X ) ) $=
+      ( wcel w3a cfv wceq cv vz co wrex crio csrg simp1 syl simp2 pi2wval
+      syl2anc eqeq1d wreu wb simp3 pairweu2 eqidd id oveq12d eqeq12d rexbidv
+      riota2 bitr4d ) ANCUKZOCUKZULZNIUMZOUNBUOZUPUOZJUQZNUNZBCURZUPCUSZOUNZWBO
+      JUQZNUNZBCURZVTWAWGOVTMUTUKZVRWAWGUNVTAWLAVRVSVAZUIVBAVRVSVCZBUPCIJUTMNRU
+      GUHVDVEVFVTVSWFUPCVGZWKWHVHAVRVSVIVTAVRWOWMWNABUPCDEFGHJKLMNPQRSTUAUBUCUD
+      UEUFUGUIUJVJVEWFWKUPCOWCOUNZWEWJBCWPWDWINNWPWBWBWCOJWPWBVKWPVLVMWPNVKVNVO
+      VPVEVQ $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z Y $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z F $.
+    pi1wpair.b $e |- B = ( Base ` W ) $.
+    pi1wpair.p $e |- .+ = ( +g ` W ) $.
+    pi1wpair.t $e |- .x. = ( .r ` W ) $.
+    pi1wpair.z $e |- .0. = ( 0g ` W ) $.
+    pi1wpair.o $e |- .1. = ( 1r ` W ) $.
+    pi1wpair.l $e |- .< = ( lt ` W ) $.
+    pi1wpair.e $e |- .<_ = ( <_w ` W ) $.
+    pi1wpair.d $e |- .- = ( -w ` W ) $.
+    pi1wpair.g $e |- R = ( sqrtw ` W ) $.
+    pi1wpair.c $e |- ., = ( pairw ` W ) $.
+    pi1wpair.f $e |- F = ( pi1w ` W ) $.
+    pi1wpair.s $e |- ( ph -> W e. SRing ) $.
+    pi1wpair.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the first
+       component ~ df-pi1w of a pair is its first argument.  This is the lemma
+       pi1__pair of the Foundation library (with a subscript one).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi1wpair $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( F ` ( X ., Y ) ) = X )
+        $=
+      ( wcel w3a co cfv wceq vz cv wrex simp3 eqidd id oveq12d eqeq12d rspcev
+      syl2anc wb simp1 simp2 pairwcl syl3anc pi1weq mpbird ) AMBUJZNBUJZUKZMNIU
+      LZHUMMUNZMUOUPZIULZVOUNZUOBUQZVNVMVOVOUNZVTAVLVMURZVNVOUSVSWAUONBVQNUNZVR
+      VOVOVOWCMMVQNIWCMUSWCUTVAWCVOUSVBVCVDVNAVOBUJZVLVPVTVEAVLVMVFZVNAVLVMWDWE
+      AVLVMVGZWBABCEFILMNPQRSUBUFUHUIVHVIWFAUOBCDEFGHIJKLVOMOPQRSTUAUBUCUDUEUFU
+      GUHUIVJVIVK $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z Y $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z G $.
+    pi2wpair.b $e |- B = ( Base ` W ) $.
+    pi2wpair.p $e |- .+ = ( +g ` W ) $.
+    pi2wpair.t $e |- .x. = ( .r ` W ) $.
+    pi2wpair.z $e |- .0. = ( 0g ` W ) $.
+    pi2wpair.o $e |- .1. = ( 1r ` W ) $.
+    pi2wpair.l $e |- .< = ( lt ` W ) $.
+    pi2wpair.e $e |- .<_ = ( <_w ` W ) $.
+    pi2wpair.d $e |- .- = ( -w ` W ) $.
+    pi2wpair.g $e |- R = ( sqrtw ` W ) $.
+    pi2wpair.c $e |- ., = ( pairw ` W ) $.
+    pi2wpair.h $e |- G = ( pi2w ` W ) $.
+    pi2wpair.s $e |- ( ph -> W e. SRing ) $.
+    pi2wpair.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the second
+       component ~ df-pi2w of a pair is its second argument.  This is the lemma
+       pi2__pair of the Foundation library (with a subscript two).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi2wpair $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( G ` ( X ., Y ) ) = Y )
+        $=
+      ( wcel w3a co cfv wceq vy cv wrex simp2 eqidd id oveq12d eqeq12d rspcev
+      syl2anc wb simp1 simp3 pairwcl syl3anc pi2weq mpbird ) AMBUJZNBUJZUKZMNIU
+      LZHUMNUNZUOUPZNIULZVOUNZUOBUQZVNVLVOVOUNZVTAVLVMURZVNVOUSVSWAUOMBVQMUNZVR
+      VOVOVOWCVQMNNIWCUTWCNUSVAWCVOUSVBVCVDVNAVOBUJZVMVPVTVEAVLVMVFZVNAVLVMWDWE
+      WBAVLVMVGZABCEFILMNPQRSUBUFUHUIVHVIWFAUOBCDEFGHIJKLVONOPQRSTUAUBUCUDUEUFU
+      GUHUIVJVIVK $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z F $.
+    $d y z G $.
+    pairwpi.b $e |- B = ( Base ` W ) $.
+    pairwpi.p $e |- .+ = ( +g ` W ) $.
+    pairwpi.t $e |- .x. = ( .r ` W ) $.
+    pairwpi.z $e |- .0. = ( 0g ` W ) $.
+    pairwpi.o $e |- .1. = ( 1r ` W ) $.
+    pairwpi.l $e |- .< = ( lt ` W ) $.
+    pairwpi.e $e |- .<_ = ( <_w ` W ) $.
+    pairwpi.d $e |- .- = ( -w ` W ) $.
+    pairwpi.g $e |- R = ( sqrtw ` W ) $.
+    pairwpi.c $e |- ., = ( pairw ` W ) $.
+    pairwpi.f $e |- F = ( pi1w ` W ) $.
+    pairwpi.h $e |- G = ( pi2w ` W ) $.
+    pairwpi.s $e |- ( ph -> W e. SRing ) $.
+    pairwpi.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, every
+       element is the pair ~ df-pairw of its two components ~ df-pi1w and ~
+       df-pi2w .  This is pair__unpair in the Foundation library.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwpi $p |- ( ( ph /\ X e. B ) -> ( ( F ` X ) ., ( G ` X ) ) = X ) $=
+      ( wcel wa vy cv vz co wceq wrex cfv simpl simpr pairwex syl2anc fveq2d
+      eqcomd adantr simpld simprd pi1wpair syl3anc eqtrd pi2wpair oveq12d ex
+      rexlimdvva mpd ) ANBUKZULZUMUNZUOUNZJUPZNUQZUOBURUMBURZNHUSZNIUSZJUPZNUQZ
+      VRAVQWCAVQUTZAVQVAAUMUOBCDEFGJKLMNOPQRSTUAUBUCUDUEUFUIUJVBVCVRWBWGUMUOBBV
+      RVSBUKZVTBUKZULZULZWBWGWLWBULZWFWANWMWDVSWEVTJWMWDWAHUSZVSWMWNWDWMWANHWLW
+      BVAZVDVEWMAWIWJWNVSUQWLAWBVRAWKWHVFVFZWLWIWBWLWIWJVRWKVAZVGVFZWLWJWBWLWIW
+      JWQVHVFZABCDEFGHJKLMVSVTOPQRSTUAUBUCUDUEUFUGUIUJVIVJVKWMWEWAIUSZVTWMWTWEW
+      MWANIWOVDVEWMAWIWJWTVTUQWPWRWSABCDEFGIJKLMVSVTOPQRSTUAUBUCUDUEUFUHUIUJVLV
+      JVKVMWOVKVNVOVP $.
+  $}
+
+  ${
+    $d p W $.
+    pairwle1.b $e |- B = ( Base ` W ) $.
+    pairwle1.p $e |- .+ = ( +g ` W ) $.
+    pairwle1.t $e |- .x. = ( .r ` W ) $.
+    pairwle1.z $e |- .0. = ( 0g ` W ) $.
+    pairwle1.l $e |- .< = ( lt ` W ) $.
+    pairwle1.e $e |- .<_ = ( <_w ` W ) $.
+    pairwle1.c $e |- ., = ( pairw ` W ) $.
+    pairwle1.s $e |- ( ph -> W e. SRing ) $.
+    pairwle1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the first
+       argument of a pair ~ df-pairw is at most the pair.  Ported from theorem
+       "le__pair__left" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwle1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> X .<_ ( X ., Y ) ) $=
+      ( wcel w3a wbr co wn wa simp1 adantr simp2 csrg syl simp3 srgcl syl3anc
+      isigma1npamnd lewaddl wceq simpr wi pairwvallt mpd eqcomd breqtrd wo 3jca
+      pamnoleaddadd2 syl2anc wb cmnd srgmnd mndcl lewb mpbird lewnlt pairwvalge
+      exmidd mpjaodan ) AIBUBZJBUBZUCZIJDUDZIIJFUEZGUDWBUFZWAWBUGZIJJEUEZICUEZW
+      CGWEAVSWFBUBZIWGGUDWAAWBAVSVTUHZUIZWAVSWBAVSVTUJZUIZWEHUKUBZVTVTWHWEAWMWJ
+      TULWAVTWBAVSVTUMZUIZWOBHEJJMOUNUOABCDGHIWFKLMNPQRTAHLUAUPZUQUOWEWCWGWEWBW
+      CWGURZWAWBUSWEAVSVTWBWQUTWJWLWOABCDEFHIJLMNOQSTUAVAUOVBVCVDWAWDUGZIIIEUEZ
+      ICUEZJCUEZWCGWRIXAGUDZIXADUDIXAURVEZWRAWSBUBZVSVTUCXCWAAWDWIUIZWRXDVSVTWR
+      WMVSVSXDWRAWMXETULZWAVSWDWKUIZXGBHEIIMOUNUOZXGWAVTWDWNUIZVFABCDHWSIKJLMNP
+      QTWPVGVHWRAVSXABUBZXBXCVIXEXGWRHVJUBZWTBUBZVTXJWRWMXKXFHVKULZWRXKXDVSXLXM
+      XHXGBCHWSIMNVLUOXIBCHWTJMNVLUOABDGHIXALMQRTWPVMUOVNWRWCXAWRJIGUDZWCXAURZW
+      RXNWDWAWDUSWRAVTVSXNWDVIXEXIXGABDGHJIKLMPQRTWPVOUOVNWRAVSVTXNXOUTXEXGXIAB
+      CDEFGHIJKLMNOPQRSTUAVPUOVBVCVDWAWBVQVR $.
+  $}
+
+  ${
+    $d p W $.
+    pairwle2.b $e |- B = ( Base ` W ) $.
+    pairwle2.p $e |- .+ = ( +g ` W ) $.
+    pairwle2.t $e |- .x. = ( .r ` W ) $.
+    pairwle2.z $e |- .0. = ( 0g ` W ) $.
+    pairwle2.o $e |- .1. = ( 1r ` W ) $.
+    pairwle2.l $e |- .< = ( lt ` W ) $.
+    pairwle2.e $e |- .<_ = ( <_w ` W ) $.
+    pairwle2.c $e |- ., = ( pairw ` W ) $.
+    pairwle2.s $e |- ( ph -> W e. SRing ) $.
+    pairwle2.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the second
+       argument of a pair ~ df-pairw is at most the pair.  Ported from theorem
+       "le__pair__right" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwle2 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> Y .<_ ( X ., Y ) ) $=
+      ( wcel w3a wbr co wn wa wceq wo simp1 adantr simp3 isigma1npamnd
+      pamnolemulsf syl2anc wb csrg syl srgcl syl3anc lewb mpbird simp2 lewaddr
+      jca wi cmnd srgmnd mndcl 3jca lewtr mpd simpr pairwvallt eqcomd breqtrd
+      lewaddl lewnlt pairwvalge exmidd mpjaodan ) AJBUDZKBUDZUEZJKDUFZKJKGUGZHU
+      FWGUHZWFWGUIZKKKEUGZJCUGZWHHWJKWKHUFZWKWLHUFZUIZKWLHUFZWJWMWNWJWMKWKDUFKW
+      KUJUKZWJAWEWQWFAWGAWDWEULZUMZWFWEWGAWDWEUNZUMZABCDEFIKLMNOPQRSUBAIMUCUOZU
+      PUQWJAWEWKBUDZWMWQURWSXAWJIUSUDZWEWEXCWJAXDWSUBUTZXAXABIEKKNPVAVBZABDHIKW
+      KMNSTUBXBVCVBVDWJAXCWDWNWSXFWFWDWGAWDWEVEZUMZABCDHIWKJLMNOQSTUBXBVFVBVGWJ
+      AWEXCWLBUDZUEWOWPVHWSWJWEXCXIXAXFWJIVIUDZXCWDXIWJXDXJXEIVJZUTXFXHBCIWKJNO
+      VKVBVLABDHIKWKLWLMNQSTUBXBVMUQVNWJWHWLWJWGWHWLUJZWFWGVOWJAWDWEWGXLVHWSXHX
+      AABCDEGIJKMNOPSUAUBUCVPVBVNVQVRWFWIUIZKJJEUGZJCUGZKCUGZWHHXMAWEXOBUDZKXPH
+      UFWFAWIWRUMZWFWEWIWTUMZXMXJXNBUDZWDXQXMXDXJXMAXDXRUBUTZXKUTXMXDWDWDXTYAWF
+      WDWIXGUMZYBBIEJJNPVAVBYBBCIXNJNOVKVBABCDHIKXOLMNOQSTUBXBVSVBXMWHXPXMKJHUF
+      ZWHXPUJZXMYCWIWFWIVOXMAWEWDYCWIURXRXSYBABDHIKJLMNQSTUBXBVTVBVDXMAWDWEYCYD
+      VHXRYBXSABCDEGHIJKLMNOPQSTUAUBUCWAVBVNVQVRWFWGWBWC $.
+  $}
+
+  ${
+    $d p W $.
+    pi1wle.b $e |- B = ( Base ` W ) $.
+    pi1wle.p $e |- .+ = ( +g ` W ) $.
+    pi1wle.t $e |- .x. = ( .r ` W ) $.
+    pi1wle.z $e |- .0. = ( 0g ` W ) $.
+    pi1wle.o $e |- .1. = ( 1r ` W ) $.
+    pi1wle.l $e |- .< = ( lt ` W ) $.
+    pi1wle.e $e |- .<_ = ( <_w ` W ) $.
+    pi1wle.d $e |- .- = ( -w ` W ) $.
+    pi1wle.g $e |- R = ( sqrtw ` W ) $.
+    pi1wle.c $e |- ., = ( pairw ` W ) $.
+    pi1wle.f $e |- F = ( pi1w ` W ) $.
+    pi1wle.h $e |- G = ( pi2w ` W ) $.
+    pi1wle.s $e |- ( ph -> W e. SRing ) $.
+    pi1wle.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the first
+       component ~ df-pi1w of an element is at most the element.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi1wle $p |- ( ( ph /\ X e. B ) -> ( F ` X ) .<_ X ) $=
+      ( wcel wa cfv co wbr simpl simpr pi1wcl syl2anc pi2wcl pairwle1 syl3anc
+      wceq pairwpi breqtrd ) ANBUKZULZNHUMZVHNIUMZJUNZNKVGAVHBUKZVIBUKZVHVJKUOA
+      VFUPZVGAVFVKVMAVFUQZABCDEFGHJKLMNOPQRSTUAUBUCUDUEUFUGUIUJURUSVGAVFVLVMVNA
+      BCDEFGIJKLMNOPQRSTUAUBUCUDUEUFUHUIUJUTUSABCEFJKMVHVIOPQRSTUBUCUFUIUJVAVBV
+      GAVFVJNVCVMVNABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIUJVDUSVE $.
+  $}
+
+  ${
+    $d p W $.
+    pi2wle.b $e |- B = ( Base ` W ) $.
+    pi2wle.p $e |- .+ = ( +g ` W ) $.
+    pi2wle.t $e |- .x. = ( .r ` W ) $.
+    pi2wle.z $e |- .0. = ( 0g ` W ) $.
+    pi2wle.o $e |- .1. = ( 1r ` W ) $.
+    pi2wle.l $e |- .< = ( lt ` W ) $.
+    pi2wle.e $e |- .<_ = ( <_w ` W ) $.
+    pi2wle.d $e |- .- = ( -w ` W ) $.
+    pi2wle.g $e |- R = ( sqrtw ` W ) $.
+    pi2wle.c $e |- ., = ( pairw ` W ) $.
+    pi2wle.f $e |- F = ( pi1w ` W ) $.
+    pi2wle.h $e |- G = ( pi2w ` W ) $.
+    pi2wle.s $e |- ( ph -> W e. SRing ) $.
+    pi2wle.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the second
+       component ~ df-pi2w of an element is at most the element.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi2wle $p |- ( ( ph /\ X e. B ) -> ( G ` X ) .<_ X ) $=
+      ( wcel wa cfv co wbr simpl simpr pi1wcl syl2anc pi2wcl pairwle2 syl3anc
+      wceq pairwpi breqtrd ) ANBUKZULZNIUMZNHUMZVHJUNZNKVGAVIBUKZVHBUKZVHVJKUOA
+      VFUPZVGAVFVKVMAVFUQZABCDEFGHJKLMNOPQRSTUAUBUCUDUEUFUGUIUJURUSVGAVFVLVMVNA
+      BCDEFGIJKLMNOPQRSTUAUBUCUDUEUFUHUIUJUTUSABCEFGJKMVIVHOPQRSTUAUBUCUFUIUJVA
+      VBVGAVFVJNVCVMVNABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIUJVDUSVE $.
+  $}
+
+  ${
+    $d p W $.
+    pairwlt1.b $e |- B = ( Base ` W ) $.
+    pairwlt1.p $e |- .+ = ( +g ` W ) $.
+    pairwlt1.t $e |- .x. = ( .r ` W ) $.
+    pairwlt1.z $e |- .0. = ( 0g ` W ) $.
+    pairwlt1.l $e |- .< = ( lt ` W ) $.
+    pairwlt1.e $e |- .<_ = ( <_w ` W ) $.
+    pairwlt1.c $e |- ., = ( pairw ` W ) $.
+    pairwlt1.s $e |- ( ph -> W e. SRing ) $.
+    pairwlt1.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, an element
+       above zero is below every pair ~ df-pairw with it as first argument.
+       Ported from theorem "lt__pair__left__of__pos" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwlt1 $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( .0. .< X -> X .< ( X
+        ., Y ) ) ) $=
+      ( wcel w3a wbr co wa wn simpr adantr jca cv cmodn cpamn wral wi csrg
+      simp1 syl srg0cl isigma1npamnd simp2 simp3 3jca pamnmlttr syl2anc mpd wb
+      pamnomulsfpos mpbird srgcl syl3anc pamnoltaddb wceq pamnmaddcom breqtrd
+      pairwvallt eqcomd cmnd srgmnd mndcl lewaddr lewltletr lewnlt pairwvalge
+      exmidd mpjaodan ex ) AIBUBZJBUBZUCZKIDUDZIIJFUEZDUDZWJWKUFZIJDUDZWMWOUGZW
+      NWOUFZIJJEUEZICUEZWLDWQIIWRCUEZWSDWQIWTDUDZKWRDUDZWQXBKJDUDZWQWKWOUFZXCWQ
+      WKWOWNWKWOWJWKUHZUIWNWOUHZUJWQKBUBZHLUKULUDLUMUNZUFZXGWHWIUCXDXCUOWQXGXHW
+      NXGWOWNHUPUBZXGWNAXJWJAWKAWHWIUQUIZTURZBHKMPUSURZUIZWQAXHWNAWOXKUIZAHLUAU
+      TZURUJZWQXGWHWIXNWNWHWOWJWHWKAWHWIVAUIZUIZWNWIWOWJWIWKAWHWIVBUIZUIZVCBDHK
+      IKJLMPQVDVEVFWQAWIXBXCVGXOYAABDEHJKLMOPQTXPVHVEVIWQAWHWRBUBZXAXBVGXOXSWQX
+      JWIWIYBWNXJWOXLUIYAYABHEJJMOVJVKZABCDHIWRKLMNPQTXPVLVKVIWQXIWHYBUFWTWSVMX
+      QWQWHYBXSYCUJBCHIWRKLMNPVNVEVOWQWLWSWQWOWLWSVMZXFWQAWHWIWOYDUOXOXSYAABCDE
+      FHIJLMNOQSTUAVPVKVFVQVOWNWPUFZIIIEUEZICUEZJCUEZWLDYEIYGDUDZYGYHGUDZUFZIYH
+      DUDZYEYIYJYEIIYFCUEZYGDYEIYMDUDZKYFDUDZYEYOWKWNWKWPXEUIYEAWHYOWKVGWNAWPXK
+      UIZWNWHWPXRUIZABDEHIKLMOPQTXPVHVEVIYEAWHYFBUBZYNYOVGYPYQYEXJWHWHYRWNXJWPX
+      LUIZYQYQBHEIIMOVJVKZABCDHIYFKLMNPQTXPVLVKVIYEXIWHYRUFYMYGVMYEXGXHWNXGWPXM
+      UIYEAXHYPXPURUJYEWHYRYQYTUJBCHIYFKLMNPVNVEVOYEAYGBUBZWIYJYPYEHVRUBZYRWHUU
+      AYEXJUUBYSHVSURZYTYQBCHYFIMNVTVKZWNWIWPXTUIZABCDGHYGJKLMNPQRTXPWAVKUJYEAW
+      HUUAYHBUBZUCYKYLUOYPYEWHUUAUUFYQUUDYEUUBUUAWIUUFUUCUUDUUEBCHYGJMNVTVKVCAB
+      DGHIYGKYHLMPQRTXPWBVEVFYEWLYHYEJIGUDZWLYHVMZYEUUGWPWNWPUHYEAWIWHUUGWPVGYP
+      UUEYQABDGHJIKLMPQRTXPWCVKVIYEAWHWIUUGUUHUOYPYQUUEABCDEFGHIJKLMNOPQRSTUAWD
+      VKVFVQVOWNWOWEWFWG $.
+  $}
+
+  ${
+    $d p W $.
+    pairw00.b $e |- B = ( Base ` W ) $.
+    pairw00.p $e |- .+ = ( +g ` W ) $.
+    pairw00.t $e |- .x. = ( .r ` W ) $.
+    pairw00.z $e |- .0. = ( 0g ` W ) $.
+    pairw00.l $e |- .< = ( lt ` W ) $.
+    pairw00.e $e |- .<_ = ( <_w ` W ) $.
+    pairw00.c $e |- ., = ( pairw ` W ) $.
+    pairw00.s $e |- ( ph -> W e. SRing ) $.
+    pairw00.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the pair ~
+       df-pairw of zero and zero is zero.  AI generated: this statement, its
+       proof and this description were written by the Claude Opus 5.5 AI model,
+       not by a human, coordinated and reviewed by the Claude Fable 5.2 AI
+       model, and the proof was machine checked by Forematics.  (Contributed by
+       Opus 5.5 AI, 17-Dec-2026.) $)
+    pairw00 $p |- ( ph -> ( .0. ., .0. ) = .0. ) $=
+      ( co wbr wceq wcel id csrg syl srg0cl isigma1npamnd lewid syl2anc wi
+      pairwvalge syl3anc mpd cv cmodn cpamn wral wa jca pamnmmul0 oveq1d eqtrd
+      cmnd srgmnd mndcl pamnmadd0 ) AIIFTZIICTZIAVHVIICTZVIAVHIIETZICTZICTZVJAI
+      IGUAZVHVMUBZAAIBUCZVNAUDZAHUEUCZVPAAVRVQRUFZBHIKNUGUFZABDGHIJKOPRAHJSUHZU
+      IUJAAVPVPVNVOUKVQVTVTABCDEFGHIIIJKLMNOPQRSULUMUNAVLVIICAVKIICAVPHJUOUPUAJ
+      UQURZUSZVPVKIUBAVPWBVTAAWBVQWAUFUTZVTBEHIIJKMNVAUJVBVBVCAWCVIBUCZVJVIUBWD
+      AHVDUCZVPVPWEAVRWFVSHVEUFVTVTBCHIIKLVFUMBCHVIIJKLNVGUJVCAWCVPVIIUBWDVTBCH
+      IIJKLNVGUJVC $.
+  $}
+
+  ${
+    $d p W $.
+    pairwltl.b $e |- B = ( Base ` W ) $.
+    pairwltl.p $e |- .+ = ( +g ` W ) $.
+    pairwltl.t $e |- .x. = ( .r ` W ) $.
+    pairwltl.z $e |- .0. = ( 0g ` W ) $.
+    pairwltl.l $e |- .< = ( lt ` W ) $.
+    pairwltl.e $e |- .<_ = ( <_w ` W ) $.
+    pairwltl.c $e |- ., = ( pairw ` W ) $.
+    pairwltl.s $e |- ( ph -> W e. SRing ) $.
+    pairwltl.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is strictly monotone in its first argument.
+       Ported from theorem "pair__lt__pair__left" in the Foundation library for
+       Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwltl $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .< Z
+        -> ( X ., Y ) .< ( Z ., Y ) ) ) $=
+      ( wcel w3a wa wbr co wn wceq simpr wi simpl adantr simp1d simp2d
+      pairwvallt syl3anc mpd simp3d csrg syl srgcl 3jca isigma1npamnd
+      pamnoltadd2 syl2anc eqbrtrd eqcomd breqtrd wo wb lewnlt mpbird lewb mpbid
+      pamnolesq lewadd1 jca pairwcl cmnd srgmnd mndcl lewltletr lewadd2 lewaddr
+      pairwvalge exmidd mpjaodan pamnoltmulsf pamnoltadd1 cv cmodn cpamn wral
+      srg0cl pamnmlttr lewleltr lewltle ex ) AIBUCZJBUCZLBUCZUDZUEZILDUFZIJFUGZ
+      LJFUGZDUFZXDXEUEZIJDUFZXHXJUHZXIXJUEZLJDUFZXHXMUHZXLXMUEZXFJJEUGZLCUGZXGD
+      XOXFXPICUGZXQDXLXFXRUIZXMXLXJXSXIXJUJZXLAWTXAXJXSUKXIAXJXDAXEAXCULUMZUMZX
+      IWTXJXDWTXEXDWTXAXBAXCUJZUNUMZUMZXIXAXJXDXAXEXDWTXAXBYCUOUMZUMZABCDEFHIJM
+      NOPRTUAUBUPUQURZUMXOXEXRXQDUFZXLXEXMXIXEXJXDXEUJZUMUMXOAWTXBXPBUCZUDXEYIU
+      KXLAXMYBUMZXOWTXBYKXLWTXMYEUMXLXBXMXIXBXJXDXBXEXDWTXAXBYCUSUMZUMZUMZXOHUT
+      UCZXAXAYKXOAYPYLUAVAXLXAXMYGUMZYQBHEJJNPVBZUQVCABCDHILKXPMNOQRUAAHMUBVDZV
+      EVFURVGXOXGXQXOXMXGXQUIZXLXMUJXOAXBXAXMYTUKYLYOYQABCDEFHLJMNOPRTUAUBUPUQU
+      RVHVIXLXNUEZXFLLEUGZLCUGZJCUGZXGDUUAXFUUCDUFZUUCUUDGUFZUEZXFUUDDUFZUUAUUE
+      UUFUUAXFUUBJCUGZDUFZUUIUUCGUFZUEZUUEUUAUUJUUKUUAXFXPJCUGZDUFZUUMUUIGUFZUE
+      ZUUJUUAUUNUUOUUAXFXRUUMDXLXSXNYHUMUUAXJXRUUMDUFZXLXJXNXTUMUUAAWTXAYKUDXJU
+      UQUKXLAXNYBUMZUUAWTXAYKXLWTXNYEUMZXLXAXNYGUMZUUAYPXAXAYKUUAAYPUURUAVAZUUT
+      UUTYRUQZVCABCDHIJKXPMNOQRUAYSVEVFURVGUUAXPUUBGUFZUUOUUAUVCXPUUBDUFXPUUBUI
+      VJZUUAUVDJLDUFZJLUIVJZUUAJLGUFZUVFUUAUVGXNXLXNUJUUAAXAXBUVGXNVKUURUUTXLXB
+      XNYNUMZABDGHJLKMNQRSUAYSVLUQVMZUUAAXAXBUVGUVFVKUURUUTUVHABDGHJLMNRSUAYSVN
+      UQVOUUAAXAXBUVDUVFVKUURUUTUVHABDEHJLKMNPQRUAYSVPUQVMUUAAYKUUBBUCZUVCUVDVK
+      UURUVBUUAYPXBXBUVJUVAUVHUVHBHELLNPVBZUQZABDGHXPUUBMNRSUAYSVNUQVMUUAAYKUVJ
+      XAUDUVCUUOUKUURUUAYKUVJXAUVBUVLUUTVCABCDGHXPUUBKJMNOQRSUAYSVQVFURVRUUAAXF
+      BUCZUUMBUCZUUIBUCZUDUUPUUJUKUURUUAUVMUVNUVOUUAAWTXAUVMUURUUSUUTABCDEFHIJM
+      NOPRTUAUBVSUQZUUAHVTUCZYKXAUVNUUAYPUVQUVAHWAZVAZUVBUUTBCHXPJNOWBUQUUAUVQU
+      VJXAUVOUVSUVLUUTBCHUUBJNOWBUQZVCABDGHXFUUMKUUIMNQRSUAYSWCVFURUUAUVGUUKUVI
+      UUAAXAXBUVJUDUVGUUKUKUURUUAXAXBUVJUUTUVHUVLVCABCDGHJLKUUBMNOQRSUAYSWDVFUR
+      VRUUAAUVMUVOUUCBUCZUDUULUUEUKUURUUAUVMUVOUWAUVPUVTUUAUVQUVJXBUWAUVSUVLUVH
+      BCHUUBLNOWBZUQZVCABDGHXFUUIKUUCMNQRSUAYSWCVFURUUAAUWAXAUUFUURUWCUUTABCDGH
+      UUCJKMNOQRSUAYSWEUQVRUUAAUVMUWAUUDBUCZUDUUGUUHUKUURUUAUVMUWAUWDUVPUWCUUAU
+      VQUWAXAUWDUVSUWCUUTBCHUUCJNOWBUQVCABDGHXFUUCKUUDMNQRSUAYSWCVFURUUAXGUUDUU
+      AUVGXGUUDUIZUVIUUAAXBXAUVGUWEUKZUURUVHUUTABCDEFGHLJKMNOPQRSTUAUBWFZUQURVH
+      VIXLXMWGWHXIXKUEZXFUUDXGDUWHXFIIEUGZICUGZJCUGZUUDDUWHJIGUFZXFUWKUIZUWHUWL
+      XKXIXKUJUWHAXAWTUWLXKVKXIAXKYAUMZXIXAXKYFUMZXIWTXKYDUMZABDGHJIKMNQRSUAYSV
+      LUQVMZUWHAWTXAUWLUWMUKUWNUWPUWOABCDEFGHIJKMNOPQRSTUAUBWFUQURUWHUWJUUCDUFZ
+      UWKUUDDUFZUWHUWJUUBICUGZDUFZUWTUUCDUFZUEZUWRUWHUXAUXBUWHUWIUUBDUFZUXAUWHX
+      EUXDXIXEXKYJUMZUWHAWTXBXEUXDUKUWNUWPXIXBXKYMUMZABDEHILKMNPQRUAYSWIUQURUWH
+      AUWIBUCZUVJWTUDUXDUXAUKUWNUWHUXGUVJWTUWHYPWTWTUXGUWHAYPUWNUAVAZUWPUWPBHEI
+      INPVBUQZUWHYPXBXBUVJUXHUXFUXFUVKUQZUWPVCABCDHUWIUUBKIMNOQRUAYSWJVFURUWHXE
+      UXBUXEUWHAWTXBUVJUDXEUXBUKUWNUWHWTXBUVJUWPUXFUXJVCABCDHILKUUBMNOQRUAYSVEV
+      FURVRUWHKBUCZHMWKWLUFMWMWNZUEUWJBUCZUWTBUCZUWAUDUXCUWRUKUWHUXKUXLUWHYPUXK
+      UXHBHKNQWOVAUWHAUXLUWNYSVAVRUWHUXMUXNUWAUWHUVQUXGWTUXMUWHYPUVQUXHUVRVAZUX
+      IUWPBCHUWIINOWBUQZUWHUVQUVJWTUXNUXOUXJUWPBCHUUBINOWBUQUWHUVQUVJXBUWAUXOUX
+      JUXFUWBUQZVCBDHUWJUWTKUUCMNQRWPVFURUWHAUXMUWAXAUDUWRUWSUKUWNUWHUXMUWAXAUX
+      PUXQUWOVCABCDHUWJUUCKJMNOQRUAYSWJVFURVGUWHXGUUDUWHUVGUWEUWHUVEUVGUWHUWLXE
+      UEZUVEUWHUWLXEUWQUXEVRUWHAXAWTXBUDUXRUVEUKUWNUWHXAWTXBUWOUWPUXFVCABDGHJIK
+      LMNQRSUAYSWQVFURUWHAXAXBUVEUVGUKUWNUWOUXFABDGHJLMNRSUAYSWRUQURUWHAXBXAUWF
+      UWNUXFUWOUWGUQURVHVIXIXJWGWHWS $.
+  $}
+
+  ${
+    $d p W $.
+    pairwltr.b $e |- B = ( Base ` W ) $.
+    pairwltr.p $e |- .+ = ( +g ` W ) $.
+    pairwltr.t $e |- .x. = ( .r ` W ) $.
+    pairwltr.z $e |- .0. = ( 0g ` W ) $.
+    pairwltr.o $e |- .1. = ( 1r ` W ) $.
+    pairwltr.l $e |- .< = ( lt ` W ) $.
+    pairwltr.e $e |- .<_ = ( <_w ` W ) $.
+    pairwltr.c $e |- ., = ( pairw ` W ) $.
+    pairwltr.s $e |- ( ph -> W e. SRing ) $.
+    pairwltr.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is strictly monotone in its second argument.
+       Ported from theorem "pair__lt__pair__right" in the Foundation library
+       for Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwltr $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Y .< Z
+        -> ( X ., Y ) .< ( X ., Z ) ) ) $=
+      ( wcel w3a wa wbr co wn wceq simpr wi simpl adantr simp1d simp2d
+      pairwvallt syl3anc mpd simp3d isigma1npamnd pamnoltmulsf csrg syl srgcl
+      3jca pamnoltadd1 syl2anc eqbrtrd jca cv cmodn cpamn wral srg0cl pamnmlttr
+      eqcomd breqtrd wb lewnlt mpbird pairwvalge cmnd srgmnd mndcl lewadd2
+      pamnmaddass srgidcl pamnmmulcom pamnmdistr eqtrd pamnmmul1 oveq12d oveq2d
+      pamnoltp1 pairwcl lewleltr sqrtwp1sq wo lewltp1 mpbid lewb pamnolesq
+      lewltletr lewaddr pamnoltadd2 exmidd mpjaodan ex ) AJBUEZKBUEZMBUEZUFZUGZ
+      KMDUHZJKGUIZJMGUIZDUHZXOXPUGZJKDUHZXSYAUJZXTYAUGZXQMMEUIZJCUIZXRDYCXQKKEU
+      IZJCUIZYEDYCYAXQYGUKZXTYAULZYCAXKXLYAYHUMXTAYAXOAXPAXNUNUOZUOZXTXKYAXOXKX
+      PXOXKXLXMAXNULZUPUOZUOZXTXLYAXOXLXPXOXKXLXMYLUQUOZUOZABCDEGIJKNOPQTUBUCUD
+      URUSUTYCYFYDDUHZYGYEDUHZYCXPYQXTXPYAXOXPULZUOZYCAXLXMXPYQUMYKYPYCXKXLXMXT
+      XNYAXOXNXPYLUOZUOZVAZABDEIKMLNOQRTUCAINUDVBZVCUSUTYCAYFBUEZYDBUEZXKUFYQYR
+      UMYKYCUUEUUFXKYCIVDUEZXLXLUUEYCAUUGYKUCVEZYPYPBIEKKOQVFUSYCUUGXMXMUUFUUHU
+      UCUUCBIEMMOQVFZUSYNVGABCDIYFYDLJNOPRTUCUUDVHVIUTVJYCXRYEYCJMDUHZXRYEUKZYC
+      YAXPUGZUUJYCYAXPYIYTVKYCLBUEZINVLVMUHNVNVOZUGZXNUULUUJUMYCUUMUUNYCUUGUUMU
+      UHBILORVPZVEYCAUUNYKUUDVEVKUUBBDIJKLMNORTVQVIUTYCAXKXMUUJUUKUMZYKYNUUCABC
+      DEGIJMNOPQTUBUCUDURZUSUTVRVSXTYBUGZUUJXSUUJUJZUUSUUJUGZXQYEXRDUVAXQYDDUHZ
+      YDYEHUHZUGZXQYEDUHZUVAUVBUVCUVAXQJFCUIZUVFEUIZDUHZUVGYDHUHZUGZUVBUVAUVHUV
+      IUVAXQJJEUIZFFCUIZJEUIZCUIZFCUIZUVGDUVAXQUVNHUHZUVNUVODUHZUGZXQUVODUHZUVA
+      UVPUVQUVAXQUVKJJCUIZCUIZUVNHUVAXQUVKJCUIZJCUIZUWAHUVAXQUWBKCUIZUWCHUUSXQU
+      WDUKZUUJUUSKJHUHZUWEUUSUWFYBXTYBULUUSAXLXKUWFYBVTXTAYBYJUOZXTXLYBYOUOZXTX
+      KYBYMUOZABDHIKJLNORTUAUCUUDWAUSWBZUUSAXKXLUWFUWEUMUWGUWIUWHABCDEGHIJKLNOP
+      QRTUAUBUCUDWCUSUTZUOUVAUWFUWDUWCHUHZUUSUWFUUJUWJUOUVAAXLXKUWBBUEZUFUWFUWL
+      UMUUSAUUJUWGUOZUVAXLXKUWMUUSXLUUJUWHUOZUUSXKUUJUWIUOZUVAIWDUEZUVKBUEZXKUW
+      MUVAUUGUWQUVAAUUGUWNUCVEZIWEZVEZUVAUUGXKXKUWRUWSUWPUWPBIEJJOQVFZUSZUWPBCI
+      UVKJOPWFZUSVGABCDHIKJLUWBNOPRTUAUCUUDWGVIUTVJUVAUUOUWRXKXKUFUWCUWAUKUVAUU
+      MUUNUVAUUGUUMUWSUUPVEUVAAUUNUWNUUDVEVKZUVAUWRXKXKUXCUWPUWPVGBCIUVKJLJNOPR
+      WHVIVSUVAUVNUWAUVAUVMUVTUVKCUVAUVMJFEUIZUXFCUIZUVTUVAUVMJUVLEUIZUXGUVAUUO
+      UVLBUEZXKUGUVMUXHUKUXEUVAUXIXKUVAUWQFBUEZUXJUXIUXAUVAUUGUXJUWSBIFOSWIVEZU
+      XKBCIFFOPWFUSZUWPVKBEIUVLJLNOQRWJVIUVAUUOXKUXJUXJUFUXHUXGUKUXEUVAXKUXJUXJ
+      UWPUXKUXKVGBCEIJFLFNOPQRWKVIWLUVAUXFJUXFJCUVAUUOXKUXFJUKUXEUWPBEFIJLNOQRS
+      WMVIZUXMWNWLWOVRVSUVAAUVNBUEZUVQUWNUVAUWQUWRUVMBUEZUXNUXAUXCUVAUUGUXIXKUX
+      OUWSUXLUWPBIEUVLJOQVFUSBCIUVKUVMOPWFUSZABCDFIUVNLNOPRSTUCUUDWPVIVKUVAAXQB
+      UEZUXNUVOBUEZUFUVRUVSUMUWNUVAUXQUXNUXRUVAAXKXLUXQUWNUWPUWOABCDEGIJKNOPQTU
+      BUCUDWQUSZUXPUVAUWQUXNUXJUXRUXAUXPUXKBCIUVNFOPWFUSVGABDHIXQUVNLUVONORTUAU
+      CUUDWRVIUTUVAUVGUVOUVAAXKUVGUVOUKUWNUWPABCEFIJLNOPQRSUCUDWSVIVRVSUVAUVIUV
+      GYDDUHUVGYDUKWTZUVAUXTUVFMDUHUVFMUKWTZUVAUVFMHUHZUYAUVAUUJUYBUUSUUJULZUVA
+      AXKXMUUJUYBVTUWNUWPUUSXMUUJXTXMYBXTXKXLXMUUAVAUOZUOZABCDFHIJMLNOPRSTUAUCU
+      UDXAUSXBUVAAUVFBUEZXMUYBUYAVTUWNUVAUWQXKUXJUYFUXAUWPUXKBCIJFOPWFUSZUYEABD
+      HIUVFMNOTUAUCUUDXCUSXBUVAAUYFXMUXTUYAVTUWNUYGUYEABDEIUVFMLNOQRTUCUUDXDUSW
+      BUVAAUVGBUEZUUFUVIUXTVTUWNUVAUUGUYFUYFUYHUWSUYGUYGBIEUVFUVFOQVFUSZUVAUUGX
+      MXMUUFUWSUYEUYEUUIUSZABDHIUVGYDNOTUAUCUUDXCUSWBVKUVAAUXQUYHUUFUFUVJUVBUMU
+      WNUVAUXQUYHUUFUXSUYIUYJVGABDHIXQUVGLYDNORTUAUCUUDXEVIUTUVAAUUFXKUVCUWNUYJ
+      UWPABCDHIYDJLNOPRTUAUCUUDXFUSVKUVAAUXQUUFYEBUEZUFUVDUVEUMUWNUVAUXQUUFUYKU
+      XSUYJUVAUWQUUFXKUYKUXAUYJUWPBCIYDJOPWFUSVGABDHIXQYDLYENORTUAUCUUDXEVIUTUV
+      AXRYEUVAUUJUUKUYCUVAAXKXMUUQUWNUWPUYEUURUSUTVRVSUUSUUTUGZXQUWBMCUIZXRDUYL
+      XQUWDUYMDUUSUWEUUTUWKUOUYLXPUWDUYMDUHZUUSXPUUTXTXPYBYSUOUOUYLAXLXMUWMUFXP
+      UYNUMUUSAUUTUWGUOZUYLXLXMUWMUUSXLUUTUWHUOUUSXMUUTUYDUOZUYLUWQUWRXKUWMUYLU
+      UGUWQUYLAUUGUYOUCVEZUWTVEUYLUUGXKXKUWRUYQUUSXKUUTUWIUOZUYRUXBUSUYRUXDUSVG
+      ABCDIKMLUWBNOPRTUCUUDXGVIUTVJUYLXRUYMUYLMJHUHZXRUYMUKZUYLUYSUUTUUSUUTULUY
+      LAXMXKUYSUUTVTUYOUYPUYRABDHIMJLNORTUAUCUUDWAUSWBUYLAXKXMUYSUYTUMUYOUYRUYP
+      ABCDEGHIJMLNOPQRTUAUBUCUDWCUSUTVRVSUUSUUJXHXIXTYAXHXIXJ $.
+  $}
+
+  ${
+    $d p W $.
+    pairwlel.b $e |- B = ( Base ` W ) $.
+    pairwlel.p $e |- .+ = ( +g ` W ) $.
+    pairwlel.t $e |- .x. = ( .r ` W ) $.
+    pairwlel.z $e |- .0. = ( 0g ` W ) $.
+    pairwlel.l $e |- .< = ( lt ` W ) $.
+    pairwlel.e $e |- .<_ = ( <_w ` W ) $.
+    pairwlel.c $e |- ., = ( pairw ` W ) $.
+    pairwlel.s $e |- ( ph -> W e. SRing ) $.
+    pairwlel.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is monotone in its first argument.  Ported
+       from theorem "pair__le__pair__left" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwlel $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( X .<_ Z
+        -> ( X ., Y ) .<_ ( Z ., Y ) ) ) $=
+      ( wcel w3a wa wbr co wceq simpr wi simpl adantr pairwltl syl2anc mpd
+      simp1d simp2d pairwcl syl3anc simp3d isigma1npamnd lewltle oveq1d lewid
+      eqbrtrd wo wb lewb mpbid mpjaodan ex ) AIBUCZJBUCZLBUCZUDZUEZILGUFZIJFUGZ
+      LJFUGZGUFZVPVQUEZILDUFZVTILUHZWAWBUEZVRVSDUFZVTWDWBWEWAWBUIWDAVOWBWEUJWAA
+      WBVPAVQAVOUKULZULZWAVOWBVPVOVQAVOUIZULZULZABCDEFGHIJKLMNOPQRSTUAUBUMUNUOW
+      DAVRBUCZVSBUCZWEVTUJWGWDAVLVMWKWGWDVLVMVNWJUPWDVLVMVNWJUQZABCDEFHIJMNOPRT
+      UAUBURUSWDAVNVMWLWGWDVLVMVNWJUTWMABCDEFHLJMNOPRTUAUBURZUSABDGHVRVSMNRSUAA
+      HMUBVAZVBUSUOWAWCUEZVRVSVSGWPILJFWAWCUIVCWPAWLVSVSGUFWAAWCWFULZWPAVNVMWLW
+      QWAVNWCVPVNVQVPVLVMVNWHUTULZULWAVMWCWAVLVMVNWIUQULWNUSABDGHVSMNRSUAWOVDUN
+      VEWAVQWBWCVFZVPVQUIWAAVLVNVQWSVGWFVPVLVQVPVLVMVNWHUPULWRABDGHILMNRSUAWOVH
+      USVIVJVK $.
+  $}
+
+  ${
+    $d p W $.
+    pairwler.b $e |- B = ( Base ` W ) $.
+    pairwler.p $e |- .+ = ( +g ` W ) $.
+    pairwler.t $e |- .x. = ( .r ` W ) $.
+    pairwler.z $e |- .0. = ( 0g ` W ) $.
+    pairwler.o $e |- .1. = ( 1r ` W ) $.
+    pairwler.l $e |- .< = ( lt ` W ) $.
+    pairwler.e $e |- .<_ = ( <_w ` W ) $.
+    pairwler.c $e |- ., = ( pairw ` W ) $.
+    pairwler.s $e |- ( ph -> W e. SRing ) $.
+    pairwler.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is monotone in its second argument.  Ported
+       from theorem "pair__le__pair__right" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwler $p |- ( ( ph /\ ( X e. B /\ Y e. B /\ Z e. B ) ) -> ( Y .<_ Z
+        -> ( X ., Y ) .<_ ( X ., Z ) ) ) $=
+      ( wcel w3a wa wbr co wceq simpr wi simpl adantr pairwltr syl2anc mpd
+      simp1d simp2d pairwcl syl3anc simp3d isigma1npamnd lewltle oveq2d lewid
+      eqbrtrd wo wb lewb mpbid mpjaodan ex ) AJBUEZKBUEZMBUEZUFZUGZKMHUHZJKGUIZ
+      JMGUIZHUHZVRVSUGZKMDUHZWBKMUJZWCWDUGZVTWADUHZWBWFWDWGWCWDUKWFAVQWDWGULWCA
+      WDVRAVSAVQUMUNZUNZWCVQWDVRVQVSAVQUKZUNZUNZABCDEFGHIJKLMNOPQRSTUAUBUCUDUOU
+      PUQWFAVTBUEZWABUEZWGWBULWIWFAVNVOWMWIWFVNVOVPWLURZWFVNVOVPWLUSABCDEGIJKNO
+      PQTUBUCUDUTVAWFAVNVPWNWIWOWFVNVOVPWLVBABCDEGIJMNOPQTUBUCUDUTZVAABDHIVTWAN
+      OTUAUCAINUDVCZVDVAUQWCWEUGZVTWAWAHWRKMJGWCWEUKVEWRAWNWAWAHUHWCAWEWHUNZWRA
+      VNVPWNWSWCVNWEWCVNVOVPWKURUNWCVPWEVRVPVSVRVNVOVPWJVBUNZUNWPVAABDHIWANOTUA
+      UCWQVFUPVGWCVSWDWEVHZVRVSUKWCAVOVPVSXAVIWHVRVOVSVRVNVOVPWJUSUNWTABDHIKMNO
+      TUAUCWQVJVAVKVLVM $.
+  $}
+
+  ${
+    $d p W $.
+    pairwle.b $e |- B = ( Base ` W ) $.
+    pairwle.p $e |- .+ = ( +g ` W ) $.
+    pairwle.t $e |- .x. = ( .r ` W ) $.
+    pairwle.z $e |- .0. = ( 0g ` W ) $.
+    pairwle.o $e |- .1. = ( 1r ` W ) $.
+    pairwle.l $e |- .< = ( lt ` W ) $.
+    pairwle.e $e |- .<_ = ( <_w ` W ) $.
+    pairwle.c $e |- ., = ( pairw ` W ) $.
+    pairwle.s $e |- ( ph -> W e. SRing ) $.
+    pairwle.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is monotone.  Ported from theorem
+       "pair__le__pair" in the Foundation library for Lean
+       (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI generated: this
+       statement, its proof and this description were written by the Claude
+       Opus 5.5 AI model, not by a human, coordinated and reviewed by the
+       Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwle $p |- ( ( ph /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\ U e. B ) )
+        -> ( ( X .<_ Z /\ Y .<_ U ) -> ( X ., Y ) .<_ ( Z ., U ) ) ) $=
+      ( wcel wa w3a wbr co simpr simpld wi simp1 adantr simp2 simprd simp3 3jca
+      pairwlel syl2anc mpd pairwler jca pairwcl syl3anc isigma1npamnd lewtr ex
+      ) AKBUFZLBUFZUGZNBUFZFBUFZUGZUHZKNIUIZLFIUIZUGZKLHUJZNFHUJZIUIZVPVSUGZVTN
+      LHUJZIUIZWDWAIUIZUGZWBWCWEWFWCVQWEWCVQVRVPVSUKZULWCAVJVKVMUHVQWEUMVPAVSAV
+      LVOUNUOZWCVJVKVMVPVJVSVPVJVKAVLVOUPZULUOZVPVKVSVPVJVKWJUQUOZVPVMVSVPVMVNA
+      VLVOURZULUOZUSABCDEHIJKLMNOPQRSUAUBUCUDUEUTVAVBWCVRWFWCVQVRWHUQWCAVMVKVNU
+      HVRWFUMWIWCVMVKVNWNWLVPVNVSVPVMVNWMUQUOZUSABCDEGHIJNLMFOPQRSTUAUBUCUDUEVC
+      VAVBVDWCAVTBUFZWDBUFZWABUFZUHWGWBUMWIWCWPWQWRWCAVJVKWPWIWKWLABCDEHJKLOPQR
+      UAUCUDUEVEVFWCAVMVKWQWIWNWLABCDEHJNLOPQRUAUCUDUEVEVFWCAVMVNWRWIWNWOABCDEH
+      JNFOPQRUAUCUDUEVEVFUSABDIJVTWDMWAOPSUAUBUDAJOUEVGVHVAVBVI $.
+  $}
+
+  ${
+    $d p W $.
+    pairwltlt.b $e |- B = ( Base ` W ) $.
+    pairwltlt.p $e |- .+ = ( +g ` W ) $.
+    pairwltlt.t $e |- .x. = ( .r ` W ) $.
+    pairwltlt.z $e |- .0. = ( 0g ` W ) $.
+    pairwltlt.o $e |- .1. = ( 1r ` W ) $.
+    pairwltlt.l $e |- .< = ( lt ` W ) $.
+    pairwltlt.e $e |- .<_ = ( <_w ` W ) $.
+    pairwltlt.c $e |- ., = ( pairw ` W ) $.
+    pairwltlt.s $e |- ( ph -> W e. SRing ) $.
+    pairwltlt.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is strictly monotone in both arguments
+       together.  Ported from theorem "pair__lt__pair" in the Foundation
+       library for Lean (Foundation.FirstOrder.Arithmetic.IOpen.Basic).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwltlt $p |- ( ( ph /\ ( X e. B /\ Y e. B ) /\ ( Z e. B /\ U e. B )
+        ) -> ( ( X .< Z /\ Y .< U ) -> ( X ., Y ) .< ( Z ., U ) ) ) $=
+      ( wcel wa w3a wbr co simpr simpld wi simp1 adantr simp2 simprd simp3 3jca
+      pairwltl syl2anc mpd pairwltr jca cv cmodn cpamn wral csrg syl srg0cl
+      isigma1npamnd pairwcl syl3anc pamnmlttr ex ) AKBUFZLBUFZUGZNBUFZFBUFZUGZU
+      HZKNDUIZLFDUIZUGZKLHUJZNFHUJZDUIZWCWFUGZWGNLHUJZDUIZWKWHDUIZUGZWIWJWLWMWJ
+      WDWLWJWDWEWCWFUKZULWJAVQVRVTUHWDWLUMWCAWFAVSWBUNUOZWJVQVRVTWCVQWFWCVQVRAV
+      SWBUPZULUOZWCVRWFWCVQVRWQUQUOZWCVTWFWCVTWAAVSWBURZULUOZUSABCDEHIJKLMNOPQR
+      SUAUBUCUDUEUTVAVBWJWEWMWJWDWEWOUQWJAVTVRWAUHWEWMUMWPWJVTVRWAXAWSWCWAWFWCV
+      TWAWTUQUOZUSABCDEGHIJNLMFOPQRSTUAUBUCUDUEVCVAVBVDWJMBUFZJOVEVFUIOVGVHZUGW
+      GBUFZWKBUFZWHBUFZUHWNWIUMWJXCXDWJJVIUFZXCWJAXHWPUDVJBJMPSVKVJWJAXDWPAJOUE
+      VLVJVDWJXEXFXGWJAVQVRXEWPWRWSABCDEHJKLOPQRUAUCUDUEVMVNWJAVTVRXFWPXAWSABCD
+      EHJNLOPQRUAUCUDUEVMVNWJAVTWAXGWPXAXBABCDEHJNFOPQRUAUCUDUEVMVNUSBDJWGWKMWH
+      OPSUAVOVAVBVP $.
+  $}
+
+  ${
+    $d p W $.
+    pairwunp.b $e |- B = ( Base ` W ) $.
+    pairwunp.p $e |- .+ = ( +g ` W ) $.
+    pairwunp.t $e |- .x. = ( .r ` W ) $.
+    pairwunp.z $e |- .0. = ( 0g ` W ) $.
+    pairwunp.o $e |- .1. = ( 1r ` W ) $.
+    pairwunp.l $e |- .< = ( lt ` W ) $.
+    pairwunp.e $e |- .<_ = ( <_w ` W ) $.
+    pairwunp.d $e |- .- = ( -w ` W ) $.
+    pairwunp.g $e |- R = ( sqrtw ` W ) $.
+    pairwunp.c $e |- ., = ( pairw ` W ) $.
+    pairwunp.s $e |- ( ph -> W e. SRing ) $.
+    pairwunp.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       explicit inverse of the pairing function ~ df-pairw :  with the square
+       root ` s ` of ` X ` and ` r ` the difference of ` X ` and the square of
+       ` s ` , ` X ` is the pair of ` r ` and ` s ` when ` r ` is below ` s ` ,
+       and the pair of ` s ` and ` r ` minus ` s ` otherwise.  This is
+       pair__unpair in the Foundation library, for its definition of unpair.
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwunp $p |- ( ( ph /\ X e. B ) -> ( if ( ( X .- ( ( R ` X ) .x. ( R
+        ` X ) ) ) .< ( R ` X ) , ( X .- ( ( R ` X ) .x. ( R ` X ) ) ) , ( R ` X
+        ) ) ., if ( ( X .- ( ( R ` X ) .x. ( R ` X ) ) ) .< ( R ` X ) , ( R ` X
+        ) , ( ( X .- ( ( R ` X ) .x. ( R ` X ) ) ) .- ( R ` X ) ) ) ) = X ) $=
+      ( wcel wa cfv co wbr cif wceq wn simpr iftrue syl oveq12d wi simpl adantr
+      csrg sqrtwcl syl2anc srgcl syl3anc isigma1npamnd subwcl pairwvallt mpd
+      eqtrd sqrtwle subwadd wb lewnlt mpbird mpbid iffalse sqrtwleadd cv cmodn
+      cpamn wral srg0cl jca cmnd srgmnd srgidcl mndcl pamnmmulcom w3a 3jca
+      pamnmdistr pamnmmul1 oveq2d breqtrd pamnmaddcom subwlesub pairwvalge
+      pamnmaddass exmidd mpjaodan ) ALBUGZUHZLLDUIZXEFUJZJUJZXEEUKZXHXGXEULZXHX
+      EXGXEJUJZULZHUJZLUMXHUNZXDXHUHZXLXFXGCUJZLXNXLXGXEHUJZXOXNXIXGXKXEHXNXHXI
+      XGUMXDXHUOZXHXGXEUPUQXNXHXKXEUMXQXHXEXJUPUQURXNXHXPXOUMZXQXNAXGBUGZXEBUGZ
+      XHXRUSXDAXHAXCUTZVAZXNAXCXFBUGZXSYBXDXCXHAXCUOZVAXDYCXHXDKVBUGZXTXTYCXDAY
+      EYAUEUQZXDAXCXTYAYDABCDEFGIKLMNOPQRSTUAUCUEUFVCVDZYGBKFXEXEOQVEVFZVAABCEJ
+      KLXFMNOPRTUBUEAKNUFVGZVHZVFXDXTXHYGVAABCEFHKXGXENOPQTUDUEUFVIVFVJVKXDXOLU
+      MZXHXDXFLIUKZYKXDAXCYLYAYDABCDEFGIKLMNOPQRSTUAUCUEUFVLVDXDAXCYCYLYKUSYAYD
+      YHABCEIJKLXFMNOPRTUAUBUEYIVMVFVJZVAVKXDXMUHZXLXOLYNXLXFXEXJCUJZCUJZXOYNXL
+      XFXECUJXJCUJZYPYNXLXEXJHUJZYQYNXIXEXKXJHYNXMXIXEUMYNXEXGIUKZXMYNYSXMXDXMU
+      OYNAXTXSYSXMVNXDAXMYAVAZXDXTXMYGVAZYNAXCYCXSYTXDXCXMYDVAXDYCXMYHVAZYJVFZA
+      BEIKXEXGMNORTUAUEYIVOVFZVPZUUDVQZXHXGXEVRUQYNXMXKXJUMUUFXHXEXJVRUQURYNXJX
+      EIUKZYRYQUMZYNUUGXGXEXECUJZIUKZXDUUJXMXDUUJLUUIXFCUJZIUKZXDLXFUUICUJZUUKI
+      XDLXFGGCUJZXEFUJZCUJZUUMIXDAXCLUUPIUKYAYDABCDEFGIKLMNOPQRSTUAUCUEUFVSVDXD
+      UUOUUIXFCXDUUOXEGFUJZUUQCUJZUUIXDUUOXEUUNFUJZUURXDMBUGZKNVTWAUKNWBWCZUHZU
+      UNBUGZXTUHUUOUUSUMXDUUTUVAXDYEUUTYFBKMORWDUQXDAUVAYAYIUQWEZXDUVCXTXDKWFUG
+      ZGBUGZUVFUVCXDYEUVEYFKWGUQZXDYEUVFYFBKGOSWHUQZUVHBCKGGOPWIVFYGWEBFKUUNXEM
+      NOQRWJVDXDUVBXTUVFUVFWKUUSUURUMUVDXDXTUVFUVFYGUVHUVHWLBCFKXEGMGNOPQRWMVDV
+      KXDUUQXEUUQXECXDUVBXTUUQXEUMUVDYGBFGKXEMNOQRSWNVDZUVIURVKWOWPXDUVBYCUUIBU
+      GZUHUUMUUKUMUVDXDYCUVJYHXDUVEXTXTUVJUVGYGYGBCKXEXEOPWIVFZWEBCKXFUUIMNOPRW
+      QVDWPXDAXCYCUVJWKUUJUULVNYAXDXCYCUVJYDYHUVKWLABCEIJKLXFMUUINOPRTUAUBUEYIW
+      RVDVPVAYNAXSXTXTWKUUGUUJVNYTYNXSXTXTUUCUUAUUAWLABCEIJKXGXEMXENOPRTUAUBUEY
+      IWRVDVPYNAXTXJBUGZUUGUUHUSYTUUAYNAXSXTUVLYTUUCUUAABCEJKXGXEMNOPRTUBUEYIVH
+      VFZABCEFHIKXEXJMNOPQRTUAUDUEUFWSVFVJVKYNUVBYCXTUVLWKYQYPUMXDUVBXMUVDVAYNY
+      CXTUVLUUBUUAUVMWLBCKXFXEMXJNOPRWTVDVKYNYOXGXFCYNYSYOXGUMZUUEYNAXSXTYSUVNU
+      SYTUUCUUAABCEIJKXGXEMNOPRTUAUBUEYIVMVFVJWOVKXDYKXMYMVAVKXDXHXAXB $.
+  $}
+
+  ${
+    $d p W $.
+    pi1wunp.b $e |- B = ( Base ` W ) $.
+    pi1wunp.p $e |- .+ = ( +g ` W ) $.
+    pi1wunp.t $e |- .x. = ( .r ` W ) $.
+    pi1wunp.z $e |- .0. = ( 0g ` W ) $.
+    pi1wunp.o $e |- .1. = ( 1r ` W ) $.
+    pi1wunp.l $e |- .< = ( lt ` W ) $.
+    pi1wunp.e $e |- .<_ = ( <_w ` W ) $.
+    pi1wunp.d $e |- .- = ( -w ` W ) $.
+    pi1wunp.g $e |- R = ( sqrtw ` W ) $.
+    pi1wunp.c $e |- ., = ( pairw ` W ) $.
+    pi1wunp.f $e |- F = ( pi1w ` W ) $.
+    pi1wunp.s $e |- ( ph -> W e. SRing ) $.
+    pi1wunp.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the first
+       component ~ df-pi1w of an element, explicitly through the square root as
+       in the definition of unpair in the Foundation library.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi1wunp $p |- ( ( ph /\ X e. B ) -> ( F ` X ) = if ( ( X .- ( ( R ` X )
+        .x. ( R ` X ) ) ) .< ( R ` X ) , ( X .- ( ( R ` X ) .x. ( R ` X ) ) ) ,
+        ( R ` X ) ) ) $=
+      ( wcel wa cfv co wbr cif wceq simpl simpr pairwunp syl2anc fveq2d eqcomd
+      csrg syl sqrtwcl srgcl syl3anc isigma1npamnd subwcl ifcl pi1wpair eqtrd )
+      AMBUIZUJZMHUKZMMDUKZVOFULZKULZVOEUMZVQVOUNZVRVOVQVOKULZUNZIULZHUKZVSVMWCV
+      NVMWBMHVMAVLWBMUOAVLUPZAVLUQZABCDEFGIJKLMNOPQRSTUAUBUCUDUEUGUHURUSUTVAVMA
+      VSBUIZWABUIZWCVSUOWDVMVQBUIZVOBUIZWFVMAVLVPBUIZWHWDWEVMLVBUIZWIWIWJVMAWKW
+      DUGVCVMAVLWIWDWEABCDEFGJLMNOPQRSTUAUBUDUGUHVDUSZWLBLFVOVOPRVEVFABCEKLMVPN
+      OPQSUAUCUGALOUHVGZVHVFZWLVRVQVOBVIUSVMWIVTBUIZWGWLVMAWHWIWOWDWNWLABCEKLVQ
+      VONOPQSUAUCUGWMVHVFVRVOVTBVIUSABCDEFGHIJKLVSWANOPQRSTUAUBUCUDUEUFUGUHVJVF
+      VK $.
+  $}
+
+  ${
+    $d p W $.
+    pi2wunp.b $e |- B = ( Base ` W ) $.
+    pi2wunp.p $e |- .+ = ( +g ` W ) $.
+    pi2wunp.t $e |- .x. = ( .r ` W ) $.
+    pi2wunp.z $e |- .0. = ( 0g ` W ) $.
+    pi2wunp.o $e |- .1. = ( 1r ` W ) $.
+    pi2wunp.l $e |- .< = ( lt ` W ) $.
+    pi2wunp.e $e |- .<_ = ( <_w ` W ) $.
+    pi2wunp.d $e |- .- = ( -w ` W ) $.
+    pi2wunp.g $e |- R = ( sqrtw ` W ) $.
+    pi2wunp.c $e |- ., = ( pairw ` W ) $.
+    pi2wunp.h $e |- G = ( pi2w ` W ) $.
+    pi2wunp.s $e |- ( ph -> W e. SRing ) $.
+    pi2wunp.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the second
+       component ~ df-pi2w of an element, explicitly through the square root as
+       in the definition of unpair in the Foundation library.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi2wunp $p |- ( ( ph /\ X e. B ) -> ( G ` X ) = if ( ( X .- ( ( R ` X )
+        .x. ( R ` X ) ) ) .< ( R ` X ) , ( R ` X ) , ( ( X .- ( ( R ` X ) .x. (
+        R ` X ) ) ) .- ( R ` X ) ) ) ) $=
+      ( wcel wa cfv co wbr cif wceq simpl simpr pairwunp syl2anc fveq2d eqcomd
+      csrg syl sqrtwcl srgcl syl3anc isigma1npamnd subwcl ifcl pi2wpair eqtrd )
+      AMBUIZUJZMHUKZMMDUKZVOFULZKULZVOEUMZVQVOUNZVRVOVQVOKULZUNZIULZHUKZWAVMWCV
+      NVMWBMHVMAVLWBMUOAVLUPZAVLUQZABCDEFGIJKLMNOPQRSTUAUBUCUDUEUGUHURUSUTVAVMA
+      VSBUIZWABUIZWCWAUOWDVMVQBUIZVOBUIZWFVMAVLVPBUIZWHWDWEVMLVBUIZWIWIWJVMAWKW
+      DUGVCVMAVLWIWDWEABCDEFGJLMNOPQRSTUAUBUDUGUHVDUSZWLBLFVOVOPRVEVFABCEKLMVPN
+      OPQSUAUCUGALOUHVGZVHVFZWLVRVQVOBVIUSVMWIVTBUIZWGWLVMAWHWIWOWDWNWLABCEKLVQ
+      VONOPQSUAUCUGWMVHVFVRVOVTBVIUSABCDEFGHIJKLVSWANOPQRSTUAUBUCUDUEUFUGUHVJVF
+      VK $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z Y $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z F $.
+    pi1wgr.b $e |- B = ( Base ` W ) $.
+    pi1wgr.p $e |- .+ = ( +g ` W ) $.
+    pi1wgr.t $e |- .x. = ( .r ` W ) $.
+    pi1wgr.z $e |- .0. = ( 0g ` W ) $.
+    pi1wgr.o $e |- .1. = ( 1r ` W ) $.
+    pi1wgr.l $e |- .< = ( lt ` W ) $.
+    pi1wgr.e $e |- .<_ = ( <_w ` W ) $.
+    pi1wgr.d $e |- .- = ( -w ` W ) $.
+    pi1wgr.g $e |- R = ( sqrtw ` W ) $.
+    pi1wgr.c $e |- ., = ( pairw ` W ) $.
+    pi1wgr.f $e |- F = ( pi1w ` W ) $.
+    pi1wgr.s $e |- ( ph -> W e. SRing ) $.
+    pi1wgr.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the graph
+       of the first component ~ df-pi1w with a bounded quantifier, see ~
+       pairwle2 .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pi1wgr $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y = ( F ` X ) <-> E. z
+        e. B ( z .< ( X .+ .1. ) /\ X = ( Y ., z ) ) ) ) $=
+      ( wcel w3a cfv wceq cv co wrex wbr wa wb eqcom a1i simp1 simp2 simp3
+      pi1weq syl3anc adantr simpr pairwle2 breqtrrd isigma1npamnd lewltp1b
+      mpbird ex pm4.71rd bitrd rexbidva 3bitrd ) ANCUKZOCUKZULZONIUMZUNZWCOUNZO
+      BUOZJUPZNUNZBCUQZWFNHDUPFURZNWGUNZUSZBCUQWDWEUTWBOWCVAVBWBAVTWAWEWIUTAVTW
+      AVCZAVTWAVDZAVTWAVEZABCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIUJVFVGWBWHWLBCW
+      BWFCUKZUSZWHWKWLWHWKUTWQWGNVAVBWQWKWJWQWKWJWQWKUSZWJWFNKURZWRWFWGNKWRAWAW
+      PWFWGKURWQAWKWBAWPWMVHVHZWQWAWKWBWAWPWOVHVHWQWPWKWBWPVIVHZACDFGHJKMOWFPQR
+      STUAUBUCUDUGUIUJVJVGWQWKVIVKWRAWPVTWJWSUTWTXAWQVTWKWBVTWPWNVHVHACDFHKMWFN
+      PQRSUAUBUCUDUIAMQUJVLVMVGVNVOVPVQVRVS $.
+  $}
+
+  ${
+    $d p W $.
+    $d y z $.
+    $d y z ph $.
+    $d y z B $.
+    $d y z W $.
+    $d y z X $.
+    $d y z Y $.
+    $d y z .+ $.
+    $d y z .x. $.
+    $d y z .0. $.
+    $d y z .1. $.
+    $d y z .< $.
+    $d y z .<_ $.
+    $d y z .- $.
+    $d y z R $.
+    $d y z ., $.
+    $d y z G $.
+    pi2wgr.b $e |- B = ( Base ` W ) $.
+    pi2wgr.p $e |- .+ = ( +g ` W ) $.
+    pi2wgr.t $e |- .x. = ( .r ` W ) $.
+    pi2wgr.z $e |- .0. = ( 0g ` W ) $.
+    pi2wgr.o $e |- .1. = ( 1r ` W ) $.
+    pi2wgr.l $e |- .< = ( lt ` W ) $.
+    pi2wgr.e $e |- .<_ = ( <_w ` W ) $.
+    pi2wgr.d $e |- .- = ( -w ` W ) $.
+    pi2wgr.g $e |- R = ( sqrtw ` W ) $.
+    pi2wgr.c $e |- ., = ( pairw ` W ) $.
+    pi2wgr.h $e |- G = ( pi2w ` W ) $.
+    pi2wgr.s $e |- ( ph -> W e. SRing ) $.
+    pi2wgr.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the graph
+       of the second component ~ df-pi2w with a bounded quantifier, see ~
+       pairwle1 .  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pi2wgr $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( Y = ( G ` X ) <-> E. z
+        e. B ( z .< ( X .+ .1. ) /\ X = ( z ., Y ) ) ) ) $=
+      ( wcel w3a cfv wceq cv co wrex wbr wa wb eqcom a1i vy simp1 simp2 simp3
+      pi2weq syl3anc id eqidd oveq12d eqeq12d cbvrexvw bitrd adantr simpr
+      pairwle1 breqtrrd isigma1npamnd lewltp1b mpbird ex pm4.71rd rexbidva
+      3bitrd ) ANCUKZOCUKZULZONIUMZUNZWIOUNZBUOZOJUPZNUNZBCUQZWLNHDUPFURZNWMUNZ
+      USZBCUQWJWKUTWHOWIVAVBWHWKVCUOZOJUPZNUNZVCCUQZWOWHAWFWGWKXBUTAWFWGVDZAWFW
+      GVEZAWFWGVFZAVCCDEFGHIJKLMNOPQRSTUAUBUCUDUEUFUGUHUIUJVGVHXBWOUTWHXAWNVCBC
+      WSWLUNZWTWMNNXFWSWLOOJXFVIXFOVJVKXFNVJVLVMVBVNWHWNWRBCWHWLCUKZUSZWNWQWRWN
+      WQUTXHWMNVAVBXHWQWPXHWQWPXHWQUSZWPWLNKURZXIWLWMNKXIAXGWGWLWMKURXHAWQWHAXG
+      XCVOVOZXHXGWQWHXGVPVOZXHWGWQWHWGXGXEVOVOACDFGJKMWLOPQRSTUAUCUDUGUIUJVQVHX
+      HWQVPVRXIAXGWFWPXJUTXKXLXHWFWQWHWFXGXDVOVOACDFHKMWLNPQRSUAUBUCUDUIAMQUJVS
+      VTVHWAWBWCVNWDWE $.
+  $}
+
+  ${
+    $d p W $.
+    pairwbnd.b $e |- B = ( Base ` W ) $.
+    pairwbnd.p $e |- .+ = ( +g ` W ) $.
+    pairwbnd.t $e |- .x. = ( .r ` W ) $.
+    pairwbnd.z $e |- .0. = ( 0g ` W ) $.
+    pairwbnd.o $e |- .1. = ( 1r ` W ) $.
+    pairwbnd.l $e |- .< = ( lt ` W ) $.
+    pairwbnd.e $e |- .<_ = ( <_w ` W ) $.
+    pairwbnd.c $e |- ., = ( pairw ` W ) $.
+    pairwbnd.s $e |- ( ph -> W e. SRing ) $.
+    pairwbnd.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the pair ~
+       df-pairw of ` X ` and ` Y ` is at most the square of ` ( ( X .+ Y ) .+
+       .1. ) ` .  This is pair__polybound in the Foundation library, with the
+       square written as a product.  AI generated: this statement, its proof
+       and this description were written by the Claude Opus 5.5 AI model, not
+       by a human, coordinated and reviewed by the Claude Fable 5.2 AI model,
+       and the proof was machine checked by Forematics.  (Contributed by Opus
+       5.5 AI, 17-Dec-2026.) $)
+    pairwbnd $p |- ( ( ph /\ X e. B /\ Y e. B ) -> ( X ., Y ) .<_ ( ( ( X
+        .+ Y ) .+ .1. ) .x. ( ( X .+ Y ) .+ .1. ) ) ) $=
+      ( wcel w3a wbr co wn wa wceq simpr wi simp1 adantr simp2 simp3 pairwvallt
+      syl3anc mpd wo isigma1npamnd lewaddl wb cmnd csrg syl srgmnd mndcl lewb
+      mpbid pamnolesq mpbird srgcl 3jca lewadd1 syl2anc eqbrtrd lewaddr cv
+      cmodn cpamn wral srg0cl jca srgidcl pamnmmulcom pamnmdistr eqtrd
+      pamnmmul1 oveq12d eqcomd breqtrd lewtr lewadd2 pairwcl sqrtwp1sq lewnlt
+      pairwvalge pamnmaddass exmidd mpjaodan ) AJBUDZKBUDZUEZJKDUFZJKGUGZJKCUGZ
+      FCUGZXHEUGZHUFXEUHZXDXEUIZXFXGXGEUGZFFCUGZXGEUGZCUGZFCUGZXIHXKXFXOHUFZXOX
+      PHUFZUIZXFXPHUFZXKXQXRXKXFXLJCUGZHUFZYAXOHUFZUIZXQXKYBYCXKXFKKEUGZJCUGZYA
+      HXKXEXFYFUJZXDXEUKXKAXBXCXEYGULXDAXEAXBXCUMZUNZXDXBXEAXBXCUOZUNZXDXCXEAXB
+      XCUPZUNZABCDEGIJKMNOPSUAUBUCUQURUSXKYEXLHUFZYFYAHUFZXKYNYEXLDUFYEXLUJUTZX
+      KYPKXGDUFKXGUJUTZXKKXGHUFZYQXDYRXEXDAXCXBYRYHYLYJABCDHIKJLMNOQSTUBAIMUCVA
+      ZVBURUNXKAXCXGBUDZYRYQVCYIYMXDYTXEXDIVDUDZXBXCYTXDIVEUDZUUAXDAUUBYHUBVFZI
+      VGVFZYJYLBCIJKNOVHURZUNZABDHIKXGMNSTUBYSVIURVJXKAXCYTYPYQVCYIYMUUFABDEIKX
+      GLMNPQSUBYSVKURVLXKAYEBUDZXLBUDZYNYPVCYIXKUUBXCXCUUGXDUUBXEUUCUNYMYMBIEKK
+      NPVMURZXDUUHXEXDUUBYTYTUUHUUCUUEUUEBIEXGXGNPVMURZUNZABDHIYEXLMNSTUBYSVIUR
+      VLXKAUUGUUHXBUEYNYOULYIXKUUGUUHXBUUIUUKYKVNABCDHIYEXLLJMNOQSTUBYSVOVPUSVQ
+      XKJXNHUFZYCXKJXGHUFZXGXNHUFZUIZUULXKUUMUUNXDUUMXEXDAXBXCUUMYHYJYLABCDHIJK
+      LMNOQSTUBYSVRURZUNXDUUNXEXDXGXGXGCUGZXNHXDAYTYTXGUUQHUFYHUUEUUEABCDHIXGXG
+      LMNOQSTUBYSVRURXDXNUUQXDXNXGFEUGZUURCUGZUUQXDXNXGXMEUGZUUSXDLBUDZIMVSVTUF
+      MWAWBZUIZXMBUDZYTUIXNUUTUJXDUVAUVBXDUUBUVAUUCBILNQWCVFXDAUVBYHYSVFWDZXDUV
+      DYTXDUUAFBUDZUVFUVDUUDXDUUBUVFUUCBIFNRWEVFZUVGBCIFFNOVHURZUUEWDBEIXMXGLMN
+      PQWFVPXDUVCYTUVFUVFUEUUTUUSUJUVEXDYTUVFUVFUUEUVGUVGVNBCEIXGFLFMNOPQWGVPWH
+      XDUURXGUURXGCXDUVCYTUURXGUJUVEUUEBEFIXGLMNPQRWIVPZUVIWJWHWKWLZUNWDXKAXBYT
+      XNBUDZUEUUOUULULYIXKXBYTUVKYKUUFXDUVKXEXDUUBUVDYTUVKUUCUVHUUEBIEXMXGNPVMU
+      RZUNZVNABDHIJXGLXNMNQSTUBYSWMVPUSXKAXBUVKUUHUEUULYCULYIXKXBUVKUUHYKUVMUUK
+      VNABCDHIJXNLXLMNOQSTUBYSWNVPUSWDXKAXFBUDZYABUDZXOBUDZUEYDXQULYIXKUVNUVOUV
+      PXKAXBXCUVNYIYKYMABCDEGIJKMNOPSUAUBUCWOZURZXKUUAUUHXBUVOXDUUAXEUUDUNZUUKY
+      KBCIXLJNOVHURXDUVPXEXDUUAUUHUVKUVPUUDUUJUVLBCIXLXNNOVHURZUNZVNABDHIXFYALX
+      OMNQSTUBYSWMVPUSXDXRXEXDAUVPUVFXRYHUVTUVGABCDHIXOFLMNOQSTUBYSVRURZUNWDXKA
+      UVNUVPXPBUDZUEZXSXTULZYIXKUVNUVPUWCUVRUWAXKUUAUVPUVFUWCUVSUWAXDUVFXEUVGUN
+      BCIXOFNOVHZURVNABDHIXFXOLXPMNQSTUBYSWMZVPUSXKXIXPXDXIXPUJZXEXDAYTUWHYHUUE
+      ABCEFIXGLMNOPQRUBUCWPVPZUNWKWLXDXJUIZXFXPXIHUWJXSXTUWJXQXRUWJXFXLXGCUGZHU
+      FZUWKXOHUFZUIZXQUWJUWLUWMUWJXFJJEUGZXGCUGZUWKHUWJXFUWOJCUGKCUGZUWPUWJKJHU
+      FZXFUWQUJZUWJUWRXJXDXJUKUWJAXCXBUWRXJVCXDAXJYHUNZXDXCXJYLUNZXDXBXJYJUNZAB
+      DHIKJLMNQSTUBYSWQURVLUWJAXBXCUWRUWSULUWTUXBUXAABCDEGHIJKLMNOPQSTUAUBUCWRU
+      RUSUWJUVCUWOBUDZXBXCUEUWQUWPUJXDUVCXJUVEUNUWJUXCXBXCUWJUUBXBXBUXCXDUUBXJU
+      UCUNUXBUXBBIEJJNPVMURZUXBUXAVNBCIUWOJLKMNOQWSVPWHUWJUWOXLHUFZUWPUWKHUFZUW
+      JUXEUWOXLDUFUWOXLUJUTZUWJUXGJXGDUFJXGUJUTZUWJUUMUXHXDUUMXJUUPUNUWJAXBYTUU
+      MUXHVCUWTUXBXDYTXJUUEUNZABDHIJXGMNSTUBYSVIURVJUWJAXBYTUXGUXHVCUWTUXBUXIAB
+      DEIJXGLMNPQSUBYSVKURVLUWJAUXCUUHUXEUXGVCUWTUXDXDUUHXJUUJUNZABDHIUWOXLMNST
+      UBYSVIURVLUWJAUXCUUHYTUEUXEUXFULUWTUWJUXCUUHYTUXDUXJUXIVNABCDHIUWOXLLXGMN
+      OQSTUBYSVOVPUSVQUWJUUNUWMXDUUNXJUVJUNUWJAYTUVKUUHUEUUNUWMULUWTUWJYTUVKUUH
+      UXIXDUVKXJUVLUNUXJVNABCDHIXGXNLXLMNOQSTUBYSWNVPUSWDUWJAUVNUWKBUDZUVPUEUWN
+      XQULUWTUWJUVNUXKUVPUWJAXBXCUVNUWTUXBUXAUVQURZUWJUUAUUHYTUXKXDUUAXJUUDUNZU
+      XJUXIBCIXLXGNOVHURXDUVPXJUVTUNZVNABDHIXFUWKLXOMNQSTUBYSWMVPUSXDXRXJUWBUNW
+      DUWJAUWDUWEUWTUWJUVNUVPUWCUXLUXNUWJUUAUVPUVFUWCUXMUXNXDUVFXJUVGUNUWFURVNU
+      WGVPUSUWJXIXPXDUWHXJUWIUNWKWLXDXEWTXA $.
+  $}
+
+  ${
+    $d b p $.
+    $d b W $.
+    $d p W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the graph
+       of the square root ~ df-sqrtw , ` ( b `` 0 ) = ( ( sqrtw `` W ) `` ( b
+       `` 1 ) ) ` , is definable by a bounded formula (even without
+       quantifiers), by ~ sqrtweq .  This is sqrt__defined in the Foundation
+       library.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    sqrtwdelta0 $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b
+        e. ( ( Base ` W ) ^m NN0 ) | ( b ` 0 ) = ( ( sqrtw ` W ) ` ( b ` 1 ) )
+        } e. ( W Delta0Setn 2 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv c1 csqrtw wceq cbs cn0
+      cmap co crab cmulr cplt wo cur cplusg c2 cdelta0setn clew wb eqcom a1i id
+      adantr wf simpr elmapi syl 1nn0 jca ffvelcdm 0nn0 c0g eqid simpl sqrtweq
+      syl3anc simpld srgcl isigma1npamnd lewb anbi1d 3bitrd rabbidva cin inrab
+      w3a cun unrab csn cxp cbvar cmun ctvaln sigma1setf0 tcbvarcl 3jca
+      tvalnmun tvalnbvar oveq12d eqtrd simprd breq12d csterm ctsh clt 2pos 2nn0
+      stermbvar mpbird stermmuncl tshmun tshbvar 1lt2 delta0setlt eqeltrrd
+      eqeq12d delta0seteq delta0setun conen cpln tconenn0 tcplncl tvalnpln
+      tvalnone stermone stermplncl tshpln tshone delta0setin eqeltrd ) ADEZABFG
+      HBIJZKZLCFZMZNYEMZAOMZMZPZCAQMZRSTZUAYFYFAUBMZTZYGAUCMZHZYNYGPZUDZYGYFAUE
+      MZAUFMZTZUUAYMTZYOHZKZCYLUAZAUGUHTZYDYJUUDCYLYDYEYLEZKZYJYIYFPZYNYGAUIMZH
+      ZUUCKZUUDYJUUIUJUUHYFYIUKULUUHYDYGYKEZYFYKEZUUIUULUJYDYDUUGYDUMZUNZUUHRYK
+      YEUOZNREZKUUMUUHUUQUURUUHUUGUUQYDUUGUPYEYKRUQURZYDUURUUGUURYDUSULZUNUTRYK
+      NYEVAURZUUHUUQLREZKUUNUUHUUQUVBUUSYDUVBUUGUVBYDVBULZUNUTRYKLYEVAURZYDYKYT
+      YHYOYMYSUUJAYGYFAVCMZBYKVDZYTVDYMVDZUVEVDYSVDYOVDZUUJVDZYHVDYBYCVEZYBYCUP
+      ZVFVGUUHUUKYRUUCUUHYDYNYKEZUUMUUKYRUJUUPUUHYBUUNUUNUVLYDYBUUGYDYBYCUUOVHZ
+      UNUVDUVDYKAYMYFYFUVFUVGVIVGUVAYDYKYOUUJAYNYGBUVFUVHUVIUVJYDABUVKVJVKVGVLV
+      MVNYDYRCYLUAZUUCCYLUAZVOZUUEUUFUVPUUEPYDYRUUCCYLVPULYDYBUVNUUFEZUVOUUFEZV
+      QUVPUUFEYDYBUVQUVRUVMYDYPCYLUAZYQCYLUAZVRZUVNUUFUWAUVNPYDYPYQCYLVSULYDYBU
+      VSUUFEZUVTUUFEZVQUWAUUFEYDYBUWBUWCUVMYDYERUVEVTWAZLWBMZUWEWCTZAWDMZMTZYEU
+      WDNWBMZUWGMTZYOHZCYLUAZUVSUUFYDYBUVBUURKZKZUWLUVSPYDYBUWMUVMYDUVBUURUVCUU
+      TUTUTZUWNUWKYPCYLUWNUUGKZUWHYNUWJYGYOUWPUWHYEUWDUWEUWGMTZUWQYMTZYNUWPYBUU
+      GUWDYLEZKZUWEREZUXAKZVQUWHUWRPUWPYBUWTUXBUWNYBUUGYBUWMVEZUNZUWPUUGUWSUWNU
+      UGUPUWNUWSUUGUWNYBUWSUXCAWEURUNUTZUWPUXAUXAUWPUVBUXAUWNUVBUUGUWNUVBUURYBU
+      WMUPZVHUNZLWFZURZUXIUTWGUWEYEUWEUWDDAWHURUWPUWQYFUWQYFYMUWPYBUWTUVBVQUWQY
+      FPUWPYBUWTUVBUXDUXEUXGWGLYEUWDDAWIURZUXJWJWKZUWPYBUWTUURVQUWJYGPUWPYBUWTU
+      URUXDUXEUWNUURUUGUWNUVBUURUXFWLUNWGNYEUWDDAWIURZWMVNURYDYBUWFUGWNMZEZUWFW
+      OMZUWFPZKZUWIUXMEZUWIWOMUWIPZKZVQZUWLUUFEYDYBUXQUXTUVMYDUXNUXPYDUWEUXMEZU
+      YBKUXNYDUYBUYBYDUYBLUGWPHZUYCYDWQULYDUGREZUVBKUYBUYCUJYDUYDUVBUYDYDWRULZU
+      VCUTLUGWSURWTZUYFUTUWEUWEUGXAURYDUXOUWEWOMZUYGWCTZUWFYDUXBUXOUYHPYDUXAUXA
+      YDUVBUXAUVCUXHURZUYIUTUWEUWEXBURYDUYGUWEUYGUWEWCYDUVBUYGUWEPUVCLXCURZUYJW
+      JWKUTYDUXRUXSYDUXRNUGWPHZUYKYDXDULYDUYDUURKUXRUYKUJYDUYDUURUYEUUTUTNUGWSU
+      RWTYDUURUXSUUTNXCURUTZWGZUWFUWIUGACXEURXFYDUWHUWJPZCYLUAZUVTUUFYDUWNUYOUV
+      TPUWOUWNUYNYQCYLUWPUWHYNUWJYGUXKUXLXGVNURYDUYAUYOUUFEUYMUWFUWIUGACXHURXFW
+      GUVSUVTUGAXIURXFYDUWJYEUWDUWEXJXKTZUYPWCTZUWGMTZYOHZCYLUAZUVOUUFYDUWNUYTU
+      VOPUWOUWNUYSUUCCYLUWPUWJYGUYRUUBYOUXLUWPUYRYEUWDUYPUWGMTZVUAYMTZUUBUWPYBU
+      WTUYPREZVUCKZVQUYRVUBPUWPYBUWTVUDUXDUXEUWPVUCVUCUWPUXAXJREZKZVUCUWPUXAVUE
+      UXIVUEUWPXLULUTZUWEXJXMZURZVUIUTWGUYPYEUYPUWDDAWHURUWPVUAUUAVUAUUAYMUWPVU
+      AUWQYEUWDXJUWGMTZYTTZUUAUWPYBUWTVUFVQVUAVUKPUWPYBUWTVUFUXDUXEVUGWGUWEYEXJ
+      UWDDAXNURUWPUWQYFVUJYSYTUXJUWPYBUWTKVUJYSPUWPYBUWTUXDUXEUTYEUWDDAXOURWJWK
+      ZVULWJWKWMVNURYDYBUXTUYQUXMEZUYQWOMZUYQPZKZVQUYTUUFEYDYBUXTVUPUVMUYLYDVUM
+      VUOYDUYPUXMEZVUQKVUMYDVUQVUQYDUYBXJUXMEZKVUQYDUYBVURUYFYDUYDVURUYEUGXPURU
+      TUWEXJUGXQURZVUSUTUYPUYPUGXAURYDVUNUYPWOMZVUTWCTZUYQYDVUDVUNVVAPYDVUCVUCY
+      DVUFVUCYDUXAVUEUYIVUEYDXLULUTZVUHURZVVCUTUYPUYPXBURYDVUTUYPVUTUYPWCYDVUTU
+      YGXJWOMZXKTZUYPYDVUFVUTVVEPVVBUWEXJXRURYDUYGUWEVVDXJXKUYJVVDXJPYDXSULWJWK
+      ZVVFWJWKUTWGUWIUYQUGACXEURXFWGUVNUVOUGAXTURXFYA $.
+  $}
+
+  ${
+    $d b I $.
+    $d b J $.
+    $d b K $.
+    $d b N $.
+    $d b W $.
+    $( In a semiring, the graph of the pairing function ~ df-pairw , ` ( b
+       `` K ) = ( ( b `` I ) ( pairw `` W ) ( b `` J ) ) ` , for indices below
+       ` N ` is definable by a bounded formula (even without quantifiers).  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pairwdelta0i $p |- ( ( W e. SRing /\ ( I e. ( 0 ..^ N ) /\ J e. ( 0 ..^
+        N ) /\ K e. ( 0 ..^ N ) ) ) -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b ` K
+        ) = ( ( b ` I ) ( pairw ` W ) ( b ` J ) ) } e. ( W Delta0Setn N ) ) $=
+      ( csrg wcel cc0 cfzo co w3a wa cv cfv cpairw wceq cbs cn0 cmap crab cplt
+      wbr cmulr cplusg wn wo cdelta0setn cif simpl adantr wf simpr elmapi syl
+      cn clt simp1d elfzo0 sylib jca ffvelcdm simp2d eqid pairwval syl3anc
+      eqeq2d wb eqif a1i bitrd rabbidva cun unrab cin inrab c0g csn cxp cbvar
+      ctvaln simp3d 3jca sigma1setf0 tvalnbvar breq12d csterm ctsh nnnn0
+      stermbvar mpbird tshbvar delta0setlt eqeltrrd cmun cpln tcbvarcl tcmuncl
+      tvalnpln tvalnmun oveq12d eqtrd eqeq12d stermmuncl stermplncl tshpln
+      tshmun delta0seteq delta0setin cdif notrab delta0setdif tcplncl
+      delta0setun eqeltrd ) EGHZAIDJKZHZBXQHZCXQHZLZMZCFNZOZAYCOZBYCOZEPOZKZQZF
+      EROZSTKZUAYEYFEUBOZUCZYDYFYFEUDOZKZYEEUEOZKZQZMZYMUFZYDYEYEYNKZYEYPKZYFYP
+      KZQZMZUGZFYKUAZEDUHKZYBYIUUFFYKYBYCYKHZMZYIYDYMYQUUCUIZQZUUFUUJYHUUKYDUUJ
+      XPYEYJHZYFYJHZYHUUKQYBXPUUIXPYAUJZUKUUJSYJYCULZASHZMUUMUUJUUPUUQUUJUUIUUP
+      YBUUIUMYCYJSUNUOZYBUUQUUIYBUUQDUPHZADUQUCZYBXRUUQUUSUUTLYBXRXSXTXPYAUMZUR
+      ADUSUTZURZUKVASYJAYCVBUOUUJUUPBSHZMUUNUUJUUPUVDUURYBUVDUUIYBUVDUUSBDUQUCZ
+      YBXSUVDUUSUVELYBXRXSXTUVAVCBDUSUTZURZUKVASYJBYCVBUOYJYPYLYNYGGEYEYFYJVDYP
+      VDYNVDYLVDYGVDVEVFVGUULUUFVHUUJYMYDYQUUCVIVJVKVLYBYSFYKUAZUUEFYKUAZVMZUUG
+      UUHUVJUUGQYBYSUUEFYKVNVJYBXPUVHUUHHZUVIUUHHZLUVJUUHHYBXPUVKUVLUUOYBYMFYKU
+      AZYRFYKUAZVOZUVHUUHUVOUVHQYBYMYRFYKVPVJYBXPUVMUUHHZUVNUUHHZLUVOUUHHYBXPUV
+      PUVQUUOYBYCSEVQOVRVSZAVTOZEWAOZOKZYCUVRBVTOZUVTOKZYLUCZFYKUAZUVMUUHYBXPUU
+      QUVDCSHZLZMZUWEUVMQYBXPUWGUUOYBUUQUVDUWFUVCUVGYBUWFUUSCDUQUCZYBXTUWFUUSUW
+      ILYBXRXSXTUVAWBCDUSUTZURZWCVAZUWHUWDYMFYKUWHUUIMZUWAYEUWCYFYLUWMXPUUIUVRY
+      KHZMZUUQLUWAYEQUWMXPUWOUUQUWHXPUUIXPUWGUJZUKZUWMUUIUWNUWHUUIUMUWHUWNUUIUW
+      HXPUWNUWPEWDUOUKVAZUWHUUQUUIUWHUUQUVDUWFXPUWGUMZURUKZWCAYCUVRGEWEUOZUWMXP
+      UWOUVDLUWCYFQUWMXPUWOUVDUWQUWRUWHUVDUUIUWHUUQUVDUWFUWSVCUKZWCBYCUVRGEWEUO
+      ZWFVLUOYBXPUVSDWGOZHZUVSWHOZUVSQZMZUWBUXDHZUWBWHOZUWBQZMZLUWEUUHHYBXPUXHU
+      XLUUOYBUXEUXGYBUXEUUTYBUUQUUSUUTUVBWBYBDSHZUUQMUXEUUTVHYBUXMUUQYBUUSUXMYB
+      UUQUUSUUTUVBVCDWIUOZUVCVAADWJUOWKZYBUUQUXGUVCAWLUOZVAYBUXIUXKYBUXIUVEYBUV
+      DUUSUVEUVFWBYBUXMUVDMUXIUVEVHYBUXMUVDUXNUVGVABDWJUOWKZYBUVDUXKUVGBWLUOZVA
+      WCUVSUWBDEFWMUOWNZYBYCUVRCVTOZUVTOKZYCUVRUWBUWBWOKZUVSWPKZUVTOKZQZFYKUAZU
+      VNUUHYBUWHUYFUVNQUWLUWHUYEYRFYKUWMUYAYDUYDYQUWMXPUWOUWFLUYAYDQUWMXPUWOUWF
+      UWQUWRUWHUWFUUIUWHUUQUVDUWFUWSWBUKWCCYCUVRGEWEUOZUWMUYDYCUVRUYBUVTOKZUWAY
+      PKZYQUWMXPUWOUYBSHZUVSSHZMZLUYDUYIQUWMXPUWOUYLUWQUWRUWMUYJUYKUWMUWBSHZUYM
+      MZUYJUWMUYMUYMUWMUVDUYMUXBBWQZUOZUYPVAZUWBUWBWRZUOUWMUUQUYKUWTAWQZUOZVAWC
+      UYBYCUVSUVRGEWSUOUWMUYHYOUWAYEYPUWMUYHUWCUWCYNKZYOUWMXPUWOUYNLUYHVUAQUWMX
+      PUWOUYNUWQUWRUYQWCUWBYCUWBUVRGEWTUOUWMUWCYFUWCYFYNUXCUXCXAXBUXAXAXBXCVLUO
+      YBXPUXTUXDHZUXTWHOUXTQZMZUYCUXDHZUYCWHOZUYCQZMZLUYFUUHHYBXPVUDVUHUUOYBVUB
+      VUCYBVUBUWIYBUWFUUSUWIUWJWBYBUXMUWFMVUBUWIVHYBUXMUWFUXNUWKVACDWJUOWKYBUWF
+      VUCUWKCWLUOVAZYBVUEVUGYBUYBUXDHZUXEMVUEYBVUJUXEYBUXIUXIMVUJYBUXIUXIUXQUXQ
+      VAUWBUWBDXDUOUXOVAUYBUVSDXEUOYBVUFUYBWHOZUXFWPKZUYCYBUYLVUFVULQYBUYJUYKYB
+      UYNUYJYBUYMUYMYBUVDUYMUVGUYOUOZVUMVAZUYRUOYBUUQUYKUVCUYSUOZVAUYBUVSXFUOYB
+      VUKUYBUXFUVSWPYBVUKUXJUXJWOKZUYBYBUYNVUKVUPQVUNUWBUWBXGUOYBUXJUWBUXJUWBWO
+      UXRUXRXAXBUXPXAXBVAWCUXTUYCDEFXHUOWNWCUVMUVNDEXIUOWNYBYTFYKUAZUUDFYKUAZVO
+      ZUVIUUHVUSUVIQYBYTUUDFYKVPVJYBXPVUQUUHHZVURUUHHZLVUSUUHHYBXPVUTVVAUUOYBYK
+      UVMXJZVUQUUHVVBVUQQYBYMFYKXKVJYBXPUVPMVVBUUHHYBXPUVPUUOUXSVAUVMDEXLUOWNYB
+      UYAYCUVRUVSUVSWOKZUVSWPKZUWBWPKZUVTOKZQZFYKUAZVURUUHYBUWHVVHVURQUWLUWHVVG
+      UUDFYKUWMUYAYDVVFUUCUYGUWMVVFYCUVRVVDUVTOKZUWCYPKZUUCUWMXPUWOVVDSHZUYMMZL
+      VVFVVJQUWMXPUWOVVLUWQUWRUWMVVKUYMUWMVVCSHZUYKMZVVKUWMVVMUYKUWMUYKUYKMZVVM
+      UWMUYKUYKUYTUYTVAZUVSUVSWRZUOUYTVAZVVCUVSXMZUOUYPVAWCVVDYCUWBUVRGEWSUOUWM
+      VVIUUBUWCYFYPUWMVVIYCUVRVVCUVTOKZUWAYPKZUUBUWMXPUWOVVNLVVIVWAQUWMXPUWOVVN
+      UWQUWRVVRWCVVCYCUVSUVRGEWSUOUWMVVTUUAUWAYEYPUWMVVTUWAUWAYNKZUUAUWMXPUWOVV
+      OLVVTVWBQUWMXPUWOVVOUWQUWRVVPWCUVSYCUVSUVRGEWTUOUWMUWAYEUWAYEYNUXAUXAXAXB
+      UXAXAXBUXCXAXBXCVLUOYBXPVUDVVEUXDHZVVEWHOZVVEQZMZLVVHUUHHYBXPVUDVWFUUOVUI
+      YBVWCVWEYBVVDUXDHZUXIMVWCYBVWGUXIYBVVCUXDHZUXEMVWGYBVWHUXEYBUXEUXEMVWHYBU
+      XEUXEUXOUXOVAUVSUVSDXDUOUXOVAVVCUVSDXEUOUXQVAVVDUWBDXEUOYBVWDVVDWHOZUXJWP
+      KZVVEYBVVLVWDVWJQYBVVKUYMYBVVNVVKYBVVMUYKYBVVOVVMYBUYKUYKVUOVUOVAZVVQUOVU
+      OVAZVVSUOVUMVAVVDUWBXFUOYBVWIVVDUXJUWBWPYBVWIVVCWHOZUXFWPKZVVDYBVVNVWIVWN
+      QVWLVVCUVSXFUOYBVWMVVCUXFUVSWPYBVWMUXFUXFWOKZVVCYBVVOVWMVWOQVWKUVSUVSXGUO
+      YBUXFUVSUXFUVSWOUXPUXPXAXBUXPXAXBUXRXAXBVAWCUXTVVEDEFXHUOWNWCVUQVURDEXIUO
+      WNWCUVHUVIDEXNUOWNXO $.
+  $}
+
+  ${
+    $d b W $.
+    $( In a semiring, the graph of the pairing function ~ df-pairw , ` ( b
+       `` 0 ) = ( ( b `` 1 ) ( pairw `` W ) ( b `` 2 ) ) ` , is definable by a
+       bounded formula, see ~ pairwdelta0i .  This is pair__defined in the
+       Foundation library.  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pairwdelta0 $p |- ( W e. SRing -> { b e. ( ( Base ` W ) ^m NN0 ) | ( b
+        ` 0 ) = ( ( b ` 1 ) ( pairw ` W ) ( b ` 2 ) ) } e. ( W Delta0Setn 3 ) )
+        $=
+      ( csrg wcel c1 cc0 c3 cfzo co c2 w3a wa cv cfv cpairw wceq cbs cn0 cmap
+      crab cdelta0setn id cn clt wbr 1nn0 3nn 1lt3 3pm3.2i elfzo0 mpbir a1i
+      2nn0 2lt3 0nn0 3pos 3jca jca pairwdelta0i syl ) ACDZVAEFGHIZDZJVBDZFVBDZK
+      ZLFBMZNEVGNJVGNAONIPBAQNRSITAGUAIDVAVAVFVAUBVAVCVDVEVCVAVCERDZGUCDZEGUDUE
+      ZKVHVIVJUFUGUHUIEGUJUKULVDVAVDJRDZVIJGUDUEZKVKVIVLUMUGUNUIJGUJUKULVEVAVEF
+      RDZVIFGUDUEZKVMVIVNUOUGUPUIFGUJUKULUQUREJFGABUSUT $.
+  $}
+
+  ${
+    $d b c p q z $.
+    $d b W $.
+    $d c W $.
+    $d p W $.
+    $d q W $.
+    $d z W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the graph
+       of the first component ~ df-pi1w , ` ( b `` 0 ) = ( ( pi1w `` W ) `` ( b
+       `` 1 ) ) ` , is definable by a bounded formula:  the second component is
+       below ` ( ( b `` 1 ) ( +g `` W ) ( 1r `` W ) ) ` , see ~ pi1wgr .  This
+       is the lemma pi1__defined of the Foundation library (with a subscript).
+       AI generated: this statement, its proof and this description were
+       written by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi1wdelta0 $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b e.
+        ( ( Base ` W ) ^m NN0 ) | ( b ` 0 ) = ( ( pi1w ` W ) ` ( b ` 1 ) ) } e.
+        ( W Delta0Setn 2 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv c1 cpi1w wceq cbs cn0
+      cmap co crab vq c0g csn cxp cbvar conen cpln ctvaln cplt cconsn c2 vc
+      cpairw wrex cdelta0setn cur cplusg vz wb id adantr wf simpr elmapi syl
+      1nn0 a1i jca ffvelcdm 0nn0 csqrtw cmulr clew csubw eqid simpl pi1wgr
+      syl3anc eqidd breq12d oveq12d eqeq12d anbi12d cbvrexvw bitrd w3a simpld
+      sigma1setf0 tcbvarcl tconenn0 3jca tvalnpln tvalnbvar tvalnone eqtrd
+      breq2d consncl fveq12d elrab3 caddc 1p1e2 fveq2i consnp1 eqtr3d 0p1e1
+      consn0 rexbidva bitr4d rabbidva csterm ctsh clt 1lt2 2nn0 stermbvar
+      mpbird stermone stermplncl tshpln tshbvar tshone c3 cbvrabv cfzo cn 3nn
+      1lt3 3pm3.2i elfzo0 mpbir 3pos 2lt3 pairwdelta0i eqeltrrd 2p1e3 oveq2i
+      eleqtrrdi delta0setbex eqeltrd ) ADEZABFGHBIJZKZLCFZMZNUUDMZAOMZMPZCAQMZR
+      STZUAUBFZUUDRAUCMZUDUEZNUFMZUGUHTZAUIMZMTZAUJMZHZUUKUUDUKTZULUMFZMZNUVAMZ
+      LUVAMZAUNMZTZPZUMUUJUAZEZKZUBUUIUOZCUUJUAZAULUPTZUUCUUHUVKCUUJUUCUUDUUJEZ
+      KZUUHUUKUUFAUQMZAURMZTZUURHZUUFUUEUUKUVETZPZKZUBUUIUOZUVKUVOUUHUSFZUVRUUR
+      HZUUFUUEUWDUVETZPZKZUSUUIUOZUWCUVOUUCUUFUUIEZUUEUUIEZUUHUWIUTUUCUUCUVNUUC
+      VAZVBUVORUUIUUDVCZNREZKUWJUVOUWMUWNUVOUVNUWMUUCUVNVDZUUDUUIRVEVFZUUCUWNUV
+      NUWNUUCVGVHZVBZVIRUUINUUDVJVFUVOUWMLREZKUWKUVOUWMUWSUWPUUCUWSUVNUWSUUCVKV
+      HVBZVIRUUILUUDVJVFUUCUSUUIUVQAVLMZUURAVMMZUVPUUGUVEAVNMZAVOMZAUUFUUEUULBU
+      UIVPUVQVPUXBVPUULVPUVPVPUURVPUXCVPUXDVPUXAVPUVEVPUUGVPUUAUUBVQUUAUUBVDVRV
+      SUWIUWCUTUVOUWHUWBUSUBUUIUWDUUKPZUWEUVSUWGUWAUXEUWDUUKUVRUVRUURUXEVAZUXEU
+      VRVTWAUXEUUFUUFUWFUVTUXEUUFVTUXEUUEUUEUWDUUKUVEUXEUUEVTUXFWBWCWDWEVHWFUVO
+      UVJUWBUBUUIUVOUUKUUIEZKZUUSUVSUVIUWAUXHUUQUVRUUKUURUVOUUQUVRPUXGUVOUUQUUD
+      UUMUUNUUPMTZUUDUUMUGUUPMTZUVQTZUVRUVOUUAUVNUUMUUJEZKZUUNREZUGREZKZWGUUQUX
+      KPUVOUUAUXMUXPUUCUUAUVNUUCUUAUUBUWLWHZVBZUVOUVNUXLUWOUUCUXLUVNUUCUUAUXLUX
+      QAWIVFVBVIZUUCUXPUVNUUCUXNUXOUUCUWNUXNUWQNWJVFUXOUUCWKVHVIZVBWLUUNUUDUGUU
+      MDAWMVFUVOUXIUUFUXJUVPUVQUVOUUAUXMUWNWGUXIUUFPUVOUUAUXMUWNUXRUXSUWRWLNUUD
+      UUMDAWNVFUVOUUAUXMKUXJUVPPUVOUUAUXMUXRUXSVIUUDUUMDAWOVFWBWPVBWQUXHUVIULUU
+      TMZNUUTMZLUUTMZUVETZPZUWAUXHUUTUUJEZUVIUYEUTUXHUXGUVNKZUYFUXHUXGUVNUVOUXG
+      VDZUVOUVNUXGUWOVBZVIZUUKUUDUUIWRVFUVGUYEUMUUTUUJUVAUUTPZUVBUYAUVFUYDUYKUL
+      ULUVAUUTUYKVAZUYKULVTWSUYKUVCUYBUVDUYCUVEUYKNNUVAUUTUYLUYKNVTWSUYKLLUVAUU
+      TUYLUYKLVTWSWBWCWTVFUXHUYAUUFUYDUVTUXHNNXATZUUTMZUYAUUFUYNUYAPUXHUYMULUUT
+      XBXCVHUXHUXGUVNUWNWGUYNUUFPUXHUXGUVNUWNUYHUYIUVOUWNUXGUWRVBWLUUKUUDNUUIUU
+      JXDVFXEUXHUYBUUEUYCUUKUVEUXHLNXATZUUTMZUYBUUEUYPUYBPUXHUYONUUTXFXCVHUXHUX
+      GUVNUWSWGUYPUUEPUXHUXGUVNUWSUYHUYIUVOUWSUXGUWTVBWLUUKUUDLUUIUUJXDVFXEUXHU
+      YGUYCUUKPUYJUUKUUDUUIUUJXGVFWBWCWFWDXHXIXJUUCUUAUUOULXKMZEZUUOXLMZUUOPZKZ
+      UVHAULNXATZUPTZEZWGUVLUVMEUUCUUAVUAVUDUXQUUCUYRUYTUUCUUNUYQEZUGUYQEZKUYRU
+      UCVUEVUFUUCVUENULXMHZVUGUUCXNVHUUCULREZUWNKVUEVUGUTUUCVUHUWNVUHUUCXOVHZUW
+      QVINULXPVFXQUUCVUHVUFVUIULXRVFVIUUNUGULXSVFUUCUYSUUNXLMZUGXLMZUHTZUUOUUCU
+      XPUYSVULPUXTUUNUGXTVFUUCVUJUUNVUKUGUHUUCUWNVUJUUNPUWQNYAVFVUKUGPUUCYBVHWB
+      WPVIUUCUVHAYCUPTZVUCUUCULUUDMZUUFUUEUVETZPZCUUJUAZUVHVUMVUQUVHPUUCVUPUVGC
+      UMUUJUUDUVAPZVUNUVBVUOUVFVURULULUUDUVAVURVAZVURULVTWSVURUUFUVCUUEUVDUVEVU
+      RNNUUDUVAVUSVURNVTWSVURLLUUDUVAVUSVURLVTWSWBWCYDVHUUCUUANLYCYETZEZLVUTEZU
+      LVUTEZWGZKVUQVUMEUUCUUAVVDUXQUUCVVAVVBVVCVVAUUCVVAUWNYCYFEZNYCXMHZWGUWNVV
+      EVVFVGYGYHYINYCYJYKVHVVBUUCVVBUWSVVELYCXMHZWGUWSVVEVVGVKYGYLYILYCYJYKVHVV
+      CUUCVVCVUHVVEULYCXMHZWGVUHVVEVVHXOYGYMYIULYCYJYKVHWLVINLULYCACYNVFYOVUBYC
+      AUPYPYQYRWLUBUUOUVHULACYSVFYT $.
+  $}
+
+  ${
+    $d b c p q z $.
+    $d b W $.
+    $d c W $.
+    $d p W $.
+    $d q W $.
+    $d z W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the graph
+       of the second component ~ df-pi2w , ` ( b `` 0 ) = ( ( pi2w `` W ) `` (
+       b `` 1 ) ) ` , is definable by a bounded formula:  the first component
+       is below ` ( ( b `` 1 ) ( +g `` W ) ( 1r `` W ) ) ` , see ~ pi2wgr .
+       This is the lemma pi2__defined of the Foundation library (with a
+       subscript).  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pi2wdelta0 $p |- ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) -> { b e.
+        ( ( Base ` W ) ^m NN0 ) | ( b ` 0 ) = ( ( pi2w ` W ) ` ( b ` 1 ) ) } e.
+        ( W Delta0Setn 2 ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfv c1 cpi2w wceq cbs cn0
+      cmap co crab vq c0g csn cxp cbvar conen cpln ctvaln cplt cconsn c2 vc
+      cpairw wrex cdelta0setn cur cplusg vz wb id adantr wf simpr elmapi syl
+      1nn0 a1i jca ffvelcdm 0nn0 csqrtw cmulr clew csubw eqid simpl pi2wgr
+      syl3anc eqidd breq12d oveq12d eqeq12d anbi12d cbvrexvw bitrd w3a simpld
+      sigma1setf0 tcbvarcl tconenn0 3jca tvalnpln tvalnbvar tvalnone eqtrd
+      breq2d consncl fveq12d elrab3 caddc 1p1e2 fveq2i consnp1 eqtr3d consn0
+      0p1e1 rexbidva bitr4d rabbidva csterm ctsh clt 1lt2 2nn0 stermbvar mpbird
+      stermone stermplncl tshpln tshbvar tshone c3 cbvrabv cfzo cn 3nn 3pos
+      3pm3.2i elfzo0 mpbir 1lt3 2lt3 pairwdelta0i eqeltrrd 2p1e3 oveq2i
+      eleqtrrdi delta0setbex eqeltrd ) ADEZABFGHBIJZKZLCFZMZNUUDMZAOMZMPZCAQMZR
+      STZUAUBFZUUDRAUCMZUDUEZNUFMZUGUHTZAUIMZMTZAUJMZHZUUKUUDUKTZULUMFZMZLUVAMZ
+      NUVAMZAUNMZTZPZUMUUJUAZEZKZUBUUIUOZCUUJUAZAULUPTZUUCUUHUVKCUUJUUCUUDUUJEZ
+      KZUUHUUKUUFAUQMZAURMZTZUURHZUUFUUKUUEUVETZPZKZUBUUIUOZUVKUVOUUHUSFZUVRUUR
+      HZUUFUWDUUEUVETZPZKZUSUUIUOZUWCUVOUUCUUFUUIEZUUEUUIEZUUHUWIUTUUCUUCUVNUUC
+      VAZVBUVORUUIUUDVCZNREZKUWJUVOUWMUWNUVOUVNUWMUUCUVNVDZUUDUUIRVEVFZUUCUWNUV
+      NUWNUUCVGVHZVBZVIRUUINUUDVJVFUVOUWMLREZKUWKUVOUWMUWSUWPUUCUWSUVNUWSUUCVKV
+      HVBZVIRUUILUUDVJVFUUCUSUUIUVQAVLMZUURAVMMZUVPUUGUVEAVNMZAVOMZAUUFUUEUULBU
+      UIVPUVQVPUXBVPUULVPUVPVPUURVPUXCVPUXDVPUXAVPUVEVPUUGVPUUAUUBVQUUAUUBVDVRV
+      SUWIUWCUTUVOUWHUWBUSUBUUIUWDUUKPZUWEUVSUWGUWAUXEUWDUUKUVRUVRUURUXEVAZUXEU
+      VRVTWAUXEUUFUUFUWFUVTUXEUUFVTUXEUWDUUKUUEUUEUVEUXFUXEUUEVTWBWCWDWEVHWFUVO
+      UVJUWBUBUUIUVOUUKUUIEZKZUUSUVSUVIUWAUXHUUQUVRUUKUURUVOUUQUVRPUXGUVOUUQUUD
+      UUMUUNUUPMTZUUDUUMUGUUPMTZUVQTZUVRUVOUUAUVNUUMUUJEZKZUUNREZUGREZKZWGUUQUX
+      KPUVOUUAUXMUXPUUCUUAUVNUUCUUAUUBUWLWHZVBZUVOUVNUXLUWOUUCUXLUVNUUCUUAUXLUX
+      QAWIVFVBVIZUUCUXPUVNUUCUXNUXOUUCUWNUXNUWQNWJVFUXOUUCWKVHVIZVBWLUUNUUDUGUU
+      MDAWMVFUVOUXIUUFUXJUVPUVQUVOUUAUXMUWNWGUXIUUFPUVOUUAUXMUWNUXRUXSUWRWLNUUD
+      UUMDAWNVFUVOUUAUXMKUXJUVPPUVOUUAUXMUXRUXSVIUUDUUMDAWOVFWBWPVBWQUXHUVIULUU
+      TMZLUUTMZNUUTMZUVETZPZUWAUXHUUTUUJEZUVIUYEUTUXHUXGUVNKZUYFUXHUXGUVNUVOUXG
+      VDZUVOUVNUXGUWOVBZVIZUUKUUDUUIWRVFUVGUYEUMUUTUUJUVAUUTPZUVBUYAUVFUYDUYKUL
+      ULUVAUUTUYKVAZUYKULVTWSUYKUVCUYBUVDUYCUVEUYKLLUVAUUTUYLUYKLVTWSUYKNNUVAUU
+      TUYLUYKNVTWSWBWCWTVFUXHUYAUUFUYDUVTUXHNNXATZUUTMZUYAUUFUYNUYAPUXHUYMULUUT
+      XBXCVHUXHUXGUVNUWNWGUYNUUFPUXHUXGUVNUWNUYHUYIUVOUWNUXGUWRVBWLUUKUUDNUUIUU
+      JXDVFXEUXHUYBUUKUYCUUEUVEUXHUYGUYBUUKPUYJUUKUUDUUIUUJXFVFUXHLNXATZUUTMZUY
+      CUUEUYPUYCPUXHUYONUUTXGXCVHUXHUXGUVNUWSWGUYPUUEPUXHUXGUVNUWSUYHUYIUVOUWSU
+      XGUWTVBWLUUKUUDLUUIUUJXDVFXEWBWCWFWDXHXIXJUUCUUAUUOULXKMZEZUUOXLMZUUOPZKZ
+      UVHAULNXATZUPTZEZWGUVLUVMEUUCUUAVUAVUDUXQUUCUYRUYTUUCUUNUYQEZUGUYQEZKUYRU
+      UCVUEVUFUUCVUENULXMHZVUGUUCXNVHUUCULREZUWNKVUEVUGUTUUCVUHUWNVUHUUCXOVHZUW
+      QVINULXPVFXQUUCVUHVUFVUIULXRVFVIUUNUGULXSVFUUCUYSUUNXLMZUGXLMZUHTZUUOUUCU
+      XPUYSVULPUXTUUNUGXTVFUUCVUJUUNVUKUGUHUUCUWNVUJUUNPUWQNYAVFVUKUGPUUCYBVHWB
+      WPVIUUCUVHAYCUPTZVUCUUCULUUDMZUUEUUFUVETZPZCUUJUAZUVHVUMVUQUVHPUUCVUPUVGC
+      UMUUJUUDUVAPZVUNUVBVUOUVFVURULULUUDUVAVURVAZVURULVTWSVURUUEUVCUUFUVDUVEVU
+      RLLUUDUVAVUSVURLVTWSVURNNUUDUVAVUSVURNVTWSWBWCYDVHUUCUUALLYCYETZEZNVUTEZU
+      LVUTEZWGZKVUQVUMEUUCUUAVVDUXQUUCVVAVVBVVCVVAUUCVVAUWSYCYFEZLYCXMHZWGUWSVV
+      EVVFVKYGYHYILYCYJYKVHVVBUUCVVBUWNVVENYCXMHZWGUWNVVEVVGVGYGYLYINYCYJYKVHVV
+      CUUCVVCVUHVVEULYCXMHZWGVUHVVEVVHXOYGYMYIULYCYJYKVHWLVILNULYCACYNVFYOVUBYC
+      AUPYPYQYRWLUBUUOUVHULACYSVFYT $.
+  $}
+
+  ${
+    $d p W $.
+    $d w x z $.
+    $d w x z ph $.
+    $d w x z B $.
+    $d w x z W $.
+    $d w x z .+ $.
+    $d w x z .x. $.
+    $d w x z .0. $.
+    $d w x z .1. $.
+    $d w x z .< $.
+    $d w x z .<_ $.
+    $d w x z R $.
+    sqrtwf.b $e |- B = ( Base ` W ) $.
+    sqrtwf.p $e |- .+ = ( +g ` W ) $.
+    sqrtwf.t $e |- .x. = ( .r ` W ) $.
+    sqrtwf.z $e |- .0. = ( 0g ` W ) $.
+    sqrtwf.o $e |- .1. = ( 1r ` W ) $.
+    sqrtwf.l $e |- .< = ( lt ` W ) $.
+    sqrtwf.e $e |- .<_ = ( <_w ` W ) $.
+    sqrtwf.g $e |- R = ( sqrtw ` W ) $.
+    sqrtwf.s $e |- ( ph -> W e. SRing ) $.
+    sqrtwf.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root ~ df-sqrtw is a function from the base to itself.  AI generated:
+       this statement, its proof and this description were written by the
+       Claude Opus 5.5 AI model, not by a human, coordinated and reviewed by
+       the Claude Fable 5.2 AI model, and the proof was machine checked by
+       Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwf $p |- ( ph -> R : B --> B ) $=
+      ( wf vx vz cv co wbr wa crio cmpt wcel cfv csrg wceq id syl adantr simpr
+      sqrtwval syl2anc sqrtwcl eqeltrrd fmpttd csqrtw vw cbs cmulr clew cur
+      cplusg cplt cvv df-sqrtw fveq2 eqtr4di fveq2d eqidd oveq123d breq123d
+      anbi12d wb biidd oveq12d breq12d ax-mp bitri bitr4di riotaeqbidv
+      mpteq12dv elex fvex eqeltri mptex a1i fvmptd3 eqtrid feq1d mpbird ) ABBDU
+      BBBUCBUDUEZWSFUFZUCUEZHUGZXAWSGCUFZXCFUFZEUGZUHZUDBUIZUJZUBAUCBXGBAXABUKZ
+      UHZXADULZXGBXJIUMUKZXIXKXGUNAXLXIAAXLAUOZTUPZUQAXIURZUDBCDEFGHUMIXALMNPQR
+      SUSUTXJAXIXKBUKAAXIXMUQXOABCDEFGHIXAJKLMNOPQRSTUAVAUTVBVCABBDXHAXLDXHUNXN
+      XLDIVDULXHSXLVEIUCVEUEZVFULZWSWSXPVGULZUFZXAXPVHULZUGZXAWSXPVIULZXPVJULZU
+      FZYDXRUFZXPVKULZUGZUHZUDXQUIZUJXHVLVDVLUCUDVEVMXPIUNZUCXQYIBXGYJXQIVFULZB
+      XPIVFVNLVOZYJYHXFUDXQBYLYJYHWSWSIVGULZUFZXAIVHULZUGZXAWSIVIULZIVJULZUFZYS
+      YMUFZIVKULZUGZUHZXFYJYAYPYGUUBYJXSYNXAXAXTYOYJWSWSWSWSXRYMYJXPIVGYJUOZVPZ
+      YJWSVQZUUFVRYJXPIVHUUDVPYJXAVQZVSYJXAXAYEYTYFUUAUUGYJXPIVKUUDVPYJYDYSYDYS
+      XRYMUUEYJWSWSYBYQYCYRYJXPIVJUUDVPUUFYJXPIVIUUDVPVRZUUHVRVSVTXFYNXAHUGZUUB
+      UHZUUCXFUUIXAYTEUGZUHZUUJXFUUIXAWSGYRUFZUUMYMUFZEUGZUHZUULXFXBXAUUMUUMFUF
+      ZEUGZUHZUUPCYRUNZXFUUSWAMUUTXBXBXEUURUUTXBWBUUTXAXAXDUUQEUUTXAVQUUTXCUUMX
+      CUUMFUUTWSWSGGCYRUUTUOUUTWSVQUUTGVQVRZUVAWCWDVTWEFYMUNZUUSUUPWANUVBXBUUIU
+      URUUOUVBWTYNXAXAHUVBWSWSWSWSFYMUVBUOZUVBWSVQZUVDVRUVBXAVQZWDUVBXAXAUUQUUN
+      EUVEUVBUUMUUMUUMUUMFYMUVCUVBUUMVQZUVFVRWDVTWEWFGYQUNZUUPUULWAPUVGUUIUUIUU
+      OUUKUVGUUIWBUVGXAXAUUNYTEUVGXAVQUVGUUMYSUUMYSYMUVGWSWSGYQYRUVGWSVQUVGUOWC
+      ZUVHWCWDVTWEWFEUUAUNZUULUUJWAQUVIUUIUUIUUKUUBUVIUUIWBUVIXAXAYTYTEUUAUVIXA
+      VQUVIUOUVIYTVQVSVTWEWFHYOUNZUUJUUCWARUVJUUIYPUUBUUBUVJYNYNXAXAHYOUVJYNVQU
+      VJUOUVJXAVQVSUVJUUBWBVTWEWFWGWHWIIUMWJXHVLUKXLUCBXGBYKVLLIVFWKWLWMWNWOWPU
+      PWQWR $.
+  $}
+
+  ${
+    $d p W $.
+    $d w x y $.
+    $d w x y ph $.
+    $d w x y B $.
+    $d w x y W $.
+    $d w x y .+ $.
+    $d w x y .x. $.
+    $d w x y .< $.
+    $d w x y ., $.
+    pairwf.b $e |- B = ( Base ` W ) $.
+    pairwf.p $e |- .+ = ( +g ` W ) $.
+    pairwf.t $e |- .x. = ( .r ` W ) $.
+    pairwf.l $e |- .< = ( lt ` W ) $.
+    pairwf.c $e |- ., = ( pairw ` W ) $.
+    pairwf.s $e |- ( ph -> W e. SRing ) $.
+    pairwf.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw is a function from pairs of elements to
+       elements.  AI generated: this statement, its proof and this description
+       were written by the Claude Opus 5.5 AI model, not by a human,
+       coordinated and reviewed by the Claude Fable 5.2 AI model, and the proof
+       was machine checked by Forematics.  (Contributed by Opus 5.5 AI,
+       17-Dec-2026.) $)
+    pairwf $p |- ( ph -> ., : ( B X. B ) --> B ) $=
+      ( vx vy cv wbr co cif csrg wcel cmpo wceq id syl cpairw cfv vw cbs cplt
+      cmulr cplusg cvv df-pairw fveq2 eqtr4di eqidd breq123d oveq123d ifbieq12d
+      mpoeq123dv elex fvex eqeltri mpoex a1i fvmptd3 eqtrid wa adantr simpr
+      simpld simprd pairwval syl3anc pairwcl eqeltrrd fmpod ) APQBBPRZQRZDSZWBW
+      BETZWACTZWAWAETZWACTZWBCTZUAZBFAGUBUCZFPQBBWIUDZUEAAWJAUFZNUGZWJFGUHUIWKM
+      WJUJGPQUJRZUKUIZWOWAWBWNULUIZSZWBWBWNUMUIZTZWAWNUNUIZTZWAWAWRTZWAWTTZWBWT
+      TZUAZUDWKUOUHUOPQUJUPWNGUEZPQWOWOXEBBWIXFWOGUKUIZBWNGUKUQIURZXHXFWQWCXAXD
+      WEWHXFWAWAWBWBWPDXFWAUSZXFWPGULUIDWNGULUQLURXFWBUSZUTXFWSWDWAWAWTCXFWTGUN
+      UICWNGUNUQJURZXFWBWBWBWBWREXFWRGUMUIEWNGUMUQKURZXJXJVAXIVAXFXCWGWBWBWTCXK
+      XFXBWFWAWAWTCXKXFWAWAWAWAWREXLXIXIVAXIVAXJVAVBVCGUBVDWKUOUCWJPQBBWIBXGUOI
+      GUKVEVFZXMVGVHVIVJUGAWABUCZWBBUCZVKZVKZWAWBFTZWIBXQWJXNXOXRWIUEAWJXPWMVLX
+      QXNXOAXPVMZVNZXQXNXOXSVOZBCDEFUBGWAWBIJKLMVPVQXQAXNXOXRBUCAAXPWLVLXTYAABC
+      DEFGWAWBHIJKLMNOVRVQVSVT $.
+  $}
+
+  ${
+    $d p W $.
+    $d w x y z $.
+    $d w x y z ph $.
+    $d w x y z B $.
+    $d w x y z W $.
+    $d w x y z .+ $.
+    $d w x y z .x. $.
+    $d w x y z .0. $.
+    $d w x y z .1. $.
+    $d w x y z .< $.
+    $d w x y z .<_ $.
+    $d w x y z .- $.
+    $d w x y z R $.
+    $d w x y z ., $.
+    $d w x y z F $.
+    pi1wf.b $e |- B = ( Base ` W ) $.
+    pi1wf.p $e |- .+ = ( +g ` W ) $.
+    pi1wf.t $e |- .x. = ( .r ` W ) $.
+    pi1wf.z $e |- .0. = ( 0g ` W ) $.
+    pi1wf.o $e |- .1. = ( 1r ` W ) $.
+    pi1wf.l $e |- .< = ( lt ` W ) $.
+    pi1wf.e $e |- .<_ = ( <_w ` W ) $.
+    pi1wf.d $e |- .- = ( -w ` W ) $.
+    pi1wf.g $e |- R = ( sqrtw ` W ) $.
+    pi1wf.c $e |- ., = ( pairw ` W ) $.
+    pi1wf.f $e |- F = ( pi1w ` W ) $.
+    pi1wf.s $e |- ( ph -> W e. SRing ) $.
+    pi1wf.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the first
+       component ~ df-pi1w is a function from the base to itself.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi1wf $p |- ( ph -> F : B --> B ) $=
+      ( wf vx vy cv vz co wceq wrex crio cmpt wcel wa cfv csrg id syl adantr
+      simpr pi1wval syl2anc pi1wcl eqeltrrd fmpttd cpi1w vw cbs cpairw cvv
+      df-pi1w fveq2 eqtr4di oveqd eqeq1d rexeqbidv riotaeqbidv mpteq12dv elex
+      fvex eqeltri mptex a1i fvmptd3 eqtrid feq1d mpbird ) ABBHUHBBUIBUJUKZULUK
+      ZIUMZUIUKZUNZULBUOZUJBUPZUQZUHAUIBWSBAWPBURZUSZWPHUTZWSBXBLVAURZXAXCWSUNA
+      XDXAAAXDAVBZUFVCZVDAXAVEZUJULBHIVALWPOUDUEVFVGXBAXAXCBURAAXAXEVDXGABCDEFG
+      HIJKLWPMNOPQRSTUAUBUCUDUEUFUGVHVGVIVJABBHWTAXDHWTUNXFXDHLVKUTWTUEXDVLLUIV
+      LUKZVMUTZWMWNXHVNUTZUMZWPUNZULXIUOZUJXIUPZUQWTVOVKVOUIUJULVLVPXHLUNZUIXIX
+      NBWSXOXILVMUTZBXHLVMVQOVRZXOXMWRUJXIBXQXOXLWQULXIBXQXOXKWOWPXOXJIWMWNXOXJ
+      LVNUTIXHLVNVQUDVRVSVTWAWBWCLVAWDWTVOURXDUIBWSBXPVOOLVMWEWFWGWHWIWJVCWKWL
+      $.
+  $}
+
+  ${
+    $d p W $.
+    $d w x y z $.
+    $d w x y z ph $.
+    $d w x y z B $.
+    $d w x y z W $.
+    $d w x y z .+ $.
+    $d w x y z .x. $.
+    $d w x y z .0. $.
+    $d w x y z .1. $.
+    $d w x y z .< $.
+    $d w x y z .<_ $.
+    $d w x y z .- $.
+    $d w x y z R $.
+    $d w x y z ., $.
+    $d w x y z G $.
+    pi2wf.b $e |- B = ( Base ` W ) $.
+    pi2wf.p $e |- .+ = ( +g ` W ) $.
+    pi2wf.t $e |- .x. = ( .r ` W ) $.
+    pi2wf.z $e |- .0. = ( 0g ` W ) $.
+    pi2wf.o $e |- .1. = ( 1r ` W ) $.
+    pi2wf.l $e |- .< = ( lt ` W ) $.
+    pi2wf.e $e |- .<_ = ( <_w ` W ) $.
+    pi2wf.d $e |- .- = ( -w ` W ) $.
+    pi2wf.g $e |- R = ( sqrtw ` W ) $.
+    pi2wf.c $e |- ., = ( pairw ` W ) $.
+    pi2wf.h $e |- G = ( pi2w ` W ) $.
+    pi2wf.s $e |- ( ph -> W e. SRing ) $.
+    pi2wf.i $e |- ( ph -> A. p e. ISigma1n W |=n p ) $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the second
+       component ~ df-pi2w is a function from the base to itself.  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi2wf $p |- ( ph -> G : B --> B ) $=
+      ( wf vx vy cv vz co wceq wrex crio cmpt wcel wa cfv csrg id syl adantr
+      simpr pi2wval syl2anc pi2wcl eqeltrrd fmpttd cpi2w vw cbs cpairw cvv
+      df-pi2w fveq2 eqtr4di oveqd eqeq1d rexeqbidv riotaeqbidv mpteq12dv elex
+      fvex eqeltri mptex a1i fvmptd3 eqtrid feq1d mpbird ) ABBHUHBBUIBUJUKZULUK
+      ZIUMZUIUKZUNZUJBUOZULBUPZUQZUHAUIBWSBAWPBURZUSZWPHUTZWSBXBLVAURZXAXCWSUNA
+      XDXAAAXDAVBZUFVCZVDAXAVEZUJULBHIVALWPOUDUEVFVGXBAXAXCBURAAXAXEVDXGABCDEFG
+      HIJKLWPMNOPQRSTUAUBUCUDUEUFUGVHVGVIVJABBHWTAXDHWTUNXFXDHLVKUTWTUEXDVLLUIV
+      LUKZVMUTZWMWNXHVNUTZUMZWPUNZUJXIUOZULXIUPZUQWTVOVKVOUIUJULVLVPXHLUNZUIXIX
+      NBWSXOXILVMUTZBXHLVMVQOVRZXOXMWRULXIBXQXOXLWQUJXIBXQXOXKWOWPXOXJIWMWNXOXJ
+      LVNUTIXHLVNVQUDVRVSVTWAWBWCLVAWDWTVOURXDUIBWSBXPVOOLVMWEWFWGWHWIWJVCWKWL
+      $.
+  $}
+
+  ${
+    $d a b c p $.
+    $d a I $.
+    $d a N $.
+    $d a W $.
+    $d b I $.
+    $d b N $.
+    $d b W $.
+    $d c I $.
+    $d c N $.
+    $d c W $.
+    $d p I $.
+    $d p N $.
+    $d p W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the square
+       root ~ df-sqrtw applied to the value at ` I ` of an assignment is a
+       definable function in the sense of ~ sigma1fnun , by ~ sqrtwdelta0 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    sqrtwsigma1fn $p |- ( ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) /\ I
+        e. ( 0 ..^ N ) ) -> ( ( c e. ( ( Base ` W ) ^m NN0 ) |-> ( ( sqrtw ` W
+        ) ` ( c ` I ) ) ) : ( ( Base ` W ) ^m NN0 ) --> ( Base ` W ) /\ ran ( a
+        e. ( ( Base ` W ) ^m NN0 ) |-> ( ( ( c e. ( ( Base ` W ) ^m NN0 ) |-> (
+        ( sqrtw ` W ) ` ( c ` I ) ) ) ` a ) Consn a ) ) e. ( W Sigma1Setn ( N +
+        1 ) ) ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfzo co cbs cfv csqrtw wf
+      vb c1 wceq cn0 cmap crab c2 csigma1setn w3a cmpt cconsn crn caddc simpl
+      simpld simprd cplusg cplt cmulr cur clew c0g eqid simpr sqrtwf syl2anc
+      cdelta0setn sigma1setd0ss sqrtwdelta0 syl sselid jca 3jca sigma1fnun ) CG
+      HZCDIJKDLMZNZAOBPQHZNZVPCRSZWACTSZUAZOUBIZSUCWDSWBSUDUBWAUEUFQZUGZCUHUIQZ
+      HZNZVSUJWEWAFWEAFISWBSUKZUAEWEEIZWJSWKULQUKUMCBUCUNQUIQHNVTVPWIVSVTVPVQVR
+      VSUOZUPZVTWCWHVTVPVQWCWMVTVPVQWLUQVRWACURSZWBCUSSZCUTSZCVASZCVBSZCCVCSZDW
+      AVDWNVDWPVDWSVDWQVDWOVDWRVDWBVDVPVQUOVPVQVEVFVGVTCUHVHQZWGWFUHCVIVTVRWFWT
+      HWLCDUBVJVKVLVMVRVSVEVNWBABCEUBFVOVK $.
+  $}
+
+  ${
+    $d a b c p $.
+    $d a I $.
+    $d a N $.
+    $d a W $.
+    $d b I $.
+    $d b N $.
+    $d b W $.
+    $d c I $.
+    $d c N $.
+    $d c W $.
+    $d p I $.
+    $d p N $.
+    $d p W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the first
+       component ~ df-pi1w applied to the value at ` I ` of an assignment is a
+       definable function in the sense of ~ sigma1fnun , by ~ pi1wdelta0 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi1wsigma1fn $p |- ( ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) /\ I
+        e. ( 0 ..^ N ) ) -> ( ( c e. ( ( Base ` W ) ^m NN0 ) |-> ( ( pi1w ` W )
+        ` ( c ` I ) ) ) : ( ( Base ` W ) ^m NN0 ) --> ( Base ` W ) /\ ran ( a
+        e. ( ( Base ` W ) ^m NN0 ) |-> ( ( ( c e. ( ( Base ` W ) ^m NN0 ) |-> (
+        ( pi1w ` W ) ` ( c ` I ) ) ) ` a ) Consn a ) ) e. ( W Sigma1Setn ( N +
+        1 ) ) ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfzo co cbs cfv cpi1w wf
+      vb c1 wceq cn0 cmap crab c2 csigma1setn w3a cmpt cconsn crn caddc simpl
+      simpld simprd cplusg csqrtw cplt cmulr cur cpairw clew csubw c0g eqid
+      simpr pi1wf syl2anc cdelta0setn sigma1setd0ss pi1wdelta0 syl sselid jca
+      3jca sigma1fnun ) CGHZCDIJKDLMZNZAOBPQHZNZVSCRSZWDCTSZUAZOUBIZSUCWGSWESUD
+      UBWDUEUFQZUGZCUHUIQZHZNZWBUJWHWDFWHAFISWESUKZUAEWHEIZWMSWNULQUKUMCBUCUNQU
+      IQHNWCVSWLWBWCVSVTWAWBUOZUPZWCWFWKWCVSVTWFWPWCVSVTWOUQWAWDCURSZCUSSZCUTSZ
+      CVASZCVBSZWECVCSZCVDSZCVESZCCVFSZDWDVGWQVGWTVGXEVGXAVGWSVGXCVGXDVGWRVGXBV
+      GWEVGVSVTUOVSVTVHVIVJWCCUHVKQZWJWIUHCVLWCWAWIXFHWOCDUBVMVNVOVPWAWBVHVQWEA
+      BCEUBFVRVN $.
+  $}
+
+  ${
+    $d a b c p $.
+    $d a I $.
+    $d a N $.
+    $d a W $.
+    $d b I $.
+    $d b N $.
+    $d b W $.
+    $d c I $.
+    $d c N $.
+    $d c W $.
+    $d p I $.
+    $d p N $.
+    $d p W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the second
+       component ~ df-pi2w applied to the value at ` I ` of an assignment is a
+       definable function in the sense of ~ sigma1fnun , by ~ pi2wdelta0 .  AI
+       generated: this statement, its proof and this description were written
+       by the Claude Opus 5.5 AI model, not by a human, coordinated and
+       reviewed by the Claude Fable 5.2 AI model, and the proof was machine
+       checked by Forematics.  (Contributed by Opus 5.5 AI, 17-Dec-2026.) $)
+    pi2wsigma1fn $p |- ( ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) /\ I
+        e. ( 0 ..^ N ) ) -> ( ( c e. ( ( Base ` W ) ^m NN0 ) |-> ( ( pi2w ` W )
+        ` ( c ` I ) ) ) : ( ( Base ` W ) ^m NN0 ) --> ( Base ` W ) /\ ran ( a
+        e. ( ( Base ` W ) ^m NN0 ) |-> ( ( ( c e. ( ( Base ` W ) ^m NN0 ) |-> (
+        ( pi2w ` W ) ` ( c ` I ) ) ) ` a ) Consn a ) ) e. ( W Sigma1Setn ( N +
+        1 ) ) ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfzo co cbs cfv cpi2w wf
+      vb c1 wceq cn0 cmap crab c2 csigma1setn w3a cmpt cconsn crn caddc simpl
+      simpld simprd cplusg csqrtw cplt cmulr cur cpairw clew csubw c0g eqid
+      simpr pi2wf syl2anc cdelta0setn sigma1setd0ss pi2wdelta0 syl sselid jca
+      3jca sigma1fnun ) CGHZCDIJKDLMZNZAOBPQHZNZVSCRSZWDCTSZUAZOUBIZSUCWGSWESUD
+      UBWDUEUFQZUGZCUHUIQZHZNZWBUJWHWDFWHAFISWESUKZUAEWHEIZWMSWNULQUKUMCBUCUNQU
+      IQHNWCVSWLWBWCVSVTWAWBUOZUPZWCWFWKWCVSVTWFWPWCVSVTWOUQWAWDCURSZCUSSZCUTSZ
+      CVASZCVBSZWECVCSZCVDSZCVESZCCVFSZDWDVGWQVGWTVGXEVGXAVGWSVGXCVGXDVGWRVGXBV
+      GWEVGVSVTUOVSVTVHVIVJWCCUHVKQZWJWIUHCVLWCWAWIXFHWOCDUBVMVNVOVPWAWBVHVQWEA
+      BCEUBFVRVN $.
+  $}
+
+  ${
+    $d a b c p $.
+    $d a I $.
+    $d a J $.
+    $d a N $.
+    $d a W $.
+    $d b I $.
+    $d b J $.
+    $d b N $.
+    $d b W $.
+    $d c I $.
+    $d c J $.
+    $d c N $.
+    $d c W $.
+    $d p I $.
+    $d p J $.
+    $d p N $.
+    $d p W $.
+    $d p W $.
+    $( In a model of I-Sigma-1 ~ df-isigma1n which is a semiring, the
+       pairing function ~ df-pairw applied to the values at ` I ` and ` J ` of
+       an assignment is a definable function in the sense of ~ sigma1fnbin , by
+       ~ pairwdelta0 .  AI generated: this statement, its proof and this
+       description were written by the Claude Opus 5.5 AI model, not by a
+       human, coordinated and reviewed by the Claude Fable 5.2 AI model, and
+       the proof was machine checked by Forematics.  (Contributed by Opus 5.5
+       AI, 17-Dec-2026.) $)
+    pairwsigma1fn $p |- ( ( ( W e. SRing /\ A. p e. ISigma1n W |=n p ) /\ (
+        I e. ( 0 ..^ N ) /\ J e. ( 0 ..^ N ) ) ) -> ( ( c e. ( ( Base ` W ) ^m
+        NN0 ) |-> ( ( c ` I ) ( pairw ` W ) ( c ` J ) ) ) : ( ( Base ` W ) ^m
+        NN0 ) --> ( Base ` W ) /\ ran ( a e. ( ( Base ` W ) ^m NN0 ) |-> ( ( (
+        c e. ( ( Base ` W ) ^m NN0 ) |-> ( ( c ` I ) ( pairw ` W ) ( c ` J ) )
+        ) ` a ) Consn a ) ) e. ( W Sigma1Setn ( N + 1 ) ) ) ) $=
+      ( csrg wcel cv cmodn wbr cisigma1n wral wa cc0 cfzo co cbs cfv cxp cpairw
+      wf vb c1 c2 wceq cn0 cmap crab c3 csigma1setn w3a cmpt cconsn crn caddc
+      simpl simpld simprd cplusg cplt cmulr eqid simpr pairwf syl2anc
+      cdelta0setn sigma1setd0ss pairwdelta0 syl sselid jca 3jca sigma1fnbin ) D
+      HIZDEJKLEMNZOZAPCQRZIBVSIOZOZVPDSTZWBUAWBDUBTZUCZPUDJZTUEWETUFWETWCRUGUDW
+      BUHUIRZUJZDUKULRZIZOZVTUMWFWBGWFAGJZTBWKTWCRUNZUCFWFFJZWLTWMUORUNUPDCUEUQ
+      RULRIOWAVPWJVTWAVPVQVRVTURZUSZWAWDWIWAVPVQWDWOWAVPVQWNUTVRWBDVATZDVBTZDVC
+      TZWCDEWBVDWPVDWRVDWQVDWCVDVPVQURVPVQVEVFVGWADUKVHRZWHWGUKDVIWAVPWGWSIWODU
+      DVJVKVLVMVRVTVEVNWCABCDFUDGVOVK $.
+  $}
+
 
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#

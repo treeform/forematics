@@ -646167,6 +646167,231 @@ $)
   $}
 
 
+
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Exponentiation in models
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+  $c LenBitw $.
+
+  $( Extend class notation with the constant ` LenBitw ` . $)
+  clenbitw $a class LenBitw $.
+
+  ${
+    $d w i a $.
+    $( Define the bit relation by powers of two in a structure for
+       arithmetic, following the Foundation library: ` I ( LenBitw `` W ) A
+       ` means that the quotient of ` A ` by ` I ` is odd.  When ` I ` is a
+       power of two this says that the corresponding binary digit of ` A `
+       is one.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-lenbitw $a |- LenBitw = ( w e. _V |-> { <. i , a >. | ( ( i e. (
+      Base ` w ) /\ a e. ( Base ` w ) ) /\ -. ( ( 1r ` w ) ( +g ` w ) (
+      1r ` w ) ) ( ||w ` w ) ( a ( /w ` w ) i ) ) } ) $.
+  $}
+
+  $c SPPow2w $.
+
+  $( Extend class notation with the constant ` SPPow2w ` . $)
+  csppow2w $a class SPPow2w $.
+
+  ${
+    $d w m i s $.
+    $( Define the elements of a structure for arithmetic whose binary
+       digits mark exactly the iterated squares of two, following the
+       Foundation library.  This is a helper for ~ df-ppow2w .  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 17-Dec-2026.) $)
+    df-sppow2w $a |- SPPow2w = ( w e. _V |-> { m e. ( Base ` w ) | ( -. (
+      1r ` w ) ( LenBitw ` w ) m /\ ( ( 1r ` w ) ( +g ` w ) ( 1r ` w ) )
+      ( LenBitw ` w ) m /\ A. i e. ( Pow2w ` w ) ( ( i ( <_w ` w ) m /\ (
+      ( 1r ` w ) ( +g ` w ) ( 1r ` w ) ) ( lt ` w ) i ) -> ( i ( LenBitw
+      ` w ) m <-> E. s e. ( Base ` w ) ( ( s ( .r ` w ) s ) = i /\ s (
+      LenBitw ` w ) m ) ) ) ) } ) $.
+  $}
+
+  $c PPow2w $.
+
+  $( Extend class notation with the constant ` PPow2w ` . $)
+  cppow2w $a class PPow2w $.
+
+  ${
+    $d w m i $.
+    $( Define the iterated squares of two (two to a power of two) in a
+       structure for arithmetic without using exponentiation, following the
+       Foundation library.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-ppow2w $a |- PPow2w = ( w e. _V |-> { i e. ( Pow2w ` w ) | E. m e.
+      ( SPPow2w ` w ) ( m ( lt ` w ) ( ( ( 1r ` w ) ( +g ` w ) ( 1r ` w )
+      ) ( .r ` w ) i ) /\ i ( LenBitw ` w ) m ) } ) $.
+  $}
+
+  $c extw $.
+
+  $( Extend class notation with the constant ` extw ` . $)
+  cextw $a class extw $.
+
+  ${
+    $d w u z $.
+    $( Define the extraction of a digit from a number seen as a sequence in
+       a structure for arithmetic, following the Foundation library: the
+       quotient of ` Z ` by ` U ` , reduced modulo ` U ` .  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-extw $a |- extw = ( w e. _V |-> ( u e. ( Base ` w ) , z e. ( Base
+      ` w ) |-> ( ( z ( /w ` w ) u ) ( modw ` w ) u ) ) ) $.
+  $}
+
+  $c Expgrw $.
+
+  $( Extend class notation with the constant ` Expgrw ` . $)
+  cexpgrw $a class Expgrw $.
+
+  ${
+    $d w x y s t u $.
+    $( Define the graph of the function two to the power ` x ` in a
+       structure for arithmetic by a bounded formula, following the
+       Foundation library.  The elements ` s ` and ` t ` code the sequences
+       of exponents and powers obtained by repeated squaring, read at the
+       iterated squares of two.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-expgrw $a |- Expgrw = ( w e. _V |-> { <. x , y >. | ( ( x e. (
+      Base ` w ) /\ y e. ( Base ` w ) ) /\ ( ( x = ( 0g ` w ) /\ y = ( 1r
+      ` w ) ) \/ E. s e. ( Base ` w ) E. t e. ( Base ` w ) ( ( s ( <_w `
+      w ) ( ( y ( .r ` w ) y ) ( .r ` w ) ( y ( .r ` w ) y ) ) /\ t ( <_w
+      ` w ) ( ( y ( .r ` w ) y ) ( .r ` w ) ( y ( .r ` w ) y ) ) ) /\ ( (
+      ( ( ( 1r ` w ) ( +g ` w ) ( 1r ` w ) ) ( .r ` w ) ( ( 1r ` w ) ( +g
+      ` w ) ( 1r ` w ) ) ) ( extw ` w ) s ) = ( 1r ` w ) /\ ( ( ( ( 1r `
+      w ) ( +g ` w ) ( 1r ` w ) ) ( .r ` w ) ( ( 1r ` w ) ( +g ` w ) ( 1r
+      ` w ) ) ) ( extw ` w ) t ) = ( ( 1r ` w ) ( +g ` w ) ( 1r ` w ) ) )
+      /\ ( A. u e. ( PPow2w ` w ) ( ( u ( <_w ` w ) y /\ u =/= ( ( 1r ` w
+      ) ( +g ` w ) ( 1r ` w ) ) ) -> ( ( ( ( u ( .r ` w ) u ) ( extw ` w
+      ) s ) = ( ( ( 1r ` w ) ( +g ` w ) ( 1r ` w ) ) ( .r ` w ) ( u (
+      extw ` w ) s ) ) /\ ( ( u ( .r ` w ) u ) ( extw ` w ) t ) = ( ( u (
+      extw ` w ) t ) ( .r ` w ) ( u ( extw ` w ) t ) ) ) \/ ( ( ( u ( .r
+      ` w ) u ) ( extw ` w ) s ) = ( ( ( ( 1r ` w ) ( +g ` w ) ( 1r ` w )
+      ) ( .r ` w ) ( u ( extw ` w ) s ) ) ( +g ` w ) ( 1r ` w ) ) /\ ( (
+      u ( .r ` w ) u ) ( extw ` w ) t ) = ( ( ( 1r ` w ) ( +g ` w ) ( 1r
+      ` w ) ) ( .r ` w ) ( ( u ( extw ` w ) t ) ( .r ` w ) ( u ( extw ` w
+      ) t ) ) ) ) ) ) /\ E. u e. ( PPow2w ` w ) ( ( u ( <_w ` w ) ( y (
+      .r ` w ) y ) /\ u =/= ( ( 1r ` w ) ( +g ` w ) ( 1r ` w ) ) ) /\ ( (
+      u ( extw ` w ) s ) = x /\ ( u ( extw ` w ) t ) = y ) ) ) ) ) ) } )
+      $.
+  $}
+
+  $c expw $.
+
+  $( Extend class notation with the constant ` expw ` . $)
+  cexpw $a class expw $.
+
+  ${
+    $d w x y $.
+    $( Define the function two to the power ` x ` in a structure for
+       arithmetic, see ~ df-expgrw .  It is total in models of induction
+       for Sigma-1 formulas.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-expw $a |- expw = ( w e. _V |-> ( x e. ( Base ` w ) |-> ( iota_ y
+      e. ( Base ` w ) x ( Expgrw ` w ) y ) ) ) $.
+  $}
+
+  $c logw $.
+
+  $( Extend class notation with the constant ` logw ` . $)
+  clogw $a class logw $.
+
+  ${
+    $d w x y z $.
+    $( Define the binary logarithm rounded down in a structure for
+       arithmetic, following the Foundation library, with value zero at
+       zero.  AI generated:  this definition and its description were
+       written by the Claude Fable 5.2 AI model, not by a human.
+       (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-logw $a |- logw = ( w e. _V |-> ( y e. ( Base ` w ) |-> ( iota_ x
+      e. ( Base ` w ) ( ( y = ( 0g ` w ) -> x = ( 0g ` w ) ) /\ ( ( 0g `
+      w ) ( lt ` w ) y -> ( x ( lt ` w ) y /\ E. z e. ( Base ` w ) ( z (
+      <_w ` w ) y /\ x ( Expgrw ` w ) z /\ y ( lt ` w ) ( ( ( 1r ` w ) (
+      +g ` w ) ( 1r ` w ) ) ( .r ` w ) z ) ) ) ) ) ) ) ) $.
+  $}
+
+  $c lenw $.
+
+  $( Extend class notation with the constant ` lenw ` . $)
+  clenw $a class lenw $.
+
+  ${
+    $d w a $.
+    $( Define the binary length of an element of a structure for
+       arithmetic: the logarithm plus one, and zero at zero.  AI generated:
+       this definition and its description were written by the Claude Fable
+       5.2 AI model, not by a human.  (Contributed by Fable 5.2 AI,
+       17-Dec-2026.) $)
+    df-lenw $a |- lenw = ( w e. _V |-> ( a e. ( Base ` w ) |-> if ( ( 0g
+      ` w ) ( lt ` w ) a , ( ( ( logw ` w ) ` a ) ( +g ` w ) ( 1r ` w ) )
+      , ( 0g ` w ) ) ) ) $.
+  $}
+
+  $c bexpw $.
+
+  $( Extend class notation with the constant ` bexpw ` . $)
+  cbexpw $a class bexpw $.
+
+  ${
+    $d w a x y $.
+    $( Define the bounded power of two in a structure for arithmetic,
+       following the Foundation library: two to the power ` X ` when ` X `
+       is below the binary length of ` A ` , and zero otherwise.  AI
+       generated:  this definition and its description were written by the
+       Claude Fable 5.2 AI model, not by a human.  (Contributed by Fable
+       5.2 AI, 17-Dec-2026.) $)
+    df-bexpw $a |- bexpw = ( w e. _V |-> ( a e. ( Base ` w ) , x e. (
+      Base ` w ) |-> ( iota_ y e. ( Base ` w ) ( ( x ( lt ` w ) ( ( lenw
+      ` w ) ` a ) -> x ( Expgrw ` w ) y ) /\ ( ( ( lenw ` w ) ` a ) ( <_w
+      ` w ) x -> y = ( 0g ` w ) ) ) ) ) ) $.
+  $}
+
+  $c fbitw $.
+
+  $( Extend class notation with the constant ` fbitw ` . $)
+  cfbitw $a class fbitw $.
+
+  ${
+    $d w a i $.
+    $( Define the binary digit of ` A ` at position ` I ` in a structure
+       for arithmetic, as zero or one.  AI generated:  this definition and
+       its description were written by the Claude Fable 5.2 AI model, not
+       by a human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-fbitw $a |- fbitw = ( w e. _V |-> ( a e. ( Base ` w ) , i e. (
+      Base ` w ) |-> ( ( a ( /w ` w ) ( a ( bexpw ` w ) i ) ) ( modw ` w
+      ) ( ( 1r ` w ) ( +g ` w ) ( 1r ` w ) ) ) ) ) $.
+  $}
+
+  $c Bitw $.
+
+  $( Extend class notation with the constant ` Bitw ` . $)
+  cbitw $a class Bitw $.
+
+  ${
+    $d w i a $.
+    $( Define membership by binary digits in a structure for arithmetic
+       (the Ackermann coding of finite sets), following the Foundation
+       library: ` I ( Bitw `` W ) A ` means that the digit of ` A ` at
+       position ` I ` is one.  AI generated:  this definition and its
+       description were written by the Claude Fable 5.2 AI model, not by a
+       human.  (Contributed by Fable 5.2 AI, 17-Dec-2026.) $)
+    df-bitw $a |- Bitw = ( w e. _V |-> { <. i , a >. | ( ( i e. ( Base `
+      w ) /\ a e. ( Base ` w ) ) /\ ( ( expw ` w ) ` i ) ( LenBitw ` w )
+      a ) } ) $.
+  $}
+
+
 $(
 #*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
   Abstract provability
@@ -786730,6 +786955,39 @@ htmldef "Delta0Setn" as 'Delta0Setn ';
 htmldef "Sigma1Setn" as 'Sigma1Setn ';
  althtmldef "Sigma1Setn" as '&Sigma;<sub>1</sub>Set<sub>n</sub> ';
  latexdef "Sigma1Setn" as "\Sigma_1\mathrm{Set}_n";
+htmldef "LenBitw" as 'LenBitw ';
+ althtmldef "LenBitw" as 'LenBit<sub>w</sub> ';
+ latexdef "LenBitw" as "\mathrm{LenBit}_w";
+htmldef "SPPow2w" as 'SPPow2w ';
+ althtmldef "SPPow2w" as 'SPPow2<sub>w</sub> ';
+ latexdef "SPPow2w" as "\mathrm{SPPow2}_w";
+htmldef "PPow2w" as 'PPow2w ';
+ althtmldef "PPow2w" as 'PPow2<sub>w</sub> ';
+ latexdef "PPow2w" as "\mathrm{PPow2}_w";
+htmldef "extw" as 'extw ';
+ althtmldef "extw" as 'ext<sub>w</sub> ';
+ latexdef "extw" as "\mathrm{ext}_w";
+htmldef "Expgrw" as 'Expgrw ';
+ althtmldef "Expgrw" as 'Expgr<sub>w</sub> ';
+ latexdef "Expgrw" as "\mathrm{Expgr}_w";
+htmldef "expw" as 'expw ';
+ althtmldef "expw" as 'exp<sub>w</sub> ';
+ latexdef "expw" as "\exp_w";
+htmldef "logw" as 'logw ';
+ althtmldef "logw" as 'log<sub>w</sub> ';
+ latexdef "logw" as "\log_w";
+htmldef "lenw" as 'lenw ';
+ althtmldef "lenw" as 'len<sub>w</sub> ';
+ latexdef "lenw" as "\mathrm{len}_w";
+htmldef "bexpw" as 'bexpw ';
+ althtmldef "bexpw" as 'bexp<sub>w</sub> ';
+ latexdef "bexpw" as "\mathrm{bexp}_w";
+htmldef "fbitw" as 'fbitw ';
+ althtmldef "fbitw" as 'fbit<sub>w</sub> ';
+ latexdef "fbitw" as "\mathrm{fbit}_w";
+htmldef "Bitw" as 'Bitw ';
+ althtmldef "Bitw" as 'Bit<sub>w</sub> ';
+ latexdef "Bitw" as "\mathrm{Bit}_w";
 htmldef "sqrtw" as 'sqrtw ';
  althtmldef "sqrtw" as '&radic;<sub>w</sub> ';
  latexdef "sqrtw" as "\sqrt{}_w";
